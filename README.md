@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Evidence research v1.5](docs/PRAMAAN360_v1.5_Evidence_Research.md) — current research supplement to v1.4.
+- [Answer supplement v1.5](docs/PRAMAAN360_v1.5_Answer_Supplement.json) — nine draft research answers and source metadata.
+
 - [Master Source of Truth v1.4](docs/PRAMAAN360_Master_Source_of_Truth_v1.4.md) — current requirements baseline; branding and repository update only.
 - [Evidence acquisition v1.3](docs/Evidence_India_v1.3_Evidence_Acquisition.md)
 - [Draft answer bank v1.3](docs/Evidence_India_v1.3_Answer_Bank.json)
