@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Comparative research v2.0](docs/PRAMAAN360_v2.0_Comparative_Research.md) — South Asian census comparisons, Partition migration and personal law.
+- [Answer supplement v2.0](docs/PRAMAAN360_v2.0_Answer_Supplement.json) — 17 draft answers, 14 source entries and structured observations.
+
 - [Constitutional and social research v1.9](docs/PRAMAAN360_v1.9_Constitutional_Research.md) — caste, reservation, religious institutions and discrimination.
 - [Answer supplement v1.9](docs/PRAMAAN360_v1.9_Answer_Supplement.json) — 16 draft answers and source metadata.
 
