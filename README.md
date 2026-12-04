@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical research v1.7](docs/PRAMAAN360_v1.7_Historical_Research.md) — ancient, medieval, colonial and scripture research.
+- [Answer supplement v1.7](docs/PRAMAAN360_v1.7_Answer_Supplement.json) — 15 draft answers, source locators and historical acquisition tasks.
+
 - [Evidence research v1.6](docs/PRAMAAN360_v1.6_Evidence_Research.md) — historical property enforcement, welfare expenditure and source conflict register.
 - [Answer supplement v1.6](docs/PRAMAAN360_v1.6_Answer_Supplement.json) — ten draft answers and structured observations.
 
