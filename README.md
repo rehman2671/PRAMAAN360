@@ -1,0 +1,22 @@
+# PRAMAAN360
+
+**Question Everything. Follow the Evidence.**
+
+Independent Evidence Intelligence Platform for neutral historical, political, social and religious research, reproducible statistics, and evidence-backed claim verification.
+
+## Documentation
+
+- [Master Source of Truth v1.4](docs/PRAMAAN360_Master_Source_of_Truth_v1.4.md) — current requirements baseline; branding and repository update only.
+- [Evidence acquisition v1.3](docs/Evidence_India_v1.3_Evidence_Acquisition.md)
+- [Draft answer bank v1.3](docs/Evidence_India_v1.3_Answer_Bank.json)
+- [Historical research lead manifest v1.3](docs/Evidence_India_v1.3_Research_Lead_Manifest.jsonl)
+- [Requirements/test traceability v1.2](docs/Evidence_India_v1.2_Traceability.json)
+- Earlier versioned documents retain the former working name, Evidence India, for provenance.
+
+## Project status
+
+Research and requirements phase; application code and Docker deployment are not yet implemented. The original Facebook audit (30 pages, 1,500 complete post threads) remains incomplete. Raw social-media posts, comments and user profiles are not to be stored in this repository, product or Docker deployment. Research leads and draft answers are not verified incident counts or approved public findings.
+
+The deployment target is a single local computer using Docker Compose, with no mandatory paid AI service or cloud dependency. All religions, political parties and governments must be assessed under identical evidence standards.
+
+Repository: https://github.com/rehman2671/PRAMAAN360.git
