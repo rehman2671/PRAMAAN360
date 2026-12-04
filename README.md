@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Socioeconomic research v2.1](docs/PRAMAAN360_v2.1_Socioeconomic_Research.md) — employment, education, prison coverage and political representation.
+- [Answer supplement v2.1](docs/PRAMAAN360_v2.1_Answer_Supplement.json) — 17 draft answers, 16 source entries and structured observations.
+
 - [Comparative research v2.0](docs/PRAMAAN360_v2.0_Comparative_Research.md) — South Asian census comparisons, Partition migration and personal law.
 - [Answer supplement v2.0](docs/PRAMAAN360_v2.0_Answer_Supplement.json) — 17 draft answers, 14 source entries and structured observations.
 
