@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Constitutional and social research v1.9](docs/PRAMAAN360_v1.9_Constitutional_Research.md) — caste, reservation, religious institutions and discrimination.
+- [Answer supplement v1.9](docs/PRAMAAN360_v1.9_Answer_Supplement.json) — 16 draft answers and source metadata.
+
 - [Historical research v1.8](docs/PRAMAAN360_v1.8_Historical_Research.md) — Aurangzeb, Nalanda, Somnath and Partition; source access and narrative chronology.
 - [Answer supplement v1.8](docs/PRAMAAN360_v1.8_Answer_Supplement.json) — 17 draft answers, 17 source records and seven acquisition tasks.
 
