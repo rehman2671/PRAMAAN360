@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical research v1.8](docs/PRAMAAN360_v1.8_Historical_Research.md) — Aurangzeb, Nalanda, Somnath and Partition; source access and narrative chronology.
+- [Answer supplement v1.8](docs/PRAMAAN360_v1.8_Answer_Supplement.json) — 17 draft answers, 17 source records and seven acquisition tasks.
+
 - [Historical research v1.7](docs/PRAMAAN360_v1.7_Historical_Research.md) — ancient, medieval, colonial and scripture research.
 - [Answer supplement v1.7](docs/PRAMAAN360_v1.7_Answer_Supplement.json) — 15 draft answers, source locators and historical acquisition tasks.
 
