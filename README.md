@@ -6,7 +6,10 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
-- [Evidence research v1.5](docs/PRAMAAN360_v1.5_Evidence_Research.md) — current research supplement to v1.4.
+- [Evidence research v1.6](docs/PRAMAAN360_v1.6_Evidence_Research.md) — historical property enforcement, welfare expenditure and source conflict register.
+- [Answer supplement v1.6](docs/PRAMAAN360_v1.6_Answer_Supplement.json) — ten draft answers and structured observations.
+
+- [Evidence research v1.5](docs/PRAMAAN360_v1.5_Evidence_Research.md) — earlier research supplement to v1.4.
 - [Answer supplement v1.5](docs/PRAMAAN360_v1.5_Answer_Supplement.json) — nine draft research answers and source metadata.
 
 - [Master Source of Truth v1.4](docs/PRAMAAN360_Master_Source_of_Truth_v1.4.md) — current requirements baseline; branding and repository update only.
