@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Residual research gaps v3.9](docs/PRAMAAN360_v3.9_Residual_Research_Gaps.md) — 48 manifest rows screened, 20 new partial links and individual reasons for 28 unresolved leads.
+- [Answer supplement v3.9](docs/PRAMAAN360_v3.9_Answer_Supplement.json) — 22 draft answers, 26 source records, 14 evidence records, 8 test specifications; cumulative 264/292 partially linked leads. Not exhaustive individual external research.
+
 - [Contemporary propaganda research v3.8](docs/PRAMAAN360_v3.8_Contemporary_Propaganda_Research.md) — selected 2025–2026 leads, dated legal/regulatory records and media corrections; 26 new partial lead links.
 - [Answer supplement v3.8](docs/PRAMAAN360_v3.8_Answer_Supplement.json) — 24 draft answers, 32 source records, 16 evidence records, 13 test specifications; cumulative 244/292 partially linked leads and 48 open IDs.
 
