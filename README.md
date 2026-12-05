@@ -6,6 +6,12 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Master Source of Truth v4.0](docs/PRAMAAN360_Master_Source_of_Truth_v4.0.md) — current consolidated master; complete v3.0 retained verbatim, research gates unchanged.
+- [Answer/source index v4.0](docs/PRAMAAN360_v4.0_Answer_Source_Index.json) — 411 draft answers, 436 source records, URL duplicate candidates and routing metadata.
+- [Evidence/lead index v4.0](docs/PRAMAAN360_v4.0_Evidence_Lead_Index.json) — 163 evidence records, 270/292 partial lead links and 22 unresolved IDs.
+- [Requirements audit v4.0](docs/PRAMAAN360_v4.0_Requirements_Audit.json) — 355 test references/specifications, repaired legacy text rows, inherited gaps and unexecuted fixtures.
+- [Answer supplement v4.0](docs/PRAMAAN360_v4.0_Answer_Supplement.json) — four draft answers, five sources and six new partial links.
+
 - [Residual research gaps v3.9](docs/PRAMAAN360_v3.9_Residual_Research_Gaps.md) — 48 manifest rows screened, 20 new partial links and individual reasons for 28 unresolved leads.
 - [Answer supplement v3.9](docs/PRAMAAN360_v3.9_Answer_Supplement.json) — 22 draft answers, 26 source records, 14 evidence records, 8 test specifications; cumulative 264/292 partially linked leads. Not exhaustive individual external research.
 
@@ -35,7 +41,7 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 - [Argument curriculum v3.1](docs/PRAMAAN360_v3.1_Argument_Curriculum.json) — 17 baseline families and 18 thematic clusters.
 - [Evaluation and acquisition v3.1](docs/PRAMAAN360_v3.1_Evaluation_and_Acquisition.json) — 28 synthetic multilingual fixtures, 12 test specifications and 7 open acquisition packages.
 
-- [Master Source of Truth v3.0](docs/PRAMAAN360_Master_Source_of_Truth_v3.0.md) — current consolidated requirements audit, complete v1.4 baseline preserved, research gaps and readiness gates.
+- [Master Source of Truth v3.0](docs/PRAMAAN360_Master_Source_of_Truth_v3.0.md) — prior consolidated requirements snapshot, complete v1.4 baseline preserved, research gaps and readiness gates.
 - [Consolidated research index v3.0](docs/PRAMAAN360_v3.0_Consolidated_Research_Index.json) — 232 draft answers, 238 source records, 85/292 partial lead links and traceability metadata.
 
 - [Comparative religious hate speech research v2.9](docs/PRAMAAN360_v2.9_Comparative_Hate_Speech_Research.md) — NCM grievances, NCRB arrests, comparative misinformation and classification safeguards.
