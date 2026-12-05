@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Citizenship and source integrity research v2.7](docs/PRAMAAN360_v2.7_Citizenship_Source_Integrity_Research.md) — NRC, CAA, Assam census and source metadata audit.
+- [Answer supplement v2.7](docs/PRAMAAN360_v2.7_Answer_Supplement.json) — draft answers and evidence links.
+
 - [Comparative propaganda research v2.6](docs/PRAMAAN360_v2.6_Comparative_Propaganda_Research.md) — hate speech coverage, Kairana, certification and media provenance.
 - [Answer supplement v2.6](docs/PRAMAAN360_v2.6_Answer_Supplement.json) — draft answers, data and evidence links.
 
