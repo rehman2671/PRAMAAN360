@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Modern propaganda research v3.7](docs/PRAMAAN360_v3.7_Modern_Propaganda_Research.md) — selected 2023–2024 leads, manifesto claims, court orders and Bangladesh evidence; 34 new partial lead links.
+- [Answer supplement v3.7](docs/PRAMAAN360_v3.7_Answer_Supplement.json) — 26 draft answers, 32 source records, 14 evidence records, 15 test specifications; cumulative 218/292 partially linked leads.
+
 - [Digital propaganda research v3.6](docs/PRAMAAN360_v3.6_Digital_Propaganda_Research.md) — selected 2019–2022 leads, COVID and election misinformation, legal and comparative corrections; 35 new partial lead links.
 - [Answer supplement v3.6](docs/PRAMAAN360_v3.6_Answer_Supplement.json) — 26 draft answers, 35 source records, 18 evidence records, 14 test specifications; cumulative 184/292 partially linked leads.
 
