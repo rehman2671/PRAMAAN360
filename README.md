@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Comparative religious hate speech research v2.9](docs/PRAMAAN360_v2.9_Comparative_Hate_Speech_Research.md) — NCM grievances, NCRB arrests, comparative misinformation and classification safeguards.
+- [Answer supplement v2.9](docs/PRAMAAN360_v2.9_Answer_Supplement.json) — 16 draft answers, 14 source records, seven bounded examples and 12 test specifications.
+
 - [Trade and poverty research v2.8](docs/PRAMAAN360_v2.8_Trade_Poverty_Research.md) — meat export classifications, ownership evidence standards and religion-wise historical poverty.
 - [Answer supplement v2.8](docs/PRAMAAN360_v2.8_Answer_Supplement.json) — 13 draft answers, 9 source records and structured observations.
 
