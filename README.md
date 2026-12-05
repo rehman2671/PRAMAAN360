@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Comparative interreligious research v3.2](docs/PRAMAAN360_v3.2_Comparative_Interreligious_Research.md) — religious-law attitudes, friendship and bounded historical relations; seven new partial family mappings.
+- [Answer supplement v3.2](docs/PRAMAAN360_v3.2_Answer_Supplement.json) — 21 draft answers, 17 source records, survey observations, family overlay and 13 test specifications.
+
 - [Argument intelligence blueprint v3.1](docs/PRAMAAN360_v3.1_Argument_Intelligence_Blueprint.md) — proposed scoped claim reasoning, recursive research and multilingual evaluation.
 - [Argument routing v3.1](docs/PRAMAAN360_v3.1_Argument_Routing.json) — all 232 draft questions assigned proposed primary types.
 - [Argument curriculum v3.1](docs/PRAMAAN360_v3.1_Argument_Curriculum.json) — 17 baseline families and 18 thematic clusters.
