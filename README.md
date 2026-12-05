@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical propaganda research v2.4](docs/PRAMAAN360_v2.4_Historical_Propaganda_Research.md) — archival loyalty narratives, communal rumours and criminal justice safeguards.
+- [Answer supplement v2.4](docs/PRAMAAN360_v2.4_Answer_Supplement.json) — evidence overlay, UAPA case series and draft answers.
+
 - [Propaganda research v2.3](docs/PRAMAAN360_v2.3_Propaganda_Research.md) — historical boycotts, land and flood narratives, flag checks and legal outcomes.
 - [Answer supplement v2.3](docs/PRAMAAN360_v2.3_Answer_Supplement.json) — structured answers, bounded evidence and legacy lead links.
 
