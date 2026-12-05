@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Trade and poverty research v2.8](docs/PRAMAAN360_v2.8_Trade_Poverty_Research.md) — meat export classifications, ownership evidence standards and religion-wise historical poverty.
+- [Answer supplement v2.8](docs/PRAMAAN360_v2.8_Answer_Supplement.json) — 13 draft answers, 9 source records and structured observations.
+
 - [Citizenship and source integrity research v2.7](docs/PRAMAAN360_v2.7_Citizenship_Source_Integrity_Research.md) — NRC, CAA, Assam census and source metadata audit.
 - [Answer supplement v2.7](docs/PRAMAAN360_v2.7_Answer_Supplement.json) — draft answers and evidence links.
 
