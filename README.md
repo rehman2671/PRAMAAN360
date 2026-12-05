@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical lead reconciliation v3.3](docs/PRAMAAN360_v3.3_Historical_Lead_Reconciliation.md) — selected 1947–1982 archival evidence, original MHA and AMU pages, 18 new partial lead links.
+- [Answer supplement v3.3](docs/PRAMAAN360_v3.3_Answer_Supplement.json) — 16 draft answers, 10 source records, 13 evidence records, 10 test specifications and acquisition targets; cumulative 103/292 partially linked leads.
+
 - [Comparative interreligious research v3.2](docs/PRAMAAN360_v3.2_Comparative_Interreligious_Research.md) — religious-law attitudes, friendship and bounded historical relations; seven new partial family mappings.
 - [Answer supplement v3.2](docs/PRAMAAN360_v3.2_Answer_Supplement.json) — 21 draft answers, 17 source records, survey observations, family overlay and 13 test specifications.
 
