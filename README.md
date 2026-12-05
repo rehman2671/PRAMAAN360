@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Comparative propaganda research v2.6](docs/PRAMAAN360_v2.6_Comparative_Propaganda_Research.md) — hate speech coverage, Kairana, certification and media provenance.
+- [Answer supplement v2.6](docs/PRAMAAN360_v2.6_Answer_Supplement.json) — draft answers, data and evidence links.
+
 - [Media and conversion research v2.5](docs/PRAMAAN360_v2.5_Media_Conversion_Research.md) — cinema claims, historical conversion controversies, laws and broadcast standards.
 - [Answer supplement v2.5](docs/PRAMAAN360_v2.5_Answer_Supplement.json) — draft answers and bounded legacy evidence links.
 
