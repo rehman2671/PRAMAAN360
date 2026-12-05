@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical propaganda research v3.4](docs/PRAMAAN360_v3.4_Historical_Propaganda_Research.md) — selected 1983–2013 narratives, legal and historical sources, 19 new partial lead links.
+- [Answer supplement v3.4](docs/PRAMAAN360_v3.4_Answer_Supplement.json) — 19 draft answers, 17 source records, 10 evidence records, 11 test specifications; cumulative 122/292 partially linked leads.
+
 - [Historical lead reconciliation v3.3](docs/PRAMAAN360_v3.3_Historical_Lead_Reconciliation.md) — selected 1947–1982 archival evidence, original MHA and AMU pages, 18 new partial lead links.
 - [Answer supplement v3.3](docs/PRAMAAN360_v3.3_Answer_Supplement.json) — 16 draft answers, 10 source records, 13 evidence records, 10 test specifications and acquisition targets; cumulative 103/292 partially linked leads.
 
