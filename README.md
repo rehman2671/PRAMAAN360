@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Propaganda research v2.3](docs/PRAMAAN360_v2.3_Propaganda_Research.md) — historical boycotts, land and flood narratives, flag checks and legal outcomes.
+- [Answer supplement v2.3](docs/PRAMAAN360_v2.3_Answer_Supplement.json) — structured answers, bounded evidence and legacy lead links.
+
 - [Propaganda research v2.2](docs/PRAMAAN360_v2.2_Propaganda_Research.md) — bounded source reconciliation and claim verification.
 - [Answer supplement v2.2](docs/PRAMAAN360_v2.2_Answer_Supplement.json) — draft answers and legacy lead evidence overlay.
 
