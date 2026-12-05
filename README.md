@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Media and conversion research v2.5](docs/PRAMAAN360_v2.5_Media_Conversion_Research.md) — cinema claims, historical conversion controversies, laws and broadcast standards.
+- [Answer supplement v2.5](docs/PRAMAAN360_v2.5_Answer_Supplement.json) — draft answers and bounded legacy evidence links.
+
 - [Historical propaganda research v2.4](docs/PRAMAAN360_v2.4_Historical_Propaganda_Research.md) — archival loyalty narratives, communal rumours and criminal justice safeguards.
 - [Answer supplement v2.4](docs/PRAMAAN360_v2.4_Answer_Supplement.json) — evidence overlay, UAPA case series and draft answers.
 
