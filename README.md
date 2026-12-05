@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Digital propaganda research v3.6](docs/PRAMAAN360_v3.6_Digital_Propaganda_Research.md) — selected 2019–2022 leads, COVID and election misinformation, legal and comparative corrections; 35 new partial lead links.
+- [Answer supplement v3.6](docs/PRAMAAN360_v3.6_Answer_Supplement.json) — 26 draft answers, 35 source records, 18 evidence records, 14 test specifications; cumulative 184/292 partially linked leads.
+
 - [Modern propaganda research v3.5](docs/PRAMAAN360_v3.5_Modern_Propaganda_Research.md) — selected 2014–2018 narratives, Census data, parliamentary debate and fact-check evidence; 27 new partial lead links.
 - [Answer supplement v3.5](docs/PRAMAAN360_v3.5_Answer_Supplement.json) — 21 draft answers, 24 source records, 15 evidence records, 13 test specifications; cumulative 149/292 partially linked leads.
 
