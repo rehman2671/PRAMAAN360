@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Propaganda research v2.2](docs/PRAMAAN360_v2.2_Propaganda_Research.md) — bounded source reconciliation and claim verification.
+- [Answer supplement v2.2](docs/PRAMAAN360_v2.2_Answer_Supplement.json) — draft answers and legacy lead evidence overlay.
+
 - [Socioeconomic research v2.1](docs/PRAMAAN360_v2.1_Socioeconomic_Research.md) — employment, education, prison coverage and political representation.
 - [Answer supplement v2.1](docs/PRAMAAN360_v2.1_Answer_Supplement.json) — 17 draft answers, 16 source entries and structured observations.
 
