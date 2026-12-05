@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Master Source of Truth v3.0](docs/PRAMAAN360_Master_Source_of_Truth_v3.0.md) — current consolidated requirements audit, complete v1.4 baseline preserved, research gaps and readiness gates.
+- [Consolidated research index v3.0](docs/PRAMAAN360_v3.0_Consolidated_Research_Index.json) — 232 draft answers, 238 source records, 85/292 partial lead links and traceability metadata.
+
 - [Comparative religious hate speech research v2.9](docs/PRAMAAN360_v2.9_Comparative_Hate_Speech_Research.md) — NCM grievances, NCRB arrests, comparative misinformation and classification safeguards.
 - [Answer supplement v2.9](docs/PRAMAAN360_v2.9_Answer_Supplement.json) — 16 draft answers, 14 source records, seven bounded examples and 12 test specifications.
 
@@ -51,7 +54,7 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 - [Evidence research v1.5](docs/PRAMAAN360_v1.5_Evidence_Research.md) — earlier research supplement to v1.4.
 - [Answer supplement v1.5](docs/PRAMAAN360_v1.5_Answer_Supplement.json) — nine draft research answers and source metadata.
 
-- [Master Source of Truth v1.4](docs/PRAMAAN360_Master_Source_of_Truth_v1.4.md) — current requirements baseline; branding and repository update only.
+- [Master Source of Truth v1.4](docs/PRAMAAN360_Master_Source_of_Truth_v1.4.md) — retained requirements baseline; reproduced unchanged in v3.0.
 - [Evidence acquisition v1.3](docs/Evidence_India_v1.3_Evidence_Acquisition.md)
 - [Draft answer bank v1.3](docs/Evidence_India_v1.3_Answer_Bank.json)
 - [Historical research lead manifest v1.3](docs/Evidence_India_v1.3_Research_Lead_Manifest.jsonl)
