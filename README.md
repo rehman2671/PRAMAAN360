@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Modern propaganda research v3.5](docs/PRAMAAN360_v3.5_Modern_Propaganda_Research.md) — selected 2014–2018 narratives, Census data, parliamentary debate and fact-check evidence; 27 new partial lead links.
+- [Answer supplement v3.5](docs/PRAMAAN360_v3.5_Answer_Supplement.json) — 21 draft answers, 24 source records, 15 evidence records, 13 test specifications; cumulative 149/292 partially linked leads.
+
 - [Historical propaganda research v3.4](docs/PRAMAAN360_v3.4_Historical_Propaganda_Research.md) — selected 1983–2013 narratives, legal and historical sources, 19 new partial lead links.
 - [Answer supplement v3.4](docs/PRAMAAN360_v3.4_Answer_Supplement.json) — 19 draft answers, 17 source records, 10 evidence records, 11 test specifications; cumulative 122/292 partially linked leads.
 
