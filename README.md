@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9B.3 (7 December 2026)
+## Start here — research checkpoint v9.9B.4 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json): 3 scheduled revisits, 12/15 cumulative; A2-128 shared crosscheck only, 15 source/access records and 6 prior source references reused, 14/14 executed checks. Official DDMA directory and speech post locator found; exact original claim artifacts missing, zero promotions, all 15 canonical leads unresolved. Next v9.9B.5; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json): 3 scheduled lead revisits, 9/15 cumulative; A2-125 shared crosscheck only; 14 source/access records, 4 open discrepancy candidates, 1 failed screenshot, 13/13 executed checks. Calcutta Telegraph holdings locator and Saharanpur March arrest update recovered; no original artifact or canonical promotion, all 15 canonical leads unresolved. Next v9.9B.4; consolidation blocked.
 
