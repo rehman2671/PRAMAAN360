@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Economic evidence audit v5.4](docs/PRAMAAN360_v5.4_Economic_Evidence_Audit.md) — 20 new unique reviews, 181/411 cumulative; export classifications, welfare and boycott evidence.
+- [Structured economic overlay v5.4](docs/PRAMAAN360_v5.4_Economic_Evidence_Audit.json) — 486 source records, 230 unreviewed; release gate unchanged.
+
 - [Demographic evidence audit v5.3](docs/PRAMAAN360_v5.3_Demographic_Evidence_Audit.md) — 15 new unique reviews; 161/411 cumulative; census, fertility, migration and dated immigration law.
 - [Structured demographic overlay v5.3](docs/PRAMAAN360_v5.3_Demographic_Evidence_Audit.json) — 485 source records, 250 unreviewed answers; release gate unchanged.
 
