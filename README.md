@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Digital misinformation evidence audit v5.9](docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.md) — 14 additional unique reviews, 259/411 cumulative; pandemic, court opinions and media provenance.
+- [Structured digital misinformation overlay v5.9](docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.json) — 499 source records, 152 unreviewed answers; release gate unchanged.
+
 - [Political and media narrative audit v5.8](docs/PRAMAAN360_v5.8_Political_Media_Narrative_Audit.md) — 18 additional unique reviews, 245/411 cumulative; parliamentary evidence, campaign attribution, forensic and viral-media distinctions.
 - [Structured political-media overlay v5.8](docs/PRAMAAN360_v5.8_Political_Media_Narrative_Audit.json) — 494 source records, 166 unreviewed answers; release gate unchanged.
 
