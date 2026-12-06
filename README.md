@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Commission and documentary evidence audit v5.7](docs/PRAMAAN360_v5.7_Commission_Documentary_Evidence_Audit.md) — 13 new reviews, 227/411 cumulative; inquiry summaries, parliamentary debates and judicial findings.
+- [Structured commission overlay v5.7](docs/PRAMAAN360_v5.7_Commission_Documentary_Evidence_Audit.json) — 491 source records, 184 unreviewed answers; release gate unchanged.
+
 - [Historical propaganda evidence audit v5.6](docs/PRAMAAN360_v5.6_Historical_Propaganda_Evidence_Audit.md) — 19 new unique reviews, 214/411 cumulative; archival provenance and selected pre-2014 narratives.
 - [Structured historical overlay v5.6](docs/PRAMAAN360_v5.6_Historical_Propaganda_Evidence_Audit.json) — 490 source records, 197 unreviewed; one access-blocked record and three partial reviews; release gate unchanged.
 
