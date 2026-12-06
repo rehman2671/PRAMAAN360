@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest design gap audit — v9.2 (6 December 2026)
+
+- [Knowledge taxonomy audit v9.2](docs/PRAMAAN360_v9.2_Knowledge_Taxonomy_Audit.md) — all 282 previously unmapped answer IDs now have proposed topic mappings; 411/411 candidate-mapped across 32 topics, 569 topic memberships, 135 multi-topic answers.
+- [Structured taxonomy v9.2](docs/PRAMAAN360_v9.2_Knowledge_Taxonomy_Audit.json) — unchanged primary routes, 152 heuristic secondary links across 136 answers, 275 without secondary rule match; zero structural errors in executed metadata checks, no independent approval or implemented classifier. v9.0 remains evidence authority.
+
 ## Latest design gap audit — v9.1 (6 December 2026)
 
 - [Argument intelligence and architecture gap audit v9.1](docs/PRAMAAN360_v9.1_Argument_Intelligence_Gap_Audit.md) — all 411 routes reconciled, 16/17 families have candidates, 282 answers lack inherited cluster mapping, 384 unique test reference IDs; eight proposed guard bundles and six workflow stages.
