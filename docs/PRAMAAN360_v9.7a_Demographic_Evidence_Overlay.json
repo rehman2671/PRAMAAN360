@@ -1,0 +1,903 @@
+{
+  "version": "9.7a-candidate",
+  "date": "2026-12-06",
+  "status": "internal_primary_text_reconciliation_overlay",
+  "public_release_allowed": false,
+  "baseline": {
+    "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+    "blob_sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "answers": 411,
+    "sources": 718,
+    "review_events": 455,
+    "independent_approvals": 0
+  },
+  "input_sha256": {
+    "PRAMAAN360_v9.5_Reconciliation_Register.json": "c3cf878aa8df257c1171c01e89eab3448d60cb59fcb3e8479dbd894b7a4cdc9a",
+    "PRAMAAN360_v9.6a_Atomic_Observation_Register.json": "bcfc3cfe149c2146cc2db03b1af9f75749db92d3e5bc38da0ded71ab4576bd44",
+    "PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json": "0c7292cfe8695c613bec384ddb327b8c504f7135b22f157aecaeeecfe7103a3d"
+  },
+  "sources": [
+    {
+      "id": "S97A-01",
+      "title": "BBS Population and Housing Census 2022, National Report Vol I, November 2023",
+      "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+      "locator": "Key indicators item 10; tables 3.2.1, 3.2.15, 3.2.16",
+      "access": "primary extracted PDF; images failed",
+      "lineage": "Same work as existing S53-01; do not add independent source count.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-02",
+      "title": "UK Home Office Bangladesh religious minorities and atheists June 2025",
+      "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-and-atheists-bangladesh-june-2025",
+      "locator": "7.1.3 and footnote 7",
+      "access": "text checked",
+      "lineage": "MR:S05; derivative of BBS report, not independent census.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-03",
+      "title": "Pakistan Census 1961 Population Vol I",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf",
+      "locator": "Statements 2.18–2.20 and notes II-25; table 3 religion",
+      "access": "primary extracted PDF; images failed",
+      "lineage": "PT:S07; no independent count.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-04",
+      "title": "Visaria, Migration Between India and Pakistan 1951–61 (1969)",
+      "url": "https://www.mappilaheritagelibrary.com/wp-content/uploads/2018/10/Migration-Between-India-and-Pakistan-1951-61.pdf",
+      "locator": "printed p331 Table 5 and notes",
+      "access": "academic extracted PDF; images failed",
+      "lineage": "MR:S03; derived from census, different exclusions.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-05",
+      "title": "PBS Population by Religion, percentage table",
+      "url": "https://www.pbs.gov.pk/sites/default/files/tables/population/POPULATION%20BY%20RELIGION.pdf",
+      "locator": "national row p1",
+      "access": "primary extracted PDF; image failed",
+      "lineage": "Table lacks year in extracted heading; 1998 attribution supported by secondary reporting but original dated national table pending.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-06",
+      "title": "Indian Express, 1998 census reporting",
+      "url": "https://indianexpress.com/article/india/2-yrs-after-it-counted-population-pakistan-silent-on-minority-numbers-6203547/",
+      "locator": "1998 census figures",
+      "access": "indexed excerpt",
+      "lineage": "Secondary corroboration of 1.60%; not independent count.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-07",
+      "title": "PBS 2023 Key Findings Report",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Key_Findings_Report.pdf",
+      "locator": "Table 2.14 and adjacent discussion",
+      "access": "primary extracted PDF; image failed",
+      "lineage": "Same census lineage as S20-01, S20-02, S43-01, S43-02.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-08",
+      "title": "PBS National Census Report 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/National-Census-Report-2023-1.pdf",
+      "locator": "4.1.1–4.1.2, Table 4.1, Table 4.13 and adjacent text",
+      "access": "primary extracted PDF; images failed",
+      "lineage": "Same census lineage as S97A-07 and existing Table 9 sources.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-09",
+      "title": "ORGI 1951 Pakistan religion tables archive",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31311",
+      "locator": "catalogue and download 1422_1951_POP.pdf",
+      "access": "catalogue only; original download failed",
+      "lineage": "PT:S08 related locator; East Bengal description.",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97A-10",
+      "title": "PBS library",
+      "url": "https://www.pbs.gov.pk/pbs-library/",
+      "locator": "historical census holdings",
+      "access": "indexed excerpt",
+      "lineage": "Locator for 1972/1981/1998 volumes; no original table acquired.",
+      "publication_allowed": false
+    }
+  ],
+  "conflict_updates": [
+    {
+      "id": "C95-01",
+      "status": "scope_explanation_strongly_supported_pending_review",
+      "finding": "Both figures in same report; all religion counts differ by 8,124 in aggregate, exactly enumerated Hijra total. 455 is the Hindu row residual, not loss or separate census. Scope explanation derived from headings and arithmetic, not explicit BBS correction.",
+      "existing_answer_ids": [
+        "A20-04"
+      ],
+      "source_ids": [
+        "S97A-01",
+        "S97A-02"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "C95-02",
+      "status": "report_vintage_distinguished_pending_review",
+      "finding": "2023 national report table 3.2.15 gives 7.96%; preserve earlier 7.95% preliminary record. Both same-report Hindu denominators round to 7.96%; 2011 enumerated ratio 8.54%. No reason for preliminary-to-final change established.",
+      "existing_answer_ids": [
+        "A20-05"
+      ],
+      "source_ids": [
+        "S97A-01"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "C95-03",
+      "status": "different_measures_confirmed_pending_review",
+      "finding": "2017/2023 Hindu share falls while combined share rises. PBS states improved differentiation in reporting Scheduled Castes. Restricted-area headcount-only difference 1,041,342; religion denominator is 240,458,089, not 241,499,431.",
+      "existing_answer_ids": [
+        "A20-01",
+        "A20-03",
+        "A20-06"
+      ],
+      "source_ids": [
+        "S97A-07",
+        "S97A-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "C95-04",
+      "status": "partial_primary_text_strengthened",
+      "finding": "1961 retrospective Statement 2.19 gives 3.8m for 1941, 0.531m for 1951 and 0.622m for 1961, includes Caste Hindus and Scheduled Caste. Original 3.982m series coverage still unresolved; source extraction contains suspect cells/percentages; no exact cross-series decline.",
+      "existing_answer_ids": [
+        "A20-07",
+        "A20-08",
+        "A20-09"
+      ],
+      "source_ids": [
+        "S97A-03",
+        "S97A-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "C95-05",
+      "status": "partial_denominator_and_category_strengthened",
+      "finding": "Rounded 1951 combined count 531,000 / 33,703,800 (handover/retrospective approximate denominator) ~1.58%; 1961 share 0.48+0.97=1.45%. Visaria restricted subset different (0.530m/31.061m ~1.71%, 0.622m/39.442m ~1.58%). PBS undated table 1.60% Hindu Jati + 0.25% SC=1.85%, secondary 1998 attribution; original dated count table and 1.60% 1951 variant still open.",
+      "existing_answer_ids": [
+        "A20-07",
+        "A20-06"
+      ],
+      "source_ids": [
+        "S97A-03",
+        "S97A-04",
+        "S97A-05",
+        "S97A-06",
+        "S97A-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "unchanged_conflicts": [
+    {
+      "id": "C95-06",
+      "topic": "IHL 2024/25 target counts",
+      "observed": "MR p10 marks 1147/1289 pending; A26-02 has inclusive count partitions with original image checks.",
+      "action": "Retain stronger baseline scoped review, not a new independent verification; 2023 target scope differs.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-07",
+      "topic": "Pakistan conversion reports",
+      "observed": "MR p4: 47 vs 52 Hindu victims in 2024; provisional cumulative sum.",
+      "action": "Case-level records and overlap audit, reported allegations vs adjudicated conversion.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-08",
+      "topic": "Bangladesh police/NGO",
+      "observed": "MR p5: 522 NGO reports vs 645 police-reviewed/71 classified communal.",
+      "action": "Different universes until matched; multiple motives, no intent inference.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-09",
+      "topic": "APCR reporting window",
+      "observed": "MR p4–5 describes Jan–Sep; source locator filename includes Jun-Sep.",
+      "action": "Inspect original report cover and annex scope; filename is clue, not proof of inconsistency.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-10",
+      "topic": "UAPA aggregates",
+      "observed": "A24-10: 2014–22 cases; LG p6: 2014–24 cases/persons.",
+      "action": "Keep vintages and units; use completed cohorts; do not overwrite older observation.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-11",
+      "topic": "India 1941–51 Muslim reconstruction",
+      "observed": "PT p5 retains two alternative reconstructed count series.",
+      "action": "Original IIPS tables and historical geography; no merged series.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-12",
+      "topic": "LWE revisions",
+      "observed": "TR p5: 374 vs 375; 2023 earlier 485 vs 486.",
+      "action": "Official replies, scope and revision history; preserve both versions.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-13",
+      "topic": "Listing proposal history",
+      "observed": "LG p8: apparently conflicting official/public statements about proposals.",
+      "action": "Identify proposal ID, submission dates, decision and jurisdiction; no assumption of suppression.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-14",
+      "topic": "SHI/GRI and GTI",
+      "observed": "MR p6 and TR p3/9: distinct index scales and definitions.",
+      "action": "Never convert to population rate or create combined discrimination/terror ranking.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-15",
+      "topic": "US media study vs India",
+      "observed": "TR p4/8: US adjusted coverage finding does not establish India rate or intent.",
+      "action": "Separate population, sample and method; India replication required.",
+      "status": "open_candidate",
+      "publication_allowed": false
+    }
+  ],
+  "bangladesh_reconciliation": [
+    {
+      "religion": "Muslim",
+      "all_enumerated": 150422600,
+      "male_female": 150415066,
+      "difference": 7534
+    },
+    {
+      "religion": "Hindu",
+      "all_enumerated": 13144204,
+      "male_female": 13143749,
+      "difference": 455
+    },
+    {
+      "religion": "Christian",
+      "all_enumerated": 488583,
+      "male_female": 488555,
+      "difference": 28
+    },
+    {
+      "religion": "Buddhist",
+      "all_enumerated": 1001974,
+      "male_female": 1001927,
+      "difference": 47
+    },
+    {
+      "religion": "Others",
+      "all_enumerated": 101255,
+      "male_female": 101195,
+      "difference": 60
+    }
+  ],
+  "observations": [
+    {
+      "id": "O97A-BD1-1",
+      "metric": "Muslim all_enumerated",
+      "year": 2022,
+      "value": 150422600,
+      "unit": "persons",
+      "scope": "all_enumerated",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD1-2",
+      "metric": "Muslim male_female",
+      "year": 2022,
+      "value": 150415066,
+      "unit": "persons",
+      "scope": "male_female",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD1-3",
+      "metric": "Muslim difference",
+      "year": 2022,
+      "value": 7534,
+      "unit": "persons",
+      "scope": "difference",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD2-1",
+      "metric": "Hindu all_enumerated",
+      "year": 2022,
+      "value": 13144204,
+      "unit": "persons",
+      "scope": "all_enumerated",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD2-2",
+      "metric": "Hindu male_female",
+      "year": 2022,
+      "value": 13143749,
+      "unit": "persons",
+      "scope": "male_female",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD2-3",
+      "metric": "Hindu difference",
+      "year": 2022,
+      "value": 455,
+      "unit": "persons",
+      "scope": "difference",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD3-1",
+      "metric": "Christian all_enumerated",
+      "year": 2022,
+      "value": 488583,
+      "unit": "persons",
+      "scope": "all_enumerated",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD3-2",
+      "metric": "Christian male_female",
+      "year": 2022,
+      "value": 488555,
+      "unit": "persons",
+      "scope": "male_female",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD3-3",
+      "metric": "Christian difference",
+      "year": 2022,
+      "value": 28,
+      "unit": "persons",
+      "scope": "difference",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD4-1",
+      "metric": "Buddhist all_enumerated",
+      "year": 2022,
+      "value": 1001974,
+      "unit": "persons",
+      "scope": "all_enumerated",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD4-2",
+      "metric": "Buddhist male_female",
+      "year": 2022,
+      "value": 1001927,
+      "unit": "persons",
+      "scope": "male_female",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD4-3",
+      "metric": "Buddhist difference",
+      "year": 2022,
+      "value": 47,
+      "unit": "persons",
+      "scope": "difference",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD5-1",
+      "metric": "Others all_enumerated",
+      "year": 2022,
+      "value": 101255,
+      "unit": "persons",
+      "scope": "all_enumerated",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD5-2",
+      "metric": "Others male_female",
+      "year": 2022,
+      "value": 101195,
+      "unit": "persons",
+      "scope": "male_female",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BD5-3",
+      "metric": "Others difference",
+      "year": 2022,
+      "value": 60,
+      "unit": "persons",
+      "scope": "difference",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Table 3.2.15 and/or 3.2.16; difference derived",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH1",
+      "metric": "Hindu count",
+      "year": 1974,
+      "value": 9673048,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH2",
+      "metric": "Hindu count",
+      "year": 1981,
+      "value": 10570245,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH3",
+      "metric": "Hindu count",
+      "year": 1991,
+      "value": 11178866,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH4",
+      "metric": "Hindu count",
+      "year": 2001,
+      "value": 11608268,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH5",
+      "metric": "Hindu count",
+      "year": 2011,
+      "value": 12299940,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-BDH6",
+      "metric": "Hindu count",
+      "year": 2022,
+      "value": 13144204,
+      "unit": "persons",
+      "scope": "BBS historical enumerated series",
+      "source_ids": [
+        "S97A-01"
+      ],
+      "locator": "Key indicators item 10",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP1",
+      "metric": "Hindu share",
+      "year": 1901,
+      "value": 33,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP2",
+      "metric": "Hindu share",
+      "year": 1911,
+      "value": 31.5,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP3",
+      "metric": "Hindu share",
+      "year": 1921,
+      "value": 30.6,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP4",
+      "metric": "Hindu share",
+      "year": 1931,
+      "value": 29.4,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP5",
+      "metric": "Hindu share",
+      "year": 1941,
+      "value": 28,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP6",
+      "metric": "Hindu share",
+      "year": 1951,
+      "value": 22,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-EP7",
+      "metric": "Hindu share",
+      "year": 1961,
+      "value": 18.4,
+      "unit": "percent",
+      "scope": "East Pakistan retrospective geography; printed rounded share",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.20",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP1",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1901,
+      "value": 2327,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP2",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1911,
+      "value": 2267,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP3",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1921,
+      "value": 2523,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP4",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1931,
+      "value": 3115,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP5",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1941,
+      "value": 3800,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP6",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1951,
+      "value": 531,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-WP7",
+      "metric": "Hindus (includes Caste Hindus and Scheduled Caste)",
+      "year": 1961,
+      "value": 622,
+      "unit": "thousand persons",
+      "scope": "West Pakistan retrospective census; transcription candidate, no harmonization",
+      "source_ids": [
+        "S97A-03"
+      ],
+      "locator": "Statement 2.19 and note 9",
+      "denominator": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2017-Hindu",
+      "metric": "Hindu share",
+      "year": 2017,
+      "value": 1.731113212010214,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 207684626,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2017-Scheduled",
+      "metric": "Scheduled Castes share",
+      "year": 2017,
+      "value": 0.4090885379257682,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 207684626,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2017-analytical",
+      "metric": "analytical combined share",
+      "year": 2017,
+      "value": 2.1402017499359824,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 207684626,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2023-Hindu",
+      "metric": "Hindu share",
+      "year": 2023,
+      "value": 1.6084836305922734,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 240458089,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2023-Scheduled",
+      "metric": "Scheduled Castes share",
+      "year": 2023,
+      "value": 0.5612150564832943,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 240458089,
+      "publication_allowed": false
+    },
+    {
+      "id": "O97A-PK2023-analytical",
+      "metric": "analytical combined share",
+      "year": 2023,
+      "value": 2.169698687075568,
+      "unit": "percent",
+      "scope": "religion-table coverage; combined derived",
+      "source_ids": [
+        "S97A-07"
+      ],
+      "locator": "Table 2.14",
+      "denominator": 240458089,
+      "publication_allowed": false
+    }
+  ],
+  "checks": {
+    "all_religion_total": true,
+    "male_female_total": true,
+    "residual_matches_hijra_total": true,
+    "hindu_residual_455": true,
+    "shares_round_to_7_96": true,
+    "2011_share_rounds_8_54": true,
+    "restricted_headcount_difference": true,
+    "2017_2023_category_direction": true,
+    "all_update_ids_exist": true,
+    "unique_observation_ids": true,
+    "source_refs_resolve": true,
+    "all_publication_denied": true
+  },
+  "limitations": [
+    "No new independent approvals or canonical merges; baseline counts unchanged.",
+    "All web PDF screenshot attempts failed; primary extracted tables and secondary text only. Historical early cells may be corrupted; no precise 1941 harmonization.",
+    "Source IDs are overlay candidates, not new independent sources; no exhaustive source identity matching.",
+    "No full 1951, 1972, 1981, 1998 original religion table acquisition.",
+    "No causal inference from counts, no personal religion inference.",
+    "C95-11 India historical reconstruction and other conflicts unchanged.",
+    "GitHub not modified."
+  ]
+}

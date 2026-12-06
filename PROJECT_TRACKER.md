@@ -1,0 +1,61 @@
+# PRAMAAN360 — Live project tracker and continuation checkpoint
+
+**Checkpoint: 6 December 2026 IST | research v9.7B | recovery checkpoint CP-001.**
+This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
+
+## Purpose and authority
+
+Build a neutral, multilingual Independent Evidence Intelligence Platform that investigates claims and counterclaims with scoped primary evidence, chronology, reproducible statistics, explicit uncertainty and transparent corrections. Research informs platform design, not predetermined conclusions. Identical evidence standards across communities, organisations and political actors. Research first; verification and reconciliation before canonical integration; no production freeze, publication or development gate waiver.
+
+- Requirements: [Master Source of Truth v9.0](docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md).
+- Evidence: [consolidated register v9.0](docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json), blob 68b18c86878d1b39c976be67d8500e39b66f7151. 411 answers, 718 source records, 455 review events, 292 legacy leads (277 partial links, 15 unresolved), 130 non-scoped answers, zero independent approvals. No new canonical merges.
+- Design: v9.1 routing, v9.2 taxonomy (32 proposed topics), v9.3 atomic claim contract, [v9.4 physical architecture](docs/PRAMAAN360_v9.4_Physical_Data_Architecture_Design.md). v9.4 contains only an isolated SQLite synthetic experiment, 23/23 checks; not production PostgreSQL, application or Docker validation.
+- Expansion plan: [four-PDF research plan](docs/PRAMAAN360_Research_Expansion_Integration_Plan.md). Original handovers remain private inputs outside application storage and git in this checkpoint; their names, page coverage and SHA-256 hashes are in the plan and v9.5 register. Reacquire them from the owner if exact input material is necessary. No raw social corpus in repo, Docker, database, training, embeddings, logs or backups. No mandatory paid AI/cloud service.
+
+## Batch history (candidate overlays, not independent verified facts)
+
+| Batch | Work performed | Open work |
+|---|---|---|
+| Intake | 4 PDFs, 47 pages, 123 source references, 118 distinct exact URL strings | Full source lineage and semantic matching |
+| v9.5 | 224 grouped intake records, 15 discrepancy/risk entries, initial crosswalk to v9.0 | No exhaustive atomic claim audit |
+| v9.6A | 212 selected numeric observations; 25 relationship groups; 292 legacy leads screened by keywords, 34 candidates; 18/18 reported structural/arithmetic checks | Individual subclaims and exhaustive semantic review |
+| v9.6B | 230 narrative candidates for remaining 167 groups; all 224 parents now mapped at least once; 44 candidate relationships; nine work packages; 17/17 reported structural checks | Mapping not full verification or full decomposition |
+| v9.7A | 41 observation candidates, 10 source locators; C95-01–05 revisited; 12/12 reported checks | PDF image checks failed; historical original tables and conflict adjudication open |
+| v9.7B | 35 observation candidates, 10 locators; C95-07–09 revisited; three APCR PDF pages inspected; 15/15 reported checks | CSJ row discrepancy in extracted text (page image unavailable), Bangladesh matched incident rosters unavailable; case-level audit open |
+
+Eight of fifteen conflicts revisited by v9.7A/B, not eight resolved. Retain C95-06 stronger prior IHL review without fresh verification; other conflicts remain open or unchanged. Do not sum candidate/source counts as unique canonical claims or independent works. No approved publication or independent review. Original Facebook milestone remains 0/30 pages and 0/1,500 complete threads; not waived.
+
+## Work-package plan and next action
+
+1. **CP-001 persistence recovery**: recover exact 11 generated Markdown/JSON artifacts and index them; retain original historical reports verbatim even where they record that git was not modified in their original batch. This checkpoint changes persistence, not evidence status.
+2. **Next bounded batch v9.7C** (W01, W96B-02): Partition electoral archives, 1937 and 1945–46 original returns, franchise and turnout, votes vs seats vs electorate vs total population, opposition movements and source of 99% claim. Begin with incoming PT page 2, prior answer A18-17, A18-12–16, and existing source register; acquire original sources and record what cannot be established. No inference of all-population opinion from restricted electorate.
+3. Continue original-source research for outstanding work packages W02 historical demographics, W03 historical harm/protection, W04 modern minority rights, W05 global religious indexes, W06 terrorism concepts and datasets, W07 causes/victims/prevention, W08 historical figures and organisations, W09 justice and designation, W10 media/public attitudes. Existing 130 non-scoped answers, 15 unresolved legacy leads and original social-media research remain separately open. See expansion plan and v9.6B work packages for exact acquisition criteria.
+4. W00/W11: finish atomic normalization, semantic and source-lineage deduplication, scope/version and conflict review, then consolidate reviewed overlays into a versioned evidence register and master requirements delta with traceability. Proposed architecture refinements require tests and documented approval; no release until independent review, rights clearance and applicable release gates pass.
+5. Final design review, implementation and testing only under existing research-first gates. No raw social data ingestion or premature architecture freeze.
+
+## Artifact manifest — exact recovered Git blobs
+
+All 11 local artifact files were reconstructed as UTF-8 text from attached backing files and their created Git blob SHA matched the locally measured Git blob SHA. These hashes prove transfer integrity, not historical truth. Original PDFs not committed; preserve their four SHA-256 values in intake plan.
+
+| Document | Git blob SHA |
+|---|---|
+| [PRAMAAN360_Research_Expansion_Integration_Plan.md](docs/PRAMAAN360_Research_Expansion_Integration_Plan.md) | `39741e2ffdb6874c0b2cda25ad6d3aeace3f5dc5` |
+| [PRAMAAN360_v9.5_Deep_Reconciliation_Audit.md](docs/PRAMAAN360_v9.5_Deep_Reconciliation_Audit.md) | `80d89cd41175ffc6fa5ebb932d846632c9fc8a24` |
+| [PRAMAAN360_v9.5_Reconciliation_Register.json](docs/PRAMAAN360_v9.5_Reconciliation_Register.json) | `aba595c285312051f7a2d69f597e07f64de4ba17` |
+| [PRAMAAN360_v9.6a_Atomic_Reconciliation_Audit.md](docs/PRAMAAN360_v9.6a_Atomic_Reconciliation_Audit.md) | `e96f1ff3ab9d9b549cb39af4dde46a557309ee5c` |
+| [PRAMAAN360_v9.6a_Atomic_Observation_Register.json](docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json) | `b850d1f042713581a5dae32ce0bb3b014ec2ca7b` |
+| [PRAMAAN360_v9.6b_Narrative_Reconciliation_Audit.md](docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Audit.md) | `51455a78a8d73116215066062f08d2ab723c1aa8` |
+| [PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json](docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json) | `0747a89e56f2b47ac4002153a2d0503655d6898d` |
+| [PRAMAAN360_v9.7a_Demographic_Conflict_Audit.md](docs/PRAMAAN360_v9.7a_Demographic_Conflict_Audit.md) | `757e5fd9cc9c7f5b69d1986d48da7f5d136ae68c` |
+| [PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json](docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json) | `dd68791ef755001d2d6aef97466c24342fae6508` |
+| [PRAMAAN360_v9.7b_Minority_Incident_Conflict_Audit.md](docs/PRAMAAN360_v9.7b_Minority_Incident_Conflict_Audit.md) | `77f07e4cc4f9d345df30821ed4558cdd9f9a084a` |
+| [PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json](docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json) | `cd569c13e33a29582a2c2ccc7ac8ea0eb071689f` |
+
+## Mandatory handoff workflow
+
+- At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
+- Use stable IDs; no silent deletion/overwrite, no new canonical claim or source for a candidate without reconciliation. Keep allegations, source-reported findings, judicial outcomes, hypotheses, procedural stages, denominators and missing data separate. Preserve all genuine unresolved contradictions.
+- At every bounded batch end: write versioned Markdown findings and structured register (as applicable), source URLs/locators and access limitations, executed vs proposed tests, decision rationale and remaining tasks; update this tracker and README. Commit together when possible, read back branch head and file blobs; report actual commit URL and verification status. If sync fails, explicitly mark batch unsynced, preserve available files and prioritize recovery before moving to the next batch. Do not claim future work happened or promise background completion.
+- Reopen new conversations from GitHub only; request missing inputs instead of inventing. Prior assistant self-reviews are not independent review. No user scope or gate changes without a recorded decision and authority. Update tracker statuses after verification rather than using commit count as research progress.
+
+Previous branch head before recovery: fad0bfe2f501730b633b604bb447bdb09949e6e9. Check the current Git HEAD for actual persistence status.
