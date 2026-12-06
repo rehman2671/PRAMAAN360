@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest design gap audit — v9.1 (6 December 2026)
+
+- [Argument intelligence and architecture gap audit v9.1](docs/PRAMAAN360_v9.1_Argument_Intelligence_Gap_Audit.md) — all 411 routes reconciled, 16/17 families have candidates, 282 answers lack inherited cluster mapping, 384 unique test reference IDs; eight proposed guard bundles and six workflow stages.
+- [Structured design audit v9.1](docs/PRAMAAN360_v9.1_Argument_Intelligence_Gap_Audit.json) — route and gap inventory, eight additional unexecuted multilingual synthetic fixtures, no implementation or release promotion. v9.0 remains consolidated evidence authority.
+
 ## Current consolidated source of truth — v9.0 (6 December 2026)
 
 - [Master Source of Truth v9.0](docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md) — eight overlays reconciled; prior v8.0 master preserved verbatim; no release gates waived.
