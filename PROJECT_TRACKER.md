@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.8A | checkpoint CP-012.**
+**Checkpoint: 6 December 2026 IST | research v9.8B.1 | checkpoint CP-013.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -114,6 +114,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8a_Register_Integrity_Audit.md) and [structured register](docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json): 16 registers, 459 observation rows, 17/18 checks passed. 326 explicit parent mapping gaps and 194 exact-URL candidate groups; failed check retained. No factual re-verification or canonical promotion.
 - **Next mandatory task: v9.8B exact source anchors and numeric transcriptions**, then v9.8C semantic duplicates/lineage, v9.8D contradictions/gaps, v9.8E eligibility and requirements reconciliation. All existing gates retained.
+
+## v9.8B.1 source-anchor checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Register.json): 20/20 v9.7K values match original source text, four refinements, 7/7 executed checks; no table-image transcription or independent approval. VOA methodology recovered. v9.8B remains open.
+- **Next mandatory task: v9.8B.2**, v9.7J2/J exact source anchors and numbers, then remaining overlays. Preserve all v9.8A gaps; consolidation blocked.
 
 ## Mandatory handoff workflow
 

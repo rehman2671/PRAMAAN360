@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8A (6 December 2026)
+## Start here — research checkpoint v9.8B.1 (6 December 2026)
+
+- [v9.8B.1 source-anchor audit](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Register.json) — 20 existing observations rechecked; next v9.8B.2; no canonical promotion.
 
 - [v9.8A structural integrity audit](docs/PRAMAAN360_v9.8a_Register_Integrity_Audit.md) and [structured register](docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json) — next mandatory v9.8B; consolidation blocked.
 
