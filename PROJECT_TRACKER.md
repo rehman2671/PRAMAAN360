@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.7 | checkpoint CP-023.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.8 | checkpoint CP-024.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -169,6 +169,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json): 48 E rows dispositioned, 14 selected country scores match; 13/13 executed structural/arithmetic checks. Pew 2017 GRI correction notice recovered, detailed errata inaccessible; 2021 coding scope change documented. Two historical PDF screenshot failures; six 2008 cells and later scores remain unretrieved. Cumulative v9.7 disposition coverage 325/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.8** — v9.7D historical harm/protection (32 rows). W05 historical panel, correction details, prior acquisition gaps and all consolidation gates retained.
+
+## v9.8B.8 historical harm/protection checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Register.json): 32 D rows dispositioned, 16 numeric source matches, 8/8 structural/arithmetic checks. Alternate full treaty text recovered, original MEA inaccessible; ten screenshots failed. D98B8-01 legal expiry/repeal distinction retained as provisional. Cumulative v9.7 disposition coverage 357/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.9** — v9.7C Partition electoral evidence (26 rows); W03 original acquisition gaps, all earlier gates and consolidation block retained.
 
 ## Mandatory handoff workflow
 

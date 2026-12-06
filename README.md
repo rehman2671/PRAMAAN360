@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.7 (7 December 2026)
+## Start here — research checkpoint v9.8B.8 (7 December 2026)
+
+- [Historical harm anchor audit](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Register.json) — 32 D rows dispositioned; next v9.8B.9; consolidation blocked.
 
 - [Religious restrictions anchor audit](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json) — 48 E rows dispositioned; historical score gaps and correction notice preserved; next v9.8B.8; consolidation blocked.
 
