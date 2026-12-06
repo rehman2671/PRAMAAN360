@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.5b (7 December 2026)
+## Start here — research checkpoint v9.8B.6 (7 December 2026)
+
+- [Comparative minority anchor audit](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Register.json) — 48 F rows dispositioned; next v9.8B.7; consolidation blocked.
 
 - [Indian administrative anchor audit](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json) — 26 remaining G rows dispositioned; C95-12 reconciliation clue documented; next v9.8B.6; consolidation blocked.
 

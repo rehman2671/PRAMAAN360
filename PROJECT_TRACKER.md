@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.5b | checkpoint CP-021.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.6 | checkpoint CP-022.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -159,6 +159,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json): remaining 26 G rows dispositioned, all source-reported values matched; 10/10 structural/arithmetic checks, including reproducible 2023 printed-total discrepancy. Earlier official full table recovered, July cutoff confirmed, 2024 revision localized in source tables; reason unresolved. EDTG numeric verification still blocked. Cumulative v9.7 disposition coverage 229/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.6** — v9.7F comparative minority monitoring (48 rows); preserve all prior acquisition gaps, C95-12 and mandatory v9.8C–E gates. Consolidation blocked.
+
+## v9.8B.6 comparative minority monitoring checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Register.json): 48 F rows dispositioned; 3 PDF page images inspected, 1 screenshot failure; 14/14 structural/arithmetic checks. Rossing discrepancy, ORFA imputation/denominator gaps, Syrian indexed methodology and chronology inconsistency D98B6-01, Minghui occurrence/reporting distinction preserved. Cumulative v9.7 disposition coverage 277/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.7** — v9.7E Pew index source anchors (48 rows). W04/W05 and all prior acquisition gaps retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
