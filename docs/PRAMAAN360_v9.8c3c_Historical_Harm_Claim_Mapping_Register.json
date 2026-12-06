@@ -1,0 +1,4865 @@
+{
+  "version": "9.8C.3c",
+  "date": "2026-12-07 IST",
+  "base_commit": "d8711d1e081ccffd62024b0a43205e4b48fda45f",
+  "status": "bounded_candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json",
+      "sha": "2c42c8ec9a3fcf9bb6eba61180a130e2cc38c6a3"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Register.json",
+      "sha": "6423511033ddee7ec5d84f6aebe2643371c2a1da"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3b_Partition_Electoral_Claim_Mapping_Register.json",
+      "sha": "814e8d2d463553359383497ff5b2bf7bc1d8f122"
+    },
+    {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "sha": "27b5613c6c7ce543744648161055658d193f1b6f"
+    }
+  ],
+  "counts": {
+    "rows": 32,
+    "cumulative_dispositioned": 99,
+    "remaining_dispositions": 227,
+    "total_unapproved_parent_gaps": 326,
+    "parent_candidate_links": 50,
+    "atomic_links": 0,
+    "narrative_links": 50,
+    "canonical_answer_candidate_links": 38,
+    "source_lineage_candidates": 1,
+    "approved_assignments": 0,
+    "approved_merges": 0,
+    "checks_passed": 16
+  },
+  "checks": [
+    {
+      "name": "32 unique D observations",
+      "passed": true
+    },
+    {
+      "name": "all originally queued",
+      "passed": true
+    },
+    {
+      "name": "parent refs resolve",
+      "passed": true
+    },
+    {
+      "name": "narrative refs resolve",
+      "passed": true
+    },
+    {
+      "name": "answer refs and latest review indexes resolve",
+      "passed": true
+    },
+    {
+      "name": "anchor source refs resolve",
+      "passed": true
+    },
+    {
+      "name": "227 pending disjoint",
+      "passed": true
+    },
+    {
+      "name": "no direct atomic candidates under relevant PT parents",
+      "passed": true
+    },
+    {
+      "name": "1950 selected list subtotal",
+      "passed": true
+    },
+    {
+      "name": "1953 sealed subtotal",
+      "passed": true
+    },
+    {
+      "name": "dated counts remain separate",
+      "passed": true
+    },
+    {
+      "name": "unknowns stay null",
+      "passed": true
+    },
+    {
+      "name": "exact S24-01 locator",
+      "passed": true
+    },
+    {
+      "name": "no derived recovery rate",
+      "passed": true
+    },
+    {
+      "name": "all publication and merge flags false",
+      "passed": true
+    },
+    {
+      "name": "retained statute discrepancy",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97D-01",
+      "observation": {
+        "id": "O97D-01",
+        "claim": "Regional coercive conversion and flight of Meos",
+        "value": "historical accounts",
+        "scope": "Alwar/Bharatpur/Mewat, 1947; no national total",
+        "source_ids": [
+          "S97D-01"
+        ],
+        "status": "secondary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_text_match",
+      "anchor": "p90 lines543–547",
+      "anchor_source_ids": [
+        "S97D-01"
+      ],
+      "anchor_note": "Attributed regional historical accounts of coercion and displacement; no national extrapolation.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-028",
+          "original_question": "Alwar/Bharatpur/Mewat coercion, displacement and state response",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-046",
+          "original_question": "A13 no coercive conversion/site harm in India",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0074",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0096",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-08",
+          "question": "Did Partition affect religious population composition on both sides of Punjab?",
+          "review_event_index": 167,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A33-01",
+          "question": "What does the 19 September 1947 Delhi Diary establish?",
+          "review_event_index": 219,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "regional_attributed_finding_candidate",
+      "rationale": "Coercion and flight are distinct outcomes; regional history, not national incidence.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-02",
+      "observation": {
+        "id": "O97D-02",
+        "claim": "Princely soldiers and local actors implicated",
+        "value": "historical accounts",
+        "scope": "regional accounts, not court verdict or collective liability",
+        "source_ids": [
+          "S97D-01"
+        ],
+        "status": "secondary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_text_match",
+      "anchor": "p90 lines541–545",
+      "anchor_source_ids": [
+        "S97D-01"
+      ],
+      "anchor_note": "Attributed accounts implicate specified state and local actors; not collective liability or judicial determination.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-028",
+          "original_question": "Alwar/Bharatpur/Mewat coercion, displacement and state response",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0075",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-17",
+          "question": "Can a party resolution or a leader's speech establish collective responsibility for partition?",
+          "review_event_index": 110,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "actor_attribution_candidate",
+      "rationale": "Attributed state/local involvement, not adjudicated liability or religious guilt.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-03",
+      "observation": {
+        "id": "O97D-03",
+        "claim": "Government of India intervention to restore order",
+        "value": "historical accounts",
+        "scope": "later intervention in region, not full protection success",
+        "source_ids": [
+          "S97D-01"
+        ],
+        "status": "secondary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_text_match",
+      "anchor": "p90 line547",
+      "anchor_source_ids": [
+        "S97D-01"
+      ],
+      "anchor_note": "Author reports subsequent government intervention to restore order; effectiveness not independently established.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-028",
+          "original_question": "Alwar/Bharatpur/Mewat coercion, displacement and state response",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0075",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "intervention_attribution_candidate",
+      "rationale": "Later intervention does not cancel earlier harm or establish effectiveness.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-04",
+      "observation": {
+        "id": "O97D-04",
+        "claim": "Estimated abducted Muslim women in India",
+        "value": 50000,
+        "scope": "1950; women per article; LUMS describes women/children, not identical units",
+        "source_ids": [
+          "S97D-02",
+          "S97D-03"
+        ],
+        "status": "estimate_scope_variance",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_estimate_scope_variance_retained",
+      "anchor": "article line519 footnote27; LUMS line3",
+      "anchor_source_ids": [
+        "S97D-02",
+        "S97D-03"
+      ],
+      "anchor_note": "50,000 cited official estimate for 1950, article women versus archive women and children; archive reporting geography distinct from location of abduction.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0076",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "estimate_scope_variance",
+      "rationale": "Women versus women/children and reporting versus abduction geography; underlying estimate not acquired.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-05",
+      "observation": {
+        "id": "O97D-05",
+        "claim": "Estimated abducted Hindu/Sikh women in Pakistan",
+        "value": 33000,
+        "scope": "1950; women per article; LUMS describes women/children",
+        "source_ids": [
+          "S97D-02",
+          "S97D-03"
+        ],
+        "status": "estimate_scope_variance",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_estimate_scope_variance_retained",
+      "anchor": "article line519 footnote27; LUMS line3",
+      "anchor_source_ids": [
+        "S97D-02",
+        "S97D-03"
+      ],
+      "anchor_note": "33,000 cited official estimate; preserve women vs women/children scope and reporting geography.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0076",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "estimate_scope_variance",
+      "rationale": "Separate direction; same category ambiguity and unacquired underlying source.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-06",
+      "observation": {
+        "id": "O97D-06",
+        "claim": "Recovered Muslim women from India",
+        "value": 20728,
+        "scope": "by 1955; archive-reported count, not matched cohort",
+        "source_ids": [
+          "S97D-03"
+        ],
+        "status": "archive_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "archive_text_match",
+      "anchor": "overview line4",
+      "anchor_source_ids": [
+        "S97D-03"
+      ],
+      "anchor_note": "20,728 Muslim women recovered from India by 1955, archive-reported; no matched cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0076",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "archive_recovery_count_candidate",
+      "rationale": "Archive-reported recovery by 1955; not a matched cohort of 1950 estimates.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-07",
+      "observation": {
+        "id": "O97D-07",
+        "claim": "Recovered Hindu/Sikh women from Pakistan",
+        "value": 9032,
+        "scope": "by 1955; archive-reported count, not matched cohort",
+        "source_ids": [
+          "S97D-03"
+        ],
+        "status": "archive_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "archive_text_match",
+      "anchor": "overview line4",
+      "anchor_source_ids": [
+        "S97D-03"
+      ],
+      "anchor_note": "9,032 Hindu and Sikh women recovered from Pakistan by 1955, archive-reported; no matched cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0076",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "archive_recovery_count_candidate",
+      "rationale": "Separate direction and community grouping; no recovery rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-08",
+      "observation": {
+        "id": "O97D-08",
+        "claim": "Regional archival collection approximately",
+        "value": 8000,
+        "scope": "Muslim women and children; three volumes, East Punjab/princely states; not national",
+        "source_ids": [
+          "S97D-03"
+        ],
+        "status": "archive_reported_approx",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "archive_text_match",
+      "anchor": "overview line5",
+      "anchor_source_ids": [
+        "S97D-03"
+      ],
+      "anchor_note": "Nearly 8,000 women and children, three government volumes, East Punjab and princely states; not national total; no personal data copied.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0077",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "regional_collection_candidate",
+      "rationale": "Nearly 8,000 in regional volumes; not national total or a new independent case count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-09",
+      "observation": {
+        "id": "O97D-09",
+        "claim": "Abduction unreported cases",
+        "value": null,
+        "scope": "unknown; no complete denominator",
+        "source_ids": [
+          "S97D-03"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "overview line2",
+      "anchor_source_ids": [
+        "S97D-03"
+      ],
+      "anchor_note": "No estimate of unreported abductions; retain null.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0077",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "missingness_retained",
+      "rationale": "Unreported cases remain unknown, not zero.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-10",
+      "observation": {
+        "id": "O97D-10",
+        "claim": "Delhi inquiry listed sites",
+        "value": 268,
+        "scope": "April 1950, Delhi and surrounding villages; selected list",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Selected list supplied by Pakistan High Commissioner, investigated by Delhi Chief Commissioner; not exhaustive.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "selected_inventory_candidate",
+      "rationale": "Selected list of sites, not complete Delhi or national denominator.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-11",
+      "observation": {
+        "id": "O97D-11",
+        "claim": "Occupied by refugees",
+        "value": 70,
+        "scope": "April 1950 selected list",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed April1950 category count; original inquiry not acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "selected_category_candidate",
+      "rationale": "1950 refugee occupation, not necessarily damage or permanent dispossession.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-12",
+      "observation": {
+        "id": "O97D-12",
+        "claim": "Changed use to temple or gurdwara",
+        "value": 11,
+        "scope": "April 1950 selected list",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed April1950 category count; original inquiry not acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-046",
+          "original_question": "A13 no coercive conversion/site harm in India",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0096",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "selected_category_candidate",
+      "rationale": "Changed use, not automatically demolition; attributed inquiry.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-13",
+      "observation": {
+        "id": "O97D-13",
+        "claim": "Demolished",
+        "value": 19,
+        "scope": "April 1950 selected list",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed April1950 category count; original inquiry not acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-046",
+          "original_question": "A13 no coercive conversion/site harm in India",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0096",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "selected_category_candidate",
+      "rationale": "Demolition category in selected list; no inference of total national sites harmed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-14",
+      "observation": {
+        "id": "O97D-14",
+        "claim": "Sealed",
+        "value": 3,
+        "scope": "April 1950 selected list",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed April1950 category count; original inquiry not acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "selected_category_candidate",
+      "rationale": "Sealed category in 1950; no permanent disposition inferred.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-15",
+      "observation": {
+        "id": "O97D-15",
+        "claim": "Reported occupied by Muslims",
+        "value": 165,
+        "scope": "April 1950; chief commissioner's attributed finding, also arithmetic remainder",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines603–604, notes83–84",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed Chief Commissioner finding; remainder also 268−70−11−19−3.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "attributed_category_not_only_residual",
+      "rationale": "165 explicitly attributed to commissioner; arithmetic also closes list.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-16",
+      "observation": {
+        "id": "O97D-16",
+        "claim": "Occupied by refugees",
+        "value": 66,
+        "scope": "May 1953 follow-up, no site-level linkage",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines606–607, note86",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed May1953 follow-up; no site-level linkage or nationwide inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "dated_followup_candidate",
+      "rationale": "1953 follow-up, no site-level linkage; count change not proven restoration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-17",
+      "observation": {
+        "id": "O97D-17",
+        "claim": "Changed use to temple or gurdwara",
+        "value": 11,
+        "scope": "May 1953 follow-up",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines606–607, note86",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed May1953 follow-up; no site-level linkage or nationwide inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "dated_followup_candidate",
+      "rationale": "Equal category counts across dates do not prove same sites.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-18",
+      "observation": {
+        "id": "O97D-18",
+        "claim": "Demolished",
+        "value": 19,
+        "scope": "May 1953 follow-up",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines606–607, note86",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed May1953 follow-up; no site-level linkage or nationwide inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "dated_followup_candidate",
+      "rationale": "Equal category counts across dates do not prove same sites.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-19",
+      "observation": {
+        "id": "O97D-19",
+        "claim": "Previously sealed sites restored",
+        "value": 2,
+        "scope": "May 1953 follow-up",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines606–607, note86",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed May1953 follow-up; no site-level linkage or nationwide inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "dated_restoration_candidate",
+      "rationale": "Reported restored sealed sites; no generalized success rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-20",
+      "observation": {
+        "id": "O97D-20",
+        "claim": "Previously sealed site undergoing restoration",
+        "value": 1,
+        "scope": "May 1953 follow-up",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "secondary_attributed_admin",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_attributed_numeric_match",
+      "anchor": "lines606–607, note86",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "Attributed May1953 follow-up; no site-level linkage or nationwide inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0078",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "dated_restoration_in_progress",
+      "rationale": "Ongoing restoration distinct from completed restoration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-21",
+      "observation": {
+        "id": "O97D-21",
+        "claim": "Minority equality and security",
+        "value": "mutual undertaking",
+        "scope": "agreement A; throughout respective countries; not compliance data",
+        "source_ids": [
+          "S97D-05"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "Appendix III clause A, lines5594–5597",
+      "anchor_source_ids": [
+        "A98B8-01"
+      ],
+      "anchor_note": "Mutual equality/security commitments; not compliance measurement.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "treaty_commitment_candidate",
+      "rationale": "Mutual protection and equality undertakings, not compliance.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-22",
+      "observation": {
+        "id": "O97D-22",
+        "claim": "Migrant property return deadline",
+        "value": "1950-12-31",
+        "scope": "agreement B(v); specified migrant geography, subject to exceptional cases",
+        "source_ids": [
+          "S97D-05",
+          "S97D-08"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "B(v) lines5599–5612; cable item2 lines144–145",
+      "anchor_source_ids": [
+        "A98B8-01",
+        "S97D-08"
+      ],
+      "anchor_note": "Return by 31 Dec1950, specified migrant geography; exceptional cases referral and rehabilitation.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "scoped_property_clause_extension",
+      "rationale": "Specified return deadline, geography and exceptions; not universal property entitlement.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-23",
+      "observation": {
+        "id": "O97D-23",
+        "claim": "Nonreturning migrant ownership and disposition",
+        "value": "ownership retained; sale/exchange and rent machinery",
+        "scope": "B(vi); defined geography and earlier migration extensions including Bihar to East Bengal",
+        "source_ids": [
+          "S97D-05",
+          "S97D-08"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "B(vi) lines5613–5621; cable item2",
+      "anchor_source_ids": [
+        "A98B8-01",
+        "S97D-08"
+      ],
+      "anchor_note": "Continued ownership and sale/exchange/rent mechanisms, specific earlier migration extension and Bihar–East Bengal.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "scoped_property_clause_extension",
+      "rationale": "Nonreturning migrant ownership mechanisms with specific geography and extension; not outcomes.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-24",
+      "observation": {
+        "id": "O97D-24",
+        "claim": "Recover looted property and abducted women",
+        "value": "mutual commitments",
+        "scope": "C(3–4) and D; not actual outcome",
+        "source_ids": [
+          "S97D-05"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "C(3–4), D lines5628–5629,5638",
+      "anchor_source_ids": [
+        "A98B8-01"
+      ],
+      "anchor_note": "Mutual commitments, not outcome count.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0076",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "treaty_recovery_commitment",
+      "rationale": "Property and abducted women commitments distinct from observed recoveries.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-25",
+      "observation": {
+        "id": "O97D-25",
+        "claim": "Reject forced conversion",
+        "value": "non-recognition and punishment of persons found guilty",
+        "scope": "C(5), D; special historical rule in disturbance periods; not count of verified forced conversions",
+        "source_ids": [
+          "S97D-05"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "C(5), D lines5631,5638",
+      "anchor_source_ids": [
+        "A98B8-01"
+      ],
+      "anchor_note": "Nonrecognition and punishment; special disturbance-period rule, not individually proven coercion.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-046",
+          "original_question": "A13 no coercive conversion/site harm in India",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0096",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-01",
+          "question": "Did repeated religious loyalty demands exist before 2014?",
+          "review_event_index": 214,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "treaty_nonrecognition_commitment",
+      "rationale": "Historical clause, punishment condition, not individual proof or modern law.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-26",
+      "observation": {
+        "id": "O97D-26",
+        "claim": "Inquiry commissions and general clause scope",
+        "value": "C(6) inquiry provision not included in D's general extension",
+        "scope": "C(6), D; distinct from other C clauses",
+        "source_ids": [
+          "S97D-05"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "reproduced_treaty_text_match",
+      "anchor": "C(6), D lines5632,5638",
+      "anchor_source_ids": [
+        "A98B8-01"
+      ],
+      "anchor_note": "C(6) inquiry clause is absent from D general-extension list. Remaining F(i–x), G recovered lines5640–5668.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0081",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "clause_scope_refinement",
+      "rationale": "C(6) excluded from D general extension; no nationwide implementation inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-27",
+      "observation": {
+        "id": "O97D-27",
+        "claim": "Opposition to forced conversion in Nehru correspondence",
+        "value": "explicit position",
+        "scope": "1 March 1950 paragraph 11, same source as S24-01; position not implementation",
+        "source_ids": [
+          "S97D-06"
+        ],
+        "status": "primary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "edited_primary_text_match",
+      "anchor": "para11 lines150–153",
+      "anchor_source_ids": [
+        "S97D-06"
+      ],
+      "anchor_note": "Explicit opposition to forced conversions and protection position; duplicate canonical locator S24-01 retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-031",
+          "original_question": "Nehru correspondence and Nehru–Liaquat Pact",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0080",
+          "relation": "same_attributed_proposition_candidate"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-01",
+          "question": "Did repeated religious loyalty demands exist before 2014?",
+          "review_event_index": 214,
+          "review_status": "supported_with_scope",
+          "relation": "same_source_different_proposition"
+        }
+      ],
+      "source_lineage_candidates": [
+        {
+          "overlay_id": "S97D-06",
+          "canonical_id": "S24-01",
+          "relation": "exact_locator_same_work_candidate_not_new_independent_source"
+        }
+      ],
+      "disposition": "same_source_distinct_proposition",
+      "rationale": "S97D-06 exact canonical locator S24-01; para11 forced conversion distinct from latest loyalty finding.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-28",
+      "observation": {
+        "id": "O97D-28",
+        "claim": "Recovery law definition",
+        "value": "Muslim females of any age and boys under 16, qualifying separation 1 March 1947 to before 1 Jan 1949; includes specified children born to such females",
+        "scope": "Act 65 of 1949 ss1–2, specified Indian territories; statutory definition not individual proof",
+        "source_ids": [
+          "S97D-09"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "historical_statute_text_match",
+      "anchor": "ss1–2 lines9–14",
+      "anchor_source_ids": [
+        "S97D-09"
+      ],
+      "anchor_note": "Original statutory definition includes specified separation interval, religious status and territorial scope; not individual proof; later amendments and duration separate.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0077",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "statutory_definition_extension",
+      "rationale": "Historical Indian statutory categories, separation window and territory; no individual adjudication.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-29",
+      "observation": {
+        "id": "O97D-29",
+        "claim": "Recovery law process",
+        "value": "custody/camps and tribunal determination",
+        "scope": "Act ss4,6(1); no automatic consent or criminal adjudication",
+        "source_ids": [
+          "S97D-09"
+        ],
+        "status": "primary_text",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "historical_statute_text_match",
+      "anchor": "ss4,6(1), lines21–28",
+      "anchor_source_ids": [
+        "S97D-09"
+      ],
+      "anchor_note": "Custody, camps and tribunal process; not automatic consent or criminal determination.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-029",
+          "original_question": "Abduction estimates and recovery in both countries",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-033",
+          "original_question": "State responsibility, protection and recovery",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0077",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0084",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "statutory_process_extension",
+      "rationale": "Custody/camps/tribunal process; not consent, conviction or outcome; expiry/repeal unresolved.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-30",
+      "observation": {
+        "id": "O97D-30",
+        "claim": "Exit restrictions on marginalized caste workers",
+        "value": "1947 revival/amendments of essential-services ordinance and restrictions in Sindh",
+        "scope": "historian reports Pakistani policy and Indian evacuation efforts; not all Hindus or all migrations",
+        "source_ids": [
+          "S97D-07"
+        ],
+        "status": "secondary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_text_match",
+      "anchor": "lines503–504,562–571; notes80–88",
+      "anchor_source_ids": [
+        "S97D-07"
+      ],
+      "anchor_note": "Historian attributes exit restrictions to essential-services rules in Sindh; Indian evacuation efforts and selective mobility policy contextualized.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-019",
+          "original_question": "Reasons for staying and caste-related exit restrictions",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-032",
+          "original_question": "Bilateral historical harms evidence matrix",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0070",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0083",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-08",
+          "question": "Did Partition affect religious population composition on both sides of Punjab?",
+          "review_event_index": 167,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "historical_mobility_attribution_candidate",
+      "rationale": "Historian reports Sindh policy and Indian evacuation efforts; no prevalence or all-migration inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-31",
+      "observation": {
+        "id": "O97D-31",
+        "claim": "Indian rehabilitation difficulties and return migration",
+        "value": "some marginalized caste refugees returned to Pakistan",
+        "scope": "historian's account, no total or general prevalence",
+        "source_ids": [
+          "S97D-07"
+        ],
+        "status": "secondary_attributed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "secondary_text_match",
+      "anchor": "line670 note160",
+      "anchor_source_ids": [
+        "S97D-07"
+      ],
+      "anchor_note": "Historian reports some returned due to poor conditions/lack of support in India; no count or prevalence inferred.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-019",
+          "original_question": "Reasons for staying and caste-related exit restrictions",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-032",
+          "original_question": "Bilateral historical harms evidence matrix",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0069",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0083",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A20-09",
+          "question": "Are estimated Partition outflows directly observed census counts?",
+          "review_event_index": 168,
+          "review_status": "supported_with_scope",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "historical_rehabilitation_attribution",
+      "rationale": "Some return migration attributed to poor conditions/lack of support; no count or prevalence.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97D-32",
+      "observation": {
+        "id": "O97D-32",
+        "claim": "Pakistan comparable religious-site inventory",
+        "value": null,
+        "scope": "not obtained; absence of evidence not evidence of absence",
+        "source_ids": [
+          "S97D-04"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "lines603–607, geographic scope",
+      "anchor_source_ids": [
+        "S97D-04"
+      ],
+      "anchor_note": "No Pakistan counterpart inventory recovered in cited study or this batch; not evidence of absence.",
+      "parent_candidates": [
+        {
+          "id": "INT95-PT-030",
+          "original_question": "Delhi 1950 listed mosque inquiry",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-PT-032",
+          "original_question": "Bilateral historical harms evidence matrix",
+          "relation": "broader_topic_or_method_context"
+        },
+        {
+          "id": "INT95-PT-047",
+          "original_question": "A14 all categories/severity identical",
+          "relation": "broader_topic_or_method_context"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0079",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0082",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0097",
+          "relation": "related_narrative_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A18-05",
+          "question": "Does evidence of temple patronage cancel evidence of temple destruction?",
+          "review_event_index": 91,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "historical_or_method_context_only"
+        }
+      ],
+      "source_lineage_candidates": [],
+      "disposition": "missingness_retained",
+      "rationale": "Comparable Pakistan inventory unacquired; no symmetry or absence inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [
+    {
+      "observation_id": "O97E-01",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "India SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-02",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "India GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-03",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Pakistan SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-04",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Pakistan GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-05",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Bangladesh SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-06",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Bangladesh GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-07",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "China SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-08",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "China GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-09",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Nigeria SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-10",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Nigeria GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-11",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Israel SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-12",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Israel GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-13",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Syria SHI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-14",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Syria GRI",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-15",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "study universe",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-16",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "low SHI",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-17",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "moderate SHI",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-18",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "high or very high SHI",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-19",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "high or very high GRI",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-20",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "both elevated",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-21",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "either elevated",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-22",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "SHI elevated only",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-23",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "GRI elevated only",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-24",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "neither elevated",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-25",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "government harassment",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-26",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "social harassment",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-27",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "both government and social harassment",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-28",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "either government or social harassment",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-29",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "SHI components",
+      "scope": "sum divided by 1.3; component coding 0–1",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-30",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "GRI components",
+      "scope": "sum divided by 2; component coding 0–1",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-31",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "SHI reliability coefficient",
+      "scope": "2023; internal consistency, not completeness",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-32",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "GRI reliability coefficient",
+      "scope": "2023; internal consistency, not completeness",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-33",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "China Freedom on the Net",
+      "scope": "2023 Freedom House internet freedom; higher means freer; distinct index",
+      "source_ids": [
+        "S97E-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-34",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "SHI lookback",
+      "scope": "2023 codebook; do not treat all components as events solely in data year",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-35",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "GTD availability",
+      "scope": "Pew used alternative annual sources; source change does not quantify direction of bias",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-36",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Historical period change",
+      "scope": "ongoing impacts captured as described by Pew",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-37",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Historical baseline windows",
+      "scope": "2011 publication; overlapping periods, not exact single-year cells",
+      "source_ids": [
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-38",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "North Korea index exclusion",
+      "scope": "Pew excludes due to limited specific timely information, not zero",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-39",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Israel/Palestinian territory scope",
+      "scope": "Pew methodology, not legal sovereignty finding",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-40",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "China corrected SHI",
+      "scope": "no quantitative underreporting correction established; no assumption censorship alone causes score",
+      "source_ids": [
+        "S97E-02",
+        "S97E-04",
+        "S97E-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-41",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "India 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-42",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Israel 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-43",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Syria 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-44",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Bangladesh 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-45",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "Pakistan 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-46",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "China 2008 annual SHI",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-47",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "2024–2026 official SHI/GRI scores",
+      "scope": "2023 latest located during bounded search, not a claim no later data can exist; 2026 year incomplete",
+      "source_ids": [
+        "S97E-01",
+        "S97E-06",
+        "S97E-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97E-48",
+      "register": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "measure": "AI citation validation",
+      "scope": "Pew Nov 2026 experiment, not general benchmark or product release prediction",
+      "source_ids": [
+        "S97E-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-01",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 total",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-02",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 physical attacks chart",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-03",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 physical attacks executive summary",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-04",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 church properties",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-05",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 public signs",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-06",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 harassment",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-07",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 separately displayed FoRB violations",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-08",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 total",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-09",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 physical attacks",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-10",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 church properties",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-11",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 public signs",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-12",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 harassment",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-13",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 separate FoRB category",
+      "scope": "not displayed separately, not zero",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-14",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing change in recorded totals",
+      "scope": "headline arithmetic only, not prevalence",
+      "source_ids": [
+        "S97F-01",
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-15",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "RFDC partial 2026 report",
+      "scope": "as reported by RNS June 23, 2026, primary list unavailable",
+      "source_ids": [
+        "S97F-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-16",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "RFDC joint database",
+      "scope": "Rossing report methodology p30; do not double count joint records",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-17",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA all abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-18",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-19",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA noncivilian abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-20",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian Christian",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-21",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian Muslim",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-22",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian African Traditional Religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-23",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian unknown religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-24",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA unknown identity share",
+      "scope": "observed civilian records only",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-25",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA raw Christian/Muslim ratio",
+      "scope": "source rounded 1.0; unadjusted counts",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-26",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA state-population adjusted ratio",
+      "scope": "publisher estimate, denominators and weighting not replicated; not national all-crime risk or motive",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-27",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed Christian",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-28",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed Muslim",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-29",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed African Traditional Religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-30",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive total sites",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-31",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Alawite shrines",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-32",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive churches",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-33",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Druze shrines",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-34",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive mosques",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-35",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Ismaili shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-36",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Shia shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-37",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Sufi shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-38",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian investigation title start",
+      "scope": "title, not verified dataset start",
+      "source_ids": [
+        "S97F-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-39",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian dataset analysis start",
+      "scope": "indexed body, not verified row-level earliest date",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-40",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 total",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-41",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 arrests",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-42",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 harassment",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-43",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 total",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-44",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 arrests",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-45",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 harassment",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-46",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "China headline arithmetic change",
+      "scope": "different occurrence/reporting scope; not valid actual annual trend",
+      "source_ids": [
+        "S97F-09",
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-47",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "USCIRF 2026 China chapter",
+      "scope": "2025 conditions; does not independently reproduce Minghui case totals",
+      "source_ids": [
+        "S97F-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-48",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "China complete 2026 occurrence count",
+      "scope": "handover monthly numbers not reverified, calendar year incomplete",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-01",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD main period",
+      "scope": "event-level 1993 missing",
+      "source_ids": [
+        "S97G-01",
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-02",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD additional period",
+      "scope": "partial year",
+      "source_ids": [
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-03",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD 1993 event count",
+      "scope": "event-level data missing, country aggregates recovered separately",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-04",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD inclusion",
+      "scope": "not comprehensive insurgency or state violence",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-05",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD redistribution",
+      "scope": "review actual EULA before ingestion or sharing",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-06",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-07",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 deaths",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-08",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries improved",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-09",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries deteriorated",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-10",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 IS and affiliates attributed incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-11",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 country coverage",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-12",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI attributed IS share",
+      "scope": "not all Islamist incidents or personal religion; unknown attribution remains",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-13",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI time weighting",
+      "scope": "current year and four preceding years; distinct from SHI/GRI",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-14",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI indicator weighting",
+      "scope": "Table C.1; Table C.2 duplicates injuries label, do not infer new indicator",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-15",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all attacks",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-16",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-17",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 left/anarchist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-18",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 right-wing",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-19",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 separatist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-20",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 other/unspecified",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-21",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 completed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-22",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 failed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-23",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 foiled",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-24",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-25",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-26",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-27",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all attacks",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-28",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-29",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 left/anarchist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-30",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 right-wing",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-31",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 separatist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-32",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 other/unspecified",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-33",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 completed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-34",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 failed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-35",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 foiled",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-36",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-37",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-38",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-39",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all attacks",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-40",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-41",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 left/anarchist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-42",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 right-wing",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-43",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 separatist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-44",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 other/unspecified",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-45",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 completed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-46",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 failed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-47",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 foiled",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-48",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-49",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-50",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-51",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-52",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-53",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-54",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-55",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-56",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "through 15 March, April reply",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-57",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-58",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-59",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-60",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-61",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-62",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "partial year, July reply; exact cutoff not rechecked",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-63",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2019",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-64",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2020",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-65",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-66",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-67",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-68",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-69",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2018",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-70",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2019",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-71",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2020",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-72",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2021",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-73",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2022",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-74",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2023",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-75",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2024",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-76",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2025",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-77",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "Global individual religion share",
+      "scope": "no comprehensive person-level data, cannot infer from group ideology",
+      "source_ids": [
+        "S97G-01",
+        "S97G-03",
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-01",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP relevant sample",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP primary group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP voluntary recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP forced recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP reference group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Burkina Faso",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Cameroon",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Chad",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Mali",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Niger",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Nigeria",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Somalia",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Sudan",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason employment",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason joining with family/friends",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious ideas",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious leader",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP unemployment association",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision voluntary",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision reference",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods press release",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods report",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP trigger event",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP government action/abuse among trigger reporters",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI conflict-associated death share 2007–25",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share summary",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share detailed",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI Muslim community victimization",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Global victim religion percentage",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS sample",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology right-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology left-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology religious",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology ethnonationalist",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology other",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START sample",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START multiple ideologies",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START unknown ideology",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns GTD initial events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns grouped units",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns article count",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episode share",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns coverage share",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown individual perpetrator",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person and group",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person group and motive",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count difference model2",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count multiplier",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns model2 rounded coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns no sampled coverage",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus framing terrorism",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus mental illness framing",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "India media disparity effect",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    }
+  ],
+  "numeric_comparisons": [
+    {
+      "ids": [
+        "O97D-10",
+        "O97D-11",
+        "O97D-12",
+        "O97D-13",
+        "O97D-14",
+        "O97D-15"
+      ],
+      "calculation": "70+11+19+3+165",
+      "result": 268,
+      "expected": 268,
+      "interpretation": "Selected 1950 list closes; 165 also explicitly source-attributed."
+    },
+    {
+      "ids": [
+        "O97D-14",
+        "O97D-19",
+        "O97D-20"
+      ],
+      "calculation": "2+1",
+      "result": 3,
+      "expected": 3,
+      "interpretation": "Follow-up sealed category arithmetic; no complete site cohort established."
+    },
+    {
+      "ids": [
+        "O97D-11",
+        "O97D-16"
+      ],
+      "calculation": "70−66",
+      "result": 4,
+      "interpretation": "Category count difference only, not verified restoration of four sites."
+    },
+    {
+      "ids": [
+        "O97D-12",
+        "O97D-17",
+        "O97D-13",
+        "O97D-18"
+      ],
+      "calculation": "11−11;19−19",
+      "result": [
+        0,
+        0
+      ],
+      "interpretation": "Equal counts are not proof of same individual sites."
+    }
+  ],
+  "retained_scope_corrections": [
+    {
+      "id": "D97D-01",
+      "issue": "1950 estimates: article says women, archive says women and children; no identical cohort assumed"
+    },
+    {
+      "id": "D97D-02",
+      "issue": "165 not merely calculated residual; chief commissioner explicitly reported Muslim occupation, as quoted by Sutton"
+    },
+    {
+      "id": "D97D-03",
+      "issue": "Agreement D generalizes specified C clauses but not C(6); B property clauses geographically scoped"
+    },
+    {
+      "id": "D97D-04",
+      "issue": "1 March 1950 letter para11 supports forced-conversion statement; exact locator reused, not new independent source"
+    }
+  ],
+  "retained_discrepancies": [
+    {
+      "id": "D98B8-01",
+      "source_ids": [
+        "S97D-02",
+        "S97D-09",
+        "A98B8-02",
+        "A98B8-03"
+      ],
+      "issue": "Article describes repeal in 1957; indexed official repeal record specifies Act58/1960. Distinguish expiry/cessation from formal repeal; preserve both reports pending full legislative chronology.",
+      "status": "provisional_indexed_statutory_reconciliation"
+    }
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B8-01",
+      "finding": "LUMS archive description distinguishes official reporting geography, women/children scope and regional collection. Do not calculate recovery rates by joining non-matched aggregate estimates."
+    },
+    {
+      "id": "Q98B8-02",
+      "finding": "Selected Delhi list was supplied by Pakistan High Commissioner and investigated by Delhi Chief Commissioner; original administrative files pending; arithmetic and source-attribution checks distinct."
+    },
+    {
+      "id": "Q98B8-03",
+      "finding": "Full treaty reproduction recovered in Indian Commission of Jurists report Appendix III, clauses A–G. Original MEA PDF inaccessible; alternative transcription includes apparent truncated date in F(iv); do not infer exact original wording from reproduction alone."
+    },
+    {
+      "id": "Q98B8-04",
+      "finding": "Historical recovery statute original text retrieved; original expiry, later continuance and formal repeal are distinct legal events. Indexed legislative list identifies formal repeal Act58/1960; 1956 continuance indexed lead indicates 1957 endpoint. Cambridge article line519 says repealed in 1957; candidate wording discrepancy, actual full amendment/repealing enactments and effective dates remain pending."
+    }
+  ],
+  "retained_gaps": [
+    "Original Delhi inquiry and 1953 follow-up, DSA Chief Commissioner Records 17(11) 1950 and F17(11)/50 vol II",
+    "Pakistan counterpart religious-site and property inventories; no nationwide comparison",
+    "Underlying abduction estimate source in article note27 and LUMS three volumes; survivor privacy and permissions",
+    "Pakistan counterpart recovery legislation, amendment and implementation records, tribunal outcomes, consent, compensation and prosecution records",
+    "Mayaram and Copland underlying original sources and state-level records",
+    "Sindh ordinance original text/amendments and administrative files",
+    "Full treaty including remaining F clauses and implementation records; prior W01/W02 open"
+  ],
+  "additional_discrepancy_candidates": [],
+  "limitations": [
+    "Bounded internal mapping using stored v9.5/v9.6 intake, normalized and narrative registers, v9.0 indexed questions/latest reviews, and D/B8 anchor records. No fresh external source or private handover reopened, no exhaustive canonical answer-text or whole-corpus semantic audit, no new factual verification or independent approval. No direct v9.6A atomic candidates under screened relevant PT parent IDs; other numeric topics are not duplicates just because values overlap. Parent and answer links are candidate/context only. Original administrative files, matched recovery cohorts, counterpart property inventories, treaty implementation and statutory chronology remain unacquired. All 326 gaps remain unapproved."
+  ],
+  "next": "v9.8C.3d — 48 v9.7E religious restrictions observations, then F/G/H (179), v9.8D/E; all acquisition and consolidation gates retained."
+}
