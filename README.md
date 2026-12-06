@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.8 (6 December 2026)
+
+- [Census and fertility evidence audit v8.8](docs/PRAMAAN360_v8.8_Census_Fertility_Evidence_Audit.md) — Census 2027 operational schedule and notified questions, NFHS-6 provisional national indicators and NFHS-5 religion-specific recheck; three revisits, six additional source records, two Gazette page images checked. Cumulative 455 review events and 718 source records.
+- [Structured overlay v8.8](docs/PRAMAAN360_v8.8_Census_Fertility_Evidence_Audit.json) — date/round boundaries, five proposed unexecuted tests, NFHS PDF visual-access failures recorded; 277/292 partial links, 15 unresolved, no independent approvals or release promotion. Consolidated v8.0 remains baseline.
+
 ## Latest evidence strengthening — v8.7 (6 December 2026)
 
 - [Demographic evidence audit v8.7](docs/PRAMAAN360_v8.7_Demographic_Evidence_Audit.md) — November 2026 Pew projections, original PDF pp114–115 visually checked, methodology and historical model comparison; one methodological answer revisit, four additional source records, cumulative 452 review events and 712 source records.
