@@ -1,0 +1,856 @@
+{
+  "version": "9.7E",
+  "date": "2026-12-06",
+  "status": "internal_bounded_index_recheck",
+  "public_release_allowed": false,
+  "independent_approved": false,
+  "baseline": {
+    "commit": "5131cb90b671950abcb6eb844d2d6879d00e6477",
+    "evidence_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "input": {
+      "name": "Minority_Rights_Research_Handover.pdf",
+      "sha256": "174e942ecdf529775350149ed3f2b50623ea951b757cbe73ad25e3f1d50a09f4",
+      "pages_text_read": [
+        6,
+        7
+      ]
+    },
+    "parent_groups": [
+      "INT95-MR-028",
+      "INT95-MR-029",
+      "INT95-MR-030",
+      "INT95-MR-031",
+      "INT95-MR-032",
+      "INT95-MR-033",
+      "INT95-MR-034",
+      "INT95-MR-035",
+      "INT95-MR-036",
+      "INT95-MR-037",
+      "INT95-MR-038",
+      "INT95-MR-039",
+      "INT95-MR-040",
+      "INT95-MR-041"
+    ],
+    "related_existing_answers": [
+      "A19-13",
+      "A26-01",
+      "A29-09",
+      "A37-24"
+    ],
+    "taxonomy_candidates": [
+      "F31-16",
+      "F31-08",
+      "F92-19",
+      "F92-29"
+    ],
+    "prior_overlay": "v9.7B"
+  },
+  "sources": [
+    {
+      "id": "S97E-01",
+      "title": "Pew 2023 global report, 15 June 2026",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/more-countries-had-elevated-levels-of-social-hostilities-involving-religion-in-2023/",
+      "locator": "report introduction and global overlap, lines 225,232–233,311–313",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S20",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-02",
+      "title": "Pew 2023 SHI country table, 12 June 2026",
+      "url": "https://www.pewresearch.org/chart/social-hostilities-involving-religion-around-the-world-in-2023/",
+      "locator": "table rows 163,167,172,190,258,269,308; thresholds lines 109,326",
+      "access": "publisher_table_selected_rows",
+      "incoming_ref": "MR:S21",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-03",
+      "title": "Pew 2023 GRI country table, 12 June 2026",
+      "url": "https://www.pewresearch.org/chart/government-restrictions-on-religion-around-the-world-in-2023/",
+      "locator": "same seven country row locations; thresholds lines 109,326",
+      "access": "publisher_table_selected_rows",
+      "incoming_ref": "MR:S22",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-04",
+      "title": "Pew 2023 methodology",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/religious-restrictions-2023-methodology/",
+      "locator": "lines 253–260,274–309,310–346,355–360; source availability, scoring, territorial and time changes",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S23",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-05",
+      "title": "Pew global restrictions dataset 2007–2022",
+      "url": "https://www.pewresearch.org/dataset/dataset-global-restrictions-on-religion-2007-2022/",
+      "locator": "DOI 10.58094/tecg-6392; lines 96–101,131–146; download requires account",
+      "access": "catalogue_account_required",
+      "incoming_ref": "MR:S24",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-06",
+      "title": "Pew religious restrictions interactive",
+      "url": "https://www.pewresearch.org/religion/feature/religious-restrictions-around-the-world/",
+      "locator": "intro lines 96–103 and latest linked report; underlying values not extracted",
+      "access": "publisher_intro_only",
+      "incoming_ref": "MR:S25",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-07",
+      "title": "Freedom House, China Freedom on the Net 2023",
+      "url": "https://freedomhouse.org/country/china/freedom-net/2023",
+      "locator": "country header and overview, score 9/100, censorship discussed",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S26",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-08",
+      "title": "Pew AI coding experiments, 24 November 2026",
+      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "locator": "lines 18–21,62–69; retrieval and human validation limitations",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S28",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-09",
+      "title": "Pew harassment of religious groups in 2023",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/harassment-of-religious-groups-around-the-world-in-2023/",
+      "locator": "lines 127–134,242,264–289, distinct country presence measure",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S35",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-10",
+      "title": "Pew 2011 Rising Restrictions on Religion",
+      "url": "https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2011/08/RisingRestrictions-web.pdf",
+      "locator": "printed pp46–47 (PDF indexes45–46) visually checked; overlapping two-year baseline periods and ties",
+      "access": "publisher_pdf_two_pages_visual",
+      "incoming_ref": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-11",
+      "title": "Pew 2009 Table Social Hostilities Index",
+      "url": "https://www.pewresearch.org/religion/2009/12/17/table-social-hostilities-index/",
+      "locator": "lines 120–124 and category lists; historical percentile categories, not exact single-year values",
+      "access": "publisher_text",
+      "incoming_ref": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97E-12",
+      "title": "OHCHR special procedures follow-up AL CHN 12/2022",
+      "url": "https://spcommreports.ohchr.org/TmSearch/RelCom?code=CHN+12%2F2022",
+      "locator": "search-indexed 19 Dec 2022 communication; incoming MR:S27 links this communication's PDF, not the original August assessment; full document not read",
+      "access": "indexed_lead_only",
+      "incoming_ref": "MR:S27",
+      "publication_allowed": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "O97E-01",
+      "claim": "India SHI",
+      "value": 8.8,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-02",
+      "claim": "India GRI",
+      "value": 6.4,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-03",
+      "claim": "Pakistan SHI",
+      "value": 7.5,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-04",
+      "claim": "Pakistan GRI",
+      "value": 7.1,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-05",
+      "claim": "Bangladesh SHI",
+      "value": 7.8,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-06",
+      "claim": "Bangladesh GRI",
+      "value": 5.5,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-07",
+      "claim": "China SHI",
+      "value": 0.1,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-08",
+      "claim": "China GRI",
+      "value": 9.1,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-09",
+      "claim": "Nigeria SHI",
+      "value": 9,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-10",
+      "claim": "Nigeria GRI",
+      "value": 4.6,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-11",
+      "claim": "Israel SHI",
+      "value": 8.4,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-12",
+      "claim": "Israel GRI",
+      "value": 7.5,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-13",
+      "claim": "Syria SHI",
+      "value": 8.1,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-02"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-14",
+      "claim": "Syria GRI",
+      "value": 7.8,
+      "unit": "index_points_0_10",
+      "scope": "2023; Pew territory rules; 2026 release",
+      "source_ids": [
+        "S97E-03"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-15",
+      "claim": "study universe",
+      "value": 198,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-16",
+      "claim": "low SHI",
+      "value": 94,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-17",
+      "claim": "moderate SHI",
+      "value": 49,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-18",
+      "claim": "high or very high SHI",
+      "value": 55,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-19",
+      "claim": "high or very high GRI",
+      "value": 58,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-20",
+      "claim": "both elevated",
+      "value": 27,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-21",
+      "claim": "either elevated",
+      "value": 86,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-22",
+      "claim": "SHI elevated only",
+      "value": 28,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "derived",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-23",
+      "claim": "GRI elevated only",
+      "value": 31,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "derived",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-24",
+      "claim": "neither elevated",
+      "value": 112,
+      "unit": "countries_or_territories",
+      "scope": "2023 Pew universe, derived from overlapping counts",
+      "source_ids": [
+        "S97E-01"
+      ],
+      "status": "derived",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-25",
+      "claim": "government harassment",
+      "value": 185,
+      "unit": "countries_or_territories",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-26",
+      "claim": "social harassment",
+      "value": 175,
+      "unit": "countries_or_territories",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-27",
+      "claim": "both government and social harassment",
+      "value": 168,
+      "unit": "countries_or_territories",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-28",
+      "claim": "either government or social harassment",
+      "value": 192,
+      "unit": "countries_or_territories",
+      "scope": "2023 reported presence of harassment; not frequency or severity",
+      "source_ids": [
+        "S97E-09"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-29",
+      "claim": "SHI components",
+      "value": 13,
+      "unit": "indicators",
+      "scope": "sum divided by 1.3; component coding 0–1",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-30",
+      "claim": "GRI components",
+      "value": 20,
+      "unit": "indicators",
+      "scope": "sum divided by 2; component coding 0–1",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-31",
+      "claim": "SHI reliability coefficient",
+      "value": 0.87,
+      "unit": "coefficient",
+      "scope": "2023; internal consistency, not completeness",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-32",
+      "claim": "GRI reliability coefficient",
+      "value": 0.91,
+      "unit": "coefficient",
+      "scope": "2023; internal consistency, not completeness",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-33",
+      "claim": "China Freedom on the Net",
+      "value": 9,
+      "unit": "index_points_0_100",
+      "scope": "2023 Freedom House internet freedom; higher means freer; distinct index",
+      "source_ids": [
+        "S97E-07"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-34",
+      "claim": "SHI lookback",
+      "value": "Q6–13 use prior two calendar years as specified",
+      "unit": "method",
+      "scope": "2023 codebook; do not treat all components as events solely in data year",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-35",
+      "claim": "GTD availability",
+      "value": "not available during 2023 report coding",
+      "unit": "method",
+      "scope": "Pew used alternative annual sources; source change does not quantify direction of bias",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-36",
+      "claim": "Historical period change",
+      "value": "July–June to calendar year; July–Dec 2010 not directly covered",
+      "unit": "method",
+      "scope": "ongoing impacts captured as described by Pew",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-37",
+      "claim": "Historical baseline windows",
+      "value": "mid-2006 to mid-2008 and mid-2007 to mid-2009",
+      "unit": "method",
+      "scope": "2011 publication; overlapping periods, not exact single-year cells",
+      "source_ids": [
+        "S97E-10"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-38",
+      "claim": "North Korea index exclusion",
+      "value": null,
+      "unit": "missing",
+      "scope": "Pew excludes due to limited specific timely information, not zero",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "excluded",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-39",
+      "claim": "Israel/Palestinian territory scope",
+      "value": "Israeli authorities actions coded Israel GRI; private actions location based; East Jerusalem coded Palestinian territories",
+      "unit": "method",
+      "scope": "Pew methodology, not legal sovereignty finding",
+      "source_ids": [
+        "S97E-04"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-40",
+      "claim": "China corrected SHI",
+      "value": null,
+      "unit": "unknown",
+      "scope": "no quantitative underreporting correction established; no assumption censorship alone causes score",
+      "source_ids": [
+        "S97E-02",
+        "S97E-04",
+        "S97E-07"
+      ],
+      "status": "unknown",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-41",
+      "claim": "India 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-42",
+      "claim": "Israel 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-43",
+      "claim": "Syria 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-44",
+      "claim": "Bangladesh 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-45",
+      "claim": "Pakistan 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-46",
+      "claim": "China 2008 annual SHI",
+      "value": null,
+      "unit": "index_points_0_10",
+      "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+      "source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "status": "unretrieved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-47",
+      "claim": "2024–2026 official SHI/GRI scores",
+      "value": null,
+      "unit": "unknown",
+      "scope": "2023 latest located during bounded search, not a claim no later data can exist; 2026 year incomplete",
+      "source_ids": [
+        "S97E-01",
+        "S97E-06",
+        "S97E-08"
+      ],
+      "status": "not_located",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97E-48",
+      "claim": "AI citation validation",
+      "value": "Singapore example human coding 4.5h vs verifying NotebookLM 10.5h",
+      "unit": "reported_experiment",
+      "scope": "Pew Nov 2026 experiment, not general benchmark or product release prediction",
+      "source_ids": [
+        "S97E-08"
+      ],
+      "status": "publisher_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "scope_notes": [
+    "MR p6 seven SHI display values confirmed; source scale 0–10; x10 only display, not percent",
+    "Both chart pages dated 12 June 2026, report 15 June; data year 2023",
+    "2008 missing in incoming research, not confirmed missing in Pew; historical baseline period not interchangeable",
+    "MR:S27 is follow-up communication, not original OHCHR assessment; original and China response pending",
+    "Pew says it found no overall informational bias in its monitoring; this does not prove every country's reporting is complete",
+    "MR p7 country-specific series not newly verified; prior v9.7B coverage reused, distinct categories and periods not pooled"
+  ],
+  "checks": [
+    {
+      "name": "unique source IDs",
+      "passed": true
+    },
+    {
+      "name": "unique observation IDs",
+      "passed": true
+    },
+    {
+      "name": "all observation source refs resolve",
+      "passed": true
+    },
+    {
+      "name": "all seven pairs in range",
+      "passed": true
+    },
+    {
+      "name": "SHI values reproduce incoming 0–100 display",
+      "passed": true
+    },
+    {
+      "name": "SHI distribution",
+      "passed": true
+    },
+    {
+      "name": "elevated overlap",
+      "passed": true
+    },
+    {
+      "name": "mutually exclusive categories",
+      "passed": true
+    },
+    {
+      "name": "harassment overlap",
+      "passed": true
+    },
+    {
+      "name": "six missing cells not imputed",
+      "passed": true
+    },
+    {
+      "name": "no publication or independent approval",
+      "passed": true
+    }
+  ],
+  "gaps": [
+    "Full 198-country exact scores/tie audit and machine-readable country-year dataset not acquired; seven selected rows only",
+    "All 119 historical SHI country-year cells not independently checked; six 2008 gaps retained; user handover reported 113/119, not this batch's validated total",
+    "Question-level coding and underlying documents, full China OHCHR assessment and government response, source coverage comparison",
+    "MR p7 Israel/East Jerusalem, China Falun Gong, Nigeria ORFA, Syria site reports and provisional 2026 numbers not rechecked in this batch; W04 follow-up",
+    "No invented 2024–26 scores, exact incident rates or aggregate country harm ranking"
+  ],
+  "next": "v9.7F W04/W05 comparative source monitoring: MR p7 Rossing Center, ORFA, Syrian Archive, Falun Gong monitoring, scope and period verification; retain historical panel gap; then W06 terrorism dataset definitions."
+}

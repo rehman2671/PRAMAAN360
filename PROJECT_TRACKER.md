@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.7D | checkpoint CP-003.**
+**Checkpoint: 6 December 2026 IST | research v9.7E | checkpoint CP-004.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -24,6 +24,7 @@ Build a neutral, multilingual Independent Evidence Intelligence Platform that in
 | v9.7B | 35 observation candidates, 10 locators; C95-07–09 revisited; three APCR PDF pages inspected; 15/15 reported checks | CSJ row discrepancy in extracted text (page image unavailable), Bangladesh matched incident rosters unavailable; case-level audit open |
 | v9.7C | 26 observation candidates, 12 locator records; 3 correction/discrepancy candidates; 12/12 checks; original PT p2 visually checked, Hansard records rechecked | Official election returns and complete opposition/99% provenance still open |
 | v9.7D | 32 observation candidates; 9 locator records; 4 scope refinements; 6 external PDF pages checked; 9/9 checks | Original incident files, comparative property inventories, matched recovery cohorts and implementation records open |
+| v9.7E | 48 observation/method/missingness candidates, 12 locator records; seven SHI/GRI pairs checked; two historical PDF pages visually checked; 11/11 checks | Full 198 rows and historical panel not audited; download account-required; six 2008 cells open; MR p7 monitoring deferred |
 
 Eight of fifteen conflicts revisited by v9.7A/B, not eight resolved. Retain C95-06 stronger prior IHL review without fresh verification; other conflicts remain open or unchanged. Do not sum candidate/source counts as unique canonical claims or independent works. No approved publication or independent review. Original Facebook milestone remains 0/30 pages and 0/1,500 complete threads; not waived.
 
@@ -31,7 +32,7 @@ Eight of fifteen conflicts revisited by v9.7A/B, not eight resolved. Retain C95-
 
 1. **CP-001 persistence recovery**: recover exact 11 generated Markdown/JSON artifacts and index them; retain original historical reports verbatim even where they record that git was not modified in their original batch. This checkpoint changes persistence, not evidence status.
 2. **v9.7C completed at bounded scope; W01 remains open** (W01, W96B-02): Partition electoral archives, 1937 and 1945–46 original returns, franchise and turnout, votes vs seats vs electorate vs total population, opposition movements and source of 99% claim. Begin with incoming PT page 2, prior answer A18-17, A18-12–16, and existing source register; acquire original sources and record what cannot be established. No inference of all-population opinion from restricted electorate.
-3. **v9.7D completed at bounded scope; W03 remains open (W03, W96B-03):** historical harm, protection, displacement, recovery and property; inspect PT pp6–7 and sources S18–24; distinguish attributed estimates, original records and missing case data. Keep W01 and W02 open. **Next bounded batch v9.7E (W05, W96B-05):** Pew religious restrictions/social hostilities, country panels, missingness, source definitions and comparable period checks; inspect MR pp6–7 and linked sources. Continue original-source research for outstanding work packages W02 historical demographics, W03 historical harm/protection, W04 modern minority rights, W05 global religious indexes, W06 terrorism concepts and datasets, W07 causes/victims/prevention, W08 historical figures and organisations, W09 justice and designation, W10 media/public attitudes. Existing 130 non-scoped answers, 15 unresolved legacy leads and original social-media research remain separately open. See expansion plan and v9.6B work packages for exact acquisition criteria.
+3. **v9.7D completed at bounded scope; W03 remains open (W03, W96B-03):** historical harm, protection, displacement, recovery and property; inspect PT pp6–7 and sources S18–24; distinguish attributed estimates, original records and missing case data. Keep W01 and W02 open. **v9.7E completed at bounded scope; W05 remains open (W05, W96B-05):** Pew religious restrictions/social hostilities, country panels, missingness, source definitions and comparable period checks; inspect MR pp6–7 and linked sources. **Next bounded batch v9.7F (W04/W05):** MR p7 comparative monitoring, Rossing Center, ORFA, Syrian Archive, Falun Gong, period and category verification; historical panel remains open; then W06 terrorism dataset definitions. Continue original-source research for outstanding work packages W02 historical demographics, W03 historical harm/protection, W04 modern minority rights, W05 global religious indexes, W06 terrorism concepts and datasets, W07 causes/victims/prevention, W08 historical figures and organisations, W09 justice and designation, W10 media/public attitudes. Existing 130 non-scoped answers, 15 unresolved legacy leads and original social-media research remain separately open. See expansion plan and v9.6B work packages for exact acquisition criteria.
 4. W00/W11: finish atomic normalization, semantic and source-lineage deduplication, scope/version and conflict review, then consolidate reviewed overlays into a versioned evidence register and master requirements delta with traceability. Proposed architecture refinements require tests and documented approval; no release until independent review, rights clearance and applicable release gates pass.
 5. Final design review, implementation and testing only under existing research-first gates. No raw social data ingestion or premature architecture freeze.
 
@@ -62,6 +63,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [PRAMAAN360_v9.7d_Historical_Harm_Protection_Audit.md](docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Audit.md) — `2812ef84a4b621dcace88290e9c4dc75949bb5dd`
 - [PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json](docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json) — `2c42c8ec9a3fcf9bb6eba61180a130e2cc38c6a3`
+
+## v9.7E committed artifact manifest
+
+- [PRAMAAN360_v9.7e_Religious_Restrictions_Index_Audit.md](docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Audit.md) — `289ebaf0960cc28fd7359157194d05cdd9fada78`
+- [PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json](docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json) — `eafa34e573d5f771b90349748c46e1dfe889caa4`
 
 ## Mandatory handoff workflow
 
