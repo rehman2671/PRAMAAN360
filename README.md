@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical propaganda evidence audit v5.6](docs/PRAMAAN360_v5.6_Historical_Propaganda_Evidence_Audit.md) — 19 new unique reviews, 214/411 cumulative; archival provenance and selected pre-2014 narratives.
+- [Structured historical overlay v5.6](docs/PRAMAAN360_v5.6_Historical_Propaganda_Evidence_Audit.json) — 490 source records, 197 unreviewed; one access-blocked record and three partial reviews; release gate unchanged.
+
 - [Comparative religious relations audit v5.5](docs/PRAMAAN360_v5.5_Comparative_Religious_Relations_Audit.md) — 14 new unique reviews, 195/411 cumulative; historical relations, UN mission, ICJ and constitutional rights.
 - [Structured comparative overlay v5.5](docs/PRAMAAN360_v5.5_Comparative_Religious_Relations_Audit.json) — 488 source records, 216 unreviewed; one translation attribution correction required; release gate unchanged.
 
