@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9B.5 (7 December 2026)
+## Start here — research checkpoint v9.9C.1 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json): 2/130 strengthening revisits, both insufficient statuses retained; 16 source/access records, one discrepancy candidate (233 listed vs 236 reported border identifications), six screenshot failures, 17/17 executed checks. Official court-hosted version and library/Persian catalogue locators found; exact statewide counts and fire duration still unverified. 130 canonical needs open, zero promotions. Next v9.9C.2; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json): 15/15 scheduled lead revisits, all 15 canonical unresolved. 12 current/65 cumulative source/access records (65 exact URLs), six reused references, 15 residual retry triggers, six prior discrepancy candidates open, 16/16 checks. Official event upload locator found, not played; two PDF screenshots failed; zero promotions. Next v9.9C; consolidation blocked.
 

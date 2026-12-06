@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9B.5 | checkpoint CP-050.**
+**Checkpoint: 7 December 2026 IST | research v9.9C.1 | checkpoint CP-051.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -310,6 +310,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json): 15/15 scheduled lead revisits, all 15 canonical unresolved. 12 current/65 cumulative source/access records (65 exact URLs), six reused references, 15 residual retry triggers, six prior discrepancy candidates open, 16/16 checks. Official event upload locator found, not played; two PDF screenshots failed; zero promotions.
 - Artifact blobs: `d9efecdd98b34e403577d205d74a818517b8812d`, `6d1ceba461f5e85ef1ceb76a2a4f68cfe1401860`.
 - **Next mandatory task: v9.9C — evidence-strengthening acquisition for 130 non-scoped canonical answers, beginning with two insufficient-evidence records. Read exact v9.0 strengthening queue, original answer records and prior review/source lineage; select bounded acquisition targets. Do not repeat legacy lead searches absent documented new access/identification. No consolidation or production/release gate waiver.** All prior gates retained; consolidation blocked.
+
+## v9.9C.1 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json): 2/130 strengthening revisits, both insufficient statuses retained; 16 source/access records, one discrepancy candidate (233 listed vs 236 reported border identifications), six screenshot failures, 17/17 executed checks. Official court-hosted version and library/Persian catalogue locators found; exact statewide counts and fire duration still unverified. 130 canonical needs open, zero promotions.
+- Artifact blobs: `9252ee971b27075e1f58e99c18ff4561865d6e78`, `22ec1d7f7eb6be371df2b33e10e71b3d53371207`.
+- **Next mandatory task: v9.9C.2 — first three partial-secondary answers A21-15, A21-17 and A22-04; cross-check overlapping MP-count questions and official election returns without inferring individual religion from names. 128 scheduled strengthening revisits remain; all 130 canonical strengthening entries remain open. P0 original social research and independent-review gates unchanged.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
