@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.6 (6 December 2026)
+
+- [Contemporary media evidence audit v8.6](docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.md) — five lead searches, five additional source records including indexed video metadata; original Malayalam monitoring report and specific dated entry located. 451 cumulative review events, 708 source records, 277/292 partial links and 15 unresolved.
+- [Structured overlay v8.6](docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.json) — original broadcaster artifact missing, no lead promotion, four proposed unexecuted tests, no independent approvals or release promotion. Consolidated v8.0 remains baseline pending reconciliation.
+
 ## Latest evidence strengthening — v8.5 (6 December 2026)
 
 - [Historical propaganda evidence audit v8.5](docs/PRAMAAN360_v8.5_Historical_Propaganda_Evidence_Audit.md) — three historical lead searches, three additional source records (one indexed abstract only), two PDF pages visually checked; contemporary publisher-hosted pamphlet translations located, one bounded partial linkage added. 451 cumulative answer review events, 703 source records, 277/292 partial links and 15 unresolved.
