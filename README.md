@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest design audit — v9.4 (6 December 2026)
+
+- [Physical data architecture design v9.4](docs/PRAMAAN360_v9.4_Physical_Data_Architecture_Design.md) — proposed PostgreSQL domain model, local storage, versioning, invalidation and security gaps; no production migrations or architecture freeze.
+- [Isolated SQLite schema experiment](docs/prototypes/v9.4/schema.sql), [synthetic harness](docs/prototypes/v9.4/check.py) and [results](docs/prototypes/v9.4/results.json) — 23/23 executed synthetic checks passed; source files matched tested local blobs. Not PostgreSQL, application or Docker tests; research-first and release gates unchanged.
+
 ## Latest design audit — v9.3 (6 December 2026)
 
 - [Atomic claim and investigation contract audit v9.3](docs/PRAMAAN360_v9.3_Atomic_Claim_Contract_Audit.md) — six selected case dry runs, 24 claim candidates, 27 evidence-link candidates, nine graph edges, six counterquestions; six valid-case metadata checks and 12 negative mutation checks passed.
