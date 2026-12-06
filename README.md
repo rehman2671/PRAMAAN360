@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Master Source of Truth v6.0](docs/PRAMAAN360_Master_Source_of_Truth_v6.0.md) — current consolidated master; 259/411 reviewed, 152 unreviewed, no release gate waived.
+- [Consolidated evidence register v6.0](docs/PRAMAAN360_v6.0_Consolidated_Evidence_Register.json) — 499 source IDs, 278 review events, 24 unresolved answer-quality records and 18 unresolved historical leads; structural reconciliation only.
+
 - [Digital misinformation evidence audit v5.9](docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.md) — 14 additional unique reviews, 259/411 cumulative; pandemic, court opinions and media provenance.
 - [Structured digital misinformation overlay v5.9](docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.json) — 499 source records, 152 unreviewed answers; release gate unchanged.
 
@@ -33,7 +36,7 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 - [Critical correction audit v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.md) — 10 revisits, nine upgrades, 146 unique reviewed; corrected prison statistics, BNS, NSS and historical/court evidence.
 - [Structured correction overlay v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.json) — 472 source records including four additions; latest status supersedes v5.0 snapshot only for reviewed IDs. Release gate unchanged.
 
-- [Master Source of Truth v5.0](docs/PRAMAAN360_Master_Source_of_Truth_v5.0.md) — current consolidated master; entire v4.0 retained; 146/411 reviewed, 265 unreviewed, no release gate waived.
+- [Master Source of Truth v5.0](docs/PRAMAAN360_Master_Source_of_Truth_v5.0.md) — previous consolidated master; entire v4.0 retained; 146/411 reviewed, 265 unreviewed, no release gate waived.
 - [Consolidated evidence register v5.0](docs/PRAMAAN360_v5.0_Consolidated_Evidence_Register.json) — 468 source IDs, 147 review events, 167 evidence records, 18 unresolved leads; structural reconciliation only.
 
 - [Conversion and media evidence audit v4.9](docs/PRAMAAN360_v4.9_Conversion_Media_Evidence_Audit.md) — 19 additional unique reviews, 146/411 cumulative; includes partial secondary evidence and an examination-rule discrepancy.
