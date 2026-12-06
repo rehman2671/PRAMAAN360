@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v7.1 (6 December 2026)
+## Latest evidence audit — v7.2 (6 December 2026)
+
+- [Historical and education evidence audit v7.2](docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.md) — 10 initial reviews, 397/411 reviewed, 14 unreviewed, 630 cumulative source records; one PDF page image checked; zero independent approvals.
+- [Structured evidence overlay v7.2](docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json) — source scope, competing accounts, historical chronology and remaining IDs; internal only.
+
+## Previous evidence audit — v7.1 (6 December 2026)
 
 - [Citizenship and adjudication evidence audit v7.1](docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.md) — 12 initial reviews, 387/411 reviewed, 24 unreviewed, 620 cumulative source records; three PDF page images checked; zero independent approvals.
 - [Structured evidence overlay v7.1](docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json) — nationality, procedural and source-provenance limits and remaining IDs; internal only.
