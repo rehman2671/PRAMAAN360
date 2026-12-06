@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Conversion and media evidence audit v4.9](docs/PRAMAAN360_v4.9_Conversion_Media_Evidence_Audit.md) — 19 additional unique reviews, 146/411 cumulative; includes partial secondary evidence and an examination-rule discrepancy.
+- [Structured quality overlay v4.9](docs/PRAMAAN360_v4.9_Conversion_Media_Evidence_Audit.json) — source access, media provenance safeguards, 265 unreviewed answers; release gate unchanged.
+
 - [Communal violence and justice evidence audit v4.8](docs/PRAMAAN360_v4.8_Communal_Violence_Justice_Audit.md) — 17 additional unique reviews including blocked and partial records; 127/411 cumulative.
 - [Structured quality overlay v4.8](docs/PRAMAAN360_v4.8_Communal_Violence_Justice_Audit.json) — statistical unit checks, UAPA and NCM observations, 284 unreviewed answers; release gate unchanged.
 
