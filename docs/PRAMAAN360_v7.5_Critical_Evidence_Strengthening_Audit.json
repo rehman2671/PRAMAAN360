@@ -1,0 +1,171 @@
+{
+  "version": "7.5",
+  "date": "2026-12-06",
+  "status": "internal_evidence_audit_overlay",
+  "public_release_allowed": false,
+  "baseline": {
+    "path": "docs/PRAMAAN360_v7.4_Consolidated_Evidence_Register.json",
+    "blob_sha": "127d445f1aa983b8e6706c990fd6389f0f040bd1"
+  },
+  "counts": {
+    "answers": 411,
+    "new_unique_reviewed": 0,
+    "revisited": 2,
+    "upgraded": 0,
+    "unchanged": 2,
+    "cumulative_reviewed_unique": 411,
+    "cumulative_review_events": 440,
+    "latest_statuses": {
+      "supported_with_scope": 278,
+      "methodological_review_only": 69,
+      "insufficient_evidence": 2,
+      "partial_secondary_support": 62,
+      "unreviewed": 0,
+      "blocked_access": 0,
+      "revision_required": 0
+    },
+    "pending_unreviewed": 0,
+    "new_source_records": 5,
+    "cumulative_source_records": 650,
+    "independent_approved": 0,
+    "partial_leads": 274,
+    "unlinked_leads": 18,
+    "relevant_pdf_images_checked": 2,
+    "new_discrepancies": 0,
+    "remaining_R1": 0
+  },
+  "reviews": [
+    {
+      "answer_id": "A15-08",
+      "previous_status": "insufficient_evidence",
+      "status": "insufficient_evidence",
+      "source_ids": [
+        "S75-01"
+      ],
+      "locator": "Printed p4, paras12–14, index3 image checked",
+      "finding": "High Court records that the 2011 UP affidavit identified 45,152 unauthorized religious structures, 47 removed, 26 relocated and 27,345 identified for regularization decisions. These are historic aggregate categories, not statewide religion-wise demolition counts.",
+      "limitation": "Third-party reproduction of court order visually checked; original 5 May 2011 affidavit, 13 September 2011 Supreme Court order, current statewide district register and religious category breakdown not obtained. No matched enforcement denominator.",
+      "is_revisit": true,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "A18-09",
+      "previous_status": "insufficient_evidence",
+      "status": "insufficient_evidence",
+      "source_ids": [
+        "S75-02",
+        "S75-03"
+      ],
+      "locator": "Zenodo catalogue; Newman manuscript pp10–12",
+      "finding": "Newman discusses serious damage and continuing limited teaching at Nalanda based on Tibetan material and challenges other scholarly interpretations. Reviewed passages do not establish a months-long library fire. Catalogue confirms existence of 1959 translation but file inaccessible.",
+      "limitation": "Original translation not inspected; Newman is a scholarly commentary manuscript, not independently authenticated primary text or proof of precise fire duration. Historical damage not denied.",
+      "is_revisit": true,
+      "publication_allowed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "S75-01",
+      "title": "Allahabad High Court, Anupam Mittal v State of UP, WRIC 9376/2025, 23 Sep 2025",
+      "url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf#page=4",
+      "locator": "Printed p4, paras12–14, index3 image checked",
+      "access": "court_order_reproduction_image_checked"
+    },
+    {
+      "id": "S75-02",
+      "title": "Roerich and Altekar, Biography of Dharmasvamin (1959), Zenodo catalogue",
+      "url": "https://zenodo.org/records/1213643",
+      "locator": "Bibliographic description and file listing; file download failed",
+      "access": "catalogue_only",
+      "prior_source_id": "S18-08"
+    },
+    {
+      "id": "S75-03",
+      "title": "John Newman, The rise of Indo-Muslim rule and the fall of Indian Buddhism, version 3.0, 18 Nov 2024",
+      "url": "https://www.academia.edu/125406666/The_rise_of_Indo_Muslim_rule_and_the_fall_of_Indian_Buddhism_Comments_on_Audrey_Truschke_The_Power_of_the_Islamic_Sword_in_Narrating_the_Death_of_Indian_Buddhism_2018_Version_3_0_",
+      "locator": "Paper pp10–12, discussion of Roerich pp90–94 and differing historical interpretations",
+      "access": "author_manuscript_html_reviewed"
+    },
+    {
+      "id": "S75-04",
+      "title": "Sonya Rastogi, University of Maryland PhD dissertation, 2007",
+      "url": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/1274d4cf-3f22-4b95-a570-88a8a3b3e4ba/content#page=21",
+      "locator": "Printed p8, PDF index20 image verified; cites Banerjee 1990",
+      "access": "university_repository_pdf_image_checked"
+    },
+    {
+      "id": "S75-05",
+      "title": "Selected Writings of Mahatma Gandhi, Extracts from the Delhi Diary",
+      "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "locator": "September 1947 entries including 26 Sep",
+      "access": "digitised_text_reviewed"
+    }
+  ],
+  "lead_searches": [
+    {
+      "lead_id": "A1-023",
+      "previous_status": "no_match_in_bounded_search",
+      "status": "specific_secondary_candidate_not_original",
+      "candidate_source_ids": [
+        "S75-04"
+      ],
+      "finding": "Rastogi 2007 p8 explicitly attributes 1965 wartime aircraft-signal and espionage rhetoric to Banerjee 1990. Specific theme and period match; this documents a later account of rhetoric, not actual espionage.",
+      "limitation": "Banerjee original and 1965 dated press or speech artifact not acquired. Dissertation background passage is not an independent investigation of the original rumour.",
+      "next": "Locate exact Banerjee 1990 reference and dated 1965 primary artifact.",
+      "promote_to_partial_link": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-003",
+      "previous_status": "related_not_matched",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S75-05"
+      ],
+      "finding": "September 1947 diary extracts record community fears and reported hostile rhetoric, including a 26 September reference to a reported slogan. No exact Delhi planned-attack rumour established.",
+      "limitation": "Selected digitized extracts, not entire diary or contemporary police/press records.",
+      "next": "Locate dated original Delhi-specific rumour in contemporaneous archives.",
+      "promote_to_partial_link": false,
+      "count_as_incident": false
+    }
+  ],
+  "discrepancies": [],
+  "remaining_R1_ids": [],
+  "remaining_unreviewed_ids": [],
+  "observations": {
+    "pdf_images": {
+      "S75-01": [
+        3
+      ],
+      "S75-04": [
+        20
+      ]
+    },
+    "up_2011": {
+      "identified": 45152,
+      "removed": 47,
+      "relocated": 26,
+      "identified_for_regularization_decision": 27345,
+      "religion_breakdown": null
+    },
+    "failed_access": [
+      {
+        "url": "https://zenodo.org/records/1213643/files/Dharmasvamin%20OCR.pdf?download=1",
+        "reason": "direct PDF inaccessible"
+      }
+    ]
+  },
+  "limitations": [
+    "Two critical answers re-reviewed; neither upgraded. Two historical leads searched; one exact secondary theme match and one related-only result, no promotion to partial link without dated original artifact.",
+    "Five source records include one catalogue-only record and one court reproduction. Two page images checked. Zenodo PDF download inaccessible; no claim of visual review of that file.",
+    "Analyst chose conservative non-promotion of A1-023 pending source-chain verification. No original affidavits, modern statewide religion-wise register or complete historical primary corpus obtained.",
+    "Original Facebook audit remains 0/30 pages and 0/1500 complete threads. No raw social content stored, independent editorial approval, implementation or software testing.",
+    "v7.4 consolidated register preserved as baseline; v7.5 is incremental, not a rebuild."
+  ],
+  "quality_rules": [
+    "Keep identified, removed, relocated and pending regularization units separate.",
+    "Do not infer historical duration from general evidence of damage or later teaching.",
+    "A later account of a rumour is not an original artifact or evidence that the allegation was true.",
+    "Do not change lead or answer status solely to increase completion metrics."
+  ]
+}
