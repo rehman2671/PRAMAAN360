@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v7.2 (6 December 2026)
+## Latest evidence audit — v7.3 (6 December 2026)
+
+- [Final initial review evidence audit v7.3](docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.md) — 14 initial reviews, 411/411 answer IDs initially reviewed, zero unreviewed, 645 cumulative source records; zero independent approvals. Initial review coverage complete, substantive verification pending.
+- [Structured evidence overlay v7.3](docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.json) — duplicate claim linkage, source scope corrections and evidence limitations; internal only.
+
+## Previous evidence audit — v7.2 (6 December 2026)
 
 - [Historical and education evidence audit v7.2](docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.md) — 10 initial reviews, 397/411 reviewed, 14 unreviewed, 630 cumulative source records; one PDF page image checked; zero independent approvals.
 - [Structured evidence overlay v7.2](docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json) — source scope, competing accounts, historical chronology and remaining IDs; internal only.
