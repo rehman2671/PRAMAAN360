@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Critical correction audit v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.md) — 10 revisits, nine upgrades, 146 unique reviewed; corrected prison statistics, BNS, NSS and historical/court evidence.
+- [Structured correction overlay v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.json) — 472 source records including four additions; latest status supersedes v5.0 snapshot only for reviewed IDs. Release gate unchanged.
+
 - [Master Source of Truth v5.0](docs/PRAMAAN360_Master_Source_of_Truth_v5.0.md) — current consolidated master; entire v4.0 retained; 146/411 reviewed, 265 unreviewed, no release gate waived.
 - [Consolidated evidence register v5.0](docs/PRAMAAN360_v5.0_Consolidated_Evidence_Register.json) — 468 source IDs, 147 review events, 167 evidence records, 18 unresolved leads; structural reconciliation only.
 
