@@ -1,0 +1,1914 @@
+{
+  "version": "9.8A",
+  "status": "bounded_structural_audit_only",
+  "date": "2026-12-06",
+  "base_commit": "c9a03f0d87f154a00873321b77068b0e6904c531",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+      "sha": "dd68791ef755001d2d6aef97466c24342fae6508"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+      "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json",
+      "sha": "493b589154e2cc8d102cb2cc4c8240ad3a9f603f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json",
+      "sha": "2c42c8ec9a3fcf9bb6eba61180a130e2cc38c6a3"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "sha": "eafa34e573d5f771b90349748c46e1dfe889caa4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "sha": "08bf37a83a706ddb85cd452190e3968aaf329fb6"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7i_Historical_Accountability_Overlay.json",
+      "sha": "db03e32769bdc5d82c96993313f308ee5d3622f9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+      "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j2_Judicial_Equal_Treatment_Overlay.json",
+      "sha": "3af99d9886d0aa6b0b26484d95f982a9e6608ee3"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Overlay.json",
+      "sha": "3dbd862eb11846f472d04c0fbe54fe95836ad568"
+    }
+  ],
+  "counts": {
+    "registers": 16,
+    "overlay_observations": 459,
+    "overlay_sources": 123,
+    "numeric_candidates": 212,
+    "narrative_candidates": 230,
+    "parents": 224,
+    "exact_url_candidate_groups": 194
+  },
+  "checks": {
+    "canonical_counts": true,
+    "canonical_blob": true,
+    "canonical_unique": true,
+    "intake_unique": true,
+    "parent_status_a": true,
+    "parent_status_b": true,
+    "numeric_parents": true,
+    "narrative_parents": true,
+    "overlay_ids_unique": true,
+    "overlay_source_ids_unique": true,
+    "explicit_source_refs_resolve": true,
+    "explicit_parent_refs_resolve": true,
+    "all_overlay_parents_explicit": false,
+    "all_sources_have_locator": true,
+    "no_publication_flags": true,
+    "no_independent_approval": true,
+    "retained_conflicts": true,
+    "retained_incoming_sources": true
+  },
+  "overlay_summary": [
+    {
+      "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+      "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+      "observations": 41,
+      "sources": 10,
+      "missing_explicit_parent": 41
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+      "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f",
+      "observations": 35,
+      "sources": 10,
+      "missing_explicit_parent": 0
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json",
+      "sha": "493b589154e2cc8d102cb2cc4c8240ad3a9f603f",
+      "observations": 26,
+      "sources": 12,
+      "missing_explicit_parent": 26
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json",
+      "sha": "2c42c8ec9a3fcf9bb6eba61180a130e2cc38c6a3",
+      "observations": 32,
+      "sources": 9,
+      "missing_explicit_parent": 32
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "sha": "eafa34e573d5f771b90349748c46e1dfe889caa4",
+      "observations": 48,
+      "sources": 12,
+      "missing_explicit_parent": 48
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "sha": "08bf37a83a706ddb85cd452190e3968aaf329fb6",
+      "observations": 48,
+      "sources": 12,
+      "missing_explicit_parent": 48
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75",
+      "observations": 77,
+      "sources": 13,
+      "missing_explicit_parent": 77
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9",
+      "observations": 54,
+      "sources": 8,
+      "missing_explicit_parent": 54
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7i_Historical_Accountability_Overlay.json",
+      "sha": "db03e32769bdc5d82c96993313f308ee5d3622f9",
+      "observations": 20,
+      "sources": 11,
+      "missing_explicit_parent": 0
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+      "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9",
+      "observations": 37,
+      "sources": 11,
+      "missing_explicit_parent": 0
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j2_Judicial_Equal_Treatment_Overlay.json",
+      "sha": "3af99d9886d0aa6b0b26484d95f982a9e6608ee3",
+      "observations": 21,
+      "sources": 11,
+      "missing_explicit_parent": 0
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Overlay.json",
+      "sha": "3dbd862eb11846f472d04c0fbe54fe95836ad568",
+      "observations": 20,
+      "sources": 4,
+      "missing_explicit_parent": 0
+    }
+  ],
+  "unresolved_source_refs": [],
+  "unresolved_parent_refs": [],
+  "observations_without_explicit_parent": [
+    "O97A-BD1-1",
+    "O97A-BD1-2",
+    "O97A-BD1-3",
+    "O97A-BD2-1",
+    "O97A-BD2-2",
+    "O97A-BD2-3",
+    "O97A-BD3-1",
+    "O97A-BD3-2",
+    "O97A-BD3-3",
+    "O97A-BD4-1",
+    "O97A-BD4-2",
+    "O97A-BD4-3",
+    "O97A-BD5-1",
+    "O97A-BD5-2",
+    "O97A-BD5-3",
+    "O97A-BDH1",
+    "O97A-BDH2",
+    "O97A-BDH3",
+    "O97A-BDH4",
+    "O97A-BDH5",
+    "O97A-BDH6",
+    "O97A-EP1",
+    "O97A-EP2",
+    "O97A-EP3",
+    "O97A-EP4",
+    "O97A-EP5",
+    "O97A-EP6",
+    "O97A-EP7",
+    "O97A-WP1",
+    "O97A-WP2",
+    "O97A-WP3",
+    "O97A-WP4",
+    "O97A-WP5",
+    "O97A-WP6",
+    "O97A-WP7",
+    "O97A-PK2017-Hindu",
+    "O97A-PK2017-Scheduled",
+    "O97A-PK2017-analytical",
+    "O97A-PK2023-Hindu",
+    "O97A-PK2023-Scheduled",
+    "O97A-PK2023-analytical",
+    "O97C-01",
+    "O97C-02",
+    "O97C-03",
+    "O97C-04",
+    "O97C-05",
+    "O97C-06",
+    "O97C-07",
+    "O97C-08",
+    "O97C-09",
+    "O97C-10",
+    "O97C-11",
+    "O97C-12",
+    "O97C-13",
+    "O97C-14",
+    "O97C-15",
+    "O97C-16",
+    "O97C-17",
+    "O97C-18",
+    "O97C-19",
+    "O97C-20",
+    "O97C-21",
+    "O97C-22",
+    "O97C-23",
+    "O97C-24",
+    "O97C-25",
+    "O97C-26",
+    "O97D-01",
+    "O97D-02",
+    "O97D-03",
+    "O97D-04",
+    "O97D-05",
+    "O97D-06",
+    "O97D-07",
+    "O97D-08",
+    "O97D-09",
+    "O97D-10",
+    "O97D-11",
+    "O97D-12",
+    "O97D-13",
+    "O97D-14",
+    "O97D-15",
+    "O97D-16",
+    "O97D-17",
+    "O97D-18",
+    "O97D-19",
+    "O97D-20",
+    "O97D-21",
+    "O97D-22",
+    "O97D-23",
+    "O97D-24",
+    "O97D-25",
+    "O97D-26",
+    "O97D-27",
+    "O97D-28",
+    "O97D-29",
+    "O97D-30",
+    "O97D-31",
+    "O97D-32",
+    "O97E-01",
+    "O97E-02",
+    "O97E-03",
+    "O97E-04",
+    "O97E-05",
+    "O97E-06",
+    "O97E-07",
+    "O97E-08",
+    "O97E-09",
+    "O97E-10",
+    "O97E-11",
+    "O97E-12",
+    "O97E-13",
+    "O97E-14",
+    "O97E-15",
+    "O97E-16",
+    "O97E-17",
+    "O97E-18",
+    "O97E-19",
+    "O97E-20",
+    "O97E-21",
+    "O97E-22",
+    "O97E-23",
+    "O97E-24",
+    "O97E-25",
+    "O97E-26",
+    "O97E-27",
+    "O97E-28",
+    "O97E-29",
+    "O97E-30",
+    "O97E-31",
+    "O97E-32",
+    "O97E-33",
+    "O97E-34",
+    "O97E-35",
+    "O97E-36",
+    "O97E-37",
+    "O97E-38",
+    "O97E-39",
+    "O97E-40",
+    "O97E-41",
+    "O97E-42",
+    "O97E-43",
+    "O97E-44",
+    "O97E-45",
+    "O97E-46",
+    "O97E-47",
+    "O97E-48",
+    "O97F-01",
+    "O97F-02",
+    "O97F-03",
+    "O97F-04",
+    "O97F-05",
+    "O97F-06",
+    "O97F-07",
+    "O97F-08",
+    "O97F-09",
+    "O97F-10",
+    "O97F-11",
+    "O97F-12",
+    "O97F-13",
+    "O97F-14",
+    "O97F-15",
+    "O97F-16",
+    "O97F-17",
+    "O97F-18",
+    "O97F-19",
+    "O97F-20",
+    "O97F-21",
+    "O97F-22",
+    "O97F-23",
+    "O97F-24",
+    "O97F-25",
+    "O97F-26",
+    "O97F-27",
+    "O97F-28",
+    "O97F-29",
+    "O97F-30",
+    "O97F-31",
+    "O97F-32",
+    "O97F-33",
+    "O97F-34",
+    "O97F-35",
+    "O97F-36",
+    "O97F-37",
+    "O97F-38",
+    "O97F-39",
+    "O97F-40",
+    "O97F-41",
+    "O97F-42",
+    "O97F-43",
+    "O97F-44",
+    "O97F-45",
+    "O97F-46",
+    "O97F-47",
+    "O97F-48",
+    "O97G-01",
+    "O97G-02",
+    "O97G-03",
+    "O97G-04",
+    "O97G-05",
+    "O97G-06",
+    "O97G-07",
+    "O97G-08",
+    "O97G-09",
+    "O97G-10",
+    "O97G-11",
+    "O97G-12",
+    "O97G-13",
+    "O97G-14",
+    "O97G-15",
+    "O97G-16",
+    "O97G-17",
+    "O97G-18",
+    "O97G-19",
+    "O97G-20",
+    "O97G-21",
+    "O97G-22",
+    "O97G-23",
+    "O97G-24",
+    "O97G-25",
+    "O97G-26",
+    "O97G-27",
+    "O97G-28",
+    "O97G-29",
+    "O97G-30",
+    "O97G-31",
+    "O97G-32",
+    "O97G-33",
+    "O97G-34",
+    "O97G-35",
+    "O97G-36",
+    "O97G-37",
+    "O97G-38",
+    "O97G-39",
+    "O97G-40",
+    "O97G-41",
+    "O97G-42",
+    "O97G-43",
+    "O97G-44",
+    "O97G-45",
+    "O97G-46",
+    "O97G-47",
+    "O97G-48",
+    "O97G-49",
+    "O97G-50",
+    "O97G-51",
+    "O97G-52",
+    "O97G-53",
+    "O97G-54",
+    "O97G-55",
+    "O97G-56",
+    "O97G-57",
+    "O97G-58",
+    "O97G-59",
+    "O97G-60",
+    "O97G-61",
+    "O97G-62",
+    "O97G-63",
+    "O97G-64",
+    "O97G-65",
+    "O97G-66",
+    "O97G-67",
+    "O97G-68",
+    "O97G-69",
+    "O97G-70",
+    "O97G-71",
+    "O97G-72",
+    "O97G-73",
+    "O97G-74",
+    "O97G-75",
+    "O97G-76",
+    "O97G-77",
+    "O97H-01",
+    "O97H-02",
+    "O97H-03",
+    "O97H-04",
+    "O97H-05",
+    "O97H-06",
+    "O97H-07",
+    "O97H-08",
+    "O97H-09",
+    "O97H-10",
+    "O97H-11",
+    "O97H-12",
+    "O97H-13",
+    "O97H-14",
+    "O97H-15",
+    "O97H-16",
+    "O97H-17",
+    "O97H-18",
+    "O97H-19",
+    "O97H-20",
+    "O97H-21",
+    "O97H-22",
+    "O97H-23",
+    "O97H-24",
+    "O97H-25",
+    "O97H-26",
+    "O97H-27",
+    "O97H-28",
+    "O97H-29",
+    "O97H-30",
+    "O97H-31",
+    "O97H-32",
+    "O97H-33",
+    "O97H-34",
+    "O97H-35",
+    "O97H-36",
+    "O97H-37",
+    "O97H-38",
+    "O97H-39",
+    "O97H-40",
+    "O97H-41",
+    "O97H-42",
+    "O97H-43",
+    "O97H-44",
+    "O97H-45",
+    "O97H-46",
+    "O97H-47",
+    "O97H-48",
+    "O97H-49",
+    "O97H-50",
+    "O97H-51",
+    "O97H-52",
+    "O97H-53",
+    "O97H-54"
+  ],
+  "source_ids_without_locator_field": [],
+  "exact_url_candidate_groups": [
+    {
+      "url": "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+      "ids": [
+        "S003",
+        "S20-05",
+        "MR:S01",
+        "PT:S12"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+      "ids": [
+        "S005",
+        "S19-09",
+        "MR:S19",
+        "S97K-02"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "ids": [
+        "S006",
+        "S32-04"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religious-freedom-discrimination-and-communal-relations/",
+      "ids": [
+        "S007",
+        "S19-08"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india/vigilante-groups-attack-minorities",
+      "ids": [
+        "S010",
+        "S24-10",
+        "S35-11"
+      ]
+    },
+    {
+      "url": "https://www.csohate.org/2025/02/10/hate-speech-report-india-2024/",
+      "ids": [
+        "S012",
+        "MR:S11"
+      ]
+    },
+    {
+      "url": "https://www.csohate.org/press-releases/new-report-1318-anti-muslim-and-anti-christian-hate-speech-incidents-in-india-in-2025/",
+      "ids": [
+        "S013",
+        "S29-06"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "ids": [
+        "S017",
+        "S24-06",
+        "S33-08",
+        "S39-04",
+        "S64-02",
+        "S72-02",
+        "S77-07"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "ids": [
+        "S018",
+        "S23-18",
+        "S34-08",
+        "S39-07",
+        "S64-04",
+        "S72-05"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.33GZ2C3",
+      "ids": [
+        "S019",
+        "S63-01"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/social-media-users-add-communal-spin-to-odisha-mishap-falsely-describe-temple-near-tracks-as-a-mosque/",
+      "ids": [
+        "S020",
+        "S63-02"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/population-control-bill-muslims-hindu-fertility-rate-communal-islamophobic-26967",
+      "ids": [
+        "S021",
+        "S22-17",
+        "S37-25"
+      ]
+    },
+    {
+      "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "ids": [
+        "S17-02",
+        "S18-01"
+      ]
+    },
+    {
+      "url": "https://api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf",
+      "ids": [
+        "S20-09",
+        "S34-04"
+      ]
+    },
+    {
+      "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "ids": [
+        "S21-13",
+        "S63-06"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "ids": [
+        "S21-14",
+        "S63-04"
+      ]
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+      "ids": [
+        "S21-16",
+        "S63-05"
+      ]
+    },
+    {
+      "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf",
+      "ids": [
+        "S22-01",
+        "S65-03"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/factcheck/sudarshan-tv-upsc-show-5-misleading-claims-9798",
+      "ids": [
+        "S22-02",
+        "S36-15"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+      "ids": [
+        "S22-03",
+        "S36-16"
+      ]
+    },
+    {
+      "url": "https://api.sci.gov.in/supremecourt/2017/19702/19702_2017_Judgement_08-Mar-2018.pdf",
+      "ids": [
+        "S22-06",
+        "S35-14"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/indu-makkal-katchi-falsely-claims-muslims-accept-spitting-completes-halal/",
+      "ids": [
+        "S22-14",
+        "S37-19",
+        "S71-07"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/bangalore/muslim-ban-unease-grows-temple-committees-traders-admit-pressure-7842947/",
+      "ids": [
+        "S22-16",
+        "S68-01"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/flood-jihad-newsx-other-media-outlets-journos-communalise-silchar-floods/",
+      "ids": [
+        "S23-01",
+        "S71-01"
+      ]
+    },
+    {
+      "url": "https://theprint.in/india/a-breach-was-made-no-communal-angle-what-assam-probe-into-cachar-floods-has-revealed-so-far/1034354/",
+      "ids": [
+        "S23-02",
+        "S71-02"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+      "ids": [
+        "S23-06",
+        "S68-02"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+      "ids": [
+        "S23-07",
+        "S68-03"
+      ]
+    },
+    {
+      "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+      "ids": [
+        "S23-08",
+        "S68-04"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/purola-limps-back-to-normalcy-as-some-muslim-traders-reopen-shops-8669796/lite/",
+      "ids": [
+        "S23-09",
+        "S68-05"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+      "ids": [
+        "S23-11",
+        "S68-06"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/no-pakistani-flags-were-not-waved-at-rahul-gandhis-pre-nomination-roadshow-in-wayanad/",
+      "ids": [
+        "S23-13",
+        "S66-01"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/no-kerala-college-did-not-raise-pak-flag-media-publishes-misleading-reports/",
+      "ids": [
+        "S23-14",
+        "S66-02"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/misreporting-by-major-news-outlets-pakistan-flag-was-not-hoisted-in-bihars-purnea/",
+      "ids": [
+        "S23-15",
+        "S66-03"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.34W94WF",
+      "ids": [
+        "S23-16",
+        "S66-04"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+      "ids": [
+        "S23-17",
+        "S66-05"
+      ]
+    },
+    {
+      "url": "https://www.onlinevolunteers.org/gujarat/reports/editorsguild-print.htm",
+      "ids": [
+        "S23-19",
+        "S25-10"
+      ]
+    },
+    {
+      "url": "https://www.newindianexpress.com/india/2024/May/07/people-have-to-decide-if-vote-jihad-will-work-or-ram-rajya-pm-modi",
+      "ids": [
+        "S23-21",
+        "S69-03"
+      ]
+    },
+    {
+      "url": "https://nehruarchive.in/documents/letters-to-chief-ministers-x-1-march-1950-7y7y4v",
+      "ids": [
+        "S24-01",
+        "PT:S23",
+        "S97D-06"
+      ]
+    },
+    {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "ids": [
+        "S24-12",
+        "S29-03"
+      ]
+    },
+    {
+      "url": "https://scroll.in/article/1038544/",
+      "ids": [
+        "S25-04",
+        "S63-09"
+      ]
+    },
+    {
+      "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "ids": [
+        "S26-01",
+        "S67-01"
+      ]
+    },
+    {
+      "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+      "ids": [
+        "S26-03",
+        "S68-07"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+      "ids": [
+        "S26-04",
+        "S68-08"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+      "ids": [
+        "S26-05",
+        "S68-09"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/elections/uttar-pradesh-assembly-elections-2017/in-its-manifesto-of-promises-bjp-raises-exodus-from-west-uttar-pradesh-4496619/",
+      "ids": [
+        "S26-06",
+        "S68-10",
+        "S78-10"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/pune/cops-ask-fb-to-block-violence-video/",
+      "ids": [
+        "S26-11",
+        "S66-06"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/illegal-immigrants-preparing-for-attack-in-assams-goalpara-no-the-video-is-from-kishoreganj-bangladesh/",
+      "ids": [
+        "S26-12",
+        "S66-07"
+      ]
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/bangladeshis-launching-attack-goalpara-police-assam-viral-video-fact-check",
+      "ids": [
+        "S26-13",
+        "S66-08"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+      "ids": [
+        "S26-14",
+        "S67-05"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+      "ids": [
+        "S26-15",
+        "S67-06"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/scrolling-through-assam-bjps-x-handle-an-exhibition-of-hate-xenophobia-anti-muslim-propaganda/",
+      "ids": [
+        "S27-14",
+        "S63-12"
+      ]
+    },
+    {
+      "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+      "ids": [
+        "S29-07",
+        "S67-04"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.B4KZ4WE",
+      "ids": [
+        "S29-08",
+        "S66-09"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-hindu-priest-getting-beaten-by-mob-claim-social-media-22668",
+      "ids": [
+        "S29-09",
+        "S66-10"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/no-not-video-girl-being-burned-alive-india-going-church",
+      "ids": [
+        "S29-10",
+        "S66-11"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/2013-image-of-khalistan-supporter-shared-as-recent-farmer-protest/",
+      "ids": [
+        "S29-11",
+        "S66-12"
+      ]
+    },
+    {
+      "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "ids": [
+        "S33-01",
+        "S39-02",
+        "S75-05"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "ids": [
+        "S34-09",
+        "S64-05",
+        "S77-09"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/explained/revising-school-textbooks-ncert-8543190/",
+      "ids": [
+        "S34-11",
+        "S37-15",
+        "S69-07"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "ids": [
+        "S35-04",
+        "S41-07"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+      "ids": [
+        "S35-23",
+        "S64-06"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "ids": [
+        "S36-02",
+        "S66-13"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "ids": [
+        "S36-22",
+        "S71-03"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/gurgaon-anti-namaz-godse-demands-kalicharans-release-7700631/",
+      "ids": [
+        "S36-23",
+        "S73-02"
+      ]
+    },
+    {
+      "url": "https://www.newindianexpress.com/nation/2021/jul/13/youth-who-had-fired-at-anti-caa-protesters-held-for-hate-speech-2329428.html",
+      "ids": [
+        "S36-24",
+        "S73-01"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+      "ids": [
+        "S36-25",
+        "S71-04"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+      "ids": [
+        "S36-26",
+        "S71-05"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/up-police-debunks-claim-that-hindus-offered-namaz-at-lulu-mall/",
+      "ids": [
+        "S36-29",
+        "S71-06"
+      ]
+    },
+    {
+      "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+      "ids": [
+        "S36-30",
+        "S73-03"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "ids": [
+        "S36-34",
+        "S66-14"
+      ]
+    },
+    {
+      "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+      "ids": [
+        "S37-01",
+        "S69-04"
+      ]
+    },
+    {
+      "url": "https://manifesto.inc.in/en/equity/",
+      "ids": [
+        "S37-02",
+        "S69-01"
+      ]
+    },
+    {
+      "url": "https://manifesto.inc.in/en/economy/",
+      "ids": [
+        "S37-03",
+        "S69-02"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+      "ids": [
+        "S37-05",
+        "S69-05"
+      ]
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/2024-elections-congress-manifesto-misleading-claims-about-muslims-and-queer-community-fact-check",
+      "ids": [
+        "S37-06",
+        "S69-06"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/haryana-panchayats-get-showcause-notices-over-bar-on-entry-of-muslims-8889977/",
+      "ids": [
+        "S37-11",
+        "S68-11"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+      "ids": [
+        "S37-12",
+        "S68-12"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/haryana-village-chief-who-issued-boycott-call-after-nuh-violence-retracts-statement-8884956/",
+      "ids": [
+        "S37-13",
+        "S68-13"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/india/its-a-lie-chapters-on-mughals-have-not-been-dropped-ncert-chief-clarifies/articleshow/99256032.cms",
+      "ids": [
+        "S37-16",
+        "S69-08"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/old-video-of-texas-teen-spitting-in-tea-bottle-falsey-viral-as-spreading-coronavirus-infection/",
+      "ids": [
+        "S37-18",
+        "S66-15"
+      ]
+    },
+    {
+      "url": "https://api.sci.gov.in/supremecourt/2024/12020/12020_2024_1_10_51769_Order_01-Apr-2024.pdf",
+      "ids": [
+        "S37-20",
+        "S65-05"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.34PF6PU",
+      "ids": [
+        "S37-23",
+        "S66-16"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/old-video-of-bengaluru-vendor-shared-with-the-false-claim-that-he-added-urine-to-popcorn/",
+      "ids": [
+        "S37-24",
+        "S66-17"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/bangalore/remove-bjp-tweet-targeting-muslims-karnataka-police-notice-x-9314195/lite/",
+      "ids": [
+        "S37-26",
+        "S69-09"
+      ]
+    },
+    {
+      "url": "https://www.newindianexpress.com/states/karnataka/2024/May/08/x-takes-down-karnataka-bjps-animated-clip-on-muslim-quota-row-after-ec-direction",
+      "ids": [
+        "S37-27",
+        "S69-10"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.36E76YX",
+      "ids": [
+        "S37-28",
+        "S70-01"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.36P24WW",
+      "ids": [
+        "S37-29",
+        "S70-02"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.36Q939H",
+      "ids": [
+        "S37-30",
+        "S70-03"
+      ]
+    },
+    {
+      "url": "https://wapsphp.test.ohchr.un-icc.cloud/sites/default/files/documents/countries/bangladesh/ohchr-fftb-hr-violations-bd.pdf",
+      "ids": [
+        "S37-31",
+        "S70-04"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "ids": [
+        "S38-01",
+        "S70-05"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+      "ids": [
+        "S38-04",
+        "S73-04"
+      ]
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/video-of-iuml-rally-viral-with-false-communal-cases-fact-check",
+      "ids": [
+        "S38-06",
+        "S70-06"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/video-kerala-violinist-show-halted-communal-spin-police-action-factcheck-28960",
+      "ids": [
+        "S38-09",
+        "S70-09"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/how-the-murshidabad-triple-murder-was-given-a-political-communal-colour/",
+      "ids": [
+        "S38-10",
+        "S70-11"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/hindus-dressed-as-muslims-caught-in-bengal-bengali-daily-falsely-links-march-incident-to-murshidabad-violence/",
+      "ids": [
+        "S38-11",
+        "S70-12"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+      "ids": [
+        "S38-12",
+        "S70-13"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/5-years-old-pamphlets-calling-kejriwal-muslim-messiah-is-viral-ahead-of-delhi-election/",
+      "ids": [
+        "S38-13",
+        "S70-14"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+      "ids": [
+        "S38-15",
+        "S71-08"
+      ]
+    },
+    {
+      "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+      "ids": [
+        "S38-16",
+        "S71-09"
+      ]
+    },
+    {
+      "url": "https://images.assettype.com/barandbench/2025-12-05/6b1axo3t/Indrajeet_Ghorpade___Utkarsh_Mishra_v__India_TV___Ors.pdf",
+      "ids": [
+        "S38-17",
+        "S71-10"
+      ]
+    },
+    {
+      "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "ids": [
+        "S38-20",
+        "S71-11"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "ids": [
+        "S38-21",
+        "S69-11"
+      ]
+    },
+    {
+      "url": "https://southcheck.in/english-factcheck/fact-check-assam-cm-himanta-threatens-to-kick-out-cjp-protesters-no-video-is-from-election-rally",
+      "ids": [
+        "S38-22",
+        "S73-05"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/ahead-of-eid-uttam-nagar-is-uneasy-about-outsiders-and-social-media-posts-10589566/",
+      "ids": [
+        "S38-23",
+        "S73-06"
+      ]
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+      "ids": [
+        "S38-25",
+        "S73-07"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/anti-muslim-graffiti-on-nh-hindu-raksha-dal-member-says-muslims-are-tenants-in-india-should-live-like-that/",
+      "ids": [
+        "S38-26",
+        "S73-08"
+      ]
+    },
+    {
+      "url": "https://www.rediff.com/news/report/hindu-raksha-dal-members-arrested-for-slogans/20260313.htm",
+      "ids": [
+        "S38-27",
+        "S73-09"
+      ]
+    },
+    {
+      "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "ids": [
+        "S38-29",
+        "S68-14"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+      "ids": [
+        "S38-30",
+        "S68-15"
+      ]
+    },
+    {
+      "url": "https://www.constitutionofindia.net/debates/08-dec-1948/",
+      "ids": [
+        "S39-01",
+        "S72-01"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "ids": [
+        "S39-05",
+        "S72-03"
+      ]
+    },
+    {
+      "url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+      "ids": [
+        "S39-06",
+        "S72-04"
+      ]
+    },
+    {
+      "url": "https://www.nirantar.net/uploads/files/Gujarat%20Report.pdf",
+      "ids": [
+        "S39-08",
+        "S72-06"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+      "ids": [
+        "S39-10",
+        "S72-08",
+        "LG:S19"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.3390/rel12121064",
+      "ids": [
+        "S39-12",
+        "S72-10"
+      ]
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+      "ids": [
+        "S39-13",
+        "S73-11"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/viral-photoshopped-image-of-madrasa-teacher-portraying-islam-is-superior-to-hinduism/",
+      "ids": [
+        "S39-14",
+        "S73-12"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+      "ids": [
+        "S39-15",
+        "S73-13"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/delhi/shaheen-bagh-protests-delhi-coronavirus-6328815/",
+      "ids": [
+        "S39-17",
+        "S77-11"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/video-of-murder-in-karnataka-shared-as-rajasthan-false-communal-spin-added/",
+      "ids": [
+        "S39-18",
+        "S73-14"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+      "ids": [
+        "S39-20",
+        "S68-16"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "ids": [
+        "S39-22",
+        "S71-12",
+        "S78-05"
+      ]
+    },
+    {
+      "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+      "ids": [
+        "S39-23",
+        "S67-02"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+      "ids": [
+        "S39-24",
+        "S71-13"
+      ]
+    },
+    {
+      "url": "https://factcheck.afp.com/doc.afp.com.B3EP2ZQ",
+      "ids": [
+        "S39-25",
+        "S73-15"
+      ]
+    },
+    {
+      "url": "https://www.rediff.com/news/report/graffiti-this-road-is-not-for-muslims-surfaces-on-delhi-dehradun-highway/20260227.htm",
+      "ids": [
+        "S39-26",
+        "S73-10",
+        "S77-13"
+      ]
+    },
+    {
+      "url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+      "ids": [
+        "S40-02",
+        "S64-09"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/reports/1995/communal/",
+      "ids": [
+        "S40-04",
+        "S64-10"
+      ]
+    },
+    {
+      "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+      "ids": [
+        "S40-05",
+        "S64-12"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/records/1213643",
+      "ids": [
+        "S46-01",
+        "S75-02"
+      ]
+    },
+    {
+      "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "ids": [
+        "S51-02",
+        "S65-01"
+      ]
+    },
+    {
+      "url": "https://nehruarchive.in/documents/communal-propaganda-9-august-1952-5e69g7",
+      "ids": [
+        "S52-08",
+        "S76-01"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/9257520/_Language_as_a_Tool_of_Minority_Politics_Urdu_in_Bihar_India_1951_1989_Journal_of_Muslim_Minority_Affairs_Routledge_London_34_2_2014_pp_174_90",
+      "ids": [
+        "S52-09",
+        "S76-04"
+      ]
+    },
+    {
+      "url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf#page=43",
+      "ids": [
+        "S64-01",
+        "S79-01"
+      ]
+    },
+    {
+      "url": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/1274d4cf-3f22-4b95-a570-88a8a3b3e4ba/content#page=21",
+      "ids": [
+        "S75-04",
+        "S76-03"
+      ]
+    },
+    {
+      "url": "https://hrcp-web.org/hrcpweb/hrcp-report-investigates-hindu-migration-from-sindh/",
+      "ids": [
+        "MR:S04",
+        "PT:S25"
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-and-atheists-bangladesh-june-2025",
+      "ids": [
+        "MR:S05",
+        "S97A-02"
+      ]
+    },
+    {
+      "url": "https://www.csw.org.uk/reports/general-briefing-pakistan-6905/",
+      "ids": [
+        "MR:S07",
+        "PT:S26",
+        "S97B-03"
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/pakistan-country-policy-and-information-notes/country-policy-and-information-note-christians-and-christian-converts-pakistan-july-2026-accessible",
+      "ids": [
+        "MR:S08",
+        "PT:S27",
+        "S97B-04"
+      ]
+    },
+    {
+      "url": "https://www.bhbcop.org/publications/reports/1770032053007",
+      "ids": [
+        "MR:S14",
+        "S97B-06"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/misinformation-and-support-for-vigilantism-an-experiment-in-india-and-pakistan/2D7E928A185041D8B7DBAFE710CBE78B",
+      "ids": [
+        "MR:S18",
+        "S97K-01"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2026/06/15/more-countries-had-elevated-levels-of-social-hostilities-involving-religion-in-2023/",
+      "ids": [
+        "MR:S20",
+        "S97E-01"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/chart/social-hostilities-involving-religion-around-the-world-in-2023/",
+      "ids": [
+        "MR:S21",
+        "S97E-02"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/chart/government-restrictions-on-religion-around-the-world-in-2023/",
+      "ids": [
+        "MR:S22",
+        "S97E-03"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2026/06/15/religious-restrictions-2023-methodology/",
+      "ids": [
+        "MR:S23",
+        "S97E-04"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/dataset/dataset-global-restrictions-on-religion-2007-2022/",
+      "ids": [
+        "MR:S24",
+        "S97E-05"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/feature/religious-restrictions-around-the-world/",
+      "ids": [
+        "MR:S25",
+        "S97E-06"
+      ]
+    },
+    {
+      "url": "https://freedomhouse.org/country/china/freedom-net/2023",
+      "ids": [
+        "MR:S26",
+        "S97E-07"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "ids": [
+        "MR:S28",
+        "S97E-08"
+      ]
+    },
+    {
+      "url": "https://rossingcenter.org/the-2024-annual-report/",
+      "ids": [
+        "MR:S29",
+        "S97F-03"
+      ]
+    },
+    {
+      "url": "https://rossingcenter.org/attacks-on-christians-in-israel-and-east-jerusalem-annual-report-2025/",
+      "ids": [
+        "MR:S30",
+        "S97F-04"
+      ]
+    },
+    {
+      "url": "https://orfa.africa/fact-sheet-nigeria-abductions-in-the-context-of-terror-2020-2025/",
+      "ids": [
+        "MR:S31",
+        "S97F-06"
+      ]
+    },
+    {
+      "url": "https://syrianarchive.org/en/investigations/attacks-on-religious-sites-from-1-december-2024-to-31-august-2025/",
+      "ids": [
+        "MR:S32",
+        "S97F-07"
+      ]
+    },
+    {
+      "url": "https://projectshield.en.minghui.org/html/articles/2026/1/12/232277p.html",
+      "ids": [
+        "MR:S34",
+        "S97F-10"
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2026/06/15/harassment-of-religious-groups-around-the-world-in-2023/",
+      "ids": [
+        "MR:S35",
+        "S97E-09"
+      ]
+    },
+    {
+      "url": "https://api.parliament.uk/historic-hansard/commons/1946/mar/25/india-muslims",
+      "ids": [
+        "PT:S01",
+        "S97C-01"
+      ]
+    },
+    {
+      "url": "https://hansard.parliament.uk/Commons/1945-06-12/debates/27e80460-0130-44b1-a919-4b691bcc9a1f/India%28Elections%29",
+      "ids": [
+        "PT:S02",
+        "S97C-02"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/30610690/PARTITION_AND_INDEPENDENCE_CHAPTER_16_of_A_HISTORY_OF_INDIA_unpublished_2013_",
+      "ids": [
+        "PT:S03",
+        "S97C-04"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/muslims-against-the-muslim-league/introduction/938F636F0DEA0E6255AE0EC091970DC0",
+      "ids": [
+        "PT:S05",
+        "S97C-05"
+      ]
+    },
+    {
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/89730/1/Unit-19.pdf#page=9",
+      "ids": [
+        "PT:S06",
+        "S97C-12"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/archives-of-sexual-violence-some-testimonies-from-the-partition-of-india/D28A8CE435F180EF96DB21A7A84DB3AF",
+      "ids": [
+        "PT:S19",
+        "S97D-02"
+      ]
+    },
+    {
+      "url": "https://archive.lums.edu.pk/app/abducted-persons/abducted-persons.html",
+      "ids": [
+        "PT:S20",
+        "S97D-03"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/urban-history/article/masjids-monuments-and-refugees-in-the-partition-city-of-delhi-19471959/72CF91AB4678C508FE897F92284442B2",
+      "ids": [
+        "PT:S21",
+        "S97D-04"
+      ]
+    },
+    {
+      "url": "https://nehruarchive.in/documents/cable-to-v-k-krishna-menon-8-april-1950-l5vzd7",
+      "ids": [
+        "PT:S28",
+        "S97D-08"
+      ]
+    },
+    {
+      "url": "https://www.nia.mha.gov.in/en/banned-terrorist-organisations",
+      "ids": [
+        "LG:S02",
+        "TR:S13"
+      ]
+    },
+    {
+      "url": "https://www.mha.gov.in/counter-terrorism-counter-radicalization-division",
+      "ids": [
+        "LG:S03",
+        "S97J-10"
+      ]
+    },
+    {
+      "url": "https://nehruarchive.in/documents/the-question-of-rs-55-crores-14-january-1948-3njyoj",
+      "ids": [
+        "LG:S07",
+        "S97I-01"
+      ]
+    },
+    {
+      "url": "https://www.gandhi-manibhavan.org/about-gandhi/detailed-chronology.html",
+      "ids": [
+        "LG:S10",
+        "S97I-06"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/explained/explained-politics/short-history-of-the-bans-imposed-on-rss-since-1947-8181011/lite/",
+      "ids": [
+        "LG:S11",
+        "S97I-09"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/legal-news/malegaon-2006-blast-case-bombay-hc-quashes-charges-10649571/",
+      "ids": [
+        "LG:S17",
+        "S97J2-08"
+      ]
+    },
+    {
+      "url": "https://voxjuris.org/judgment/2014-insc-399/adambhai-sulemanbhai-ajmeri-and-ors-v-state-of-gujarat",
+      "ids": [
+        "LG:S20",
+        "S97J2-06"
+      ]
+    },
+    {
+      "url": "https://tribe.article-14.com/post/india-s-terrorism-law-weaponised-against-muslims-under-bjp-in-karnataka-new-research-shows--69800598c5e4f",
+      "ids": [
+        "LG:S22",
+        "S97J-03"
+      ]
+    },
+    {
+      "url": "https://tribe.article-14.com/post/in-karnataka-political-communal-motives-drove-bjp-to-weaponise-uapa-against-muslims-research-shows--6983488dcdf8c",
+      "ids": [
+        "LG:S23",
+        "S97J2-03"
+      ]
+    },
+    {
+      "url": "https://www.hrw.org/report/2026/11/23/so-whats-this-democracy-were-talking-about/modis-authoritarian-playbook-in-india",
+      "ids": [
+        "LG:S24",
+        "S97J-04"
+      ]
+    },
+    {
+      "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2014-pdfs/ls-180214/3981.pdf",
+      "ids": [
+        "LG:S26",
+        "S97J-06"
+      ]
+    },
+    {
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/173/AU1887.pdf?source=pqals",
+      "ids": [
+        "LG:S27",
+        "S97J-07"
+      ]
+    },
+    {
+      "url": "https://indianexpress.com/article/india/no-maharashtra-proposal-to-ban-sanatan-sanstha-mos-hansraj-gangaram-ahir-5327986/",
+      "ids": [
+        "LG:S28",
+        "S97J-08"
+      ]
+    },
+    {
+      "url": "https://www.indiatoday.in/india/story/hindu-right-wing-organisations-sanathan-sanstha-hindu-janajagruti-samiti-asaduddin-owaisi-sanatan-sanstha-ban-sanathan-sanstha-ban-hindu-janajagruti-samiti-cent-1555872-2019-06-25",
+      "ids": [
+        "LG:S30",
+        "S97J-09"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/joes.12494",
+      "ids": [
+        "TR:S01",
+        "S97G-13"
+      ]
+    },
+    {
+      "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+      "ids": [
+        "TR:S02",
+        "S97G-03",
+        "S97H-07"
+      ]
+    },
+    {
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202024%20-%20Executive%20Summary%20-%20EN.pdf",
+      "ids": [
+        "TR:S03",
+        "S97G-04"
+      ]
+    },
+    {
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202025%20-%20Summary%20-%20EN.pdf",
+      "ids": [
+        "TR:S04",
+        "S97G-05"
+      ]
+    },
+    {
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026.pdf",
+      "ids": [
+        "TR:S05",
+        "S97G-06"
+      ]
+    },
+    {
+      "url": "https://www.start.umd.edu/pubs/START_IdeologicalMotivationsOfTerrorismInUS_Nov2017.pdf",
+      "ids": [
+        "TR:S07",
+        "S97H-06"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247663&lang=2&reg=48",
+      "ids": [
+        "TR:S08",
+        "S97G-07"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291043&lang=1&reg=1",
+      "ids": [
+        "TR:S09",
+        "S97G-08"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003497&lang=2&reg=48",
+      "ids": [
+        "TR:S10",
+        "S97G-10"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154680&lang=1&reg=44",
+      "ids": [
+        "TR:S11",
+        "S97G-11"
+      ]
+    },
+    {
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158949&id=158949&lang=1&reg=1",
+      "ids": [
+        "TR:S12",
+        "S97G-12"
+      ]
+    },
+    {
+      "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+      "ids": [
+        "TR:S15",
+        "S97H-02"
+      ]
+    },
+    {
+      "url": "https://erinmkearns.com/uploads/2/4/5/5/24559611/9._kearns_betus___lemieux_2019.jq.pdf",
+      "ids": [
+        "TR:S16",
+        "S97H-03"
+      ]
+    },
+    {
+      "url": "https://www.start.umd.edu/download-global-terrorism-database",
+      "ids": [
+        "TR:S17",
+        "S97G-02"
+      ]
+    },
+    {
+      "url": "https://www.start.umd.edu/gtd-faqs",
+      "ids": [
+        "TR:S18",
+        "S97G-01"
+      ]
+    },
+    {
+      "url": "https://digitalcommons.unomaha.edu/criminaljusticefacpub/114/",
+      "ids": [
+        "TR:S19",
+        "S97H-04"
+      ]
+    }
+  ],
+  "limitations": [
+    "No factual or numerical re-verification in this structural batch.",
+    "No automatic semantic merging or inferred parent assignments.",
+    "Locator presence is not exact anchor verification.",
+    "Original conflicts and research gates retained."
+  ],
+  "next": "v9.8B exact source anchors and numerical transcriptions, starting with v9.7K corrections; v9.8C semantic duplicates and source lineage, v9.8D contradictions and unresolved gaps, v9.8E consolidation eligibility and requirements reconciliation. Resolve explicit parent mapping gaps before promotion."
+}

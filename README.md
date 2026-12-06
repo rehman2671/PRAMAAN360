@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.7K (6 December 2026)
+## Start here — research checkpoint v9.8A (6 December 2026)
+
+- [v9.8A structural integrity audit](docs/PRAMAAN360_v9.8a_Register_Integrity_Audit.md) and [structured register](docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json) — next mandatory v9.8B; consolidation blocked.
 
 - [v9.7K public attitudes and misinformation audit](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Audit.md) and [structured overlay](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Overlay.json) — bounded candidate review; W10 remains open. Next mandatory v9.8 quality audit; no consolidation or release until applicable gates pass.
 

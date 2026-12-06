@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.7K | checkpoint CP-011.**
+**Checkpoint: 6 December 2026 IST | research v9.8A | checkpoint CP-012.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -109,6 +109,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Audit.md) — 20 source-reported observations; 26 parent routes; 4 locators; 8/8 executed checks. Three parents rechecked, remaining routing only. Original PDF hash matched; visual inspection, model coefficients and survey methodology pending.
 - [Structured overlay](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Overlay.json) — no canonical promotion. **Next mandatory batch: v9.8 exact source-anchor and deduplication audit before consolidation.**
+
+## v9.8A structural audit checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8a_Register_Integrity_Audit.md) and [structured register](docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json): 16 registers, 459 observation rows, 17/18 checks passed. 326 explicit parent mapping gaps and 194 exact-URL candidate groups; failed check retained. No factual re-verification or canonical promotion.
+- **Next mandatory task: v9.8B exact source anchors and numeric transcriptions**, then v9.8C semantic duplicates/lineage, v9.8D contradictions/gaps, v9.8E eligibility and requirements reconciliation. All existing gates retained.
 
 ## Mandatory handoff workflow
 
