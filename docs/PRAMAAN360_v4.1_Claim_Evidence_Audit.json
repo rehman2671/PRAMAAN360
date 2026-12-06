@@ -1,0 +1,1455 @@
+{
+  "version": "4.1",
+  "checked_on": "2026-12-06",
+  "status": "internal_draft_quality_overlay",
+  "baseline": {
+    "answer_source_index_blob": "30263ba5588c7a83608f1826b3af6e06b8f8059a",
+    "evidence_lead_index_blob": "886c8882ca657a8c8298ebd66b3d706c6fe295b1",
+    "answer_bank_blob": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1"
+  },
+  "sources": [
+    {
+      "id": "S41-01",
+      "title": "Lok Sabha, 4 December 2019, printed p92",
+      "url": "https://sansad.in/getFile/debatestextmk/17/II/04.12.2019R.pdf?source=loksabhadocs",
+      "locator": "Printed p92 / PDF index91, visually checked; English translation of Bengali speech",
+      "access": "primary_image_checked"
+    },
+    {
+      "id": "S41-02",
+      "title": "Nehru Archive, Jan Sangh's Opposition to Urdu, 24 January 1958",
+      "url": "https://nehruarchive.in/documents/jan-sanghs-opposition-to-urdu-24-january-1958-v5gek",
+      "locator": "Selected Works second series vol41 pp288–289, note and footnote 2 (incoming letter unavailable)",
+      "access": "reviewed_edited_primary"
+    },
+    {
+      "id": "S41-03",
+      "title": "The Quint, old Bengaluru vendor footage, 7 January 2025",
+      "url": "https://www.thequint.com/news/webqoof/bengaluru-incident-of-popcorn-vendor-allegedly-spitting-viral-fact-check",
+      "locator": "What we found and conclusion; earlier 2022 reporting, allegation, denial, station bail; same underlying case as S37-24",
+      "access": "reviewed"
+    },
+    {
+      "id": "S41-04",
+      "title": "India Hate Lab, Report 2025, 13 January 2026",
+      "url": "https://www.indiahatelab.com/2026/01/13/hate-speech-events-in-india-2025/",
+      "locator": "Key findings and introduction; same report lineage as S26-01/S38-02; not separate event dataset",
+      "access": "reviewed",
+      "work_lineage": "ihl_2025"
+    },
+    {
+      "id": "S41-05",
+      "title": "NFHS-5 India national report, mirror",
+      "url": "https://www.im4change.org/files/docs/nfhs-5_india_report.pdf#page=160",
+      "locator": "Table 4.2 extracted religion rows and heading; screenshot index159 failed; legacy S004 URL inaccessible, official linked MoHFW report inaccessible; not independent survey",
+      "access": "text_only",
+      "work_lineage": "nfhs5_india"
+    },
+    {
+      "id": "S41-06",
+      "title": "MHA Lok Sabha Q4277, 29 March 2022, Sansad copy",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/178/AU4277.pdf?source=pqals",
+      "locator": "p1 extracted, p2 PDF index1 visually checked; alternate official copy of S009",
+      "access": "primary_image_checked",
+      "work_lineage": "ls_q4277_20220329"
+    },
+    {
+      "id": "S41-07",
+      "title": "RGI Census 2011 religion release, 25 August 2015",
+      "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "locator": "HTML population and growth paragraphs; same release as S002 and S35-04",
+      "access": "reviewed",
+      "work_lineage": "rgi_census2011_release"
+    }
+  ],
+  "answer_audit": [
+    {
+      "answer_id": "KB001",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "1951 Hindu 84.1%, Muslim 9.8%; 2011 Hindu 79.8%, Muslim 14.2%",
+          "source_ids": [
+            "S003",
+            "S41-07"
+          ],
+          "locator": "Pew Religious Composition introduction; PIB 2011 population paragraph",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Change −4.3 and +4.4 percentage points",
+          "source_ids": [
+            "S003"
+          ],
+          "locator": "same paragraph; arithmetic from rounded shares",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "1951 primary tables not acquired; 2011 official summary, no raw table.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB002",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "NFHS-5 Hindu 1.94, Muslim 2.36",
+          "source_ids": [
+            "S41-05"
+          ],
+          "locator": "Table 4.2 religion rows",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Difference 0.42; period TFR not actual family size",
+          "source_ids": [
+            "S41-05"
+          ],
+          "locator": "Table 4.2 header, TFR vs children ever born columns",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Extracted PDF only, screenshot failed; legacy and official PDF URLs inaccessible.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB003",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "4.4 Muslim 1992–93 vs 1.94 Hindu 2019–21 is mixed-round",
+          "source_ids": [
+            "S021",
+            "S003"
+          ],
+          "locator": "BOOM 12 Nov 2024 Fact Check; Pew historical fertility paragraph",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Comparable Muslim 2.36",
+          "source_ids": [
+            "S41-05"
+          ],
+          "locator": "Table 4.2",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "NFHS-1 original table not acquired; BOOM table Christian figure differs from its prose.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB004",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "0.3% all respondents moved into Islam, 0.3% out; 98% same childhood and current religion",
+          "source_ids": [
+            "S005"
+          ],
+          "locator": "Religious conversion in India section, rounded shares",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "2019–20 survey self-report, not annual flow, no microdata or current opinion.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB005",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "67% Hindu and 80% Muslim respondents prioritize preventing women in own group marrying outside",
+          "source_ids": [
+            "S006"
+          ],
+          "locator": "Most Hindus, Muslims, Sikhs and Jains strongly support stopping interreligious marriage section",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Attitude question not observed conduct or coercion prevalence.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB006",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "91% Hindu, 89% Muslim and Christian respondents report high personal religious freedom",
+          "source_ids": [
+            "S007"
+          ],
+          "locator": "Most Indians say they and others are very free to practice their religion",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Self-reported freedom not objective absence of discrimination.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB007",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "2017 additional lynching collection not published separately because data reliability and definition problems",
+          "source_ids": [
+            "S008"
+          ],
+          "locator": "RS Q167, 4 Dec 2019 p2 image checked",
+          "assessment": "supports"
+        },
+        {
+          "claim": "29 Mar 2022 separate lynching data not maintained",
+          "source_ids": [
+            "S41-06"
+          ],
+          "locator": "LS Q4277 p1 text",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Dated official replies; no inference of zero incidents or current collection practice.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB008",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "2016–20 communal/religious rioting cases 869,723,512,438,857",
+          "source_ids": [
+            "S41-06"
+          ],
+          "locator": "LS Q4277 p2 image checked",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Decline 2016–19 followed by rise",
+          "source_ids": [
+            "S41-06"
+          ],
+          "locator": "same table; arithmetic",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Registered cases, not actual prevalence, victim religion or counts of speeches.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB009",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "254 reported incidents Jan 2009–Oct 2018, 229 reported after May 2014",
+          "source_ids": [
+            "S010"
+          ],
+          "locator": "HRW 2019 methodology and narrative preceding State Response; notes38–40",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Remainder 25, 9.84%",
+          "source_ids": [
+            "S010"
+          ],
+          "locator": "calculated 254−229 and divide by 254",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Secondary reporting of FactChecker tracker, original dataset not acquired. Unequal periods and coverage; not causal inference.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB010",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "2023 668, 2024 1147 Muslim-targeted /1165 union, 2025 1289 Muslim-targeted /1318 union",
+          "source_ids": [
+            "S41-04"
+          ],
+          "locator": "Key findings, first three bullet points",
+          "assessment": "supports_as_reported"
+        },
+        {
+          "claim": "2025 Christians 162, overlap 133; union=1289+162−133=1318",
+          "source_ids": [
+            "S41-04"
+          ],
+          "locator": "Key findings; calculated identity",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Later publisher summary, no event-level independent audit or matched coverage across years.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB011",
+      "status": "blocked_access",
+      "claims": [
+        {
+          "claim": "CAA 2019 specified statutory group",
+          "source_ids": [
+            "S014"
+          ],
+          "locator": "Original indexed Gazette link direct access failed",
+          "assessment": "not_reverified"
+        }
+      ],
+      "limitations": "No new conclusion; exact text and later legal status still pending.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB012",
+      "status": "supported_with_scope",
+      "claims": [
+        {
+          "claim": "Specified unauthorized public-place and court-ordered demolitions exempted from directions",
+          "source_ids": [
+            "S015"
+          ],
+          "locator": "2024 INSC 866 para91, SCR p782 / PDF index60 image checked",
+          "assessment": "supports"
+        },
+        {
+          "claim": "Applicable notice at least 15 days or longer municipal period",
+          "source_ids": [
+            "S015"
+          ],
+          "locator": "para91 A(i)–(iii), same page",
+          "assessment": "supports"
+        }
+      ],
+      "limitations": "Dated ruling, not blanket exemption from all applicable law; later legal status not audited.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    },
+    {
+      "answer_id": "KB016",
+      "status": "methodological_review_only",
+      "claims": [
+        {
+          "claim": "Hypothetical data cannot support empirical targeting conclusion",
+          "source_ids": [],
+          "locator": "Original hypothetical answer; logical review",
+          "assessment": "supported_by_logic_only"
+        }
+      ],
+      "limitations": "No source-backed empirical finding. Need matched property inventories, unique units, eligibility and enforcement cohort.",
+      "reviewer": "assistant_self_review",
+      "independent_review": false,
+      "publication_allowed": false
+    }
+  ],
+  "answer_pending_ids": [
+    "KB013",
+    "KB014",
+    "KB015",
+    "A15-01",
+    "A15-02",
+    "A15-03",
+    "A15-04",
+    "A15-05",
+    "A15-06",
+    "A15-07",
+    "A15-08",
+    "A15-09",
+    "A16-01",
+    "A16-02",
+    "A16-03",
+    "A16-04",
+    "A16-05",
+    "A16-06",
+    "A16-07",
+    "A16-08",
+    "A16-09",
+    "A16-10",
+    "A17-01",
+    "A17-02",
+    "A17-03",
+    "A17-04",
+    "A17-05",
+    "A17-06",
+    "A17-07",
+    "A17-08",
+    "A17-09",
+    "A17-10",
+    "A17-11",
+    "A17-12",
+    "A17-13",
+    "A17-14",
+    "A17-15",
+    "A18-01",
+    "A18-02",
+    "A18-03",
+    "A18-04",
+    "A18-05",
+    "A18-06",
+    "A18-07",
+    "A18-08",
+    "A18-09",
+    "A18-10",
+    "A18-11",
+    "A18-12",
+    "A18-13",
+    "A18-14",
+    "A18-15",
+    "A18-16",
+    "A18-17",
+    "A19-01",
+    "A19-02",
+    "A19-03",
+    "A19-04",
+    "A19-05",
+    "A19-06",
+    "A19-07",
+    "A19-08",
+    "A19-09",
+    "A19-10",
+    "A19-11",
+    "A19-12",
+    "A19-13",
+    "A19-14",
+    "A19-15",
+    "A19-16",
+    "A20-01",
+    "A20-02",
+    "A20-03",
+    "A20-04",
+    "A20-05",
+    "A20-06",
+    "A20-07",
+    "A20-08",
+    "A20-09",
+    "A20-10",
+    "A20-11",
+    "A20-12",
+    "A20-13",
+    "A20-14",
+    "A20-15",
+    "A20-16",
+    "A20-17",
+    "A21-01",
+    "A21-02",
+    "A21-03",
+    "A21-04",
+    "A21-05",
+    "A21-06",
+    "A21-07",
+    "A21-08",
+    "A21-09",
+    "A21-10",
+    "A21-11",
+    "A21-12",
+    "A21-13",
+    "A21-14",
+    "A21-15",
+    "A21-16",
+    "A21-17",
+    "A22-01",
+    "A22-02",
+    "A22-03",
+    "A22-04",
+    "A22-05",
+    "A22-06",
+    "A22-07",
+    "A22-08",
+    "A22-09",
+    "A22-10",
+    "A22-11",
+    "A22-12",
+    "A22-13",
+    "A22-14",
+    "A23-01",
+    "A23-02",
+    "A23-03",
+    "A23-04",
+    "A23-05",
+    "A23-06",
+    "A23-07",
+    "A23-08",
+    "A23-09",
+    "A23-10",
+    "A23-11",
+    "A23-12",
+    "A23-13",
+    "A23-14",
+    "A23-15",
+    "A24-01",
+    "A24-02",
+    "A24-03",
+    "A24-04",
+    "A24-05",
+    "A24-06",
+    "A24-07",
+    "A24-08",
+    "A24-09",
+    "A24-10",
+    "A24-11",
+    "A24-12",
+    "A24-13",
+    "A25-01",
+    "A25-02",
+    "A25-03",
+    "A25-04",
+    "A25-05",
+    "A25-06",
+    "A25-07",
+    "A25-08",
+    "A25-09",
+    "A25-10",
+    "A25-11",
+    "A25-12",
+    "A25-13",
+    "A25-14",
+    "A25-15",
+    "A25-16",
+    "A26-01",
+    "A26-02",
+    "A26-03",
+    "A26-04",
+    "A26-05",
+    "A26-06",
+    "A26-07",
+    "A26-08",
+    "A26-09",
+    "A26-10",
+    "A26-11",
+    "A26-12",
+    "A26-13",
+    "A26-14",
+    "A27-01",
+    "A27-02",
+    "A27-03",
+    "A27-04",
+    "A27-05",
+    "A27-06",
+    "A27-07",
+    "A27-08",
+    "A27-09",
+    "A27-10",
+    "A27-11",
+    "A27-12",
+    "A27-13",
+    "A27-14",
+    "A28-01",
+    "A28-02",
+    "A28-03",
+    "A28-04",
+    "A28-05",
+    "A28-06",
+    "A28-07",
+    "A28-08",
+    "A28-09",
+    "A28-10",
+    "A28-11",
+    "A28-12",
+    "A28-13",
+    "A29-01",
+    "A29-02",
+    "A29-03",
+    "A29-04",
+    "A29-05",
+    "A29-06",
+    "A29-07",
+    "A29-08",
+    "A29-09",
+    "A29-10",
+    "A29-11",
+    "A29-12",
+    "A29-13",
+    "A29-14",
+    "A29-15",
+    "A29-16",
+    "A32-01",
+    "A32-02",
+    "A32-03",
+    "A32-04",
+    "A32-05",
+    "A32-06",
+    "A32-07",
+    "A32-08",
+    "A32-09",
+    "A32-10",
+    "A32-11",
+    "A32-12",
+    "A32-13",
+    "A32-14",
+    "A32-15",
+    "A32-16",
+    "A32-17",
+    "A32-18",
+    "A32-19",
+    "A32-20",
+    "A32-21",
+    "A33-01",
+    "A33-02",
+    "A33-03",
+    "A33-04",
+    "A33-05",
+    "A33-06",
+    "A33-07",
+    "A33-08",
+    "A33-09",
+    "A33-10",
+    "A33-11",
+    "A33-12",
+    "A33-13",
+    "A33-14",
+    "A33-15",
+    "A33-16",
+    "A34-01",
+    "A34-02",
+    "A34-03",
+    "A34-04",
+    "A34-05",
+    "A34-06",
+    "A34-07",
+    "A34-08",
+    "A34-09",
+    "A34-10",
+    "A34-11",
+    "A34-12",
+    "A34-13",
+    "A34-14",
+    "A34-15",
+    "A34-16",
+    "A34-17",
+    "A34-18",
+    "A34-19",
+    "A35-01",
+    "A35-02",
+    "A35-03",
+    "A35-04",
+    "A35-05",
+    "A35-06",
+    "A35-07",
+    "A35-08",
+    "A35-09",
+    "A35-10",
+    "A35-11",
+    "A35-12",
+    "A35-13",
+    "A35-14",
+    "A35-15",
+    "A35-16",
+    "A35-17",
+    "A35-18",
+    "A35-19",
+    "A35-20",
+    "A35-21",
+    "A36-01",
+    "A36-02",
+    "A36-03",
+    "A36-04",
+    "A36-05",
+    "A36-06",
+    "A36-07",
+    "A36-08",
+    "A36-09",
+    "A36-10",
+    "A36-11",
+    "A36-12",
+    "A36-13",
+    "A36-14",
+    "A36-15",
+    "A36-16",
+    "A36-17",
+    "A36-18",
+    "A36-19",
+    "A36-20",
+    "A36-21",
+    "A36-22",
+    "A36-23",
+    "A36-24",
+    "A36-25",
+    "A36-26",
+    "A37-01",
+    "A37-02",
+    "A37-03",
+    "A37-04",
+    "A37-05",
+    "A37-06",
+    "A37-07",
+    "A37-08",
+    "A37-09",
+    "A37-10",
+    "A37-11",
+    "A37-12",
+    "A37-13",
+    "A37-14",
+    "A37-15",
+    "A37-16",
+    "A37-17",
+    "A37-18",
+    "A37-19",
+    "A37-20",
+    "A37-21",
+    "A37-22",
+    "A37-23",
+    "A37-24",
+    "A37-25",
+    "A37-26",
+    "A38-01",
+    "A38-02",
+    "A38-03",
+    "A38-04",
+    "A38-05",
+    "A38-06",
+    "A38-07",
+    "A38-08",
+    "A38-09",
+    "A38-10",
+    "A38-11",
+    "A38-12",
+    "A38-13",
+    "A38-14",
+    "A38-15",
+    "A38-16",
+    "A38-17",
+    "A38-18",
+    "A38-19",
+    "A38-20",
+    "A38-21",
+    "A38-22",
+    "A38-23",
+    "A38-24",
+    "A39-01",
+    "A39-02",
+    "A39-03",
+    "A39-04",
+    "A39-05",
+    "A39-06",
+    "A39-07",
+    "A39-08",
+    "A39-09",
+    "A39-10",
+    "A39-11",
+    "A39-12",
+    "A39-13",
+    "A39-14",
+    "A39-15",
+    "A39-16",
+    "A39-17",
+    "A39-18",
+    "A39-19",
+    "A39-20",
+    "A39-21",
+    "A39-22",
+    "A40-01",
+    "A40-02",
+    "A40-03",
+    "A40-04"
+  ],
+  "source_alias_candidates": [
+    {
+      "id": "URL41-01",
+      "normalized_url": "pewresearch.org/religion/2021/09/21/religious-composition-of-india",
+      "source_ids": [
+        "S003",
+        "S20-05"
+      ],
+      "canonical_candidate_id": "S003",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-02",
+      "normalized_url": "healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+      "source_ids": [
+        "S004",
+        "S22-18"
+      ],
+      "canonical_candidate_id": "S004",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-03",
+      "normalized_url": "pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation",
+      "source_ids": [
+        "S005",
+        "S19-09"
+      ],
+      "canonical_candidate_id": "S005",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-04",
+      "normalized_url": "pewresearch.org/religion/2021/06/29/religious-segregation",
+      "source_ids": [
+        "S006",
+        "S32-04"
+      ],
+      "canonical_candidate_id": "S006",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-05",
+      "normalized_url": "pewresearch.org/religion/2021/06/29/religious-freedom-discrimination-and-communal-relations",
+      "source_ids": [
+        "S007",
+        "S19-08"
+      ],
+      "canonical_candidate_id": "S007",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-06",
+      "normalized_url": "hrw.org/report/2019/02/19/violent-cow-protection-india/vigilante-groups-attack-minorities",
+      "source_ids": [
+        "S010",
+        "S24-10",
+        "S35-11"
+      ],
+      "canonical_candidate_id": "S010",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-07",
+      "normalized_url": "csohate.org/press-releases/new-report-1318-anti-muslim-and-anti-christian-hate-speech-incidents-in-india-in-2025",
+      "source_ids": [
+        "S013",
+        "S29-06"
+      ],
+      "canonical_candidate_id": "S013",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-08",
+      "normalized_url": "sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "source_ids": [
+        "S017",
+        "S24-06",
+        "S33-08",
+        "S39-04"
+      ],
+      "canonical_candidate_id": "S017",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-09",
+      "normalized_url": "hrw.org/reports/2002/india/India0402-05.htm",
+      "source_ids": [
+        "S018",
+        "S23-18",
+        "S34-08",
+        "S39-07"
+      ],
+      "canonical_candidate_id": "S018",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-10",
+      "normalized_url": "boomlive.in/fact-check/population-control-bill-muslims-hindu-fertility-rate-communal-islamophobic-26967",
+      "source_ids": [
+        "S021",
+        "S22-17",
+        "S37-25"
+      ],
+      "canonical_candidate_id": "S021",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-11",
+      "normalized_url": "franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "source_ids": [
+        "S17-02",
+        "S18-01"
+      ],
+      "canonical_candidate_id": "S17-02",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-12",
+      "normalized_url": "api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf",
+      "source_ids": [
+        "S20-09",
+        "S34-04"
+      ],
+      "canonical_candidate_id": "S20-09",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-13",
+      "normalized_url": "boomlive.in/factcheck/sudarshan-tv-upsc-show-5-misleading-claims-9798",
+      "source_ids": [
+        "S22-02",
+        "S36-15"
+      ],
+      "canonical_candidate_id": "S22-02",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-14",
+      "normalized_url": "altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims",
+      "source_ids": [
+        "S22-03",
+        "S36-16"
+      ],
+      "canonical_candidate_id": "S22-03",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-15",
+      "normalized_url": "api.sci.gov.in/supremecourt/2017/19702/19702_2017_Judgement_08-Mar-2018.pdf",
+      "source_ids": [
+        "S22-06",
+        "S35-14"
+      ],
+      "canonical_candidate_id": "S22-06",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-16",
+      "normalized_url": "altnews.in/indu-makkal-katchi-falsely-claims-muslims-accept-spitting-completes-halal",
+      "source_ids": [
+        "S22-14",
+        "S37-19"
+      ],
+      "canonical_candidate_id": "S22-14",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-17",
+      "normalized_url": "onlinevolunteers.org/gujarat/reports/editorsguild-print.htm",
+      "source_ids": [
+        "S23-19",
+        "S25-10"
+      ],
+      "canonical_candidate_id": "S23-19",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-18",
+      "normalized_url": "indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "source_ids": [
+        "S24-12",
+        "S29-03"
+      ],
+      "canonical_candidate_id": "S24-12",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-19",
+      "normalized_url": "mkgandhi.org/swmgandhi/chap07.php",
+      "source_ids": [
+        "S33-01",
+        "S39-02"
+      ],
+      "canonical_candidate_id": "S33-01",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    },
+    {
+      "id": "URL41-20",
+      "normalized_url": "indianexpress.com/article/explained/revising-school-textbooks-ncert-8543190",
+      "source_ids": [
+        "S34-11",
+        "S37-15"
+      ],
+      "canonical_candidate_id": "S34-11",
+      "relationship": "same_normalized_locator_candidate",
+      "independent_confirmation": false,
+      "action": "preserve IDs and locators; not merged"
+    }
+  ],
+  "selected_lineage_groups": [
+    {
+      "key": "rgi_census2011_release",
+      "source_ids": [
+        "S002",
+        "S35-04",
+        "S41-07"
+      ],
+      "relationship": "same_release_different_query_variants",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    },
+    {
+      "key": "nfhs5_india",
+      "source_ids": [
+        "S004",
+        "S22-18",
+        "S41-05"
+      ],
+      "relationship": "same_survey_report_mirror_candidate",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    },
+    {
+      "key": "ihl_2025",
+      "source_ids": [
+        "S013",
+        "S26-01",
+        "S29-06",
+        "S38-02",
+        "S41-04"
+      ],
+      "relationship": "same_underlying_annual_report_and_summary",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    },
+    {
+      "key": "pew_india_2019_2020",
+      "source_ids": [
+        "S005",
+        "S006",
+        "S007",
+        "S19-08",
+        "S19-09",
+        "S32-03",
+        "S32-04",
+        "S32-05"
+      ],
+      "relationship": "same_survey_different_chapters_and_analysis",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    },
+    {
+      "key": "ls_q4277_20220329",
+      "source_ids": [
+        "S009",
+        "S41-06"
+      ],
+      "relationship": "same_dated_official_reply_alternate_host",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    },
+    {
+      "key": "bengaluru_vendor_2022",
+      "source_ids": [
+        "S37-24",
+        "S41-03"
+      ],
+      "relationship": "same_underlying_case_different_publisher_and_recirculation",
+      "status": "documented_lineage_relationship_not_content_hash_match",
+      "independent_dataset": false
+    }
+  ],
+  "correction_register": [
+    {
+      "id": "C41-01",
+      "record_ids": [
+        "S021",
+        "S22-17",
+        "S37-25",
+        "S004",
+        "S41-05"
+      ],
+      "issue": "BOOM prose gives Christian TFR 1.88, article table gives 1.8. NFHS-5 extracted Table 4.2 gives 1.88.",
+      "action": "Use 1.88 for same-round observation; preserve original article and discrepancy; no publisher correction claimed.",
+      "status": "documented_source_internal_discrepancy"
+    },
+    {
+      "id": "C41-02",
+      "record_ids": [
+        "A38-22",
+        "A39-22"
+      ],
+      "issue": "Exact normalized question duplicate.",
+      "action": "Both immutable IDs retained; assign shared question cluster QCL-001, no independent evidentiary count.",
+      "status": "candidate_question_cluster"
+    },
+    {
+      "id": "C41-03",
+      "record_ids": [
+        "S004",
+        "S009",
+        "S014"
+      ],
+      "issue": "Original links inaccessible in this session; S004 and S009 alternative copies located, S014 blocked.",
+      "action": "Preserve prior access note, add dated access result, do not overwrite or imply permanent outage.",
+      "status": "access_reconciliation"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "N41-01",
+      "lead_ids": [
+        "A2-036"
+      ],
+      "source_ids": [
+        "S41-01"
+      ],
+      "relationship": "bounded_documentation",
+      "limitation": "Dated parliamentary translation establishes specific phrase occurrence in 2019, not truth of allegations or prior attributed mayor statement.",
+      "publication_allowed": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "N41-02",
+      "lead_ids": [
+        "A1-013"
+      ],
+      "source_ids": [
+        "S41-02"
+      ],
+      "relationship": "context_only",
+      "limitation": "Dated opposition to Urdu and Nehru's response documented; incoming letter unavailable, exact separatism wording not established.",
+      "publication_allowed": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "N41-03",
+      "lead_ids": [
+        "A1-160"
+      ],
+      "source_ids": [
+        "S41-03",
+        "S41-04"
+      ],
+      "relationship": "context_only",
+      "limitation": "2025 recirculation of old food allegation and publisher's reported food-conspiracy themes, not exact original generalized artifact or proof of contamination.",
+      "publication_allowed": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "N41-04",
+      "lead_ids": [
+        "A2-119"
+      ],
+      "source_ids": [
+        "S41-04"
+      ],
+      "relationship": "bounded_documentation",
+      "limitation": "2025 publisher summary records 276 monitored removal/destruction appeals; no individual underlying speech or title finding.",
+      "publication_allowed": false,
+      "count_as_incident": false
+    }
+  ],
+  "lead_links": [
+    {
+      "lead_id": "A2-036",
+      "evidence_record_id": "N41-01",
+      "source_ids": [
+        "S41-01"
+      ],
+      "relationship": "bounded_documentation",
+      "status": "partially_linked_not_fully_verified",
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-013",
+      "evidence_record_id": "N41-02",
+      "source_ids": [
+        "S41-02"
+      ],
+      "relationship": "context_only",
+      "status": "partially_linked_not_fully_verified",
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-160",
+      "evidence_record_id": "N41-03",
+      "source_ids": [
+        "S41-03",
+        "S41-04"
+      ],
+      "relationship": "context_only",
+      "status": "partially_linked_not_fully_verified",
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-119",
+      "evidence_record_id": "N41-04",
+      "source_ids": [
+        "S41-04"
+      ],
+      "relationship": "bounded_documentation",
+      "status": "partially_linked_not_fully_verified",
+      "count_as_incident": false
+    }
+  ],
+  "remaining_unlinked": [
+    {
+      "lead_id": "A1-003",
+      "neutral_lead": "Delhi planned-attack rumours",
+      "period_label": "1947–1950 (8)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-02"
+      ],
+      "reason": "Diary mentions fears of arms, not specific planned attack rumour. Find dated original diary/prayer and contemporaneous press."
+    },
+    {
+      "lead_id": "A1-011",
+      "neutral_lead": "alleged future Muslim domination",
+      "period_label": "1951–1960 (8)",
+      "status": "not_individually_searched",
+      "candidate_source_ids": [],
+      "reason": "Find dated 1951–60 population domination argument and original publication."
+    },
+    {
+      "lead_id": "A1-016",
+      "neutral_lead": "communal news-sheets/speeches",
+      "period_label": "1951–1960 (8)",
+      "status": "not_individually_searched",
+      "candidate_source_ids": [],
+      "reason": "Locate original 1950s news-sheet title/edition or speech transcript."
+    },
+    {
+      "lead_id": "A1-023",
+      "neutral_lead": "aircraft signal rumours",
+      "period_label": "1961–1970 (14)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Aircraft-signal rumour not identified; seek 1965 press and inquiry records."
+    },
+    {
+      "lead_id": "A1-024",
+      "neutral_lead": "Urdu/loyalty rhetoric",
+      "period_label": "1961–1970 (14)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-01"
+      ],
+      "reason": "1948 language debate outside 1961–70. Obtain dated Urdu loyalty argument."
+    },
+    {
+      "lead_id": "A1-031",
+      "neutral_lead": "national-unity threat stereotype",
+      "period_label": "1971–1980 (10)",
+      "status": "not_individually_searched",
+      "candidate_source_ids": [],
+      "reason": "Identify dated 1971–80 national-unity allegation and speaker."
+    },
+    {
+      "lead_id": "A1-043",
+      "neutral_lead": "planned population-growth claim",
+      "period_label": "1981–1990 (16)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-07"
+      ],
+      "reason": "1999 pamphlet population assertion outside 1981–90. Seek actual earlier claim."
+    },
+    {
+      "lead_id": "A1-047",
+      "neutral_lead": "Pakistan-labelled neighbourhoods",
+      "period_label": "1981–1990 (16)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-16"
+      ],
+      "reason": "2020 report's label outside 1981–90. Seek contemporary neighbourhood references."
+    },
+    {
+      "lead_id": "A1-068",
+      "neutral_lead": "Godhra collective blame",
+      "period_label": "2001–2010 (13)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-10"
+      ],
+      "reason": "Godhra case theories not specific collective-blame artifact. Seek dated retaliatory rhetoric."
+    },
+    {
+      "lead_id": "A1-155",
+      "neutral_lead": "Delhi graffiti",
+      "period_label": "2025–2026 (19)",
+      "status": "geography_mismatch",
+      "candidate_source_ids": [
+        "S39-26"
+      ],
+      "reason": "Highway case in UP, not Delhi city; obtain actual Delhi-city incident."
+    },
+    {
+      "lead_id": "A1-157",
+      "neutral_lead": "UP election run-up rhetoric",
+      "period_label": "2025–2026 (19)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Exact dated UP election run-up speech and jurisdiction needed."
+    },
+    {
+      "lead_id": "A1-158",
+      "neutral_lead": "Jamia stereotyping",
+      "period_label": "2025–2026 (19)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Jamia hostel food grievance results do not establish stereotyping. Seek exact claim."
+    },
+    {
+      "lead_id": "A2-051",
+      "neutral_lead": "Shaheen Bagh COVID claims",
+      "period_label": "2020 (14)",
+      "status": "related_not_matched",
+      "candidate_source_ids": [
+        "S39-17"
+      ],
+      "reason": "Lockdown clearance verified in reporting, no exact misinformation claim."
+    },
+    {
+      "lead_id": "A2-125",
+      "neutral_lead": "Delhi graffiti",
+      "period_label": "2026 partial (12)",
+      "status": "geography_mismatch",
+      "candidate_source_ids": [
+        "S39-26"
+      ],
+      "reason": "Saharanpur highway, not Delhi city. Do not link twice."
+    },
+    {
+      "lead_id": "A2-128",
+      "neutral_lead": "UP election run-up",
+      "period_label": "2026 partial (12)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Identify specific 2026 UP run-up speech."
+    },
+    {
+      "lead_id": "A2-129",
+      "neutral_lead": "Jamia stereotyping",
+      "period_label": "2026 partial (12)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Specific Jamia stereotype not found in results."
+    },
+    {
+      "lead_id": "A2-130",
+      "neutral_lead": "Malayalam TV content",
+      "period_label": "2026 partial (12)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Identify Malayalam programme, channel, broadcast date, exact assertion."
+    },
+    {
+      "lead_id": "A2-132",
+      "neutral_lead": "health programme demographic allegation",
+      "period_label": "2026 partial (12)",
+      "status": "no_match_in_bounded_search",
+      "candidate_source_ids": [],
+      "reason": "Identify health programme and actual demographic claim, official data."
+    }
+  ],
+  "observations": {
+    "nfhs5": {
+      "source_id": "S41-05",
+      "reference": "2019–21",
+      "tfr": {
+        "Hindu": 1.94,
+        "Muslim": 2.36,
+        "Christian": 1.88,
+        "Sikh": 1.61,
+        "Jain": 1.6,
+        "Buddhist": 1.39,
+        "Other": 2.15,
+        "All": 1.99
+      },
+      "gap": 0.42
+    },
+    "riots": {
+      "source_id": "S41-06",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "registered_cases": [
+        869,
+        723,
+        512,
+        438,
+        857
+      ],
+      "sum": 3399
+    },
+    "ihl2025": {
+      "source_id": "S41-04",
+      "muslim_only": 1156,
+      "christian_only": 29,
+      "both": 133,
+      "union": 1318,
+      "removal_appeals": 276
+    }
+  },
+  "counts": {
+    "baseline_answers": 411,
+    "audited_answer_records": 13,
+    "supported_with_scope": 11,
+    "blocked_access": 1,
+    "methodological_review_only": 1,
+    "not_reviewed_this_phase": 398,
+    "independent_approved": 0,
+    "new_source_records": 7,
+    "cumulative_source_records": 443,
+    "new_lead_links": 4,
+    "cumulative_partial_leads": 274,
+    "unlinked_leads": 18,
+    "normalized_locator_groups_reviewed": 20,
+    "selected_cross_locator_lineages": 6,
+    "source_discrepancy_records": 3
+  },
+  "limitations": [
+    "Bounded selection of 13 of 411 answer records. No complete claim-level audit, independent editor approval or raw dataset reproduction.",
+    "Four PDF image checks successful: Lok Sabha 2019 p92, MHA 2019 p2, MHA 2022 p2, demolition ruling SCR p782. NFHS mirror screenshot failed; official NFHS and CAA URLs unavailable.",
+    "20 normalized URL groups classified as candidate aliases, not byte-identical source merge. Six selected cross-locator relationships, overlapping groups not additive. All original IDs unchanged.",
+    "Targeted search only; 18 remaining leads not individually exhausted. No exact 2020 Shaheen Bagh COVID claim located; payment misinformation not same claim.",
+    "Original Facebook audit 0/30 pages, 0/1500 complete threads; no raw social corpus or app/Docker implementation."
+  ],
+  "primary_facebook_audit": {
+    "pages": 0,
+    "threads": 0
+  },
+  "raw_social_media_stored": false,
+  "public_release_allowed": false
+}
