@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Religious institutions, caste and reservation audit v4.5](docs/PRAMAAN360_v4.5_Religious_Institutions_Caste_Audit.md) — 13 new unique reviews, two source discrepancies; 78/411 cumulative.
+- [Structured quality overlay v4.5](docs/PRAMAAN360_v4.5_Religious_Institutions_Caste_Audit.json) — seven related source records, 333 unreviewed answers; original research gate unchanged.
+
 - [Citizenship and personal law evidence audit v4.4](docs/PRAMAAN360_v4.4_Citizenship_Personal_Law_Audit.md) — 16 new unique reviews, one prior blocked record revisited; 65/411 cumulatively reviewed.
 - [Structured legal quality overlay v4.4](docs/PRAMAAN360_v4.4_Citizenship_Personal_Law_Audit.json) — statutory scope, source access, legal dates and 346 unreviewed answers; no release gate waived.
 
