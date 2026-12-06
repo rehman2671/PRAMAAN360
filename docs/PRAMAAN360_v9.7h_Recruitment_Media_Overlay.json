@@ -1,0 +1,947 @@
+{
+  "version": "9.7H",
+  "date": "2026-12-06",
+  "status": "bounded_internal_recheck",
+  "public_release_allowed": false,
+  "independent_approved": false,
+  "baseline": {
+    "commit": "537b9fce317d1bd6ca85b3c671ab3cbb8b7c89da",
+    "evidence_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "input": {
+      "name": "Terrorism_Research_Handover.pdf",
+      "sha256": "bc721d1dec2b4b32c3152c35e48116f1be85fef489f0dd5aedfc939dc16f7863",
+      "pages_text_read": [
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "parent_groups": [
+      "INT95-TR-009",
+      "INT95-TR-010",
+      "INT95-TR-011",
+      "INT95-TR-012",
+      "INT95-TR-017",
+      "INT95-TR-018",
+      "INT95-TR-019",
+      "INT95-TR-020",
+      "INT95-TR-021",
+      "INT95-TR-022",
+      "INT95-TR-023",
+      "INT95-TR-024",
+      "INT95-TR-025",
+      "INT95-TR-026",
+      "INT95-TR-027",
+      "INT95-TR-028",
+      "INT95-TR-029",
+      "INT95-TR-030",
+      "INT95-TR-031",
+      "INT95-TR-032",
+      "INT95-TR-033",
+      "INT95-TR-034",
+      "INT95-TR-035",
+      "INT95-TR-036",
+      "INT95-TR-037",
+      "INT95-TR-038",
+      "INT95-TR-039",
+      "INT95-TR-040",
+      "INT95-TR-041",
+      "INT95-TR-042",
+      "INT95-TR-043",
+      "INT95-TR-044",
+      "INT95-TR-045",
+      "INT95-TR-046"
+    ],
+    "related_existing_answers": [
+      "A24-12",
+      "A33-02",
+      "A23-03",
+      "A24-10"
+    ],
+    "prior_overlay": "v9.7G"
+  },
+  "sources": [
+    {
+      "id": "S97H-01",
+      "title": "UNDP Journey to Extremism in Africa 2023",
+      "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+      "locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S21",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-02",
+      "title": "UNDP Sudan press release, 8 Feb 2023",
+      "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+      "locator": "paras 30–37 in extracted web text",
+      "access": "publisher_text",
+      "incoming_ref": "TR:S15",
+      "related_source": "S97H-01",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-03",
+      "title": "Kearns, Betus, Lemieux, Why Do Some Terrorist Attacks Receive More Media Attention Than Others?",
+      "url": "https://erinmkearns.com/uploads/2/4/5/5/24559611/9._kearns_betus___lemieux_2019.jq.pdf",
+      "locator": "DOI 10.1080/07418825.2018.1524507; online 2019; printed pp8–13, Methods, Tables 1–3; text checked, PDF indexes11,12 screenshots failed",
+      "access": "author_pdf_text",
+      "incoming_ref": "TR:S16",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-04",
+      "title": "Betus, Kearns, Lemieux, How Perpetrator Identity (Sometimes) Influences Media Framing",
+      "url": "https://digitalcommons.unomaha.edu/criminaljusticefacpub/114/",
+      "locator": "DOI 10.1177/0093650220971142; 30 Nov 2020 online; repository abstract only, manuscript retrieval failed",
+      "access": "repository_abstract",
+      "incoming_ref": "TR:S19",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-05",
+      "title": "CSIS, The Escalating Terrorism Problem in the United States, June 2020",
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+      "locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S06",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-06",
+      "title": "START, Ideological Motivations of Terrorism in the United States, 1970–2016",
+      "url": "https://www.start.umd.edu/pubs/START_IdeologicalMotivationsOfTerrorismInUS_Nov2017.pdf",
+      "locator": "printed pp1–2 extracted; screenshot index0 failed",
+      "access": "publisher_pdf_text",
+      "incoming_ref": "TR:S07",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-07",
+      "title": "IEP Global Terrorism Index 2026",
+      "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+      "locator": "printed pp4,22,32–33 (indexes5,23,33,34) visually checked; reuse S97G-03",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S02",
+      "related_source": "S97G-03",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-08",
+      "title": "CSIS U.S. Terrorism Incidents Dataset",
+      "url": "https://www.csis.org/programs/warfare-irregular-threats-and-terrorism-program/us-terrorism-incidents-dataset",
+      "locator": "search-indexed dataset catalogue, newer version; no row-level acquisition",
+      "access": "indexed_catalogue",
+      "incoming_ref": null,
+      "related_source": null,
+      "publication_allowed": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "O97H-01",
+      "claim": "UNDP relevant sample",
+      "value": 2196,
+      "unit": "respondents",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-02",
+      "claim": "UNDP primary group",
+      "value": 1181,
+      "unit": "respondents",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-03",
+      "claim": "UNDP voluntary recruits",
+      "value": 884,
+      "unit": "respondents",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-04",
+      "claim": "UNDP forced recruits",
+      "value": 297,
+      "unit": "respondents",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-05",
+      "claim": "UNDP reference group",
+      "value": 1015,
+      "unit": "respondents",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-06",
+      "claim": "UNDP sample by collection country Burkina Faso",
+      "value": 214,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-07",
+      "claim": "UNDP sample by collection country Cameroon",
+      "value": 375,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-08",
+      "claim": "UNDP sample by collection country Chad",
+      "value": 187,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-09",
+      "claim": "UNDP sample by collection country Mali",
+      "value": 405,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-10",
+      "claim": "UNDP sample by collection country Niger",
+      "value": 176,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-11",
+      "claim": "UNDP sample by collection country Nigeria",
+      "value": 461,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-12",
+      "claim": "UNDP sample by collection country Somalia",
+      "value": 327,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-13",
+      "claim": "UNDP sample by collection country Sudan",
+      "value": 51,
+      "unit": "respondents",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-14",
+      "claim": "UNDP stated primary reason employment",
+      "value": 25,
+      "unit": "percent",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-15",
+      "claim": "UNDP stated primary reason joining with family/friends",
+      "value": 22,
+      "unit": "percent",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-16",
+      "claim": "UNDP stated primary reason religious ideas",
+      "value": 17,
+      "unit": "percent",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-17",
+      "claim": "UNDP stated primary reason religious leader",
+      "value": 6,
+      "unit": "percent",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-18",
+      "claim": "UNDP unemployment association",
+      "value": "not statistically significant in study",
+      "unit": "study_finding",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-19",
+      "claim": "UNDP dissatisfaction with employment provision voluntary",
+      "value": 73,
+      "unit": "percent",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-20",
+      "claim": "UNDP dissatisfaction with employment provision reference",
+      "value": 71,
+      "unit": "percent",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-21",
+      "claim": "UNDP urgent livelihoods press release",
+      "value": 40,
+      "unit": "percent",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "status": "scope_unresolved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-22",
+      "claim": "UNDP urgent livelihoods report",
+      "value": 31,
+      "unit": "percent",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "scope_unresolved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-23",
+      "claim": "UNDP trigger event",
+      "value": 48,
+      "unit": "percent",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-24",
+      "claim": "UNDP government action/abuse among trigger reporters",
+      "value": 71,
+      "unit": "percent",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-25",
+      "claim": "GTI conflict-associated death share 2007–25",
+      "value": 98,
+      "unit": "percent",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-26",
+      "claim": "GTI 2025 conflict-associated share summary",
+      "value": 99,
+      "unit": "percent",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "status": "derived_scope_unresolved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-27",
+      "claim": "GTI 2025 conflict-associated share detailed",
+      "value": 98,
+      "unit": "percent",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "status": "scope_unresolved",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-28",
+      "claim": "GTI Muslim community victimization",
+      "value": "documented example of religious community affected",
+      "unit": "existence",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-29",
+      "claim": "Global victim religion percentage",
+      "value": null,
+      "unit": "unknown",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "status": "unknown",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-30",
+      "claim": "CSIS sample",
+      "value": 893,
+      "unit": "attacks_and_plots",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-31",
+      "claim": "CSIS ideology right-wing",
+      "value": 57,
+      "unit": "rounded_percent",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-32",
+      "claim": "CSIS ideology left-wing",
+      "value": 25,
+      "unit": "rounded_percent",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-33",
+      "claim": "CSIS ideology religious",
+      "value": 15,
+      "unit": "rounded_percent",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-34",
+      "claim": "CSIS ideology ethnonationalist",
+      "value": 3,
+      "unit": "rounded_percent",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-35",
+      "claim": "CSIS ideology other",
+      "value": 0.7,
+      "unit": "rounded_percent",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-36",
+      "claim": "START sample",
+      "value": 2794,
+      "unit": "attacks",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-37",
+      "claim": "START multiple ideologies",
+      "value": 33,
+      "unit": "percent",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-38",
+      "claim": "START unknown ideology",
+      "value": 24,
+      "unit": "percent",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-39",
+      "claim": "Kearns GTD initial events",
+      "value": 170,
+      "unit": "events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-40",
+      "claim": "Kearns grouped units",
+      "value": 136,
+      "unit": "episodes",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-41",
+      "claim": "Kearns article count",
+      "value": 3541,
+      "unit": "news_articles",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-42",
+      "claim": "Kearns Muslim-coded episodes",
+      "value": 17,
+      "unit": "episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-43",
+      "claim": "Kearns Muslim-coded episode share",
+      "value": 12.5,
+      "unit": "percent",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-44",
+      "claim": "Kearns coverage share",
+      "value": 50.4,
+      "unit": "percent",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-45",
+      "claim": "Kearns unknown individual perpetrator",
+      "value": 40.4,
+      "unit": "percent",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-46",
+      "claim": "Kearns unknown person and group",
+      "value": 36,
+      "unit": "episodes",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-47",
+      "claim": "Kearns unknown person group and motive",
+      "value": 9,
+      "unit": "episodes",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-48",
+      "claim": "Kearns adjusted count difference model2",
+      "value": 357,
+      "unit": "percent_more",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-49",
+      "claim": "Kearns adjusted count multiplier",
+      "value": 4.57,
+      "unit": "ratio",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "derived",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-50",
+      "claim": "Kearns model2 rounded coefficient",
+      "value": 1.52,
+      "unit": "log_count_coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-51",
+      "claim": "Kearns no sampled coverage",
+      "value": 36,
+      "unit": "episodes",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "status": "source_reported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-52",
+      "claim": "Betus framing terrorism",
+      "value": "approximately 5",
+      "unit": "odds_ratio",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "status": "abstract_supported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-53",
+      "claim": "Betus mental illness framing",
+      "value": "no statistically significant White/non-White difference",
+      "unit": "study_finding",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "status": "abstract_supported",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97H-54",
+      "claim": "India media disparity effect",
+      "value": null,
+      "unit": "unknown",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "status": "unknown",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "conflict_updates": [
+    {
+      "id": "C95-15",
+      "status": "revisited_scope_confirmed_india_pending",
+      "finding": "US 357% adjusted coverage effect applies to grouped episodes in historical sampled outlets; not India or universal intent"
+    }
+  ],
+  "new_scope_candidates": [
+    {
+      "id": "D97H-01",
+      "issue": "UNDP press release 40% urgent livelihoods vs report p120 voluntary graphic 31%; denominator reconciliation pending"
+    },
+    {
+      "id": "D97H-02",
+      "issue": "GTI p4 implied 99% vs p33 explicit 98% for 2025; conflict criterion/rounding reconciliation pending"
+    },
+    {
+      "id": "D97H-03",
+      "issue": "Handover 136 incidents refined to 136 grouped episodes derived from 170 GTD records; not unique persons; comparator includes unknowns"
+    }
+  ],
+  "argument_routing": {
+    "scope": "24 prompts reviewed as handover questions, not 24 fresh factual verifications",
+    "reuse": "Q3–6,8,13,22–23 reuse v9.7G; EDTG original gap remains",
+    "identity": "Q1–2,7,9–10 preserve no collective inference and unknown global person counts",
+    "causes_media": "Q11–12,14–16,24 scoped by this overlay",
+    "legal": "Q17–21 defer to W09 and existing legal reviews"
+  },
+  "proposed_india_research_protocol": [
+    "Preregister period, outlet and language coverage; distinguish print/digital/broadcast and accessible archives.",
+    "Use independently established event/episode IDs; compare matched evidence, incident scope, coverage window and procedural stage; record missing coverage separately from inaccessible archive.",
+    "Code allegation, attribution, legal outcome and corrections distinctly; do not infer religion from name; use unknown category.",
+    "Double-code coverage and framing; measure agreement; deduplicate syndicated articles; preserve source lineage, uncertainty and model specification.",
+    "Report effect estimates and uncertainty by sampled outlet and period; no universal intent inference, no raw Facebook corpus stored."
+  ],
+  "checks": [
+    {
+      "name": "source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "observation IDs unique",
+      "passed": true
+    },
+    {
+      "name": "source refs resolve",
+      "passed": true
+    },
+    {
+      "name": "UNDP sample partition",
+      "passed": true
+    },
+    {
+      "name": "UNDP primary partition",
+      "passed": true
+    },
+    {
+      "name": "collection country totals",
+      "passed": true
+    },
+    {
+      "name": "media episode share",
+      "passed": true
+    },
+    {
+      "name": "media effect ratio",
+      "passed": true
+    },
+    {
+      "name": "CSIS rounded sum preserved",
+      "passed": true
+    },
+    {
+      "name": "conflicts retained",
+      "passed": true
+    },
+    {
+      "name": "unknowns remain null",
+      "passed": true
+    },
+    {
+      "name": "release denied",
+      "passed": true
+    }
+  ],
+  "gaps": [
+    "UNDP item response denominators and 40 vs31 clarification, comparative causal models and microdata not replicated",
+    "GTI 98 vs99 2025 scope clarification; no global person-level religious denominator",
+    "Kearns PDF screenshots failed; extracted text only; author dataset not acquired; model not refitted",
+    "Betus full manuscript inaccessible; abstract only, same authors and related corpus not independent replication",
+    "START screenshot failed; decade-specific percentages not revalidated; CSIS later catalogue not harmonized",
+    "India independent matched media corpus not collected; original social-media milestone remains open; legal Q17–21 and EDTG unresolved"
+  ],
+  "next": "v9.7I W08 historical figures and organisations: LG pp2–5 Gandhi, Godse and RSS historical claims, chronology, source provenance, judicial vs attributed historical findings; then W09 UAPA and legal designation."
+}
