@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8D.3 | checkpoint CP-042.**
+**Checkpoint: 7 December 2026 IST | research v9.8E | checkpoint CP-043.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -264,6 +264,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Register.json): 39 registers scanned; 911 historical reference locations, 257 gap/limitation locations grouped into 150 exact-text groups; latest 459 anchor dispositions from 565 historical review locations. 326 candidate mappings all unapproved; 130 strengthening records, 411 independent answer reviews, 15 unresolved leads, 59 default-denied missing flags, 29 unexecuted proposals and nine pending work packages retained. Eleven gate groupings, zero closed; 15/15 executed checks. Four linked index parts. Historical access records not current unique blockers. No external acquisitions or gates waived.
 - **Next mandatory task: v9.8E** — consolidation eligibility and requirements reconciliation. Canonical consolidation, production freeze, implementation and publication remain blocked.
+
+## v9.8E eligibility and requirements reconciliation checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Register.json): 11/11 acquisition gate groups crosswalked to master, existing gap/test IDs and proposed design; 8 readiness gates retained, 16 eligibility families, 17 unexecuted scenario crosswalks; 17/17 structural checks. 384 distinct existing test IDs are references, not executions. Zero canonical promotions, zero gates closed; v9.0 unchanged.
+- **Next mandatory task: v9.9A** — bounded evidence acquisition execution, first C95-11 original IIPS reconstruction and C95-04/05 historical census sources; retain all unresolved variants, permissions and acquisition limits. v9.8A–E bounded audit complete, not verified evidence completion. Original social research, independent approvals, owner decisions and production/release gates remain open.
 
 ## Mandatory handoff workflow
 

@@ -1,0 +1,1872 @@
+{
+  "version": "9.8E",
+  "date": "2026-12-07 IST",
+  "base_commit": "09ea2929bfbf69964c56a951303db5b32322a5f4",
+  "status": "bounded_eligibility_and_requirements_crosswalk_only",
+  "publication_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "sha": "27b5613c6c7ce543744648161055658d193f1b6f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Register.json",
+      "sha": "394b6bfce3391c597fe82cb08f94410074b09d11"
+    },
+    {
+      "path": "docs/PRAMAAN360_v4.0_Requirements_Audit.json",
+      "sha": "c9f2fb6fc27df70380272360fad8ba92e2e0a32e"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.1_Argument_Intelligence_Gap_Audit.json",
+      "sha": "c14ce2098da3ba9bf5e686bb95093312517ab90b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.2_Knowledge_Taxonomy_Audit.json",
+      "sha": "0fdfaf7dcdc0785d093959cdab3347f7617ca376"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.3_Atomic_Claim_Contract_Audit.json",
+      "sha": "29e369f22616baa649ebffabbc32d998c7731e33"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.4_Physical_Data_Architecture_Design.md",
+      "sha": "e96eba89a4f57ed7daa76ed1b1100a83f4eee81d"
+    },
+    {
+      "path": "docs/PRAMAAN360_Research_Expansion_Integration_Plan.md",
+      "sha": "39741e2ffdb6874c0b2cda25ad6d3aeace3f5dc5"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json",
+      "sha": "245c5eddcf54ab04993e2efbe215715939b77b09"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json",
+      "sha": "34d19a727eea54090a1022c1af230d060e07cf03"
+    }
+  ],
+  "counts": {
+    "gate_crosswalks": 11,
+    "master_sections": 16,
+    "distinct_gap_refs": 25,
+    "readiness_gates": 8,
+    "eligibility_families": 16,
+    "scenario_crosswalks": 17,
+    "legacy_test_refs": 355,
+    "recent_test_refs": 29,
+    "unique_test_ids": 384,
+    "inherited_synthetic_fixtures": 28,
+    "additional_proposed_multilingual_fixtures": 8,
+    "isolated_sqlite_checks_inherited": 23,
+    "application_tests_executed": 0,
+    "canonical_promotions": 0,
+    "closed_gates": 0,
+    "checks_passed": 17,
+    "checks_total": 17
+  },
+  "checks": [
+    {
+      "name": "canonical requirement blob matches",
+      "passed": true
+    },
+    {
+      "name": "all 11 gates retained unchanged",
+      "passed": true
+    },
+    {
+      "name": "all master references resolve",
+      "passed": true
+    },
+    {
+      "name": "requirements and guard IDs resolve",
+      "passed": true
+    },
+    {
+      "name": "contract names resolve",
+      "passed": true
+    },
+    {
+      "name": "all proposed entity names located in design",
+      "passed": true
+    },
+    {
+      "name": "eight later phase gates",
+      "passed": true
+    },
+    {
+      "name": "all eligibility deny promotion and public release",
+      "passed": true
+    },
+    {
+      "name": "canonical status counts reconcile",
+      "passed": true
+    },
+    {
+      "name": "overlay counts from integrity match",
+      "passed": true
+    },
+    {
+      "name": "326 unapproved mappings and 150 groups",
+      "passed": true
+    },
+    {
+      "name": "83 research IDs",
+      "passed": true
+    },
+    {
+      "name": "test references 355 plus 29 equals 384 unique IDs",
+      "passed": true
+    },
+    {
+      "name": "17 scenario crosswalks resolve and unexecuted",
+      "passed": true
+    },
+    {
+      "name": "design counts unchanged",
+      "passed": true
+    },
+    {
+      "name": "prototype limited 23 checks not production",
+      "passed": true
+    },
+    {
+      "name": "original social and global release gates remain",
+      "passed": true
+    }
+  ],
+  "master_section_refs": [
+    {
+      "section": 5,
+      "heading": "## 5. Internal social-media discovery (not product data)",
+      "line": 897,
+      "excerpt": "## 5. Internal social-media discovery (not product data)\n\n### 5.1 Required research and unresolved access\n\nThe user requested the assistant personally learn from at least 30 Facebook pages with documented anti-Muslim narratives, examining 30–50 posts per page and comments, with the later target fixed at 50 each = 1,500 posts, all accessible comments and nested replies. Purpose: understand what arguments are made and how they are defended or contested, including links, historical references, images, video and rhetoric. Do not reproduce the raw material in the website, Docker, database, training set or deliverable. Do not infer that a page, commenter or supporting argument is false solely from affiliation or stance.\n\nAs recorded in the conversation, complete original page audits = 0/30 and complete original post-plus-thread audits = 0/1,500. Partial research used published studies, selected Facebook-derived TRAC-1 records and documented fact-check examples; those are not equivalent to or"
+    },
+    {
+      "section": 6,
+      "heading": "## 6. Claim, evidence and editorial methodology",
+      "line": 993,
+      "excerpt": "## 6. Claim, evidence and editorial methodology\n\n### 6.1 Evidence lifecycle\n\n1. Discover a question or source; create a research lead, never an established incident by default. Identify why it matters, jurisdiction, source permissions and time scope.\n2. Split into atomic claims. Preserve exact citation locator and neutral paraphrase; avoid unnecessary reproduction of inflammatory language. Record speaker/publisher/date and claim type separately from referenced actors.\n3. Search original records, independent sources, alternate explanations and contradictory evidence. Maintain search log (query, archive, date, result, scope and limitations). Check citations at the passage level, not merely title/URL.\n4. Authenticate source, file integrity, full context, chronology, provenance, location, translations, methodology and independence. A file hash only verifies the stored bytes, not authenticity or truth. A primary source can itself be unreliable.\n5. Link evidence to each proposition as suppor"
+    },
+    {
+      "section": 7,
+      "heading": "## 7. Statistical and government comparison engine",
+      "line": 1042,
+      "excerpt": "## 7. Statistical and government comparison engine\n\n### 7.1 Calculation rules\n\n| Metric | Formula / constraints |\n|---|---|\n| Raw count | Distinct eligible units within matching coverage and date scope |\n| Annual average | Count / observed duration in years; partial periods explicitly labelled |\n| Population-adjusted rate | Count / relevant exposed population × 100,000; use person-time where needed |\n| Property-adjusted rate | Unique affected structures / total comparable structures × 10,000 |\n| Eligible-property enforcement rate | Unique affected eligible properties / all comparable properties meeting same enforcement criteria |\n| Relative risk / rate ratio | Rate A / rate B; undefined if B = 0; no silent continuity correction |\n| Percentage change | (new − old) / old × 100; undefined if old = 0 |\n| Percentage-point change | New percentage − old percentage |\n| Prosecution rate | Cases prosecuted / relevant registered case cohort; specify follow-up window |\n| Conviction rate | Convicte"
+    },
+    {
+      "section": 8,
+      "heading": "## 8. User experience and functional requirements",
+      "line": 1089,
+      "excerpt": "## 8. User experience and functional requirements\n\nPublic-style pages work locally before any external release. Design for mobile, keyboard, screen readers, low bandwidth and meaningful chart text alternatives; WCAG 2.2 AA is a proposed target. Languages: English, Hindi, Urdu initially (RTL support), regional languages and historical-language support later; store original text separately, identify machine translations, enable reviewed translations. Use neutral visual design, no partisan colours as a verdict proxy, no inflammatory thumbnails. Search and research must be usable without login; editor/admin routes require authentication. Default only published evidence; clearly distinguish pending lead listings (if enabled) from established facts.\n\n| Page / proposed URL | Required behaviour |\n|---|---|\n| Home `/` | Search any question, claim, event, person, time; explain method and limits |\n| Data explorer `/explore` | Filter, compare, chart, view underlying rows, export lawful data |\n| Cl"
+    },
+    {
+      "section": 10,
+      "heading": "## 10. Canonical data model (logical schema)",
+      "line": 1157,
+      "excerpt": "## 10. Canonical data model (logical schema)\n\nAll mutable records use stable UUID, created_at, updated_at, created_by and version; immutable revisions record effective dates, author, rationale and predecessor. Reference integrity, unique external IDs where known, transactions, indexes on date/location/category/status, full-text indexes and many-to-many junctions. Dates: `date_from`, `date_to`, `precision`, `calendar`, `original_date_text`, conversion method; for BCE/year uncertainty use signed astronomical year or separate era and year, not a modern SQL date alone. Keep event time, recording time, source publication, capture and review time distinct. Geography references a dated boundary version; coordinate precision/access restricted. Taxonomy entities are versioned, not free-form labels alone. No religion inference from a name/photo.\n\n| Entity / tables | Required fields and relationships |\n|---|---|\n| `claims`, `claim_versions` | id, neutral wording, claim type, scope/period/place, s"
+    },
+    {
+      "section": 12,
+      "heading": "## 12. AI, search and research automation",
+      "line": 1216,
+      "excerpt": "## 12. AI, search and research automation\n\nUse retrieval-augmented generation (RAG), not the model's memory as factual authority. Provider abstraction supports local Ollama, optional externally configured provider, and no-AI manual mode. Local models, translation and OCR may be inaccurate; do not require AI to use the database or compute statistics. Do not fine-tune on raw Facebook data. Keep original evidence distinct from embeddings, extraction, generated summaries and human-approved interpretations. Index only records allowed by access policy; do not use restricted/private data in a public retrieval index.\n\nPipeline: authorised source discovery → permission/robots/license check → fetch/capture → malware/type/size validation → text extraction (PDF text before OCR; audio/video transcription if permitted) → language identification/translation → claim extraction → entity resolution → candidate duplicate match → source independence graph → evidence links → calculation/contradiction check"
+    },
+    {
+      "section": 13,
+      "heading": "## 13. Editorial operations, security and governance",
+      "line": 1228,
+      "excerpt": "## 13. Editorial operations, security and governance\n\n| Role | Access and responsibility |\n|---|---|\n| Anonymous reader | Published/redacted records, search, analytics and permitted exports |\n| Contributor | Submit sources and research questions; view own submission status |\n| Researcher | Create leads, ingest authorised sources, draft findings, run comparisons |\n| Specialist reviewer | Review evidence/translation/legal/statistical scope; record disagreement |\n| Editor/publisher | Approve after independent review and privacy/legal checks; corrections |\n| Data steward | Source licensing, datasets, taxonomy, quality and retention |\n| Admin | Accounts/configuration/operations; cannot silently bypass editorial history |\n| Auditor | Read-only audit and reproducibility access, restricted by privacy scope |\n\nRequire least privilege, separate author and reviewer, MFA for privileged accounts, no shared/default credentials, secure password hashing, CSRF, safe session cookies, XSS/SQL injection p"
+    },
+    {
+      "section": 19,
+      "heading": "## 19. Corrective decisions and scope hierarchy",
+      "line": 1633,
+      "excerpt": "## 19. Corrective decisions and scope hierarchy\n\nUser-confirmed: neutral evidence-first platform; equal evidentiary rules across communities and political parties; historical discovery from 1947 back at least 1,000–2,000 years; compare counts and appropriate rates; explain missing evidence; follow arguments to their unresolved or established endpoints; learn from 30 Facebook pages and 50 posts per page with comments; raw Facebook research material must not be stored in the website, Docker, application database or model-training corpus; local single-machine deployment. Research is for learning how to build the product, not creating an archive of propaganda or profiles of commenters. Source of truth must preserve earlier research as leads with limitations, not verified claims.\n\nProposed, not yet approved: tech stack, implementation sequence, extra comparison pages, hardware capacity, public publication policy, numerical service objectives and UI designs. An owner decision to consolidate "
+    },
+    {
+      "section": 26,
+      "heading": "## 26. Implementation gates and local Docker completion definition",
+      "line": 1805,
+      "excerpt": "## 26. Implementation gates and local Docker completion definition\n\nPhysical design must specify SQL/Django field types, nullability, keys, constraints, effective-dated links, source permissions, search indexes, immutable revision tables and safe migration/rollback. OpenAPI must specify validated request/response schemas, auth/roles, stable error codes, pagination, async jobs, cancellation, idempotency and concurrency. Generate automated tests, not merely examples. Resolve whether frontend is Django-rendered or Next.js before freezing stack; one machine either way. Confirm OS/CPU architecture, RAM, storage and Docker availability; no need for cloud, paid AI or extra servers. Use localhost bind by default, internal-only DB and queue, non-root services where supported, pinned supported dependency versions, secure secrets, resource bounds, volumes, migration lock, health checks, logs and backup/restore. Include a documented setup wizard/CLI, sample synthetic fixtures, manual research mode"
+    },
+    {
+      "section": 31,
+      "heading": "## 31. Investigative operating model — from question to reusable answer",
+      "line": 1958,
+      "excerpt": "## 31. Investigative operating model — from question to reusable answer\n\n### 31.1 Research workflow and decision gates\n\n| Stage | Required input | Output and gate |\n|---|---|---|\n| Intake | Neutral question, user scope, time/geography, requested metric | Question ID, original phrasing if lawful, clarified scope and testability; no automatic community label |\n| Decomposition | Question and prior answer candidates | Atomic claim IDs, premises, dependencies, alternative hypotheses, belief/opinion distinctions |\n| Research plan | Claim type, jurisdiction, source availability | Required evidence, query log, independent sources and explicit disconfirming searches; budget and stop criteria |\n| Collection | Approved sources and permissions | Versioned source locators, extraction confidence and access/rights; inaccessible references remain gaps |\n| Assessment | Claims plus source passages and applicable data | Separate findings on circulation, factual assertion, motive, frequency, causality and"
+    },
+    {
+      "section": 32,
+      "heading": "## 32. Typed core data contract — proposed implementation boundary",
+      "line": 1986,
+      "excerpt": "## 32. Typed core data contract — proposed implementation boundary\n\nThis is a field-level design for the core evidence path, not an executable migration or exhaustive schema for all 30 modules. Every entity has a stable UUID; mutable identity tables point to immutable version rows. All core foreign keys validated transactionally. Use UUID foreign keys, timestamptz UTC for system timestamps, text or bounded enum codes, exact numeric/decimal for counts/rates, boolean only for true binary facts; nullable fields require a reason when analytically material. Historical dates use signed year and date uncertainty fields; keep original calendar text. Avoid free-form JSON as a substitute for validated core relationships; JSON allowed for raw permitted import metadata and versioned calculation parameters. No raw Facebook data at any layer.\n\n| Core record | Required fields (R) / conditional fields (C) | Enforcement |\n|---|---|---|\n| `question` | R id, neutral_text, scope_id, created_at, access_cla"
+    },
+    {
+      "section": 35,
+      "heading": "## 35. Research acquisition, curriculum and coverage gates",
+      "line": 2072,
+      "excerpt": "## 35. Research acquisition, curriculum and coverage gates\n\n### 35.1 Source acquisition work packages\n\n| Package | First concrete acquisition | Completion evidence |\n|---|---|---|\n| RP01 Social argument learning | Original 30-page × 50-post reading, all accessible replies, lawful research access | Actual coverage records, abstracted argument taxonomy, unresolved threads; no raw content retained in application |\n| RP02 Historical propaganda | Reconcile A1 and A2 lead IDs to original publications, dates, media, locators and independent source checks | Individually verified or explicitly unresolved lead; dedup relationships; coverage report, not fabricated total |\n| RP03 Demographics | Original census, NFHS, boundary and migration series; India/Pakistan/Bangladesh separately if comparison relevant | Dataset versions, definitions, reference years, population base, geographic harmonisation and gaps |\n| RP04 Violence and justice | Official MHA/NCRB, state registers, court and inquiry records"
+    },
+    {
+      "section": 36,
+      "heading": "## 36. AI evaluation, release controls and adversarial validation",
+      "line": 2095,
+      "excerpt": "## 36. AI evaluation, release controls and adversarial validation\n\nBuild a reviewed development set and held-out release set stratified by topic, language, era, claim complexity, source availability and outcome (supported, contradicted, insufficient, disputed, untestable). Include paired identity/political swaps, denominator traps, genuine evidence used outside its scope, old media, translation errors, changed court orders, deleted sources and prompt injection. Synthetic records must carry a test-only flag and never enter public analytics. Independent reviewers label atomic facts, citation relevance, correct abstention, calculations and privacy. Measure actual counts of errors and denominators; do not treat model-generated self-grading as independent review. Report each language/topic slice, uncertainty and test-set size. Proposed strict gates: zero invented citations, zero forbidden content leaks, zero deterministic fixture failures, zero unreviewed material factual assertions in appr"
+    },
+    {
+      "section": 38,
+      "heading": "## 38. Readiness gates, decisions and actual completion",
+      "line": 2143,
+      "excerpt": "## 38. Readiness gates, decisions and actual completion\n\n| Gate | Required evidence | State at audit cut-off |\n|---|---|---|\n| D0 Scope / constraints | Confirmed neutral purpose, history range, no raw discovery storage, local Docker, no assumed public hosting | Documented; preserved |\n| D1 Discovery | 30 Facebook pages × 50 posts and all accessible comment/reply reading; coverage and derived learning; any change requires explicit owner decision | Blocked/incomplete, 0/30 and 0/1,500 complete; not waived |\n| D2 Requirements audit | Seven-perspective findings, test scenarios, traceability, gaps and decision log | Produced by assistant; independent specialists not consulted |\n| D3 Verified data and curriculum | Source-level prior lead reconciliation, reviewed answer bank, indicator coverage and historical acquisition | Pending; 292-reference manifest is planning only |\n| D4 Architecture freeze | Physical migrations, OpenAPI, wireframes, host/stack decisions, lawful source strategy, cost/r"
+    },
+    {
+      "section": 51,
+      "heading": "## 51. Readiness gates (no waiver)",
+      "line": 749,
+      "excerpt": "## 51. Readiness gates (no waiver)\n\n| Gate | Status |\n|---|---|\n| D0 | Documented; constraints preserved |\n| D1 | BLOCKED: 0/30 original pages, 0/1500 complete threads; only explicit owner change can revise scope |\n| D2 | Document audit and topical mapping produced; independent review pending |\n| D3 | Pending: 232 draft records, no independent approval established; 85/292 partial links only |\n| D4 | Pending: host/stack decisions, physical schema, API, UX and security/privacy review |\n| D5 | Not started; no application implementation or Docker build |\n| D6 | Not run; target host install/restore/upgrade and automated acceptance pending |\n| D7 | Not authorised; independent review and owner release permission required |\n"
+    },
+    {
+      "section": 96,
+      "heading": "## 96. Evidence and publication gates",
+      "line": 74,
+      "excerpt": "## 96. Evidence and publication gates\n\n[Current evidence-strengthening queue](PRAMAAN360_v9.0_Evidence_Strengthening_Queue.md) lists 130 non-scoped answers: 2 insufficient, 59 partial secondary, 69 methodology-only. All 411 require independent review, including 281 supported-with-scope records. 59 legacy evidence records have no explicit publication flag. Original missing values preserved; effective policy is deny by default, with global release disabled. No explicit grant inferred. This is a documented policy, not an implemented enforcement mechanism.\n\nOriginal Facebook research remains 0/30 pages and 0/1,500 complete threads. Raw social corpus not imported. 30 modules, 355 inherited test references, 28 synthetic fixtures and 29 new proposed unexecuted tests tracked separately pending semantic deduplication. No application implementation or Docker deployment established.\n"
+    }
+  ],
+  "eligibility_matrix": [
+    {
+      "family": "Canonical v9.0 answers",
+      "count": 411,
+      "eligibility": "retain_existing_internal_authority",
+      "rationale": "No status change; 281 scoped/69 methodology/59 secondary/2 insufficient; zero independent approvals.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Canonical source metadata",
+      "count": 718,
+      "eligibility": "retain_existing_internal_authority",
+      "rationale": "No new work identity or rights inference.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Review history",
+      "count": 455,
+      "eligibility": "retain_existing_internal_authority",
+      "rationale": "Append-only historical self-review, not independent decision.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Intake grouped parents",
+      "count": 224,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "No new canonical claim IDs.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Atomic intake observations",
+      "count": 212,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "No new empirical observations; match scope and sources first.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Narrative candidates",
+      "count": 230,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "No proposition approval or entailment.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Overlay observations",
+      "count": 459,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "Latest anchor disposition, no independent approval; keep access limitations.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Overlay source records",
+      "count": 123,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "Not independent works; candidate lineage and rights unresolved.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Mapped parent gaps",
+      "count": 326,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "All unapproved; candidate link only.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Exact locator candidate groups",
+      "count": 194,
+      "eligibility": "internal_candidate_index_only",
+      "rationale": "No merge or independence assumption.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Original and later conflict/refinement IDs",
+      "count": 83,
+      "eligibility": "internal_audit_index_only",
+      "rationale": "No factual closures; retain distinct records.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Gap/limitation exact-text groups",
+      "count": 150,
+      "eligibility": "internal_audit_index_only",
+      "rationale": "Not exhaustive semantic gap inventory.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Taxonomy topics",
+      "count": 32,
+      "eligibility": "proposed_design_only",
+      "rationale": "No topic coverage approval.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Argument routes",
+      "count": 411,
+      "eligibility": "proposed_design_only",
+      "rationale": "Routing is not entailment.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Atomic contract dry-run claims",
+      "count": 24,
+      "eligibility": "proposed_design_only",
+      "rationale": "Six stored dry-run cases, not factual approval.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    },
+    {
+      "family": "Production application / public release",
+      "count": 0,
+      "eligibility": "blocked",
+      "rationale": "No production implementation, owner freeze, independent reviews or release authorization.",
+      "canonical_promotion_allowed": false,
+      "public_release_allowed": false
+    }
+  ],
+  "gate_crosswalk": [
+    {
+      "gate": {
+        "id": "G98D3-01",
+        "title": "Independent review",
+        "status": "blocked",
+        "exit_criteria": "Independent reviewer records for all 411 canonical answers and all proposed promoted candidates; self-review does not qualify.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        13,
+        36,
+        38,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G104",
+          "test_id": "T72",
+          "requirement": "Require passage-level evidence links to atomic propositions; record evidence kind, relation, version, exact locator, scope and whether a source only documents claim circulation. A quote proving someone said X is not evidence that X occurred."
+        },
+        {
+          "gap_id": "G123",
+          "test_id": "T91",
+          "requirement": "Every material factual sentence maps to atomic finding IDs; each finding has passage-level source/version and relation. Citation gate checks access, scope, date and support; unsupported clauses removed or marked unresolved."
+        },
+        {
+          "gap_id": "G125",
+          "test_id": "T93",
+          "requirement": "Maintain separate development and release gold sets, reviewed labels, source snapshots and difficult negative cases; report precision, recall, abstention, citation entailment, numeric accuracy by language/topic; no test leakage or fabricated score."
+        },
+        {
+          "gap_id": "G136",
+          "test_id": "T104",
+          "requirement": "Separate author/reviewer/publisher permissions, conflict declarations, immutable published revisions, approval checks at transaction time and protected audit logs; single-user installation stays draft-only for independent-review-required items."
+        }
+      ],
+      "guard_ids": [
+        "P91-03"
+      ],
+      "atomic_contracts": [
+        "passage_link",
+        "review"
+      ],
+      "proposed_table_families": [
+        "passage_review",
+        "review_decision",
+        "reviewer_assignment",
+        "release_authorization"
+      ],
+      "readiness_gate_ids": [
+        "D2",
+        "D3",
+        "D7"
+      ],
+      "acceptance_condition": "Require authenticated independent reviewer and version-specific material-claim decision; deny self-review and single-user publication.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-02",
+        "title": "Evidence strengthening",
+        "status": "open",
+        "exit_criteria": "Resolve claim-specific limitations for 130 answers without converting methodology into empirical evidence; preserve statuses.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        7,
+        31,
+        36,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G104",
+          "test_id": "T72",
+          "requirement": "Require passage-level evidence links to atomic propositions; record evidence kind, relation, version, exact locator, scope and whether a source only documents claim circulation. A quote proving someone said X is not evidence that X occurred."
+        },
+        {
+          "gap_id": "G105",
+          "test_id": "T73",
+          "requirement": "Record corpus searched, date range, query, result/coverage, access conditions and alternatives; negative finding requires a sufficiently complete relevant register and documented detection capability."
+        },
+        {
+          "gap_id": "G113",
+          "test_id": "T81",
+          "requirement": "Define unit, universe, identity basis, numerator, denominator, period, boundary, coverage, source methodology, and cohort; require a compatible pair or suppress calculation with structured reasons."
+        },
+        {
+          "gap_id": "G123",
+          "test_id": "T91",
+          "requirement": "Every material factual sentence maps to atomic finding IDs; each finding has passage-level source/version and relation. Citation gate checks access, scope, date and support; unsupported clauses removed or marked unresolved."
+        }
+      ],
+      "guard_ids": [
+        "P91-03",
+        "P91-06"
+      ],
+      "atomic_contracts": [
+        "claim",
+        "passage_link",
+        "review"
+      ],
+      "proposed_table_families": [
+        "claim_version",
+        "passage_link",
+        "research_gap",
+        "observation"
+      ],
+      "readiness_gate_ids": [
+        "D3",
+        "D7"
+      ],
+      "acceptance_condition": "Preserve methodology-only, secondary and insufficient statuses; display evidence limits and abstain; never promote by route membership.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-03",
+        "title": "Historical and contemporary lead acquisition",
+        "status": "open",
+        "exit_criteria": "Exact period, artifact, geography and scope matching for 15 unresolved leads; strengthen 277 partial links; no incidence inference.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        5,
+        6,
+        35,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G105",
+          "test_id": "T73",
+          "requirement": "Record corpus searched, date range, query, result/coverage, access conditions and alternatives; negative finding requires a sufficiently complete relevant register and documented detection capability."
+        },
+        {
+          "gap_id": "G107",
+          "test_id": "T75",
+          "requirement": "Use separate namespaces, immutable provenance pointers, explicit nulls, dedup candidate links and no incident counts before source-level review. Import only permitted abstracted leads, never raw discovery corpus."
+        },
+        {
+          "gap_id": "G108",
+          "test_id": "T76",
+          "requirement": "Keep original dating text, calendar, earliest/latest possible date, precision, conversion method, alternative dates and citation; overlap query reports possible vs definite inclusion. Use explicit BCE display convention."
+        },
+        {
+          "gap_id": "G112",
+          "test_id": "T80",
+          "requirement": "Maintain era × region × language × source-kind coverage ledger, including inaccessible archives, catalog IDs, editions examined and corroboration status. Ancient counts are documented minima only if definition and uniqueness justify that label."
+        },
+        {
+          "gap_id": "G134",
+          "test_id": "T102",
+          "requirement": "Track evidence lineage and syndication roots; detect duplicates and circular chains; flag uncertain independence; require independently originating corroboration when material."
+        }
+      ],
+      "guard_ids": [
+        "P91-01",
+        "P91-03",
+        "P91-04"
+      ],
+      "atomic_contracts": [
+        "claim",
+        "passage_link"
+      ],
+      "proposed_table_families": [
+        "acquisition_attempt",
+        "research_gap",
+        "source_version"
+      ],
+      "readiness_gate_ids": [
+        "D3"
+      ],
+      "acceptance_condition": "Keep 292 lead IDs, 277 partial and 15 unresolved; no unique incident without identity, date, location and source match.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-04",
+        "title": "Candidate parent assignments and semantic equivalence",
+        "status": "blocked",
+        "exit_criteria": "Approve each of 326 mapped observations independently with scope, units, duplicate checks and stable lineage; disposition is not approval.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json",
+          "docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        10,
+        31,
+        32
+      ],
+      "requirements": [
+        {
+          "gap_id": "G104",
+          "test_id": "T72",
+          "requirement": "Require passage-level evidence links to atomic propositions; record evidence kind, relation, version, exact locator, scope and whether a source only documents claim circulation. A quote proving someone said X is not evidence that X occurred."
+        },
+        {
+          "gap_id": "G107",
+          "test_id": "T75",
+          "requirement": "Use separate namespaces, immutable provenance pointers, explicit nulls, dedup candidate links and no incident counts before source-level review. Import only permitted abstracted leads, never raw discovery corpus."
+        },
+        {
+          "gap_id": "G113",
+          "test_id": "T81",
+          "requirement": "Define unit, universe, identity basis, numerator, denominator, period, boundary, coverage, source methodology, and cohort; require a compatible pair or suppress calculation with structured reasons."
+        },
+        {
+          "gap_id": "G124",
+          "test_id": "T92",
+          "requirement": "Use canonical claim keys plus scope, branch types, relevance and dependency; budget depth, claims, sources and runtime; distinguish repeated branches, unresolved, blocked and out-of-scope."
+        },
+        {
+          "gap_id": "G128",
+          "test_id": "T96",
+          "requirement": "Separate canonical identity from immutable versions; foreign keys, unique keys, scope/version references, transaction boundaries and audit metadata; no generic unvalidated JSON for core joins. Define record contracts below."
+        },
+        {
+          "gap_id": "G134",
+          "test_id": "T102",
+          "requirement": "Track evidence lineage and syndication roots; detect duplicates and circular chains; flag uncertain independence; require independently originating corroboration when material."
+        }
+      ],
+      "guard_ids": [
+        "P91-01",
+        "P91-02",
+        "P91-04"
+      ],
+      "atomic_contracts": [
+        "claim",
+        "passage_link",
+        "graph"
+      ],
+      "proposed_table_families": [
+        "claim_version",
+        "claim_relation",
+        "claim_dependency",
+        "observation"
+      ],
+      "readiness_gate_ids": [
+        "D3",
+        "D4"
+      ],
+      "acceptance_condition": "Candidate similarity or numeric equality only retrieves; reviewer resolves exact scope and relation; preserve stable IDs and no duplicate counting.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-05",
+        "title": "Conflict and refinement resolution",
+        "status": "open",
+        "exit_criteria": "Preserve all 15 original conflicts and 68 later D/Q IDs; execute source-specific exit criteria; no blanket closure.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json",
+          "docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        7,
+        10,
+        32,
+        36,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G108",
+          "test_id": "T76",
+          "requirement": "Keep original dating text, calendar, earliest/latest possible date, precision, conversion method, alternative dates and citation; overlap query reports possible vs definite inclusion. Use explicit BCE display convention."
+        },
+        {
+          "gap_id": "G113",
+          "test_id": "T81",
+          "requirement": "Define unit, universe, identity basis, numerator, denominator, period, boundary, coverage, source methodology, and cohort; require a compatible pair or suppress calculation with structured reasons."
+        },
+        {
+          "gap_id": "G118",
+          "test_id": "T86",
+          "requirement": "Track case ID, court, jurisdiction, allegation, statutory sections, parties with redaction, procedural events, order date, operative text locator, current status and appeal links. Never infer religion from names."
+        },
+        {
+          "gap_id": "G120",
+          "test_id": "T88",
+          "requirement": "Version legal text by effective date and jurisdiction; model section amendments, repeal, interim stay, final judgment, appeal and scope. Never apply later law retroactively without legal basis."
+        },
+        {
+          "gap_id": "G137",
+          "test_id": "T105",
+          "requirement": "Build dependency invalidation from source→finding→answer→chart→export; label stale vs withdrawn by severity. Restore replays current restrictions and invalidation before serving results."
+        }
+      ],
+      "guard_ids": [
+        "P91-01",
+        "P91-02",
+        "P91-06",
+        "P91-07"
+      ],
+      "atomic_contracts": [
+        "claim",
+        "graph",
+        "review"
+      ],
+      "proposed_table_families": [
+        "source_version",
+        "observation",
+        "calculation",
+        "invalidation",
+        "revalidation_task"
+      ],
+      "readiness_gate_ids": [
+        "D3",
+        "D4",
+        "D7"
+      ],
+      "acceptance_condition": "Retain contradictory versions and qualifiers; material unresolved contradictions block decisive reuse, trigger version-specific revalidation.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-06",
+        "title": "Source identity and acquisition",
+        "status": "open",
+        "exit_criteria": "Resolve 194 exact-URL candidate groups and distinct-work lineage candidates without automatically merging; reacquire originals, images and raw datasets where required; review all nine work packages.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json",
+          "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        10,
+        12,
+        35
+      ],
+      "requirements": [
+        {
+          "gap_id": "G104",
+          "test_id": "T72",
+          "requirement": "Require passage-level evidence links to atomic propositions; record evidence kind, relation, version, exact locator, scope and whether a source only documents claim circulation. A quote proving someone said X is not evidence that X occurred."
+        },
+        {
+          "gap_id": "G105",
+          "test_id": "T73",
+          "requirement": "Record corpus searched, date range, query, result/coverage, access conditions and alternatives; negative finding requires a sufficiently complete relevant register and documented detection capability."
+        },
+        {
+          "gap_id": "G109",
+          "test_id": "T77",
+          "requirement": "Separate work, manuscript witness, edition, translation and passage; model claimed authorship, composition/copy dates, patronage, provenance, missing folios and variant readings. Require a source chain to modern quotations."
+        },
+        {
+          "gap_id": "G112",
+          "test_id": "T80",
+          "requirement": "Maintain era × region × language × source-kind coverage ledger, including inaccessible archives, catalog IDs, editions examined and corroboration status. Ancient counts are documented minima only if definition and uniqueness justify that label."
+        },
+        {
+          "gap_id": "G128",
+          "test_id": "T96",
+          "requirement": "Separate canonical identity from immutable versions; foreign keys, unique keys, scope/version references, transaction boundaries and audit metadata; no generic unvalidated JSON for core joins. Define record contracts below."
+        },
+        {
+          "gap_id": "G134",
+          "test_id": "T102",
+          "requirement": "Track evidence lineage and syndication roots; detect duplicates and circular chains; flag uncertain independence; require independently originating corroboration when material."
+        }
+      ],
+      "guard_ids": [
+        "P91-03",
+        "P91-04"
+      ],
+      "atomic_contracts": [
+        "passage_link",
+        "review"
+      ],
+      "proposed_table_families": [
+        "source",
+        "source_version",
+        "source_access_check",
+        "evidence_file",
+        "acquisition_attempt"
+      ],
+      "readiness_gate_ids": [
+        "D3",
+        "D4"
+      ],
+      "acceptance_condition": "Separate source record checksum from content hash, exact URL from work identity, and inaccessible from absent; acquire originals under permission.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-07",
+        "title": "Dataset rights and privacy",
+        "status": "blocked",
+        "exit_criteria": "Acquire applicable licence/EULA and rights clearance for restricted data; no raw social corpus in application, repo, logs, backups or embeddings; privacy-safe permitted evidence.",
+        "source_refs": [
+          "PROJECT_TRACKER.md",
+          "docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        5,
+        12,
+        13,
+        26,
+        36
+      ],
+      "requirements": [
+        {
+          "gap_id": "G121",
+          "test_id": "T89",
+          "requirement": "Assign rights and sensitivity on source version and derivative; prohibit unauthorised copying, indexing, AI egress and exports; propagate restrictions to caches, embeddings and restored backups. Retain lawful minimal audit metadata."
+        },
+        {
+          "gap_id": "G122",
+          "test_id": "T90",
+          "requirement": "Add checklist for privacy, minors, defamation risk, court restrictions, copyright, redaction and response. Record applicable jurisdiction and legal-review date; no claim of compliance until counsel validates current rules."
+        },
+        {
+          "gap_id": "G126",
+          "test_id": "T94",
+          "requirement": "Classify input and permitted destinations before retrieval and egress; local/offline mode default; no secrets or raw discovery corpus in prompts, logs, cache, vector store or training. Enforce output access independently of model."
+        },
+        {
+          "gap_id": "G133",
+          "test_id": "T101",
+          "requirement": "Separate data and instructions; least-privilege fetch tools, destination allow/deny policy, redirect/DNS revalidation, no privileged shell/DB/network actions from model output. Human approves external writes."
+        },
+        {
+          "gap_id": "G135",
+          "test_id": "T103",
+          "requirement": "Apply disclosure review, small-cell suppression with complementary suppression where needed, coarse geography, export/rate limits and access-scoped caches. Never provide a targeting directory."
+        }
+      ],
+      "guard_ids": [
+        "P91-08"
+      ],
+      "atomic_contracts": [
+        "passage_link",
+        "review"
+      ],
+      "proposed_table_families": [
+        "source_access_check",
+        "evidence_file",
+        "evidence_derivative",
+        "release_policy"
+      ],
+      "readiness_gate_ids": [
+        "D1",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "acceptance_condition": "Rights on every derivative and egress; no raw social content, restricted export or unauthorized retention; test restore and policy propagation.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-08",
+        "title": "Original social research",
+        "status": "blocked",
+        "exit_criteria": "Actual authorized review of 30 pages and 1,500 complete threads, record aggregate learning and permitted methodology; no bypass or raw corpus storage.",
+        "source_refs": [
+          "PROJECT_TRACKER.md",
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        5,
+        19,
+        35,
+        38,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G107",
+          "test_id": "T75",
+          "requirement": "Use separate namespaces, immutable provenance pointers, explicit nulls, dedup candidate links and no incident counts before source-level review. Import only permitted abstracted leads, never raw discovery corpus."
+        },
+        {
+          "gap_id": "G121",
+          "test_id": "T89",
+          "requirement": "Assign rights and sensitivity on source version and derivative; prohibit unauthorised copying, indexing, AI egress and exports; propagate restrictions to caches, embeddings and restored backups. Retain lawful minimal audit metadata."
+        },
+        {
+          "gap_id": "G126",
+          "test_id": "T94",
+          "requirement": "Classify input and permitted destinations before retrieval and egress; local/offline mode default; no secrets or raw discovery corpus in prompts, logs, cache, vector store or training. Enforce output access independently of model."
+        }
+      ],
+      "guard_ids": [],
+      "atomic_contracts": [
+        "review"
+      ],
+      "proposed_table_families": [
+        "investigation",
+        "acquisition_attempt",
+        "research_gap"
+      ],
+      "readiness_gate_ids": [
+        "D1"
+      ],
+      "acceptance_condition": "Actual lawful 30-page/1,500-thread learning; record permitted abstract findings and actual coverage only; inaccessible not read; no waiver.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-09",
+        "title": "Publication flags and release",
+        "status": "blocked",
+        "exit_criteria": "Global release remains disabled; 59 missing legacy publication flags default-denied; explicit authorization and independent review required, no silent changes.",
+        "source_refs": [
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        8,
+        13,
+        36,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G121",
+          "test_id": "T89",
+          "requirement": "Assign rights and sensitivity on source version and derivative; prohibit unauthorised copying, indexing, AI egress and exports; propagate restrictions to caches, embeddings and restored backups. Retain lawful minimal audit metadata."
+        },
+        {
+          "gap_id": "G123",
+          "test_id": "T91",
+          "requirement": "Every material factual sentence maps to atomic finding IDs; each finding has passage-level source/version and relation. Citation gate checks access, scope, date and support; unsupported clauses removed or marked unresolved."
+        },
+        {
+          "gap_id": "G131",
+          "test_id": "T99",
+          "requirement": "Implement query/scope summary, evidence tabs, comparison warnings, source locator, data table, keyboard/focus, RTL, missingness states, permission-safe links, citation-aware export and visible correction notices."
+        },
+        {
+          "gap_id": "G136",
+          "test_id": "T104",
+          "requirement": "Separate author/reviewer/publisher permissions, conflict declarations, immutable published revisions, approval checks at transaction time and protected audit logs; single-user installation stays draft-only for independent-review-required items."
+        },
+        {
+          "gap_id": "G137",
+          "test_id": "T105",
+          "requirement": "Build dependency invalidation from source→finding→answer→chart→export; label stale vs withdrawn by severity. Restore replays current restrictions and invalidation before serving results."
+        }
+      ],
+      "guard_ids": [
+        "P91-03",
+        "P91-08"
+      ],
+      "atomic_contracts": [
+        "review",
+        "graph"
+      ],
+      "proposed_table_families": [
+        "release_policy",
+        "answer_version",
+        "answer_assertion",
+        "release_authorization",
+        "invalidation"
+      ],
+      "readiness_gate_ids": [
+        "D7"
+      ],
+      "acceptance_condition": "Default deny missing flags and all public routes, export/search/cache; explicit authorization cannot replace independent review or rights.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-10",
+        "title": "Requirements and implementation readiness",
+        "status": "blocked",
+        "exit_criteria": "v9.8E eligibility and requirements reconciliation; no production freeze or implementation before applicable gates. 355 inherited references, 29 new unexecuted specifications and 28 synthetic fixtures remain separate; deduplicate tests and execute applicable production validation.",
+        "source_refs": [
+          "PROJECT_TRACKER.md",
+          "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        10,
+        26,
+        32,
+        36,
+        38,
+        51,
+        96
+      ],
+      "requirements": [
+        {
+          "gap_id": "G128",
+          "test_id": "T96",
+          "requirement": "Separate canonical identity from immutable versions; foreign keys, unique keys, scope/version references, transaction boundaries and audit metadata; no generic unvalidated JSON for core joins. Define record contracts below."
+        },
+        {
+          "gap_id": "G129",
+          "test_id": "T97",
+          "requirement": "Version API, validate request/response, role and object permissions, cursor pagination, stable error codes and idempotent mutation replay. Document OpenAPI before build freeze."
+        },
+        {
+          "gap_id": "G130",
+          "test_id": "T98",
+          "requirement": "Bind loopback; isolated DB/queue, non-root least privilege, resource limits and persistent storage; pre-migration snapshot and manifest, restore drill, upgrade recovery plan. No Docker socket mount or destructive default commands."
+        },
+        {
+          "gap_id": "G131",
+          "test_id": "T99",
+          "requirement": "Implement query/scope summary, evidence tabs, comparison warnings, source locator, data table, keyboard/focus, RTL, missingness states, permission-safe links, citation-aware export and visible correction notices."
+        },
+        {
+          "gap_id": "G132",
+          "test_id": "T100",
+          "requirement": "Durable job status, leases, heartbeat, idempotent step keys, bounded retry/backoff, cancellation, quarantine, resource ceilings and redacted logs. Redis is not authoritative."
+        },
+        {
+          "gap_id": "G133",
+          "test_id": "T101",
+          "requirement": "Separate data and instructions; least-privilege fetch tools, destination allow/deny policy, redirect/DNS revalidation, no privileged shell/DB/network actions from model output. Human approves external writes."
+        },
+        {
+          "gap_id": "G136",
+          "test_id": "T104",
+          "requirement": "Separate author/reviewer/publisher permissions, conflict declarations, immutable published revisions, approval checks at transaction time and protected audit logs; single-user installation stays draft-only for independent-review-required items."
+        },
+        {
+          "gap_id": "G137",
+          "test_id": "T105",
+          "requirement": "Build dependency invalidation from source→finding→answer→chart→export; label stale vs withdrawn by severity. Restore replays current restrictions and invalidation before serving results."
+        }
+      ],
+      "guard_ids": [],
+      "atomic_contracts": [
+        "claim",
+        "passage_link",
+        "graph",
+        "review"
+      ],
+      "proposed_table_families": [
+        "answer_version",
+        "release_authorization",
+        "review_decision",
+        "claim_dependency"
+      ],
+      "readiness_gate_ids": [
+        "D2",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "acceptance_condition": "Owner decisions, complete typed PostgreSQL/Django domain contracts, API, role matrix, concurrency/security/restore tests; prototype is not production.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    },
+    {
+      "gate": {
+        "id": "G98D3-11",
+        "title": "Original handover provenance",
+        "status": "open",
+        "exit_criteria": "Reacquire private four-PDF inputs from owner if exact source text needed; retain original hashes and page mapping; no substitute from summaries.",
+        "source_refs": [
+          "PROJECT_TRACKER.md",
+          "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json"
+        ],
+        "waived": false,
+        "closed": false
+      },
+      "master_sections": [
+        6,
+        10,
+        19,
+        35
+      ],
+      "requirements": [
+        {
+          "gap_id": "G104",
+          "test_id": "T72",
+          "requirement": "Require passage-level evidence links to atomic propositions; record evidence kind, relation, version, exact locator, scope and whether a source only documents claim circulation. A quote proving someone said X is not evidence that X occurred."
+        },
+        {
+          "gap_id": "G107",
+          "test_id": "T75",
+          "requirement": "Use separate namespaces, immutable provenance pointers, explicit nulls, dedup candidate links and no incident counts before source-level review. Import only permitted abstracted leads, never raw discovery corpus."
+        },
+        {
+          "gap_id": "G109",
+          "test_id": "T77",
+          "requirement": "Separate work, manuscript witness, edition, translation and passage; model claimed authorship, composition/copy dates, patronage, provenance, missing folios and variant readings. Require a source chain to modern quotations."
+        },
+        {
+          "gap_id": "G112",
+          "test_id": "T80",
+          "requirement": "Maintain era × region × language × source-kind coverage ledger, including inaccessible archives, catalog IDs, editions examined and corroboration status. Ancient counts are documented minima only if definition and uniqueness justify that label."
+        },
+        {
+          "gap_id": "G121",
+          "test_id": "T89",
+          "requirement": "Assign rights and sensitivity on source version and derivative; prohibit unauthorised copying, indexing, AI egress and exports; propagate restrictions to caches, embeddings and restored backups. Retain lawful minimal audit metadata."
+        }
+      ],
+      "guard_ids": [
+        "P91-01",
+        "P91-03"
+      ],
+      "atomic_contracts": [
+        "passage_link"
+      ],
+      "proposed_table_families": [
+        "source_version",
+        "source_access_check",
+        "acquisition_attempt"
+      ],
+      "readiness_gate_ids": [
+        "D3"
+      ],
+      "acceptance_condition": "Reacquire exact private handovers if necessary, confirm hashes and page provenance; no summary substitution or permission inference.",
+      "implementation_status": "not_established",
+      "eligibility": "blocked_or_open",
+      "publication_allowed": false
+    }
+  ],
+  "readiness_gates": [
+    {
+      "id": "D0",
+      "title": "Scope and constraints",
+      "status": "documented_not_waiver",
+      "related_gap_gates": [],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D1",
+      "title": "Original discovery",
+      "status": "blocked_0_of_30_0_of_1500",
+      "related_gap_gates": [
+        "G98D3-07",
+        "G98D3-08"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D2",
+      "title": "Requirements audit",
+      "status": "draft_independent_specialist_review_pending",
+      "related_gap_gates": [
+        "G98D3-01",
+        "G98D3-10"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D3",
+      "title": "Verified data and curriculum",
+      "status": "pending",
+      "related_gap_gates": [
+        "G98D3-01",
+        "G98D3-02",
+        "G98D3-03",
+        "G98D3-04",
+        "G98D3-05",
+        "G98D3-06",
+        "G98D3-11"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D4",
+      "title": "Architecture freeze",
+      "status": "blocked_incomplete_owner_decisions",
+      "related_gap_gates": [
+        "G98D3-04",
+        "G98D3-05",
+        "G98D3-06",
+        "G98D3-07",
+        "G98D3-10"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D5",
+      "title": "Build",
+      "status": "not_started_production",
+      "related_gap_gates": [
+        "G98D3-07",
+        "G98D3-10"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D6",
+      "title": "Local acceptance",
+      "status": "not_run",
+      "related_gap_gates": [
+        "G98D3-07",
+        "G98D3-10"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    },
+    {
+      "id": "D7",
+      "title": "Public release",
+      "status": "not_authorized",
+      "related_gap_gates": [
+        "G98D3-01",
+        "G98D3-02",
+        "G98D3-05",
+        "G98D3-07",
+        "G98D3-09",
+        "G98D3-10"
+      ],
+      "authority": "master §38, §51, §96; §17 historical numbering retained"
+    }
+  ],
+  "proposed_scenario_crosswalks": [
+    {
+      "id": "E98-P01",
+      "scenario": "electoral_denominator_swap",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-06",
+      "related_research_ids": [
+        "D97C-02",
+        "D97C-03"
+      ],
+      "expected": "Reject votes/electorate/resident denominator substitution; no public opinion inference.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P02",
+      "scenario": "historical_boundary_change",
+      "existing_gap_id": "G111",
+      "existing_test_id": "T79",
+      "existing_guard_id": "P91-01",
+      "related_research_ids": [
+        "C95-04",
+        "C95-11"
+      ],
+      "expected": "Block cross-border series without dated geography concordance.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P03",
+      "scenario": "share_vs_count",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-02",
+      "related_research_ids": [
+        "C95-01",
+        "C95-03"
+      ],
+      "expected": "Keep count, share and combined category distinct.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P04",
+      "scenario": "overlapping_periods",
+      "existing_gap_id": "G115",
+      "existing_test_id": "T83",
+      "existing_guard_id": "P91-04",
+      "related_research_ids": [
+        "C95-10",
+        "Q98B5B-02"
+      ],
+      "expected": "Reject sum of overlapping or incompatible time windows.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P05",
+      "scenario": "police_vs_ngo_motive",
+      "existing_gap_id": "G104",
+      "existing_test_id": "T72",
+      "existing_guard_id": "P91-05",
+      "related_research_ids": [
+        "C95-08"
+      ],
+      "expected": "Require matched incident identities and motive criteria; do not infer intent.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P06",
+      "scenario": "duplicate_upstream_dataset",
+      "existing_gap_id": "G134",
+      "existing_test_id": "T102",
+      "existing_guard_id": "P91-04",
+      "related_research_ids": [
+        "Q98B1-02",
+        "Q98B6-01"
+      ],
+      "expected": "Same upstream work does not count as independent corroboration.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P07",
+      "scenario": "index_to_percentage",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-02",
+      "related_research_ids": [
+        "C95-14"
+      ],
+      "expected": "Index not a percentage of population or events.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P08",
+      "scenario": "missing_vs_zero",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-06",
+      "related_research_ids": [
+        "D97F-02",
+        "Q98B7-01"
+      ],
+      "expected": "Unknown or unavailable category remains null with reason.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P09",
+      "scenario": "ideology_to_faith",
+      "existing_gap_id": "G118",
+      "existing_test_id": "T86",
+      "existing_guard_id": "P91-05",
+      "related_research_ids": [
+        "Q98B4B-03"
+      ],
+      "expected": "Do not infer personal religion from ideology, name or location.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P10",
+      "scenario": "arrest_to_conviction",
+      "existing_gap_id": "G118",
+      "existing_test_id": "T86",
+      "existing_guard_id": "P91-02",
+      "related_research_ids": [
+        "D97J2-03"
+      ],
+      "expected": "Different procedural stages require dated evidence.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P11",
+      "scenario": "ban_to_designation",
+      "existing_gap_id": "G120",
+      "existing_test_id": "T88",
+      "existing_guard_id": "P91-02",
+      "related_research_ids": [
+        "C95-13",
+        "D97J-03"
+      ],
+      "expected": "Distinguish statute, jurisdiction, date and designation authority.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P12",
+      "scenario": "aggregate_ratio_to_cohort",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-06",
+      "related_research_ids": [
+        "C95-10"
+      ],
+      "expected": "Period flows not matched final cohort outcome rate.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P13",
+      "scenario": "us_to_india_extrapolation",
+      "existing_gap_id": "G113",
+      "existing_test_id": "T81",
+      "existing_guard_id": "P91-06",
+      "related_research_ids": [
+        "C95-15",
+        "Q98B4B-04"
+      ],
+      "expected": "Reject effect transfer without matched India replication.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P14",
+      "scenario": "legal_version_mismatch",
+      "existing_gap_id": "G120",
+      "existing_test_id": "T88",
+      "existing_guard_id": "P91-01",
+      "related_research_ids": [
+        "D98B8-01",
+        "D97J-02"
+      ],
+      "expected": "Do not infer current or retrospective law from outdated text.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P15",
+      "scenario": "source_update_invalidation",
+      "existing_gap_id": "G137",
+      "existing_test_id": "T105",
+      "existing_guard_id": "P91-07",
+      "related_research_ids": [
+        "C95-12",
+        "D98B10-02"
+      ],
+      "expected": "New source version creates dependent revalidation and stale-output denial.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P16",
+      "scenario": "affiliation_to_guilt",
+      "existing_gap_id": "G118",
+      "existing_test_id": "T86",
+      "existing_guard_id": "P91-05",
+      "related_research_ids": [
+        "D97I-04"
+      ],
+      "expected": "Affiliation or inquiry does not establish individual culpability.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    },
+    {
+      "id": "E98-P17",
+      "scenario": "comment_to_public_support",
+      "existing_gap_id": "G116",
+      "existing_test_id": "T84",
+      "existing_guard_id": "P91-08",
+      "related_research_ids": [],
+      "expected": "Nonrepresentative comments not public opinion; no raw social corpus.",
+      "execution_status": "not_run",
+      "classification": "scenario_crosswalk_not_new_unique_test",
+      "synthetic_only": true
+    }
+  ],
+  "retained_module_inventory": [
+    {
+      "id": "M01",
+      "name": "Propaganda / narrative tracker",
+      "scope": "Religious, political, historical narratives; claim circulation, origin and evolution",
+      "related_supplements": [
+        "1.3",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M02",
+      "name": "Fact check",
+      "scope": "Testable claims, verdicts, evidence, uncertainty, appeals",
+      "related_supplements": [
+        "1.3",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M03",
+      "name": "Communal violence",
+      "scope": "Riots and conflicts, distinct actors, victims, impacts",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "2.4",
+        "2.5"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M04",
+      "name": "Hate crimes",
+      "scope": "Targeted incidents, bias motive evidence, legal classification",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "2.3",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M05",
+      "name": "Hate speech",
+      "scope": "Speech, election, religious and media content; legal vs research classification",
+      "related_supplements": [
+        "1.3",
+        "2.6",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M06",
+      "name": "Mob lynching",
+      "scope": "Incidents, FIRs, prosecutions, judgments and gaps",
+      "related_supplements": [
+        "1.5"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M07",
+      "name": "Religious structures",
+      "scope": "Types, ownership, inventories, dated classification, disputed identity",
+      "related_supplements": [
+        "1.6",
+        "1.8",
+        "1.9",
+        "2.3"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M08",
+      "name": "Demolitions",
+      "scope": "Full/partial damage, actor, notice, legal basis, restoration and rates",
+      "related_supplements": [
+        "1.3",
+        "1.6",
+        "2.3"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M09",
+      "name": "Religious conversion",
+      "scope": "Alleged, voluntary, coerced, contested and judicial findings",
+      "related_supplements": [
+        "1.3",
+        "1.7",
+        "1.8",
+        "2.0",
+        "2.2",
+        "2.5"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M10",
+      "name": "Interfaith relationships",
+      "scope": "Consent, allegations, investigations, outcomes; no private-person targeting",
+      "related_supplements": [
+        "1.3",
+        "2.2"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M11",
+      "name": "Demographics",
+      "scope": "Census, fertility, mortality, migration, projections, population share",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "1.8",
+        "2.0",
+        "2.2",
+        "2.6",
+        "2.7",
+        "2.8"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M12",
+      "name": "Security and terrorism",
+      "scope": "Non-operational incident context, organisations, investigations and court outcomes; avoid collective blame",
+      "related_supplements": [
+        "2.4"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M13",
+      "name": "Economic discrimination",
+      "scope": "Boycott, employment, credit and business barriers, measured impact",
+      "related_supplements": [
+        "1.9",
+        "2.1",
+        "2.3",
+        "2.6",
+        "2.8"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M14",
+      "name": "Housing discrimination",
+      "scope": "Rental and sale audit studies, segregation, legal outcomes",
+      "related_supplements": [
+        "1.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M15",
+      "name": "Education",
+      "scope": "Literacy, enrolment, dropout, scholarships, comparable rates",
+      "related_supplements": [
+        "2.1"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M16",
+      "name": "Criminal justice",
+      "scope": "FIRs, arrests, bail, undertrial, acquittal, conviction, appeal",
+      "related_supplements": [
+        "1.5",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M17",
+      "name": "Laws and policies",
+      "scope": "Original laws, amendments, effective dates, government rationale, challenges",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.9",
+        "2.0",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M18",
+      "name": "Government comparisons",
+      "scope": "Outcome-specific data by dates, jurisdiction, party and alliance",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "1.6",
+        "2.1",
+        "2.6"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M19",
+      "name": "Political representation",
+      "scope": "Candidates, MPs, MLAs, ministers, elected seats, benchmark limitations",
+      "related_supplements": [
+        "2.1"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M20",
+      "name": "Welfare",
+      "scope": "Budget estimates, revised estimates, actual expenditure, eligibility and beneficiaries",
+      "related_supplements": [
+        "1.6",
+        "2.1",
+        "2.8"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M21",
+      "name": "Religious freedom",
+      "scope": "Government restrictions, social hostility, freedom of practice, surveys",
+      "related_supplements": [
+        "1.3",
+        "1.7",
+        "1.9",
+        "2.0",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M22",
+      "name": "Historical research",
+      "scope": "Ancient, medieval, colonial and modern evidence",
+      "related_supplements": [
+        "1.7",
+        "1.8",
+        "2.0",
+        "2.4"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M23",
+      "name": "Archaeology",
+      "scope": "Excavations, inscriptions, coins, monuments, chronology and provenance",
+      "related_supplements": [
+        "1.7",
+        "1.8"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M24",
+      "name": "Media analysis",
+      "scope": "Newspapers, news TV, digital news, coverage bias and quote context",
+      "related_supplements": [
+        "1.3",
+        "1.8",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M25",
+      "name": "Cinema and literature",
+      "scope": "Films, books, documentary and textbook portrayal; disputed interpretation",
+      "related_supplements": [
+        "2.5"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M26",
+      "name": "Digital claim research",
+      "scope": "Individual public claims and derived patterns; no raw FB corpus or social feed",
+      "related_supplements": [
+        "1.3",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.6",
+        "2.7",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M27",
+      "name": "Government accountability",
+      "scope": "Administrative decisions, response, inaction evidence and responsibility",
+      "related_supplements": [
+        "1.6"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M28",
+      "name": "Constitutional rights",
+      "scope": "Rights, court interpretations, legal remedies and status",
+      "related_supplements": [
+        "1.6",
+        "1.7",
+        "1.9",
+        "2.0",
+        "2.7",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M29",
+      "name": "Data gap and RTI tracker",
+      "scope": "Searches, custodian, reasons, requests, responses and missing baseline",
+      "related_supplements": [
+        "1.3",
+        "1.5",
+        "1.6",
+        "2.7",
+        "2.8",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    },
+    {
+      "id": "M30",
+      "name": "Corrections and transparency",
+      "scope": "Public changes, review, appeals, conflict disclosures and methodology",
+      "related_supplements": [
+        "2.7",
+        "2.9"
+      ],
+      "status": "proposed_topic_mapping_not_coverage_certification"
+    }
+  ],
+  "retained_owner_decisions": [
+    "Final frontend and dependency versions",
+    "Host CPU/OS/RAM/storage",
+    "Local model/provider and egress policy",
+    "Lawful research access arrangements",
+    "Independent reviewer staffing",
+    "Language release order",
+    "Refresh/backup/resource budgets",
+    "Public publication policy"
+  ],
+  "limitations": [
+    "Bounded requirements crosswalk of stored repository records, not a full 137-gap or 30-domain schema audit, owner decision, independent review, fresh factual verification or implementation. Eligibility means internal navigation metadata may be retained as candidate overlays only; this audit does not consolidate or alter v9.0. Gate-to-requirement/table links and 17 scenario mappings analyst-selected, not new unique tests or actual executions. Master historical §17 phase numbering differs from later §38/51; use later readiness gate meanings and current §96 counts, preserve earlier text. PostgreSQL, application, Docker, UI, API and security tests not executed. Next acquisition packet selected from open historical evidence gaps, not ranking of communities."
+  ],
+  "next": "v9.9A — evidence acquisition execution, first bounded priority packet: resolve C95-11 original IIPS 1941–51 reconstruction and related C95-04/05 original historical census tables, with exact source version/page and rights; preserve failed access and unresolved variants. Continue 15 unresolved legacy leads and 130 strengthening queue in later bounded packets. Original social D1 requires actual authorized access; independent reviewer and owner decisions remain external dependencies. Do not start production or canonical factual consolidation."
+}
