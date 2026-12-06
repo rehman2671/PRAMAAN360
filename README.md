@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Citizenship and personal law evidence audit v4.4](docs/PRAMAAN360_v4.4_Citizenship_Personal_Law_Audit.md) — 16 new unique reviews, one prior blocked record revisited; 65/411 cumulatively reviewed.
+- [Structured legal quality overlay v4.4](docs/PRAMAAN360_v4.4_Citizenship_Personal_Law_Audit.json) — statutory scope, source access, legal dates and 346 unreviewed answers; no release gate waived.
+
 - [Comparative survey and census evidence audit v4.3](docs/PRAMAAN360_v4.3_Comparative_Survey_Census_Audit.md) — 11 additional records reviewed, 49/411 cumulative; historical Pew survey scope and Pakistan census category comparisons.
 - [Structured quality overlay v4.3](docs/PRAMAAN360_v4.3_Comparative_Survey_Census_Audit.json) — two alternate official source locators, 362 unreviewed answers; original research gate unchanged.
 
