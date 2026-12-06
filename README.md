@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v6.6 (6 December 2026)
+## Latest evidence audit — v6.7 (6 December 2026)
+
+- [Monitoring dataset evidence audit v6.7](docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.md) — 11 initial reviews, 338/411 reviewed, 73 unreviewed, 565 cumulative source records; 10 PDF page images; zero independent approvals.
+- [Structured evidence overlay v6.7](docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json) — dataset boundaries, overlap arithmetic, source lineage, discrepancy and remaining IDs; internal only.
+
+## Previous evidence audit — v6.6 (6 December 2026)
 
 - [Media provenance evidence audit v6.6](docs/PRAMAAN360_v6.6_Media_Provenance_Evidence_Audit.md) — 16 initial reviews, 327/411 reviewed, 84 unreviewed, 559 cumulative source records; no original media forensic replication or independent approvals.
 - [Structured evidence overlay v6.6](docs/PRAMAAN360_v6.6_Media_Provenance_Evidence_Audit.json) — source lineage, bounded findings, publisher correction and remaining IDs; internal only.
