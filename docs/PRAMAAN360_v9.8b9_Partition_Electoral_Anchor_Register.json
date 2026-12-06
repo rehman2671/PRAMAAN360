@@ -1,0 +1,707 @@
+{
+  "version": "9.8B.9",
+  "date": "2026-12-07",
+  "base_commit": "c92bbc921a16dda0bb278d98b69fc599ed287783",
+  "input": {
+    "path": "docs/PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json",
+    "sha": "493b589154e2cc8d102cb2cc4c8240ad3a9f603f"
+  },
+  "status": "bounded_electoral_anchor_disposition",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "sources": [
+    {
+      "id": "S97C-01",
+      "title": "Hansard, India (Muslims), 25 March 1946",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1946/mar/25/india-muslims",
+      "locator": "vol 421 cc35–36; Henderson answer and supplement",
+      "access": "primary_transcription_checked",
+      "incoming_ref": "PT:S01",
+      "publication_allowed": false,
+      "current_access": "direct primary transcription, lines14–15"
+    },
+    {
+      "id": "S97C-02",
+      "title": "Hansard, India (Elections), 12 June 1945",
+      "url": "https://hansard.parliament.uk/Commons/1945-06-12/debates/27e80460-0130-44b1-a919-4b691bcc9a1f/India%28Elections%29",
+      "locator": "ministerial reply on electorate and property qualification, line 234",
+      "access": "primary_transcription_checked",
+      "incoming_ref": "PT:S02",
+      "publication_allowed": false,
+      "current_access": "original June12 debate URL and alternate failed; dated index confirms debate identifier only; December6 alternate primary text confirms approximate counts, date not interchangeable"
+    },
+    {
+      "id": "S97C-03",
+      "title": "Hansard, Provincial Legislative Assemblies (Electors), 3 June 1946",
+      "url": "https://api.parliament.uk/historic-hansard//commons/1946/jun/03/provincial-legislative-assemblies",
+      "locator": "vol 423 c1599, answer 29; despite question heading, answer gives Indian Legislative Assembly total",
+      "access": "primary_transcription_checked",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct primary transcription lines14–15"
+    },
+    {
+      "id": "S97C-04",
+      "title": "Michelguglielmo Torri, Partition and Independence, 2013 typescript",
+      "url": "https://www.academia.edu/30610690/PARTITION_AND_INDEPENDENCE_CHAPTER_16_of_A_HISTORY_OF_INDIA_unpublished_2013_",
+      "locator": "chapter 16 pp 4–5, lines 24–34; cites Sho 1998 p221 table VI",
+      "access": "secondary_text_checked",
+      "incoming_ref": "PT:S03",
+      "publication_allowed": false,
+      "current_access": "unpublished author typescript HTML lines18,29–32"
+    },
+    {
+      "id": "S97C-05",
+      "title": "Qasmi and Robb, Introduction, Muslims against the Muslim League",
+      "url": "https://www.cambridge.org/core/books/muslims-against-the-muslim-league/introduction/938F636F0DEA0E6255AE0EC091970DC0",
+      "locator": "publisher summary, lines 489–494; print 2017, online 2018, DOI 10.1017/9781316711224.001",
+      "access": "secondary_summary_checked",
+      "incoming_ref": "PT:S05",
+      "publication_allowed": false,
+      "current_access": "direct chapter failed; publisher indexed summary and alternate publisher excerpt PDF pages2–3 visually inspected"
+    },
+    {
+      "id": "S97C-06",
+      "title": "British Library, official election returns 1945–46, New Delhi 1948",
+      "url": "https://searcharchives.bl.uk/catalog/040-000146414",
+      "locator": "IOR/V/27/111/1; catalogue, 1 volume; digitised content field empty",
+      "access": "catalogue_only",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct catalogue failed; indexed shelfmark/title matched"
+    },
+    {
+      "id": "S97C-07",
+      "title": "India Office, Return Showing the Results of Elections in India 1937",
+      "url": "https://books.google.com/books/about/East_India_constitutional_Reforms_electi.html?id=wWgFAAAAMAAJ",
+      "locator": "HMSO 1937, 117 pp; bibliographic record, not data",
+      "access": "catalogue_only",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "bibliographic HTML lines13–19,42–48; no tables"
+    },
+    {
+      "id": "S97C-08",
+      "title": "Government of India Central Legislative Assembly return, Wikimedia file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Return_showing_the_Results_of_Elections_to_the_Central_Legislative_Assembly.pdf",
+      "locator": "26 page scan metadata; file download inaccessible; central only per uploader",
+      "access": "catalogue_only",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct Wikimedia page failed; no file acquired"
+    },
+    {
+      "id": "S97C-09",
+      "title": "I H Qureshi, The Struggle for Pakistan (1965)",
+      "url": "https://drpathan.com/wp-content/uploads/2025/04/The_Struggle_for_Pakistan-Ishtiaq_Husain_Qureshi_1965_cs.pdf#page=248",
+      "locator": "indexed passage on central vote share; PDF open failed, no page screenshot",
+      "access": "indexed_secondary_only",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct PDF failed; search-index p248 passage only"
+    },
+    {
+      "id": "S97C-10",
+      "title": "Nehru Archive, The Proposal for a Plebiscite, 6 April 1946",
+      "url": "https://nehruarchive.in/documents/the-proposal-for-a-plebiscite-6-april-1946-37d5j",
+      "locator": "BBC interview, The Hindu 10 April 1946, Selected Works first series vol 15 pp129–132; footnote 3 reports Jinnah's objection",
+      "access": "primary_reproduction_checked",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct edited primary transcription lines119–122 and footnote3 lines168–173"
+    },
+    {
+      "id": "S97C-11",
+      "title": "Cassan, Iyer, Mirza, Enfranchisement, Political Participation, and Political Competition",
+      "url": "https://www.icpsr.umich.edu/sites/jeh/view/studies/198342/versions/V1",
+      "locator": "replication study 198342 V1 indexed; landing page loading only; data not downloaded",
+      "access": "dataset_lead_only",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "direct study page failed; indexed alternate catalogue and DOI lead only, no data"
+    },
+    {
+      "id": "S97C-12",
+      "title": "IGNOU, Towards Independence 1945–1947, Unit 19",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/89730/1/Unit-19.pdf#page=9",
+      "locator": "incoming handover PT:S06; PDF open failed; not newly checked",
+      "access": "blocked_access",
+      "incoming_ref": "PT:S06",
+      "publication_allowed": false,
+      "current_access": "direct PDF failed; indexed p9 passage only"
+    },
+    {
+      "id": "A98B9-01",
+      "title": "Hansard India (Elections), 6 December 1945 as displayed",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1945/dec/06/india-elections",
+      "access": "primary_transcription",
+      "anchor": "vol416 cc2643–62 as displayed, lines226–227",
+      "note": "Approximate electorates and property qualification; original June12 locator not reopened, displayed date and volume need reconciliation.",
+      "publication_allowed": false
+    },
+    {
+      "id": "A98B9-02",
+      "title": "Hansard 12 June 1945 sitting index",
+      "url": "https://hansard.parliament.uk/Commons/1945-06-12",
+      "access": "indexed official catalogue",
+      "anchor": "Volume416, India (Elections), item11 id27e80460-0130-44b1-a919-4b691bcc9a1f",
+      "publication_allowed": false
+    },
+    {
+      "id": "A98B9-03",
+      "title": "Cambridge publisher excerpt, Qasmi and Robb introduction",
+      "url": "https://assets.cambridge.org/97811071/66639/excerpt/9781107166639_excerpt.pdf#page=2",
+      "access": "publisher PDF text and page images",
+      "anchor": "printed pp2–3, PDF indexes1–2, lines25–47",
+      "lineage": [
+        "S97C-05"
+      ],
+      "publication_allowed": false
+    },
+    {
+      "id": "A98B9-04",
+      "title": "Ayesha Jalal, The Sole Spokesman, 1985",
+      "url": "https://sanipanhwar.com/reproducedby/the_sole_spokesman_jinnah_the_muslim-ayesha_jalal-1985.pdf#page=195",
+      "access": "indexed secondary only",
+      "anchor": "indexed pp195–196 (PDF page fragments), footnote180, 86.7% central",
+      "publication_allowed": false
+    },
+    {
+      "id": "A98B9-05",
+      "title": "ICPSR replication study 198342 V1 alternate catalogue",
+      "url": "https://www.icpsr.umich.edu/sites/icpsr/view/studies/198342/versions/V1",
+      "access": "indexed catalogue",
+      "anchor": "study 198342 V1, DOI 10.3886/E198342V1 also indexed in Cambridge paper",
+      "lineage": [
+        "S97C-11"
+      ],
+      "publication_allowed": false
+    }
+  ],
+  "reviews": [
+    {
+      "observation_id": "O97C-01",
+      "original_source_ids": [
+        "S97C-01"
+      ],
+      "original_value": 92000000,
+      "reviewed_value": 92000000,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-01"
+      ],
+      "anchor": "vol421 cc35–36, line14",
+      "note": "Approximate 1941 all-India population, not electors.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-02",
+      "original_source_ids": [
+        "S97C-01"
+      ],
+      "original_value": 185,
+      "reviewed_value": 185,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-01"
+      ],
+      "anchor": "line15",
+      "note": "Five provinces with complete results as of 25 March; not final all-India total.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-03",
+      "original_source_ids": [
+        "S97C-01"
+      ],
+      "original_value": 48,
+      "reviewed_value": 48,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-01"
+      ],
+      "anchor": "line15",
+      "note": "Other candidates' partition positions expressly unknown to minister.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-04",
+      "original_source_ids": [
+        "S97C-02"
+      ],
+      "original_value": 1500000,
+      "reviewed_value": 1500000,
+      "status": "alternate_primary_value_match_date_unresolved",
+      "reviewed_source_ids": [
+        "A98B9-01",
+        "A98B9-02"
+      ],
+      "anchor": "December6 displayed debate lines226–227; June12 indexed item11",
+      "note": "1.5m approximate all-class central electorate. Original June12 text inaccessible; original date anchor not confirmed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-05",
+      "original_source_ids": [
+        "S97C-02"
+      ],
+      "original_value": 30000000,
+      "reviewed_value": 30000000,
+      "status": "alternate_primary_value_match_date_unresolved",
+      "reviewed_source_ids": [
+        "A98B9-01",
+        "A98B9-02"
+      ],
+      "anchor": "December6 displayed debate lines226–227",
+      "note": "More than 30m provincial electors, not exact; lower-bound wording retained, original June date anchor unconfirmed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-06",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 1610692,
+      "reviewed_value": 1610692,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "vol423 c1599 line14",
+      "note": "All-class Indian Legislative Assembly electorate despite provincial question heading.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-07",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 1033346,
+      "reviewed_value": 1033346,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "Contested constituency electorate, not full roll.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-08",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 539881,
+      "reviewed_value": 539881,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "Corrected total, supersedes earlier answer.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-09",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 583351,
+      "reviewed_value": 583351,
+      "status": "primary_reported_correction_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "Earlier May6 answer cited by June3 reply; original May6 not obtained.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-10",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 155000000,
+      "reviewed_value": 155000000,
+      "status": "primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "Rough British India over-20 estimate from 1941; not all adult population.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-11",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 1.0391561290322582,
+      "reviewed_value": 1.0391561290322582,
+      "status": "derived_arithmetic_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "1.039156%, reported rounded 1.04%; approximate cross-time denominator.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-12",
+      "original_source_ids": [
+        "S97C-03"
+      ],
+      "original_value": 52.24590795338637,
+      "reviewed_value": 52.24590795338637,
+      "status": "derived_arithmetic_match",
+      "reviewed_source_ids": [
+        "S97C-03"
+      ],
+      "anchor": "line15",
+      "note": "52.2459%; votes divided by contested roll, not all electorate turnout.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-13",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 6084072,
+      "reviewed_value": 6084072,
+      "status": "secondary_text_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "printed p4–5 line32, cites Sho1998 p221 tableVI",
+      "note": "Unpublished typescript; original table not checked.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-14",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 4547158,
+      "reviewed_value": 4547158,
+      "status": "secondary_text_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line32",
+      "note": "Same tally, votes not unique people.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-15",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 1536914,
+      "reviewed_value": 1536914,
+      "status": "derived_provisional_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line32",
+      "note": "Difference of reported totals, not distinct persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-16",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 74.73872761532078,
+      "reviewed_value": 74.73872761532078,
+      "status": "derived_provisional_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line32",
+      "note": "Vote share conditional on secondary reported numbers.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-17",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 425,
+      "reviewed_value": 425,
+      "status": "secondary_text_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line31",
+      "note": "425 reported; alternative seat totals have different scope and possible errors; no canonical selection.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-18",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 492,
+      "reviewed_value": 492,
+      "status": "secondary_text_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line31",
+      "note": "492 reported; original returns needed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-19",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 97,
+      "reviewed_value": 97,
+      "status": "source_internal_conflict_retained",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line31",
+      "note": "Printed 97% conflicts with 425/492.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-20",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 86.3821138211382,
+      "reviewed_value": 86.3821138211382,
+      "status": "derived_provisional_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line31",
+      "note": "86.3821% conditional on reported counts, not corrected primary statistic.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-21",
+      "original_source_ids": [
+        "S97C-01",
+        "S97C-04"
+      ],
+      "original_value": 4.942563043478261,
+      "reviewed_value": 4.942563043478261,
+      "status": "arithmetic_not_opinion_retained",
+      "reviewed_source_ids": [
+        "S97C-01",
+        "S97C-04"
+      ],
+      "anchor": "Hansard line14; typescript line32",
+      "note": "4.94256% is a cross-period/geography ratio of votes to population; invalid opinion estimate.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-22",
+      "original_source_ids": [
+        "S97C-09",
+        "S97C-12"
+      ],
+      "original_value": 86.6,
+      "reviewed_value": 86.6,
+      "status": "indexed_secondary_match",
+      "reviewed_source_ids": [
+        "S97C-09",
+        "S97C-12"
+      ],
+      "anchor": "Qureshi indexed p248; IGNOU indexed p9",
+      "note": "86.6% reported; full PDFs inaccessible; underlying denominators not retrieved; variant Jalal 86.7% indexed only.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-23",
+      "original_source_ids": [
+        "S97C-04"
+      ],
+      "original_value": 90,
+      "reviewed_value": 90,
+      "status": "secondary_text_match",
+      "reviewed_source_ids": [
+        "S97C-04"
+      ],
+      "anchor": "line29",
+      "note": "90% reported rounded; exact denominator not established.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-24",
+      "original_source_ids": [
+        "S97C-05"
+      ],
+      "original_value": "April 1940 conference opposed League demand",
+      "reviewed_value": "April 1940 conference opposed League demand",
+      "status": "publisher_excerpt_image_match",
+      "reviewed_source_ids": [
+        "A98B9-03"
+      ],
+      "anchor": "printed p2, index1; notes4–9; p3 index2",
+      "note": "Organized opposition documented, not its population prevalence; same work as original chapter.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-25",
+      "original_source_ids": [
+        "S97C-10"
+      ],
+      "original_value": "Nehru proposed plebiscite after British withdrawal",
+      "reviewed_value": "Nehru proposed plebiscite after British withdrawal",
+      "status": "edited_primary_transcription_match",
+      "reviewed_source_ids": [
+        "S97C-10"
+      ],
+      "anchor": "6 Apr1946 interview lines119–120, source note1 lines152–159",
+      "note": "Proposal after British withdrawal, not completed plebiscite; Jinnah objection to NWFP election in editorial footnote3 is attributed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97C-26",
+      "original_source_ids": [
+        "S97C-01",
+        "S97C-02",
+        "S97C-03",
+        "S97C-04"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "missingness_retained",
+      "reviewed_source_ids": [
+        "S97C-01",
+        "S97C-03",
+        "S97C-04"
+      ],
+      "anchor": "scope of reopened records",
+      "note": "No representative all-India opinion estimate established; neither nonvoters nor votes establish individual motives.",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "counts": {
+    "primary_transcription_match": 7,
+    "alternate_primary_value_match_date_unresolved": 2,
+    "primary_reported_correction_match": 1,
+    "derived_arithmetic_match": 2,
+    "secondary_text_match": 5,
+    "derived_provisional_match": 3,
+    "source_internal_conflict_retained": 1,
+    "arithmetic_not_opinion_retained": 1,
+    "indexed_secondary_match": 1,
+    "publisher_excerpt_image_match": 1,
+    "edited_primary_transcription_match": 1,
+    "missingness_retained": 1
+  },
+  "checks": {
+    "queue26": true,
+    "unique_ids": true,
+    "anchors": true,
+    "values_match_at_scoped_level": true,
+    "correction_delta": true,
+    "contested_bound": true,
+    "central_ratio_rounds": true,
+    "vote_partition": true,
+    "seat_conflict_reproduced": true,
+    "missingness": true,
+    "release_denied": true
+  },
+  "visual_checks": {
+    "successful": [
+      {
+        "source": "A98B9-03",
+        "indexes": [
+          1,
+          2
+        ]
+      }
+    ],
+    "failed": [],
+    "note": "Other PDF locators failed before document retrieval; no screenshot possible."
+  },
+  "retained_discrepancies": [
+    {
+      "id": "D97C-01",
+      "type": "explicit_correction",
+      "earlier": "O97C-09",
+      "later": "O97C-08",
+      "delta": 43470,
+      "status": "correction_reported_in_primary_answer"
+    },
+    {
+      "id": "D97C-02",
+      "type": "internal_arithmetic_conflict",
+      "reported": "O97C-19",
+      "calculated": "O97C-20",
+      "status": "underlying_counts_unverified"
+    },
+    {
+      "id": "D97C-03",
+      "type": "secondary_central_share_variants",
+      "observations": [
+        "O97C-22",
+        "O97C-23"
+      ],
+      "status": "open_original_returns_needed"
+    }
+  ],
+  "retained_gaps": [
+    "Original 99% occurrence provenance",
+    "1937 and 1945–46 full returns, Muslim-specific electors, contested/uncontested seats, party and boundary mapping",
+    "Sho 1998 table VI and exact central numerator denominator",
+    "Replication data actually downloaded and reconciled",
+    "Individual opposition movement statements and membership histories, no inference about all non-voters",
+    "Province-specific plebiscites distinguish from election and all-India public opinion"
+  ],
+  "new_discrepancy_candidates": [
+    {
+      "id": "D98B9-01",
+      "issue": "Original June12 1945 Hansard debate inaccessible; official dated index links original identifier, while accessible historic Hansard labels equivalent 1.5m/over30m statement 6 Dec1945 but vol416. Date/edition mapping unresolved.",
+      "status": "alternate_value_support_not_original_date_confirmation"
+    },
+    {
+      "id": "D98B9-02",
+      "issue": "Publisher excerpt Qasmi/Robb p3 reports 453/524 combined central/provincial seats and impossible Bihar 40/34; IGNOU indexed p9 442/509 provincial; Torri 425/492 provincial. Different scopes and apparent error; no harmonized count.",
+      "status": "unresolved_scope_and_transcription_candidates"
+    },
+    {
+      "id": "D98B9-03",
+      "issue": "Central share 86.6% Qureshi and IGNOU indexed, 86.7% Jalal indexed, 90% Torri text. Retain existing D97C-03, new indexed lead not independent validation; originals needed.",
+      "status": "open"
+    }
+  ],
+  "limitations": [
+    "Only two Cambridge publisher excerpt pages visually inspected; not primary election returns. Original June1945 debate, May1946 correction predecessor, British Library original, central scan, Qureshi and IGNOU PDFs, and ICPSR data inaccessible or not acquired.",
+    "No original Sho table, representative opinion measure or complete constituency dataset; source-reported counts are provisional. Original PT handover not reopened.",
+    "No new parent mappings, canonical records, independent approvals or release authorization. All prior research gaps preserved."
+  ],
+  "next": "v9.8B.10: v9.7B modern minority evidence (35 rows); read exact B manifest from tracker before audit, then remaining A (41 rows). Keep W02 electoral original returns, scope and historical opinion gaps open; mandatory v9.8C–E and consolidation block retained."
+}

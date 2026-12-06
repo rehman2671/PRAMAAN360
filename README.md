@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.8 (7 December 2026)
+## Start here — research checkpoint v9.8B.9 (7 December 2026)
+
+- [Partition electoral anchor audit](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Register.json) — 26 C rows dispositioned; next v9.8B.10; consolidation blocked.
 
 - [Historical harm anchor audit](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Register.json) — 32 D rows dispositioned; next v9.8B.9; consolidation blocked.
 

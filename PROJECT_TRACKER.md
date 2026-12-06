@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.8 | checkpoint CP-024.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.9 | checkpoint CP-025.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -174,6 +174,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b8_Historical_Harm_Anchor_Register.json): 32 D rows dispositioned, 16 numeric source matches, 8/8 structural/arithmetic checks. Alternate full treaty text recovered, original MEA inaccessible; ten screenshots failed. D98B8-01 legal expiry/repeal distinction retained as provisional. Cumulative v9.7 disposition coverage 357/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.9** — v9.7C Partition electoral evidence (26 rows); W03 original acquisition gaps, all earlier gates and consolidation block retained.
+
+## v9.8B.9 Partition electoral checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Register.json): 26 C rows dispositioned; 2 Cambridge publisher excerpt images checked, 11/11 structural/arithmetic checks. June/December Hansard date mapping, seat counts and central vote share variants remain unresolved; no population opinion inference. Cumulative v9.7 disposition coverage 383/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.10** — v9.7B (35 rows), then A (41). Read exact B manifest and preserve original-return acquisition gaps, all earlier gates and consolidation block.
 
 ## Mandatory handoff workflow
 
