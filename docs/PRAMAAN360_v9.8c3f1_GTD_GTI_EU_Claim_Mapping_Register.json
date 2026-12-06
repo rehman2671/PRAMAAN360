@@ -1,0 +1,4259 @@
+{
+  "version": "9.8C.3f.1",
+  "date": "2026-12-07 IST",
+  "base_commit": "7dddc885f57c7260c9bf5e04403b88f4aaf1e29f",
+  "status": "bounded_candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json",
+      "sha": "556ad732b8b3ad9a1ae0a79d99b04e9fe7f629e5"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3e_Comparative_Minority_Claim_Mapping_Register.json",
+      "sha": "35bc7db1a896301d4029d82e9b498d4cf0de795a"
+    },
+    {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "sha": "27b5613c6c7ce543744648161055658d193f1b6f"
+    }
+  ],
+  "counts": {
+    "rows": 51,
+    "G_dispositioned": 51,
+    "G_pending": 26,
+    "cumulative_dispositioned": 246,
+    "remaining_dispositions": 80,
+    "total_unapproved_parent_gaps": 326,
+    "parent_candidate_links": 81,
+    "atomic_links": 31,
+    "narrative_links": 56,
+    "canonical_answer_candidate_links": 25,
+    "exact_canonical_locator_matches": 0,
+    "numeric_comparisons": 10,
+    "approved_assignments": 0,
+    "approved_merges": 0,
+    "checks_passed": 17
+  },
+  "checks": [
+    {
+      "name": "51 unique G rows",
+      "passed": true
+    },
+    {
+      "name": "all originally queued",
+      "passed": true
+    },
+    {
+      "name": "parent IDs resolve",
+      "passed": true
+    },
+    {
+      "name": "atomic refs resolve",
+      "passed": true
+    },
+    {
+      "name": "narrative refs resolve",
+      "passed": true
+    },
+    {
+      "name": "answer and review refs resolve",
+      "passed": true
+    },
+    {
+      "name": "anchor refs resolve",
+      "passed": true
+    },
+    {
+      "name": "80 pending disjoint",
+      "passed": true
+    },
+    {
+      "name": "26 G and 54 H pending",
+      "passed": true
+    },
+    {
+      "name": "30 exact numerical atomic matches",
+      "passed": true
+    },
+    {
+      "name": "all scoped atomic IDs represented",
+      "passed": true
+    },
+    {
+      "name": "all ten aggregate arithmetic comparisons",
+      "passed": true
+    },
+    {
+      "name": "zero distinct from unknown",
+      "passed": true
+    },
+    {
+      "name": "other-form source refinement retained",
+      "passed": true
+    },
+    {
+      "name": "GTI typo and EU version discrepancy retained",
+      "passed": true
+    },
+    {
+      "name": "GTD rights gate remains",
+      "passed": true
+    },
+    {
+      "name": "all approval flags false",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97G-01",
+      "observation": {
+        "id": "O97G-01",
+        "claim": "GTD main period",
+        "value": "1970–2020",
+        "unit": "coverage",
+        "scope": "event-level 1993 missing",
+        "source_ids": [
+          "S97G-01",
+          "S97G-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START download list item3; FAQ 1993 section",
+      "anchor_source_ids": [
+        "S97G-01",
+        "S97G-02"
+      ],
+      "anchor_note": "1970–2020 download, event-level 1993 gap retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-004",
+          "original_question": "GTD 1993 missing event-level data and harmonization",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "coverage_candidate",
+      "rationale": "Main download coverage; 1993 event records missing.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-02",
+      "observation": {
+        "id": "O97G-02",
+        "claim": "GTD additional period",
+        "value": "Jan–Jun 2021",
+        "unit": "coverage",
+        "scope": "partial year",
+        "source_ids": [
+          "S97G-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START download list item4",
+      "anchor_source_ids": [
+        "S97G-02"
+      ],
+      "anchor_note": "Partial year; not annual total.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-004",
+          "original_question": "GTD 1993 missing event-level data and harmonization",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "partial_period_candidate",
+      "rationale": "Additional half-year download, not full year.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-03",
+      "observation": {
+        "id": "O97G-03",
+        "claim": "GTD 1993 event count",
+        "value": null,
+        "unit": "unknown",
+        "scope": "event-level data missing, country aggregates recovered separately",
+        "source_ids": [
+          "S97G-01"
+        ],
+        "status": "missing_event_level",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "START FAQ 1993 section lines44–46",
+      "anchor_source_ids": [
+        "S97G-01"
+      ],
+      "anchor_note": "Lost event records; separately recovered country aggregates do not reconstruct events.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-004",
+          "original_question": "GTD 1993 missing event-level data and harmonization",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0210",
+          "relation": "same_missingness_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_missingness_candidate",
+      "rationale": "Lost event-level data, recovered country aggregates cannot recreate events.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-04",
+      "observation": {
+        "id": "O97G-04",
+        "claim": "GTD inclusion",
+        "value": "attempted acts; no foiled unattempted plots; non-state actors",
+        "unit": "definition",
+        "scope": "not comprehensive insurgency or state violence",
+        "source_ids": [
+          "S97G-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START FAQ lines77–94",
+      "anchor_source_ids": [
+        "S97G-01"
+      ],
+      "anchor_note": "Attempted acts only; failed attacks included, unattempted plots excluded; non-state actors; not comprehensive insurgency dataset.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-004",
+          "original_question": "GTD 1993 missing event-level data and harmonization",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-044",
+          "original_question": "Q23 all riots/hate crime/state violence classified as terrorism",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0226",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "definition_candidate",
+      "rationale": "GTD inclusion distinct from Europol and state-violence or insurgency coverage.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-05",
+      "observation": {
+        "id": "O97G-05",
+        "claim": "GTD redistribution",
+        "value": "raw redistribution prohibited by stated terms",
+        "unit": "license",
+        "scope": "review actual EULA before ingestion or sharing",
+        "source_ids": [
+          "S97G-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_terms_summary_match_EULA_unread",
+      "anchor": "START FAQ line32; download list EULA link",
+      "anchor_source_ids": [
+        "S97G-01"
+      ],
+      "anchor_note": "Publisher FAQ prohibits raw redistribution for commercial/noncommercial use; EULA PDF inaccessible; no ingestion/redistribution authorization inferred.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-004",
+          "original_question": "GTD 1993 missing event-level data and harmonization",
+          "relation": "method_or_gap_context_only"
+        },
+        {
+          "id": "INT95-TR-046",
+          "original_question": "Outstanding global, India, media and quality gaps",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0228",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "license_context_no_direct_parent",
+      "rationale": "FAQ summary, full EULA unread; rights clearance remains mandatory.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-06",
+      "observation": {
+        "id": "O97G-06",
+        "claim": "GTI 2025 incidents",
+        "value": 2944,
+        "unit": "incidents",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p2 executive summary, index3",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_aggregate_candidate",
+      "rationale": "Global report scope and edition, no raw replication.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-07",
+      "observation": {
+        "id": "O97G-07",
+        "claim": "GTI 2025 deaths",
+        "value": 5582,
+        "unit": "persons",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p2 executive summary, index3",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_aggregate_candidate",
+      "rationale": "Aggregate report-scope outcome, no event-level reconstruction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-08",
+      "observation": {
+        "id": "O97G-08",
+        "claim": "GTI 2025 countries improved",
+        "value": 81,
+        "unit": "countries",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p2 executive summary, index3",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_aggregate_candidate",
+      "rationale": "Country count, not individuals.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-09",
+      "observation": {
+        "id": "O97G-09",
+        "claim": "GTI 2025 countries deteriorated",
+        "value": 19,
+        "unit": "countries",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p2 executive summary, index3",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_aggregate_candidate",
+      "rationale": "Country count, not individuals.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-10",
+      "observation": {
+        "id": "O97G-10",
+        "claim": "GTI 2025 IS and affiliates attributed incidents",
+        "value": 488,
+        "unit": "incidents",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p16 Changes in 2025, index17",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-006",
+          "original_question": "IS network share versus all Islamist events",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0189",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "attributed_network_candidate",
+      "rationale": "Specific network attribution, not all ideological events or personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-11",
+      "observation": {
+        "id": "O97G-11",
+        "claim": "GTI 2025 country coverage",
+        "value": 163,
+        "unit": "countries",
+        "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p85 opening paragraph, index86",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "2026 edition report-scope measurement; no raw dataset replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "coverage_candidate",
+      "rationale": "Report country universe distinct from other indices.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-12",
+      "observation": {
+        "id": "O97G-12",
+        "claim": "GTI attributed IS share",
+        "value": 16.57608695652174,
+        "unit": "percent",
+        "scope": "not all Islamist incidents or personal religion; unknown attribution remains",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "GTI 2026 printed p16 Changes in 2025, index17",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "Derived share of recorded incidents attributed to specified organisation and affiliates, not religious identity; unknown attribution remains.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-006",
+          "original_question": "IS network share versus all Islamist events",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0189",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "derived_attribution_share",
+      "rationale": "Share of recorded incidents; remaining attribution unknown.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-13",
+      "observation": {
+        "id": "O97G-13",
+        "claim": "GTI time weighting",
+        "value": "16:8:4:2:1",
+        "unit": "weights",
+        "scope": "current year and four preceding years; distinct from SHI/GRI",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p85 Table C.3, index86",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "Five-year impact weights; not population rate; no SHI/GRI combination.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-043",
+          "original_question": "Q22 index score equals percentage of terrorists",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0225",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "index_method_candidate",
+      "rationale": "Weighted impact index, not population percentage.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-14",
+      "observation": {
+        "id": "O97G-14",
+        "claim": "GTI indicator weighting",
+        "value": "incidents 1, fatalities 3, injuries 0.5, hostages 0.5",
+        "unit": "weights",
+        "scope": "Table C.1; Table C.2 duplicates injuries label, do not infer new indicator",
+        "source_ids": [
+          "S97G-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "GTI 2026 printed p85 Table C.1, C.2 and explanatory text, index86",
+      "anchor_source_ids": [
+        "S97G-03"
+      ],
+      "anchor_note": "C.2 duplicates injuries label; C.1 and prose identify hostages fourth. Preserve published inconsistency.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-005",
+          "original_question": "GTI 2026 data-year 2025 aggregate",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-043",
+          "original_question": "Q22 index score equals percentage of terrorists",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0188",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0225",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "index_method_conflict_retained",
+      "rationale": "C.2 repeated label; C.1 and prose specify intended fourth component; preserve discrepancy.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-15",
+      "observation": {
+        "id": "O97G-15",
+        "claim": "EU 2023 all attacks",
+        "value": 120,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "source_total_candidate",
+      "rationale": "Same edition aggregate, not sum of independent measures; includes completed, failed and foiled.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-16",
+      "observation": {
+        "id": "O97G-16",
+        "claim": "EU 2023 jihadist",
+        "value": 14,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0174",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-17",
+      "observation": {
+        "id": "O97G-17",
+        "claim": "EU 2023 left/anarchist",
+        "value": 32,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0175",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-18",
+      "observation": {
+        "id": "O97G-18",
+        "claim": "EU 2023 right-wing",
+        "value": 2,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0176",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-19",
+      "observation": {
+        "id": "O97G-19",
+        "claim": "EU 2023 separatist",
+        "value": 70,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0177",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-20",
+      "observation": {
+        "id": "O97G-20",
+        "claim": "EU 2023 other/unspecified",
+        "value": 2,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "arithmetic_residual_not_label_verified",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_anchor_refined",
+      "anchor": "TE-SAT 2024 summary printed p3, index2, other-form paragraph",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Two other-form records explicitly supported (one failed and one foiled); former residual now category supported; combined other/not specified heading, do not infer an additional unspecified record.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0178",
+          "relation": "same_value_anchor_refined"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_value_anchor_refined",
+      "rationale": "Two other-form records now directly anchored; no extra unspecified record.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-21",
+      "observation": {
+        "id": "O97G-21",
+        "claim": "EU 2023 completed",
+        "value": 98,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0189",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-22",
+      "observation": {
+        "id": "O97G-22",
+        "claim": "EU 2023 failed",
+        "value": 9,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0190",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-23",
+      "observation": {
+        "id": "O97G-23",
+        "claim": "EU 2023 foiled",
+        "value": 13,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Aggregate Member State reporting; category is not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0191",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-24",
+      "observation": {
+        "id": "O97G-24",
+        "claim": "EU 2023 all arrests",
+        "value": 426,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Arrest flow for terrorist offences, not convictions or cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0192",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-25",
+      "observation": {
+        "id": "O97G-25",
+        "claim": "EU 2023 jihadist arrests",
+        "value": 334,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Arrest flow for terrorist offences, not convictions or cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0193",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-26",
+      "observation": {
+        "id": "O97G-26",
+        "claim": "EU 2023 jihadist incident share",
+        "value": 11.666666666666666,
+        "unit": "percent",
+        "scope": "denominator includes completed, failed and foiled",
+        "source_ids": [
+          "S97G-04"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "TE-SAT 2024 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-04"
+      ],
+      "anchor_note": "Derived from all reported incidents including failed/foiled; not individual religion.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-027",
+          "original_question": "Q06 EU share increase means number doubled",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0210",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_share_candidate",
+      "rationale": "Share of all reported statuses, not personal religion; denominator change matters.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-27",
+      "observation": {
+        "id": "O97G-27",
+        "claim": "EU 2024 all attacks",
+        "value": 58,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "source_total_candidate",
+      "rationale": "Same edition aggregate, not sum of independent measures; includes completed, failed and foiled.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-28",
+      "observation": {
+        "id": "O97G-28",
+        "claim": "EU 2024 jihadist",
+        "value": 24,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0179",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-29",
+      "observation": {
+        "id": "O97G-29",
+        "claim": "EU 2024 left/anarchist",
+        "value": 21,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0180",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-30",
+      "observation": {
+        "id": "O97G-30",
+        "claim": "EU 2024 right-wing",
+        "value": 1,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0181",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-31",
+      "observation": {
+        "id": "O97G-31",
+        "claim": "EU 2024 separatist",
+        "value": 4,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0182",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-32",
+      "observation": {
+        "id": "O97G-32",
+        "claim": "EU 2024 other/unspecified",
+        "value": 8,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0183",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-33",
+      "observation": {
+        "id": "O97G-33",
+        "claim": "EU 2024 completed",
+        "value": 34,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0194",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-34",
+      "observation": {
+        "id": "O97G-34",
+        "claim": "EU 2024 failed",
+        "value": 5,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0195",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-35",
+      "observation": {
+        "id": "O97G-35",
+        "claim": "EU 2024 foiled",
+        "value": 19,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Aggregate Member State reporting, 2024 period; no case-level replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0196",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-36",
+      "observation": {
+        "id": "O97G-36",
+        "claim": "EU 2024 all arrests",
+        "value": 449,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Arrest flow, not matched convictions.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0197",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-37",
+      "observation": {
+        "id": "O97G-37",
+        "claim": "EU 2024 jihadist arrests",
+        "value": 289,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Arrest flow, not matched convictions.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0198",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-38",
+      "observation": {
+        "id": "O97G-38",
+        "claim": "EU 2024 jihadist incident share",
+        "value": 41.37931034482759,
+        "unit": "percent",
+        "scope": "denominator includes completed, failed and foiled",
+        "source_ids": [
+          "S97G-05"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "TE-SAT 2025 summary printed p2, index1, Key points",
+      "anchor_source_ids": [
+        "S97G-05"
+      ],
+      "anchor_note": "Derived share includes all reported statuses; not religious population rate.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-027",
+          "original_question": "Q06 EU share increase means number doubled",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0210",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_share_candidate",
+      "rationale": "Share of all reported statuses, not personal religion; denominator change matters.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-39",
+      "observation": {
+        "id": "O97G-39",
+        "claim": "EU 2025 all attacks",
+        "value": 45,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "source_total_candidate",
+      "rationale": "Same edition aggregate, not sum of independent measures; includes completed, failed and foiled.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-40",
+      "observation": {
+        "id": "O97G-40",
+        "claim": "EU 2025 jihadist",
+        "value": 24,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0184",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-41",
+      "observation": {
+        "id": "O97G-41",
+        "claim": "EU 2025 left/anarchist",
+        "value": 12,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0185",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-42",
+      "observation": {
+        "id": "O97G-42",
+        "claim": "EU 2025 right-wing",
+        "value": 5,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0186",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-43",
+      "observation": {
+        "id": "O97G-43",
+        "claim": "EU 2025 separatist",
+        "value": 0,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Reported verified category zero in this period, not global absence.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0187",
+          "relation": "same_reported_zero_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_zero_candidate",
+      "rationale": "Reported zero in scoped edition, distinct from missingness.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-44",
+      "observation": {
+        "id": "O97G-44",
+        "claim": "EU 2025 other/unspecified",
+        "value": 4,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, aggregate attack categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0188",
+          "relation": "same_category_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_category_count_candidate",
+      "rationale": "Same ideology-category count candidate; not personal religion.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-45",
+      "observation": {
+        "id": "O97G-45",
+        "claim": "EU 2025 completed",
+        "value": 22,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p18, index17, aggregate status totals",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0199",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-46",
+      "observation": {
+        "id": "O97G-46",
+        "claim": "EU 2025 failed",
+        "value": 3,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p18, index17, aggregate status totals",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0200",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-47",
+      "observation": {
+        "id": "O97G-47",
+        "claim": "EU 2025 foiled",
+        "value": 20,
+        "unit": "reported_attacks",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p18, index17, aggregate status totals",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Aggregate Member State reporting, no individual identity inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-021",
+          "original_question": "GTD vs Europol definitions and state violence",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0201",
+          "relation": "same_status_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0204",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "same_status_count_candidate",
+      "rationale": "Same procedural event status, not equivalent to arrest or conviction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-48",
+      "observation": {
+        "id": "O97G-48",
+        "claim": "EU 2025 all arrests",
+        "value": 486,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p21, index20, arrest categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Arrest flow, not matched conviction cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0202",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-49",
+      "observation": {
+        "id": "O97G-49",
+        "claim": "EU 2025 jihadist arrests",
+        "value": 347,
+        "unit": "arrested_persons_as_reported",
+        "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "TE-SAT 2026 printed p21, index20, arrest categories",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Arrest flow, not matched conviction cohort.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-008",
+          "original_question": "EU completed/failed/foiled and arrest totals",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-042",
+          "original_question": "Q21 arrest proves terrorism guilt",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0203",
+          "relation": "same_arrest_count_candidate"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0224",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-10",
+          "question": "How many UAPA cases were registered, acquitted or convicted in the 2014–2022 parliamentary series?",
+          "review_event_index": 118,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-11",
+          "question": "Is 222 divided by 8719 the final UAPA conviction rate?",
+          "review_event_index": 119,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "same_arrest_count_candidate",
+      "rationale": "Arrest flow, not conviction or matched event cohort.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-50",
+      "observation": {
+        "id": "O97G-50",
+        "claim": "EU 2025 jihadist incident share",
+        "value": 53.333333333333336,
+        "unit": "percent",
+        "scope": "denominator includes completed, failed and foiled",
+        "source_ids": [
+          "S97G-06"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "TE-SAT 2026 printed p19, index18, category and total",
+      "anchor_source_ids": [
+        "S97G-06"
+      ],
+      "anchor_note": "Derived share of all reported statuses; not population rate.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-007",
+          "original_question": "EU 2023–25 ideology totals and denominator",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-027",
+          "original_question": "Q06 EU share increase means number doubled",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0210",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_share_candidate",
+      "rationale": "Share of all reported statuses, not personal religion; denominator change matters.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-77",
+      "observation": {
+        "id": "O97G-77",
+        "claim": "Global individual religion share",
+        "value": null,
+        "unit": "unknown",
+        "scope": "no comprehensive person-level data, cannot infer from group ideology",
+        "source_ids": [
+          "S97G-01",
+          "S97G-03",
+          "S97G-06"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "GTD FAQ inclusion/filter definitions; GTI p85 indicators; TE-SAT 2026 p5 introduction",
+      "anchor_source_ids": [
+        "S97G-01",
+        "S97G-03",
+        "S97G-06"
+      ],
+      "anchor_note": "No comprehensive global individual religious identity denominator established by these reviewed sources. Null retained; no group-to-person inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-023",
+          "original_question": "Q02 majority/90% of terrorists Muslim",
+          "relation": "method_or_gap_context_only"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "method_or_gap_context_only"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "method_or_gap_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0206",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "question": "Can UAPA totals determine the religious composition of alleged terrorism?",
+          "review_event_index": 120,
+          "review_status": "supported_with_scope",
+          "relation": "method_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A33-02",
+          "question": "Can the conduct of one country establish guilt of a religious group in another?",
+          "review_event_index": 220,
+          "review_status": "methodological_review_only",
+          "relation": "method_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "missingness_retained",
+      "rationale": "No comprehensive person-level religion denominator; group ideology, name or nationality cannot substitute.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [
+    {
+      "observation_id": "O97G-51",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-52",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-53",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-54",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-55",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-56",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "through 15 March, April reply",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-57",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-58",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-59",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-60",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-61",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-62",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "partial year, July reply; exact cutoff not rechecked",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-63",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2019",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-64",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2020",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-65",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-66",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-67",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-68",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-69",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2018",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-70",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2019",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-71",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2020",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-72",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2021",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-73",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2022",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-74",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2023",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-75",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2024",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-76",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2025",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-01",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP relevant sample",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP primary group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP voluntary recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP forced recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP reference group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Burkina Faso",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Cameroon",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Chad",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Mali",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Niger",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Nigeria",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Somalia",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Sudan",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason employment",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason joining with family/friends",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious ideas",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious leader",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP unemployment association",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision voluntary",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision reference",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods press release",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods report",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP trigger event",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP government action/abuse among trigger reporters",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI conflict-associated death share 2007–25",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share summary",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share detailed",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI Muslim community victimization",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Global victim religion percentage",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS sample",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology right-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology left-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology religious",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology ethnonationalist",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology other",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START sample",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START multiple ideologies",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START unknown ideology",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns GTD initial events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns grouped units",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns article count",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episode share",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns coverage share",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown individual perpetrator",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person and group",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person group and motive",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count difference model2",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count multiplier",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns model2 rounded coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns no sampled coverage",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus framing terrorism",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus mental illness framing",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "India media disparity effect",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    }
+  ],
+  "exact_comparisons": [
+    {
+      "observation_id": "O97G-16",
+      "atomic_id": "OBS96-0174",
+      "overlay_value": 14,
+      "intake_value": 14,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-17",
+      "atomic_id": "OBS96-0175",
+      "overlay_value": 32,
+      "intake_value": 32,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-18",
+      "atomic_id": "OBS96-0176",
+      "overlay_value": 2,
+      "intake_value": 2,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-19",
+      "atomic_id": "OBS96-0177",
+      "overlay_value": 70,
+      "intake_value": 70,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-20",
+      "atomic_id": "OBS96-0178",
+      "overlay_value": 2,
+      "intake_value": 2,
+      "relation": "same_value_anchor_refined"
+    },
+    {
+      "observation_id": "O97G-21",
+      "atomic_id": "OBS96-0189",
+      "overlay_value": 98,
+      "intake_value": 98,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-22",
+      "atomic_id": "OBS96-0190",
+      "overlay_value": 9,
+      "intake_value": 9,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-23",
+      "atomic_id": "OBS96-0191",
+      "overlay_value": 13,
+      "intake_value": 13,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-24",
+      "atomic_id": "OBS96-0192",
+      "overlay_value": 426,
+      "intake_value": 426,
+      "relation": "same_arrest_count_candidate"
+    },
+    {
+      "observation_id": "O97G-25",
+      "atomic_id": "OBS96-0193",
+      "overlay_value": 334,
+      "intake_value": 334,
+      "relation": "same_arrest_count_candidate"
+    },
+    {
+      "observation_id": "O97G-28",
+      "atomic_id": "OBS96-0179",
+      "overlay_value": 24,
+      "intake_value": 24,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-29",
+      "atomic_id": "OBS96-0180",
+      "overlay_value": 21,
+      "intake_value": 21,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-30",
+      "atomic_id": "OBS96-0181",
+      "overlay_value": 1,
+      "intake_value": 1,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-31",
+      "atomic_id": "OBS96-0182",
+      "overlay_value": 4,
+      "intake_value": 4,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-32",
+      "atomic_id": "OBS96-0183",
+      "overlay_value": 8,
+      "intake_value": 8,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-33",
+      "atomic_id": "OBS96-0194",
+      "overlay_value": 34,
+      "intake_value": 34,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-34",
+      "atomic_id": "OBS96-0195",
+      "overlay_value": 5,
+      "intake_value": 5,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-35",
+      "atomic_id": "OBS96-0196",
+      "overlay_value": 19,
+      "intake_value": 19,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-36",
+      "atomic_id": "OBS96-0197",
+      "overlay_value": 449,
+      "intake_value": 449,
+      "relation": "same_arrest_count_candidate"
+    },
+    {
+      "observation_id": "O97G-37",
+      "atomic_id": "OBS96-0198",
+      "overlay_value": 289,
+      "intake_value": 289,
+      "relation": "same_arrest_count_candidate"
+    },
+    {
+      "observation_id": "O97G-40",
+      "atomic_id": "OBS96-0184",
+      "overlay_value": 24,
+      "intake_value": 24,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-41",
+      "atomic_id": "OBS96-0185",
+      "overlay_value": 12,
+      "intake_value": 12,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-42",
+      "atomic_id": "OBS96-0186",
+      "overlay_value": 5,
+      "intake_value": 5,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-43",
+      "atomic_id": "OBS96-0187",
+      "overlay_value": 0,
+      "intake_value": 0,
+      "relation": "same_reported_zero_candidate"
+    },
+    {
+      "observation_id": "O97G-44",
+      "atomic_id": "OBS96-0188",
+      "overlay_value": 4,
+      "intake_value": 4,
+      "relation": "same_category_count_candidate"
+    },
+    {
+      "observation_id": "O97G-45",
+      "atomic_id": "OBS96-0199",
+      "overlay_value": 22,
+      "intake_value": 22,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-46",
+      "atomic_id": "OBS96-0200",
+      "overlay_value": 3,
+      "intake_value": 3,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-47",
+      "atomic_id": "OBS96-0201",
+      "overlay_value": 20,
+      "intake_value": 20,
+      "relation": "same_status_count_candidate"
+    },
+    {
+      "observation_id": "O97G-48",
+      "atomic_id": "OBS96-0202",
+      "overlay_value": 486,
+      "intake_value": 486,
+      "relation": "same_arrest_count_candidate"
+    },
+    {
+      "observation_id": "O97G-49",
+      "atomic_id": "OBS96-0203",
+      "overlay_value": 347,
+      "intake_value": 347,
+      "relation": "same_arrest_count_candidate"
+    }
+  ],
+  "numeric_comparisons": [
+    {
+      "observation_ids": [
+        "O97G-06",
+        "O97G-10",
+        "O97G-12"
+      ],
+      "calculation": "attributed network / report total * 100",
+      "result": 16.57608695652174,
+      "expected": 16.57608695652174,
+      "scope": "attribution share, not person religion"
+    },
+    {
+      "observation_ids": [
+        "O97G-15",
+        "O97G-16",
+        "O97G-17",
+        "O97G-18",
+        "O97G-19",
+        "O97G-20"
+      ],
+      "calculation": "sum of ideology categories",
+      "result": 120,
+      "expected": 120,
+      "scope": "same edition total, not independent observations"
+    },
+    {
+      "observation_ids": [
+        "O97G-15",
+        "O97G-21",
+        "O97G-22",
+        "O97G-23"
+      ],
+      "calculation": "sum of event status categories",
+      "result": 120,
+      "expected": 120,
+      "scope": "same total by status; not added to ideology counts"
+    },
+    {
+      "observation_ids": [
+        "O97G-15",
+        "O97G-16",
+        "O97G-26"
+      ],
+      "calculation": "category / total * 100",
+      "result": 11.666666666666666,
+      "expected": 11.666666666666666,
+      "scope": "all statuses, not personal religious identity"
+    },
+    {
+      "observation_ids": [
+        "O97G-27",
+        "O97G-28",
+        "O97G-29",
+        "O97G-30",
+        "O97G-31",
+        "O97G-32"
+      ],
+      "calculation": "sum of ideology categories",
+      "result": 58,
+      "expected": 58,
+      "scope": "same edition total, not independent observations"
+    },
+    {
+      "observation_ids": [
+        "O97G-27",
+        "O97G-33",
+        "O97G-34",
+        "O97G-35"
+      ],
+      "calculation": "sum of event status categories",
+      "result": 58,
+      "expected": 58,
+      "scope": "same total by status; not added to ideology counts"
+    },
+    {
+      "observation_ids": [
+        "O97G-27",
+        "O97G-28",
+        "O97G-38"
+      ],
+      "calculation": "category / total * 100",
+      "result": 41.37931034482759,
+      "expected": 41.37931034482759,
+      "scope": "all statuses, not personal religious identity"
+    },
+    {
+      "observation_ids": [
+        "O97G-39",
+        "O97G-40",
+        "O97G-41",
+        "O97G-42",
+        "O97G-43",
+        "O97G-44"
+      ],
+      "calculation": "sum of ideology categories",
+      "result": 45,
+      "expected": 45,
+      "scope": "same edition total, not independent observations"
+    },
+    {
+      "observation_ids": [
+        "O97G-39",
+        "O97G-45",
+        "O97G-46",
+        "O97G-47"
+      ],
+      "calculation": "sum of event status categories",
+      "result": 45,
+      "expected": 45,
+      "scope": "same total by status; not added to ideology counts"
+    },
+    {
+      "observation_ids": [
+        "O97G-39",
+        "O97G-40",
+        "O97G-50"
+      ],
+      "calculation": "category / total * 100",
+      "result": 53.333333333333336,
+      "expected": 53.333333333333336,
+      "scope": "all statuses, not personal religious identity"
+    }
+  ],
+  "source_lineage_candidates": [],
+  "retained_conflicts": [
+    {
+      "id": "C95-12",
+      "status": "both_2024_versions_confirmed_2023_earlier_indexed_reason_unknown",
+      "finding": "2023 earlier indexed 485 vs later 486; 2024 April 374 vs July 375; no revision explanation; retain versions"
+    },
+    {
+      "id": "C95-14",
+      "status": "methodology_distinguished",
+      "finding": "GTI weighted impact vs SHI/GRI separately coded indices; no pooled score or population rate"
+    }
+  ],
+  "retained_discrepancies": [
+    {
+      "id": "D97G-01",
+      "issue": "GTI printed p85 Table C.2 duplicates injuries label; C.1 and prose specify hostages as fourth component. Preserve typo; no formula redesign."
+    },
+    {
+      "id": "D98B5A-01",
+      "measure": "EU 2024 reported convictions for terrorist offences",
+      "earlier": {
+        "source": "S97G-05",
+        "anchor": "printed p2 Key points",
+        "value": 427
+      },
+      "later": {
+        "source": "S97G-06",
+        "anchor": "printed p23 table 2023–2025 convictions and acquittals",
+        "value": 426
+      },
+      "difference": -1,
+      "status": "unresolved_publication_version_difference_not_canonical",
+      "note": "Both images checked; reason for discrepancy and cohort comparability not established. No new canonical observation; retain both version-specific reported values."
+    }
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B5A-01",
+      "observations": [
+        "O97G-20"
+      ],
+      "finding": "Original TE-SAT 2024 summary p3 directly confirms two other-form records; supersedes prior arithmetic-only evidence status without changing numeric value."
+    },
+    {
+      "id": "Q98B5A-02",
+      "observations": [
+        "O97G-14"
+      ],
+      "finding": "GTI C.2 repeated injuries label visually reconfirmed; retain D97G-01 and use explicit C.1/prose for intended components."
+    },
+    {
+      "id": "Q98B5A-03",
+      "observations": [
+        "O97G-05"
+      ],
+      "finding": "Raw redistribution prohibition confirmed in FAQ; EULA inaccessible, rights gate remains."
+    }
+  ],
+  "retained_gaps": [
+    "EDTG original Table 2 full text blocked; intake numbers not fresh verified; raw replication pending",
+    "Full GTD/EDTG/Dragonfly datasets not downloaded, licensing and comparable filters pending; 1993 event records missing",
+    "EU 2023 other label not directly verified (2 residual), full member-state and judicial outcome cohort audit pending",
+    "Earlier 485 indexed source full body, LWE revision rationale, July cutoff recheck, and national all-region data pending",
+    "UAPA C95-10 unchanged; legal designation and individual religion not inferred",
+    "No exact global unattributed incident share or religion-wise individual denominator"
+  ],
+  "additional_discrepancy_candidates": [],
+  "limitations": [
+    "Bounded internal mapping of stored intake, atomic/narrative registers, canonical questions/latest reviews, and G/B5a source anchors; no fresh external sources, original handover, raw datasets or EULA reopened. No individual attack operational details, personal religious identity inference, global harm ranking or new factual verification. Rights restriction row has context-only candidate parents. All 326 gaps remain unapproved; 26 G rows not dispositioned in this batch. Original 2023 other-form anchor refinement supersedes arithmetic-only status, not original value. EU conviction version discrepancy retained separately, no new canonical observation. No exhaustive answer text or independent review."
+  ],
+  "next": "v9.8C.3f.2 — 26 remaining G rows O97G-51–76 (Indian administrative series and EDTG access status), then H (54), v9.8D/E. All acquisition and consolidation gates retained."
+}

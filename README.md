@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.3e (7 December 2026)
+## Start here — research checkpoint v9.8C.3f.1 (7 December 2026)
+
+- [International terrorism dataset claim mapping audit](docs/PRAMAAN360_v9.8c3f1_GTD_GTI_EU_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3f1_GTD_GTI_EU_Claim_Mapping_Register.json) — 246/326 candidate dispositions; next v9.8C.3f.2; no approved assignments; consolidation blocked.
 
 - [Comparative minority claim mapping audit](docs/PRAMAAN360_v9.8c3e_Comparative_Minority_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3e_Comparative_Minority_Claim_Mapping_Register.json) — 195/326 candidate dispositions; next v9.8C.3f; no approved assignments; consolidation blocked.
 
