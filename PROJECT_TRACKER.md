@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.3d | checkpoint CP-035.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.3e | checkpoint CP-036.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -229,6 +229,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c3d_Religious_Restrictions_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3d_Religious_Restrictions_Claim_Mapping_Register.json): 48 E rows dispositioned, 147/326 cumulative, 179 pending; all 326 unapproved. 55 parent candidate links, 22 atomic links (17 distinct IDs), 38 answer context links, 8 rescaled and 7 exact value candidates; 19/19 checks executed. Historical missingness, 2017 errata, methodology changes and distinct harassment/AI measures retained; no approved assignment or merge.
 - **Next mandatory task: v9.8C.3e** — 48 F comparative minority monitoring observations, then G/H (131); all acquisition, contradiction and release gates retained. Consolidation blocked.
+
+## v9.8C.3e comparative minority claim-mapping checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c3e_Comparative_Minority_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3e_Comparative_Minority_Claim_Mapping_Register.json): 48 F rows dispositioned, 195/326 cumulative, 131 pending; all 326 unapproved. 50 parent candidate links, 55 narrative links (9 distinct IDs), 50 answer context links; no direct atomic matches in screened subset; 15 arithmetic comparisons and 19/19 executed checks. Rossing source conflict, ORFA imputation, Syrian site/period and Minghui reporting/occurrence limitations retained; no approved assignment or merge.
+- **Next mandatory task: v9.8C.3f** — 77 G terrorism dataset methodology observations, in bounded batches if necessary, then H (54); all acquisition, contradiction and release gates retained. Consolidation blocked.
 
 ## Mandatory handoff workflow
 

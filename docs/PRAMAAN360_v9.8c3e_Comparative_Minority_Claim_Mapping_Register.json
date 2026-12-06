@@ -1,0 +1,4628 @@
+{
+  "version": "9.8C.3e",
+  "date": "2026-12-07 IST",
+  "base_commit": "80dc8cb30a80dd75d17d5c30d80c55d6a8e712fa",
+  "status": "bounded_candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "sha": "08bf37a83a706ddb85cd452190e3968aaf329fb6"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Register.json",
+      "sha": "ed3baaa43ab689c13f967e5e78f462bf25ae7931"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3d_Religious_Restrictions_Claim_Mapping_Register.json",
+      "sha": "fed5cfa51a933b2ab3974b47fa613d2fe1aeefb5"
+    },
+    {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "sha": "27b5613c6c7ce543744648161055658d193f1b6f"
+    }
+  ],
+  "counts": {
+    "rows": 48,
+    "cumulative_dispositioned": 195,
+    "remaining_dispositions": 131,
+    "total_unapproved_parent_gaps": 326,
+    "parent_candidate_links": 50,
+    "atomic_links": 0,
+    "narrative_links": 55,
+    "distinct_narrative_ids": 9,
+    "canonical_answer_candidate_links": 50,
+    "exact_canonical_locator_matches": 0,
+    "numeric_comparisons": 15,
+    "approved_assignments": 0,
+    "approved_merges": 0,
+    "checks_passed": 19
+  },
+  "checks": [
+    {
+      "name": "48 unique F rows",
+      "passed": true
+    },
+    {
+      "name": "all originally queued",
+      "passed": true
+    },
+    {
+      "name": "all parent refs resolve",
+      "passed": true
+    },
+    {
+      "name": "all narrative refs resolve",
+      "passed": true
+    },
+    {
+      "name": "answer refs and latest indexes resolve",
+      "passed": true
+    },
+    {
+      "name": "source refs resolve",
+      "passed": true
+    },
+    {
+      "name": "131 pending disjoint",
+      "passed": true
+    },
+    {
+      "name": "no direct atomic IDs in screened parents or keyword screen",
+      "passed": true
+    },
+    {
+      "name": "Rossing chart and conflicting summary arithmetic",
+      "passed": true
+    },
+    {
+      "name": "Rossing change arithmetic",
+      "passed": true
+    },
+    {
+      "name": "ORFA observed partitions and ratios",
+      "passed": true
+    },
+    {
+      "name": "ORFA imputation arithmetic",
+      "passed": true
+    },
+    {
+      "name": "adjusted ratio not treated as replicated",
+      "passed": true
+    },
+    {
+      "name": "Syrian category and date checks",
+      "passed": true
+    },
+    {
+      "name": "Minghui snapshot totals and arithmetic",
+      "passed": true
+    },
+    {
+      "name": "null and noncomparable statuses retained",
+      "passed": true
+    },
+    {
+      "name": "all prior discrepancies present",
+      "passed": true
+    },
+    {
+      "name": "all approval and publication flags false",
+      "passed": true
+    },
+    {
+      "name": "all nine relevant narrative IDs represented",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97F-01",
+      "observation": {
+        "id": "O97F-01",
+        "claim": "Rossing 2024 total",
+        "value": 111,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_pdf_text_match",
+      "anchor": "S97F-01 printed pp6–7, lines71–74",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "111 documented; not exhaustive prevalence.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_total_candidate",
+      "rationale": "2024 documented total; dominant-category coding, not prevalence.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-02",
+      "observation": {
+        "id": "O97F-02",
+        "claim": "Rossing 2024 physical attacks chart",
+        "value": 46,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-01 printed pp10–11, overview image index5",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "46 overview versus 47 executive summary; both preserved; overview totals sum to111.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "conflicting_chart_variant",
+      "rationale": "Chart 46 retained separately from executive 47, not summed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-03",
+      "observation": {
+        "id": "O97F-03",
+        "claim": "Rossing 2024 physical attacks executive summary",
+        "value": 47,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_pdf_text_match",
+      "anchor": "S97F-01 printed pp6–7, lines71–74",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "46 overview versus 47 executive summary; both preserved; overview totals sum to111.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "conflicting_summary_variant",
+      "rationale": "Executive summary 47 retained; publisher clarification needed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-04",
+      "observation": {
+        "id": "O97F-04",
+        "claim": "Rossing 2024 church properties",
+        "value": 35,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-01 printed pp10–11, overview image index5",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "Dominant-category coding; overlapping conduct not separately counted.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "Church-property category not equivalent to site count or damage alone.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-05",
+      "observation": {
+        "id": "O97F-05",
+        "claim": "Rossing 2024 public signs",
+        "value": 14,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-01 printed pp10–11, overview image index5",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "Dominant-category coding; overlapping conduct not separately counted.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "Public signs category; no independent event count added.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-06",
+      "observation": {
+        "id": "O97F-06",
+        "claim": "Rossing 2024 harassment",
+        "value": 13,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-01 printed pp10–11, overview image index5",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "Dominant-category coding; overlapping conduct not separately counted.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "Harassment category within dominant-category scheme.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-07",
+      "observation": {
+        "id": "O97F-07",
+        "claim": "Rossing 2024 separately displayed FoRB violations",
+        "value": 3,
+        "unit": "reported_cases",
+        "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+        "source_ids": [
+          "S97F-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-01 printed pp10–11, overview image index5",
+      "anchor_source_ids": [
+        "S97F-01"
+      ],
+      "anchor_note": "Dominant-category coding; overlapping conduct not separately counted.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "Separately displayed FoRB category in 2024.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-08",
+      "observation": {
+        "id": "O97F-08",
+        "claim": "Rossing 2025 total",
+        "value": 155,
+        "unit": "reported_cases",
+        "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Source-reported cases; changed outreach and categorization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_total_candidate",
+      "rationale": "2025 reported total; outreach and classification differences.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-09",
+      "observation": {
+        "id": "O97F-09",
+        "claim": "Rossing 2025 physical attacks",
+        "value": 61,
+        "unit": "reported_cases",
+        "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Source-reported cases; changed outreach and categorization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "2025 physical category; no direct annual prevalence inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-10",
+      "observation": {
+        "id": "O97F-10",
+        "claim": "Rossing 2025 church properties",
+        "value": 52,
+        "unit": "reported_cases",
+        "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Source-reported cases; changed outreach and categorization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "2025 property category; no site-level deduplication.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-11",
+      "observation": {
+        "id": "O97F-11",
+        "claim": "Rossing 2025 public signs",
+        "value": 14,
+        "unit": "reported_cases",
+        "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Source-reported cases; changed outreach and categorization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "2025 signs; equal count does not imply same incidents.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-12",
+      "observation": {
+        "id": "O97F-12",
+        "claim": "Rossing 2025 harassment",
+        "value": 28,
+        "unit": "reported_cases",
+        "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Source-reported cases; changed outreach and categorization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "source_category_candidate",
+      "rationale": "2025 harassment category under source scheme.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-13",
+      "observation": {
+        "id": "O97F-13",
+        "claim": "Rossing 2025 separate FoRB category",
+        "value": null,
+        "unit": "unknown",
+        "scope": "not displayed separately, not zero",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "not_separately_displayed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "S97F-02 printed p10 overview image index9 and p5 lines86–92",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "No separate FoRB category shown; not zero.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "category_missingness",
+      "rationale": "FoRB not separately displayed in 2025; not zero.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-14",
+      "observation": {
+        "id": "O97F-14",
+        "claim": "Rossing change in recorded totals",
+        "value": 39.63963963963964,
+        "unit": "percent_change",
+        "scope": "headline arithmetic only, not prevalence",
+        "source_ids": [
+          "S97F-01",
+          "S97F-02"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match_nonprevalence",
+      "anchor": "S97F-01 pp6–7 and S97F-02 p10; S97F-03 lines60–62; S97F-02 p30",
+      "anchor_source_ids": [
+        "S97F-01",
+        "S97F-02"
+      ],
+      "anchor_note": "44/111×100; coverage/reporting differences prevent prevalence inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-041",
+          "original_question": "Reported year-on-year changes",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0011",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0019",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A26-01",
+          "question": "How did IHL documented hate speech events change in 2023–25?",
+          "review_event_index": 354,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "derived_nonprevalence",
+      "rationale": "Headline arithmetic only; changed reporting coverage prevents prevalence inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-15",
+      "observation": {
+        "id": "O97F-15",
+        "claim": "RFDC partial 2026 report",
+        "value": 88,
+        "unit": "reported_cases",
+        "scope": "as reported by RNS June 23, 2026, primary list unavailable",
+        "source_ids": [
+          "S97F-05"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_secondary_match",
+      "anchor": "S97F-05 indexed 23 Jun2026 paragraph on RFDC; original and alternate URLs failed",
+      "anchor_source_ids": [
+        "S97F-05"
+      ],
+      "anchor_note": "88 as reported earlier in June; no precise date or primary list; not annual count.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0012",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "partial_period_secondary_candidate",
+      "rationale": "88 reported in June 2026; exact cutoff and primary roster unavailable.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-16",
+      "observation": {
+        "id": "O97F-16",
+        "claim": "RFDC joint database",
+        "value": "shared since 2024",
+        "unit": "lineage",
+        "scope": "Rossing report methodology p30; do not double count joint records",
+        "source_ids": [
+          "S97F-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "S97F-02 p30 methodology image index29",
+      "anchor_source_ids": [
+        "S97F-02"
+      ],
+      "anchor_note": "Shared database since 2024; dedup across partners, not independent counts.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-037",
+          "original_question": "Israel/East Jerusalem anti-Christian incident reports",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0012",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "shared_database_lineage",
+      "rationale": "RFDC shared database since 2024; no addition of partner counts without case linkage.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-17",
+      "observation": {
+        "id": "O97F-17",
+        "claim": "ORFA all abducted",
+        "value": 34917,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines22–26",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "source_total_candidate",
+      "rationale": "Context-of-terror six-year count, all abducted, not all crime.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-18",
+      "observation": {
+        "id": "O97F-18",
+        "claim": "ORFA civilian abducted",
+        "value": 34773,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines22–26",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "source_subtotal_candidate",
+      "rationale": "Civilian subset; not additional to all abducted.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-19",
+      "observation": {
+        "id": "O97F-19",
+        "claim": "ORFA noncivilian abducted",
+        "value": 144,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines22–26",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "source_subtotal_candidate",
+      "rationale": "Noncivilian subset; not religious identity breakdown.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-20",
+      "observation": {
+        "id": "O97F-20",
+        "claim": "ORFA civilian Christian",
+        "value": 15932,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "observed_identity_candidate",
+      "rationale": "Publisher-reported civilian Christian category; motive not established.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-21",
+      "observation": {
+        "id": "O97F-21",
+        "claim": "ORFA civilian Muslim",
+        "value": 15272,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "observed_identity_candidate",
+      "rationale": "Publisher-reported civilian Muslim category; motive not established.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-22",
+      "observation": {
+        "id": "O97F-22",
+        "claim": "ORFA civilian African Traditional Religion",
+        "value": 252,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "observed_identity_candidate",
+      "rationale": "Publisher-reported civilian African Traditional Religion category.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-23",
+      "observation": {
+        "id": "O97F-23",
+        "claim": "ORFA civilian unknown religion",
+        "value": 3317,
+        "unit": "persons_as_reported",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Published context-of-terror abduction count; no person-level audit or motive inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "observed_unknown_identity",
+      "rationale": "Unknown religion retained; do not allocate as observed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-24",
+      "observation": {
+        "id": "O97F-24",
+        "claim": "ORFA unknown identity share",
+        "value": 9.539010151554367,
+        "unit": "percent",
+        "scope": "observed civilian records only",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Derived from published observed civilian counts; unknowns retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "derived_observed_share",
+      "rationale": "Unknown share of recorded civilian subset, not population share.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-25",
+      "observation": {
+        "id": "O97F-25",
+        "claim": "ORFA raw Christian/Muslim ratio",
+        "value": 1.0432163436354112,
+        "unit": "ratio",
+        "scope": "source rounded 1.0; unadjusted counts",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Derived from published observed civilian counts; unknowns retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0016",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "derived_raw_ratio",
+      "rationale": "Unadjusted count ratio; distinct from population-adjusted ratio.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-26",
+      "observation": {
+        "id": "O97F-26",
+        "claim": "ORFA state-population adjusted ratio",
+        "value": 3.2,
+        "unit": "ratio",
+        "scope": "publisher estimate, denominators and weighting not replicated; not national all-crime risk or motive",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "reported_method_not_replicated",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_estimate_method_not_replicated",
+      "anchor": "S97F-06 lines36–43",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "State population-adjusted estimate 3.2; denominator weights and procedure unreplicated; not national all-crime risk.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0016",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "adjusted_estimate_not_replicated",
+      "rationale": "State-population adjusted publisher estimate; weights not replicated; not national risk or motive.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-27",
+      "observation": {
+        "id": "O97F-27",
+        "claim": "ORFA redistributed Christian",
+        "value": 17642,
+        "unit": "estimated_persons",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "publisher_imputed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_imputation_match",
+      "anchor": "S97F-06 lines44–50",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Publisher allocation of unknowns; preserve original observed categories and do not mark allocated identities observed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0016",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "imputed_identity_candidate",
+      "rationale": "Publisher-allocated Christian category; never add to original observed count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-28",
+      "observation": {
+        "id": "O97F-28",
+        "claim": "ORFA redistributed Muslim",
+        "value": 16857,
+        "unit": "estimated_persons",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "publisher_imputed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_imputation_match",
+      "anchor": "S97F-06 lines44–50",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Publisher allocation of unknowns; preserve original observed categories and do not mark allocated identities observed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0016",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "imputed_identity_candidate",
+      "rationale": "Publisher-allocated Muslim category; distinct from observed count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-29",
+      "observation": {
+        "id": "O97F-29",
+        "claim": "ORFA redistributed African Traditional Religion",
+        "value": 274,
+        "unit": "estimated_persons",
+        "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+        "source_ids": [
+          "S97F-06"
+        ],
+        "status": "publisher_imputed",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_imputation_match",
+      "anchor": "S97F-06 lines44–50",
+      "anchor_source_ids": [
+        "S97F-06"
+      ],
+      "anchor_note": "Publisher allocation of unknowns; preserve original observed categories and do not mark allocated identities observed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-039",
+          "original_question": "Nigeria abduction dataset",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0015",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0016",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "imputed_identity_candidate",
+      "rationale": "Publisher-allocated ATR category; not observed identities.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-30",
+      "observation": {
+        "id": "O97F-30",
+        "claim": "Syrian Archive total sites",
+        "value": 55,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0017",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_total_candidate",
+      "rationale": "55 reported sites/incidents, identity of site versus event unresolved.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-31",
+      "observation": {
+        "id": "O97F-31",
+        "claim": "Syrian Archive Alawite shrines",
+        "value": 27,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Alawite shrines, category not individual victim or motive count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-32",
+      "observation": {
+        "id": "O97F-32",
+        "claim": "Syrian Archive churches",
+        "value": 12,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Churches, category not unique verified site inventory.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-33",
+      "observation": {
+        "id": "O97F-33",
+        "claim": "Syrian Archive Druze shrines",
+        "value": 9,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Druze shrines; no independent incident count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-34",
+      "observation": {
+        "id": "O97F-34",
+        "claim": "Syrian Archive mosques",
+        "value": 4,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Mosques; source category scope only.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-35",
+      "observation": {
+        "id": "O97F-35",
+        "claim": "Syrian Archive Ismaili shrine",
+        "value": 1,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Ismaili shrine; category not attack motive.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-36",
+      "observation": {
+        "id": "O97F-36",
+        "claim": "Syrian Archive Shia shrine",
+        "value": 1,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Shia shrine; source classification retained.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-37",
+      "observation": {
+        "id": "O97F-37",
+        "claim": "Syrian Archive Sufi shrine",
+        "value": 1,
+        "unit": "reported_site_categories",
+        "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Publisher reports 55 incidents/sites interchangeably; unique site IDs and mapping not audited; no inference about religious motive or all incidents.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "indexed_site_category",
+      "rationale": "Sufi shrine; source classification retained.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-38",
+      "observation": {
+        "id": "O97F-38",
+        "claim": "Syrian investigation title start",
+        "value": "2024-12-01",
+        "unit": "date",
+        "scope": "title, not verified dataset start",
+        "source_ids": [
+          "S97F-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_title_match",
+      "anchor": "S97F-07 direct title line13",
+      "anchor_source_ids": [
+        "S97F-07"
+      ],
+      "anchor_note": "Investigation title and dataset interval differ; indexed Introduction also prints chronologically inconsistent fall year 2025, see D98B6-01.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0017",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A37-24",
+          "question": "Did OHCHR document genuine minority attacks in Bangladesh in August 2024?",
+          "review_event_index": 390,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A37-25",
+          "question": "Did OHCHR identify one universal motive for all minority attacks?",
+          "review_event_index": 391,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "title_period_candidate",
+      "rationale": "Title begins 1 Dec 2024, not verified earliest dataset row.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-39",
+      "observation": {
+        "id": "O97F-39",
+        "claim": "Syrian dataset analysis start",
+        "value": "2024-11-27",
+        "unit": "date",
+        "scope": "indexed body, not verified row-level earliest date",
+        "source_ids": [
+          "S97F-08"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97F-08 indexed Data and Distribution by site type paragraphs",
+      "anchor_source_ids": [
+        "S97F-08"
+      ],
+      "anchor_note": "Investigation title and dataset interval differ; indexed Introduction also prints chronologically inconsistent fall year 2025, see D98B6-01.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-040",
+          "original_question": "Syria religious-site monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0017",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0018",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "dataset_period_variant",
+      "rationale": "Indexed dataset begins 27 Nov 2024; do not overwrite title interval.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-40",
+      "observation": {
+        "id": "O97F-40",
+        "claim": "Minghui 2024 total",
+        "value": 5692,
+        "unit": "reported_cases",
+        "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+        "source_ids": [
+          "S97F-09",
+          "S97F-11"
+        ],
+        "status": "publisher_index_and_testimony",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_anchor_recovered",
+      "anchor": "S97F-09 original HTML lines139–148 and168",
+      "anchor_source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "anchor_note": "Publisher states occurrences in 2024, not unique persons or exhaustive coverage; S97F-11 direct PDF failed, previous shared lineage preserved.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "occurrence_snapshot_candidate",
+      "rationale": "2024 occurrence snapshot as publisher reports; not unique persons.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-41",
+      "observation": {
+        "id": "O97F-41",
+        "claim": "Minghui 2024 arrests",
+        "value": 2828,
+        "unit": "reported_cases",
+        "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+        "source_ids": [
+          "S97F-09",
+          "S97F-11"
+        ],
+        "status": "publisher_index_and_testimony",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_anchor_recovered",
+      "anchor": "S97F-09 original HTML lines139–148 and168",
+      "anchor_source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "anchor_note": "Publisher states occurrences in 2024, not unique persons or exhaustive coverage; S97F-11 direct PDF failed, previous shared lineage preserved.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "occurrence_category_candidate",
+      "rationale": "2024 arrests, subset of published snapshot.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-42",
+      "observation": {
+        "id": "O97F-42",
+        "claim": "Minghui 2024 harassment",
+        "value": 2864,
+        "unit": "reported_cases",
+        "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+        "source_ids": [
+          "S97F-09",
+          "S97F-11"
+        ],
+        "status": "publisher_index_and_testimony",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_anchor_recovered",
+      "anchor": "S97F-09 original HTML lines139–148 and168",
+      "anchor_source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "anchor_note": "Publisher states occurrences in 2024, not unique persons or exhaustive coverage; S97F-11 direct PDF failed, previous shared lineage preserved.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "occurrence_category_candidate",
+      "rationale": "2024 harassment, subset of published snapshot.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-43",
+      "observation": {
+        "id": "O97F-43",
+        "claim": "Minghui 2025 total",
+        "value": 4803,
+        "unit": "newly_reported_cases",
+        "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+        "source_ids": [
+          "S97F-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_alternate_locator",
+      "anchor": "S97F-10 alternate original HTML lines139–146",
+      "anchor_source_ids": [
+        "S97F-10"
+      ],
+      "anchor_note": "Newly reported 2025 cases include earlier occurrences; not same occurrence window as 2024.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "reporting_snapshot_candidate",
+      "rationale": "2025 newly reported total, includes prior occurrence years.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-44",
+      "observation": {
+        "id": "O97F-44",
+        "claim": "Minghui 2025 arrests",
+        "value": 2348,
+        "unit": "newly_reported_cases",
+        "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+        "source_ids": [
+          "S97F-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_alternate_locator",
+      "anchor": "S97F-10 alternate original HTML lines139–146",
+      "anchor_source_ids": [
+        "S97F-10"
+      ],
+      "anchor_note": "Newly reported 2025 cases include earlier occurrences; not same occurrence window as 2024.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "reporting_category_candidate",
+      "rationale": "2025 newly reported arrests, not solely 2025 occurrences.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-45",
+      "observation": {
+        "id": "O97F-45",
+        "claim": "Minghui 2025 harassment",
+        "value": 2455,
+        "unit": "newly_reported_cases",
+        "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+        "source_ids": [
+          "S97F-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_alternate_locator",
+      "anchor": "S97F-10 alternate original HTML lines139–146",
+      "anchor_source_ids": [
+        "S97F-10"
+      ],
+      "anchor_note": "Newly reported 2025 cases include earlier occurrences; not same occurrence window as 2024.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "reporting_category_candidate",
+      "rationale": "2025 newly reported harassment, not solely 2025 occurrences.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-46",
+      "observation": {
+        "id": "O97F-46",
+        "claim": "China headline arithmetic change",
+        "value": -15.61841180604357,
+        "unit": "percent_change",
+        "scope": "different occurrence/reporting scope; not valid actual annual trend",
+        "source_ids": [
+          "S97F-09",
+          "S97F-10"
+        ],
+        "status": "arithmetic_noncomparable",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_noncomparable",
+      "anchor": "S97F-09 lines139–148,168 and S97F-10 alternate lines139–146",
+      "anchor_source_ids": [
+        "S97F-09",
+        "S97F-10"
+      ],
+      "anchor_note": "Headline arithmetic only, no valid annual occurrence trend.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-041",
+          "original_question": "Reported year-on-year changes",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0013",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0019",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A26-01",
+          "question": "How did IHL documented hate speech events change in 2023–25?",
+          "review_event_index": 354,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "noncomparable_arithmetic",
+      "rationale": "Headline arithmetic across occurrence/reporting scopes not valid annual incidence trend.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-47",
+      "observation": {
+        "id": "O97F-47",
+        "claim": "USCIRF 2026 China chapter",
+        "value": "reports imprisonment of Falun Gong practitioners",
+        "unit": "qualitative",
+        "scope": "2025 conditions; does not independently reproduce Minghui case totals",
+        "source_ids": [
+          "S97F-12"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_official_text_match",
+      "anchor": "S97F-12 alternate official annual report #page=28 indexed passage",
+      "anchor_source_ids": [
+        "S97F-12"
+      ],
+      "anchor_note": "Qualitative report of imprisonment; original chapter and alternate full PDF failed; no independent validation of Minghui totals.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0014",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A36-24",
+          "question": "Can a single criminal case establish a community-wide pattern?",
+          "review_event_index": 275,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_cross_country_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "qualitative_context_candidate",
+      "rationale": "Official indexed qualitative imprisonment report does not independently validate Minghui totals.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97F-48",
+      "observation": {
+        "id": "O97F-48",
+        "claim": "China complete 2026 occurrence count",
+        "value": null,
+        "unit": "unknown",
+        "scope": "handover monthly numbers not reverified, calendar year incomplete",
+        "source_ids": [
+          "S97F-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "S97F-10 2025 report, 12 Jan2026; calendar year 2026 incomplete",
+      "anchor_source_ids": [
+        "S97F-10"
+      ],
+      "anchor_note": "No complete 2026 occurrence count established; monthly data not audited.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-038",
+          "original_question": "China Falun Gong monitoring",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0014",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "unretrieved_missingness",
+      "rationale": "Complete 2026 occurrence count unknown; monthly data not audited.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [
+    {
+      "observation_id": "O97G-01",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD main period",
+      "scope": "event-level 1993 missing",
+      "source_ids": [
+        "S97G-01",
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-02",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD additional period",
+      "scope": "partial year",
+      "source_ids": [
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-03",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD 1993 event count",
+      "scope": "event-level data missing, country aggregates recovered separately",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-04",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD inclusion",
+      "scope": "not comprehensive insurgency or state violence",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-05",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD redistribution",
+      "scope": "review actual EULA before ingestion or sharing",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-06",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-07",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 deaths",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-08",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries improved",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-09",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries deteriorated",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-10",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 IS and affiliates attributed incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-11",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 country coverage",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-12",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI attributed IS share",
+      "scope": "not all Islamist incidents or personal religion; unknown attribution remains",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-13",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI time weighting",
+      "scope": "current year and four preceding years; distinct from SHI/GRI",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-14",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI indicator weighting",
+      "scope": "Table C.1; Table C.2 duplicates injuries label, do not infer new indicator",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-15",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all attacks",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-16",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-17",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 left/anarchist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-18",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 right-wing",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-19",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 separatist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-20",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 other/unspecified",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-21",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 completed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-22",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 failed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-23",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 foiled",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-24",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-25",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-26",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-27",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all attacks",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-28",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-29",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 left/anarchist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-30",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 right-wing",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-31",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 separatist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-32",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 other/unspecified",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-33",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 completed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-34",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 failed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-35",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 foiled",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-36",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-37",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-38",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-39",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all attacks",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-40",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-41",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 left/anarchist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-42",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 right-wing",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-43",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 separatist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-44",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 other/unspecified",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-45",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 completed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-46",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 failed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-47",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 foiled",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-48",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-49",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-50",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-51",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-52",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-53",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-54",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-55",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-56",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "through 15 March, April reply",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-57",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-58",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-59",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-60",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-61",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-62",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "partial year, July reply; exact cutoff not rechecked",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-63",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2019",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-64",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2020",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-65",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-66",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-67",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-68",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-69",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2018",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-70",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2019",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-71",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2020",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-72",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2021",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-73",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2022",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-74",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2023",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-75",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2024",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-76",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2025",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-77",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "Global individual religion share",
+      "scope": "no comprehensive person-level data, cannot infer from group ideology",
+      "source_ids": [
+        "S97G-01",
+        "S97G-03",
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-01",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP relevant sample",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP primary group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP voluntary recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP forced recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP reference group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Burkina Faso",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Cameroon",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Chad",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Mali",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Niger",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Nigeria",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Somalia",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Sudan",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason employment",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason joining with family/friends",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious ideas",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious leader",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP unemployment association",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision voluntary",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision reference",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods press release",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods report",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP trigger event",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP government action/abuse among trigger reporters",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI conflict-associated death share 2007–25",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share summary",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share detailed",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI Muslim community victimization",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Global victim religion percentage",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS sample",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology right-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology left-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology religious",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology ethnonationalist",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology other",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START sample",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START multiple ideologies",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START unknown ideology",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns GTD initial events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns grouped units",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns article count",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episode share",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns coverage share",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown individual perpetrator",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person and group",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person group and motive",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count difference model2",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count multiplier",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns model2 rounded coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns no sampled coverage",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus framing terrorism",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus mental illness framing",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "India media disparity effect",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    }
+  ],
+  "numeric_comparisons": [
+    {
+      "ids": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "calculation": "46+35+14+13+3",
+      "result": 111,
+      "expected": 111,
+      "interpretation": "Chart closes at 111.",
+      "observation_ids": [
+        "O97F-01",
+        "O97F-02",
+        "O97F-04",
+        "O97F-05",
+        "O97F-06",
+        "O97F-07"
+      ]
+    },
+    {
+      "ids": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "calculation": "47+35+14+13+3",
+      "result": 112,
+      "expected": 112,
+      "interpretation": "Executive-based sum differs by one; no preferred correction approved.",
+      "observation_ids": [
+        "O97F-01",
+        "O97F-03",
+        "O97F-04",
+        "O97F-05",
+        "O97F-06",
+        "O97F-07"
+      ]
+    },
+    {
+      "ids": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "calculation": "61+52+14+28",
+      "result": 155,
+      "expected": 155,
+      "interpretation": "2025 chart closes; absent FoRB category not zero.",
+      "observation_ids": [
+        "O97F-08",
+        "O97F-09",
+        "O97F-10",
+        "O97F-11",
+        "O97F-12"
+      ]
+    },
+    {
+      "ids": [
+        1,
+        8,
+        14
+      ],
+      "calculation": "(155-111)/111*100",
+      "result": 39.63963963963964,
+      "expected": 39.63963963963964,
+      "interpretation": "Headline change only.",
+      "observation_ids": [
+        "O97F-01",
+        "O97F-08",
+        "O97F-14"
+      ]
+    },
+    {
+      "ids": [
+        17,
+        18,
+        19
+      ],
+      "calculation": "34773+144",
+      "result": 34917,
+      "expected": 34917,
+      "interpretation": "Civilian and noncivilian partition.",
+      "observation_ids": [
+        "O97F-17",
+        "O97F-18",
+        "O97F-19"
+      ]
+    },
+    {
+      "ids": [
+        18,
+        20,
+        21,
+        22,
+        23
+      ],
+      "calculation": "15932+15272+252+3317",
+      "result": 34773,
+      "expected": 34773,
+      "interpretation": "Observed civilian categories close.",
+      "observation_ids": [
+        "O97F-18",
+        "O97F-20",
+        "O97F-21",
+        "O97F-22",
+        "O97F-23"
+      ]
+    },
+    {
+      "ids": [
+        18,
+        23,
+        24
+      ],
+      "calculation": "3317/34773*100",
+      "result": 9.539010151554367,
+      "expected": 9.539010151554367,
+      "interpretation": "Unknown identity share within observed civilian records.",
+      "observation_ids": [
+        "O97F-18",
+        "O97F-23",
+        "O97F-24"
+      ]
+    },
+    {
+      "ids": [
+        20,
+        21,
+        25
+      ],
+      "calculation": "15932/15272",
+      "result": 1.0432163436354112,
+      "expected": 1.0432163436354112,
+      "interpretation": "Raw ratio, not adjusted risk.",
+      "observation_ids": [
+        "O97F-20",
+        "O97F-21",
+        "O97F-25"
+      ]
+    },
+    {
+      "ids": [
+        18,
+        27,
+        28,
+        29
+      ],
+      "calculation": "17642+16857+274",
+      "result": 34773,
+      "expected": 34773,
+      "interpretation": "Imputed distribution replaces, not augments, observed distribution.",
+      "observation_ids": [
+        "O97F-18",
+        "O97F-27",
+        "O97F-28",
+        "O97F-29"
+      ]
+    },
+    {
+      "ids": [
+        20,
+        21,
+        22,
+        23,
+        27,
+        28,
+        29
+      ],
+      "calculation": "(17642-15932)+(16857-15272)+(274-252)",
+      "result": 3317,
+      "expected": 3317,
+      "interpretation": "Allocation increments exhaust unknowns; algorithm unreplicated.",
+      "observation_ids": [
+        "O97F-20",
+        "O97F-21",
+        "O97F-22",
+        "O97F-23",
+        "O97F-27",
+        "O97F-28",
+        "O97F-29"
+      ]
+    },
+    {
+      "ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "calculation": "27+12+9+4+1+1+1",
+      "result": 55,
+      "expected": 55,
+      "interpretation": "Indexed site-category subtotal, not proof of unique sites.",
+      "observation_ids": [
+        "O97F-30",
+        "O97F-31",
+        "O97F-32",
+        "O97F-33",
+        "O97F-34",
+        "O97F-35",
+        "O97F-36",
+        "O97F-37"
+      ]
+    },
+    {
+      "ids": [
+        38,
+        39
+      ],
+      "calculation": "title start minus indexed dataset start in days",
+      "result": 4,
+      "expected": 4,
+      "interpretation": "Period variance retained.",
+      "observation_ids": [
+        "O97F-38",
+        "O97F-39"
+      ]
+    },
+    {
+      "ids": [
+        40,
+        41,
+        42
+      ],
+      "calculation": "2828+2864",
+      "result": 5692,
+      "expected": 5692,
+      "interpretation": "2024 occurrence snapshot subtotal.",
+      "observation_ids": [
+        "O97F-40",
+        "O97F-41",
+        "O97F-42"
+      ]
+    },
+    {
+      "ids": [
+        43,
+        44,
+        45
+      ],
+      "calculation": "2348+2455",
+      "result": 4803,
+      "expected": 4803,
+      "interpretation": "2025 reporting snapshot subtotal.",
+      "observation_ids": [
+        "O97F-43",
+        "O97F-44",
+        "O97F-45"
+      ]
+    },
+    {
+      "ids": [
+        40,
+        43,
+        46
+      ],
+      "calculation": "(4803-5692)/5692*100",
+      "result": -15.61841180604357,
+      "expected": -15.61841180604357,
+      "interpretation": "Noncomparable arithmetic, not annual trend.",
+      "observation_ids": [
+        "O97F-40",
+        "O97F-43",
+        "O97F-46"
+      ]
+    }
+  ],
+  "source_lineage_candidates": {
+    "exact_canonical_locator_matches": [],
+    "retained_relationships": [
+      {
+        "sources": [
+          "S97F-01",
+          "S97F-03"
+        ],
+        "relation": "report_and_release_not_independent_count"
+      },
+      {
+        "sources": [
+          "S97F-02",
+          "S97F-04"
+        ],
+        "relation": "report_and_release_not_independent_count"
+      },
+      {
+        "sources": [
+          "S97F-02",
+          "S97F-05"
+        ],
+        "relation": "shared_RFDC_database_overlap_possible_no_case_roster"
+      },
+      {
+        "sources": [
+          "S97F-07",
+          "S97F-08"
+        ],
+        "relation": "related_investigation_and_dataset_analysis_period_variance"
+      },
+      {
+        "sources": [
+          "S97F-09",
+          "S97F-11"
+        ],
+        "relation": "shared_reported_count_lineage_not_independent_corroboration"
+      }
+    ]
+  },
+  "retained_discrepancies": [
+    {
+      "id": "D97F-01",
+      "issue": "Rossing 2024 executive 47 vs chart 46; chart sum 111, executive-based sum 112; publisher clarification needed"
+    },
+    {
+      "id": "D97F-02",
+      "issue": "Rossing 2024 FoRB 3 vs not separately displayed in 2025; unknown category mapping"
+    },
+    {
+      "id": "D97F-03",
+      "issue": "Syrian Archive investigation title starts 1 Dec, indexed dataset analysis 27 Nov; exact rows and period unresolved"
+    },
+    {
+      "id": "D97F-04",
+      "issue": "Minghui 2024 occurrence snapshot vs 2025 newly reported with prior occurrences; arithmetic not annual incidence trend"
+    },
+    {
+      "id": "D98B6-01",
+      "source": "S97F-08",
+      "anchor": "indexed Introduction, Data paragraphs; S97F-07 indexed Introduction and linked S97F-08 related investigation",
+      "issue": "Indexed Introduction prints fall of Assad regime as 8 Dec2025 despite data ending 31 Aug2025; related investigation explicitly reports 8 Dec2024. Preserve source typo candidate, do not alter source or infer row-level start. Title 1 Dec2024 vs dataset 27 Nov2024 separately retained.",
+      "status": "unresolved_source_chronology_wording"
+    }
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B6-01",
+      "finding": "Rossing chart and summary mismatch reproduced; 2025 category absent not zero; shared RFDC database explicitly confirmed p30."
+    },
+    {
+      "id": "Q98B6-02",
+      "finding": "ORFA observed and redistributed totals reconcile; allocation increments 1710,1585,22 sum3317. Exact allocation algorithm and population weights remain unreplicated."
+    },
+    {
+      "id": "Q98B6-03",
+      "finding": "Syrian full indexed Data/Methodology now obtained, direct body unavailable; 55 incidents/sites and seven site categories match; unique site identity not established."
+    },
+    {
+      "id": "Q98B6-04",
+      "finding": "Both original Minghui HTML reports now accessible; occurrence vs report-year distinction explicitly verified. No independent count validation."
+    }
+  ],
+  "retained_gaps": [
+    "Rossing raw incident roster, 2024 discrepancy clarification, category harmonization, RFDC primary 2026 list and complete year",
+    "ORFA raw records, deduplication, state religious denominators, weighting and unknown-identity allocation method; motive separate from victim identity",
+    "Syrian Archive full methodology and site/incident roster; indexed snippets only, no full body verified; precise period and site-event mapping",
+    "Minghui underlying occurrence dates, case deduplication, 2026 monthly claims and government response; testimony shares source lineage",
+    "MR p7 earlier India/Pakistan/Bangladesh overlays remain open; provisional 2026 values not promoted; full historical Pew panel unresolved"
+  ],
+  "additional_discrepancy_candidates": [],
+  "limitations": [
+    "Bounded internal candidate mapping using stored intake, normalized/narrative registers, canonical question/latest-review records and F/B6 anchor records. No external sources, original private handover or raw rosters reopened. No exhaustive canonical answer-text review or independent verification. No direct atomic matches under screened MR-037–041 parents or named source keyword screen; this is not whole-corpus semantic proof. Canonical answer links are methodological or cross-country context, never empirical equivalence. All 326 gaps remain unapproved. Preserve source provenance, category, coverage, identity, imputation, reporting date and missingness limits. No new factual discrepancy found in this mapping-only batch."
+  ],
+  "next": "v9.8C.3f — 77 v9.7G terrorism dataset methodology observations (bounded batches as needed), then H (54), v9.8D/E. All acquisition and consolidation gates retained."
+}
