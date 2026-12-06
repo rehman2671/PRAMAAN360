@@ -1,6 +1,12 @@
 # PRAMAAN360
 
-## Latest evidence audit — v7.3 (6 December 2026)
+## Current consolidated source of truth — v7.4 (6 December 2026)
+
+- [Master Source of Truth v7.4](docs/PRAMAAN360_Master_Source_of_Truth_v7.4.md) — current authority and complete retained v6.0 master; no release gates waived.
+- [Consolidated evidence register v7.4](docs/PRAMAAN360_v7.4_Consolidated_Evidence_Register.json) — 411 answer IDs, 438 review events, 645 source records, 13 overlays reconciled; no structural reference errors or independent approvals.
+- [Evidence-strengthening queue v7.4](docs/PRAMAAN360_v7.4_Evidence_Strengthening_Queue.md) — 133 non-scoped records, historical lead acquisition and independent editorial review; original Facebook research remains 0/30 pages and 0/1,500 threads.
+
+## Previous evidence audit — v7.3 (6 December 2026)
 
 - [Final initial review evidence audit v7.3](docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.md) — 14 initial reviews, 411/411 answer IDs initially reviewed, zero unreviewed, 645 cumulative source records; zero independent approvals. Initial review coverage complete, substantive verification pending.
 - [Structured evidence overlay v7.3](docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.json) — duplicate claim linkage, source scope corrections and evidence limitations; internal only.
@@ -67,7 +73,7 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 - [Critical and foundational evidence audit v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.md) — 13 review events, 5 new unique answers, 264/411 reviewed; historical commission, parliamentary text and legal records.
 - [Structured audit overlay v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.json) — 505 source records, 147 unreviewed answers; 19 partial and one insufficient-evidence record remain. Release gate unchanged.
 
-- [Master Source of Truth v6.0](docs/PRAMAAN360_Master_Source_of_Truth_v6.0.md) — current consolidated master; 259/411 reviewed, 152 unreviewed, no release gate waived.
+- [Master Source of Truth v6.0](docs/PRAMAAN360_Master_Source_of_Truth_v6.0.md) — previous consolidated master; 259/411 reviewed, 152 unreviewed, no release gate waived.
 - [Consolidated evidence register v6.0](docs/PRAMAAN360_v6.0_Consolidated_Evidence_Register.json) — 499 source IDs, 278 review events, 24 unresolved answer-quality records and 18 unresolved historical leads; structural reconciliation only.
 
 - [Digital misinformation evidence audit v5.9](docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.md) — 14 additional unique reviews, 259/411 cumulative; pandemic, court opinions and media provenance.
