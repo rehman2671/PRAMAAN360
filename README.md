@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.6 (7 December 2026)
+## Start here — research checkpoint v9.8B.7 (7 December 2026)
+
+- [Religious restrictions anchor audit](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json) — 48 E rows dispositioned; historical score gaps and correction notice preserved; next v9.8B.8; consolidation blocked.
 
 - [Comparative minority anchor audit](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Register.json) — 48 F rows dispositioned; next v9.8B.7; consolidation blocked.
 

@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.6 | checkpoint CP-022.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.7 | checkpoint CP-023.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -164,6 +164,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b6_Comparative_Minority_Anchor_Register.json): 48 F rows dispositioned; 3 PDF page images inspected, 1 screenshot failure; 14/14 structural/arithmetic checks. Rossing discrepancy, ORFA imputation/denominator gaps, Syrian indexed methodology and chronology inconsistency D98B6-01, Minghui occurrence/reporting distinction preserved. Cumulative v9.7 disposition coverage 277/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.7** — v9.7E Pew index source anchors (48 rows). W04/W05 and all prior acquisition gaps retained; consolidation blocked.
+
+## v9.8B.7 religious restrictions checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json): 48 E rows dispositioned, 14 selected country scores match; 13/13 executed structural/arithmetic checks. Pew 2017 GRI correction notice recovered, detailed errata inaccessible; 2021 coding scope change documented. Two historical PDF screenshot failures; six 2008 cells and later scores remain unretrieved. Cumulative v9.7 disposition coverage 325/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.8** — v9.7D historical harm/protection (32 rows). W05 historical panel, correction details, prior acquisition gaps and all consolidation gates retained.
 
 ## Mandatory handoff workflow
 

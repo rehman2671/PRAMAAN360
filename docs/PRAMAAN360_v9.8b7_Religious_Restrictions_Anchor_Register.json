@@ -1,0 +1,904 @@
+{
+  "version": "9.8B.7",
+  "date": "2026-12-07",
+  "base_commit": "7ddb3064ca09e220dd9da7a1bbecdb73544d277d",
+  "input": {
+    "path": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+    "sha": "eafa34e573d5f771b90349748c46e1dfe889caa4"
+  },
+  "status": "bounded_Pew_anchor_disposition_audit",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "sources": [
+    {
+      "id": "S97E-01",
+      "title": "Pew 2023 global report, 15 June 2026",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/more-countries-had-elevated-levels-of-social-hostilities-involving-religion-in-2023/",
+      "locator": "report introduction and global overlap, lines 225,232–233,311–313",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S20",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML, lines117,230,311–317"
+    },
+    {
+      "id": "S97E-02",
+      "title": "Pew 2023 SHI country table, 12 June 2026",
+      "url": "https://www.pewresearch.org/chart/social-hostilities-involving-religion-around-the-world-in-2023/",
+      "locator": "table rows 163,167,172,190,258,269,308; thresholds lines 109,326",
+      "access": "publisher_table_selected_rows",
+      "incoming_ref": "MR:S21",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML selected country rows, lines161,165,170,188,256,267,306; thresholds107,324"
+    },
+    {
+      "id": "S97E-03",
+      "title": "Pew 2023 GRI country table, 12 June 2026",
+      "url": "https://www.pewresearch.org/chart/government-restrictions-on-religion-around-the-world-in-2023/",
+      "locator": "same seven country row locations; thresholds lines 109,326",
+      "access": "publisher_table_selected_rows",
+      "incoming_ref": "MR:S22",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML selected country rows, same lines; thresholds107,324"
+    },
+    {
+      "id": "S97E-04",
+      "title": "Pew 2023 methodology",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/religious-restrictions-2023-methodology/",
+      "locator": "lines 253–260,274–309,310–346,355–360; source availability, scoring, territorial and time changes",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S23",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML, lines251–254,282–302,313–325,335–339,353–357"
+    },
+    {
+      "id": "S97E-05",
+      "title": "Pew global restrictions dataset 2007–2022",
+      "url": "https://www.pewresearch.org/dataset/dataset-global-restrictions-on-religion-2007-2022/",
+      "locator": "DOI 10.58094/tecg-6392; lines 96–101,131–146; download requires account",
+      "access": "catalogue_account_required",
+      "incoming_ref": "MR:S24",
+      "publication_allowed": false,
+      "current_access": "Publisher catalogue, lines131–146 account access required; no download"
+    },
+    {
+      "id": "S97E-06",
+      "title": "Pew religious restrictions interactive",
+      "url": "https://www.pewresearch.org/religion/feature/religious-restrictions-around-the-world/",
+      "locator": "intro lines 96–103 and latest linked report; underlying values not extracted",
+      "access": "publisher_intro_only",
+      "incoming_ref": "MR:S25",
+      "publication_allowed": false,
+      "current_access": "Publisher interactive intro lines96–108; correction notice line105; underlying country-year values not extracted"
+    },
+    {
+      "id": "S97E-07",
+      "title": "Freedom House, China Freedom on the Net 2023",
+      "url": "https://freedomhouse.org/country/china/freedom-net/2023",
+      "locator": "country header and overview, score 9/100, censorship discussed",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S26",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML lines9–25,30–32"
+    },
+    {
+      "id": "S97E-08",
+      "title": "Pew AI coding experiments, 24 November 2026",
+      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "locator": "lines 18–21,62–69; retrieval and human validation limitations",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S28",
+      "publication_allowed": false,
+      "current_access": "Direct open failed; publisher search-index full text retrieved, section What we learned, timing example"
+    },
+    {
+      "id": "S97E-09",
+      "title": "Pew harassment of religious groups in 2023",
+      "url": "https://www.pewresearch.org/religion/2026/06/15/harassment-of-religious-groups-around-the-world-in-2023/",
+      "locator": "lines 127–134,242,264–289, distinct country presence measure",
+      "access": "publisher_text",
+      "incoming_ref": "MR:S35",
+      "publication_allowed": false,
+      "current_access": "Publisher HTML lines130–134"
+    },
+    {
+      "id": "S97E-10",
+      "title": "Pew 2011 Rising Restrictions on Religion",
+      "url": "https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2011/08/RisingRestrictions-web.pdf",
+      "locator": "printed pp46–47 (PDF indexes45–46) visually checked; overlapping two-year baseline periods and ties",
+      "access": "publisher_pdf_two_pages_visual",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "Publisher PDF extracted text, printed p16 lines573–576; screenshots indexes45,46 failed"
+    },
+    {
+      "id": "S97E-11",
+      "title": "Pew 2009 Table Social Hostilities Index",
+      "url": "https://www.pewresearch.org/religion/2009/12/17/table-social-hostilities-index/",
+      "locator": "lines 120–124 and category lists; historical percentile categories, not exact single-year values",
+      "access": "publisher_text",
+      "incoming_ref": null,
+      "publication_allowed": false,
+      "current_access": "Publisher HTML opened; historic category table only, no single-year exact values extracted"
+    },
+    {
+      "id": "S97E-12",
+      "title": "OHCHR special procedures follow-up AL CHN 12/2022",
+      "url": "https://spcommreports.ohchr.org/TmSearch/RelCom?code=CHN+12%2F2022",
+      "locator": "search-indexed 19 Dec 2022 communication; incoming MR:S27 links this communication's PDF, not the original August assessment; full document not read",
+      "access": "indexed_lead_only",
+      "incoming_ref": "MR:S27",
+      "publication_allowed": false,
+      "current_access": "Direct original communication locator failed; no full document reviewed"
+    }
+  ],
+  "reviews": [
+    {
+      "observation_id": "O97E-01",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 8.8,
+      "reviewed_value": 8.8,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, India row line 170; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-02",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 6.4,
+      "reviewed_value": 6.4,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, India row line 170; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-03",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 7.5,
+      "reviewed_value": 7.5,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, Pakistan row line 188; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-04",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 7.1,
+      "reviewed_value": 7.1,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, Pakistan row line 188; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-05",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 7.8,
+      "reviewed_value": 7.8,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, Bangladesh row line 161; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-06",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 5.5,
+      "reviewed_value": 5.5,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, Bangladesh row line 161; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-07",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 0.1,
+      "reviewed_value": 0.1,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, China row line 165; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-08",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 9.1,
+      "reviewed_value": 9.1,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, China row line 165; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-09",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 9,
+      "reviewed_value": 9,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, Nigeria row line 306; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-10",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 4.6,
+      "reviewed_value": 4.6,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, Nigeria row line 306; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-11",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 8.4,
+      "reviewed_value": 8.4,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, Israel row line 256; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-12",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 7.5,
+      "reviewed_value": 7.5,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, Israel row line 256; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-13",
+      "original_source_ids": [
+        "S97E-02"
+      ],
+      "original_value": 8.1,
+      "reviewed_value": 8.1,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-02 SHI table, Syria row line 267; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-14",
+      "original_source_ids": [
+        "S97E-03"
+      ],
+      "original_value": 7.8,
+      "reviewed_value": 7.8,
+      "status": "publisher_table_match",
+      "match": true,
+      "anchor": "S97E-03 GRI table, Syria row line 267; calendar 2023, chart dated June 12 2026",
+      "note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-15",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 198,
+      "reviewed_value": 198,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line117",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-16",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 94,
+      "reviewed_value": 94,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line230",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-17",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 49,
+      "reviewed_value": 49,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line230",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-18",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 55,
+      "reviewed_value": 55,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-19",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 58,
+      "reviewed_value": 58,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-20",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 27,
+      "reviewed_value": 27,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-21",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 86,
+      "reviewed_value": 86,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Countries/territories, not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-22",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 28,
+      "reviewed_value": 28,
+      "status": "derived_arithmetic_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-23",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 31,
+      "reviewed_value": 31,
+      "status": "derived_arithmetic_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-24",
+      "original_source_ids": [
+        "S97E-01"
+      ],
+      "original_value": 112,
+      "reviewed_value": 112,
+      "status": "derived_arithmetic_match",
+      "match": true,
+      "anchor": "S97E-01 line311",
+      "note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-25",
+      "original_source_ids": [
+        "S97E-09"
+      ],
+      "original_value": 185,
+      "reviewed_value": 185,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-09 lines130–134",
+      "note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-26",
+      "original_source_ids": [
+        "S97E-09"
+      ],
+      "original_value": 175,
+      "reviewed_value": 175,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-09 lines130–134",
+      "note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-27",
+      "original_source_ids": [
+        "S97E-09"
+      ],
+      "original_value": 168,
+      "reviewed_value": 168,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-09 lines130–134",
+      "note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-28",
+      "original_source_ids": [
+        "S97E-09"
+      ],
+      "original_value": 192,
+      "reviewed_value": 192,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-09 lines130–134",
+      "note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-29",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": 13,
+      "reviewed_value": 13,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines282–297",
+      "note": "Component formula and scaling confirmed; no item-level reproduction.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-30",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": 20,
+      "reviewed_value": 20,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines282–297",
+      "note": "Component formula and scaling confirmed; no item-level reproduction.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-31",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": 0.87,
+      "reviewed_value": 0.87,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines282–297",
+      "note": "Reported internal consistency coefficient, not reliability of each source or completeness.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-32",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": 0.91,
+      "reviewed_value": 0.91,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines282–297",
+      "note": "Reported internal consistency coefficient, not reliability of each source or completeness.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-33",
+      "original_source_ids": [
+        "S97E-07"
+      ],
+      "original_value": 9,
+      "reviewed_value": 9,
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-07 lines9–25",
+      "note": "Separate 0–100 internet freedom measure, higher means freer; not quantitative SHI adjustment.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-34",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": "Q6–13 use prior two calendar years as specified",
+      "reviewed_value": "Q6–13 use prior two calendar years as specified",
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 line302",
+      "note": "Q6–13 look at prior two calendar years of US State Department International Religious Freedom reports to capture ongoing hostilities.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-35",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": "not available during 2023 report coding",
+      "reviewed_value": "not available during 2023 report coding",
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines251–254,323–325",
+      "note": "GTD unavailable during coding; alternative sources used. Starting 2021 police/military targets excluded under Pew method; do not infer direction or size of effect.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-36",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": "July–June to calendar year; July–Dec 2010 not directly covered",
+      "reviewed_value": "July–June to calendar year; July–Dec 2010 not directly covered",
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines313–317",
+      "note": "July–June to calendar year; July–December 2010 not directly covered, ongoing impacts coded.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-37",
+      "original_source_ids": [
+        "S97E-10"
+      ],
+      "original_value": "mid-2006 to mid-2008 and mid-2007 to mid-2009",
+      "reviewed_value": "mid-2006 to mid-2008 and mid-2007 to mid-2009",
+      "status": "publisher_pdf_text_match",
+      "match": true,
+      "anchor": "S97E-10 printed p16, lines573–576 and executive summary lines559–561",
+      "note": "Overlapping two-year windows; not exact annual 2008 scores. Screenshots failed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-38",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "exclusion_retained",
+      "match": true,
+      "anchor": "S97E-04 line355",
+      "note": "Excluded for insufficient specific timely information; not zero.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-39",
+      "original_source_ids": [
+        "S97E-04"
+      ],
+      "original_value": "Israeli authorities actions coded Israel GRI; private actions location based; East Jerusalem coded Palestinian territories",
+      "reviewed_value": "Israeli authorities actions coded Israel GRI; private actions location based; East Jerusalem coded Palestinian territories",
+      "status": "publisher_text_match",
+      "match": true,
+      "anchor": "S97E-04 lines335–339",
+      "note": "Israeli authorities coded Israel GRI, Palestinian Authority coded Palestinian territories GRI, private actor SHI by location; East Jerusalem coded Palestinian territories, West Jerusalem Israel. Coding rule not sovereignty determination.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-40",
+      "original_source_ids": [
+        "S97E-02",
+        "S97E-04",
+        "S97E-07"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "missingness_retained",
+      "match": true,
+      "anchor": "S97E-02 China row165; S97E-04 lines353–357; S97E-07 lines9–32",
+      "note": "Potential reporting bias not quantifiable from these sources; no corrected value inferred.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-41",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-42",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-43",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-44",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-45",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-46",
+      "original_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "unretrieved_retained",
+      "match": true,
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-47",
+      "original_source_ids": [
+        "S97E-01",
+        "S97E-06",
+        "S97E-08"
+      ],
+      "original_value": null,
+      "reviewed_value": null,
+      "status": "not_located_retained",
+      "match": true,
+      "anchor": "S97E-06 lines96–101 and fresh public search; latest linked 2023 report",
+      "note": "No later scores located within bounded search as of 7 Dec2026. Not proof later data do not exist.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97E-48",
+      "original_source_ids": [
+        "S97E-08"
+      ],
+      "original_value": "Singapore example human coding 4.5h vs verifying NotebookLM 10.5h",
+      "reviewed_value": "Singapore example human coding 4.5h vs verifying NotebookLM 10.5h",
+      "status": "indexed_publisher_text_match",
+      "match": true,
+      "anchor": "S97E-08 indexed What we learned, human verification timing paragraph",
+      "note": "Singapore example 4.5h coding vs 10.5h verification; direct access failed, search text supports values. Not general benchmark.",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "counts": {
+    "publisher_table_match": 14,
+    "publisher_text_match": 20,
+    "derived_arithmetic_match": 3,
+    "publisher_pdf_text_match": 1,
+    "exclusion_retained": 1,
+    "missingness_retained": 1,
+    "unretrieved_retained": 6,
+    "not_located_retained": 1,
+    "indexed_publisher_text_match": 1
+  },
+  "checks": {
+    "rows48": true,
+    "unique_ids": true,
+    "scoped_values_match": true,
+    "source_refs": true,
+    "shi_partition": true,
+    "elevated_union": true,
+    "elevated_partition": true,
+    "harassment_union": true,
+    "harassment_partition": true,
+    "shi_scale": true,
+    "gri_scale": true,
+    "missingness_preserved": true,
+    "release_denied": true
+  },
+  "visual_checks": {
+    "success": 0,
+    "failed": [
+      {
+        "source": "S97E-10",
+        "indexes": [
+          45,
+          46
+        ]
+      }
+    ]
+  },
+  "refinements": [
+    {
+      "id": "Q98B7-01",
+      "source": "S97E-06",
+      "anchor": "line105, correction dated 15 June 2026",
+      "finding": "Pew interactive correction of six 2017 GRI country scores by at most 0.1 point due to rounding discrepancies. Detailed errata link https://www.pewresearch.org/religion/2026/06/15/errata-religious-restrictions-around-the-world/ direct access failed. Names and exact values not acquired; preserve dataset/version lineage, no inferred changes."
+    },
+    {
+      "id": "Q98B7-02",
+      "source": "S97E-04",
+      "anchor": "lines323–325",
+      "finding": "GTD-based coding included military targets during 2013–2020; from 2021 police/military targets excluded by Pew's noncombatant rule. Scope change separate from GTD availability; no causal direction or magnitude inferred."
+    },
+    {
+      "id": "Q98B7-03",
+      "source": "S97E-04",
+      "anchor": "lines335–339",
+      "finding": "Israel/Palestinian territories private actor location coding distinct from government actor attribution. East Jerusalem coded Palestinian territories; not a sovereignty decision."
+    },
+    {
+      "id": "Q98B7-04",
+      "source": "S97E-08",
+      "anchor": "indexed publisher text, What we learned",
+      "finding": "Retrieval omission, repeatability and verification time are distinct from citation validity. Singapore timing example scoped; not a benchmark for PRAMAAN360. Preserve independent review and full-source checks."
+    }
+  ],
+  "retained_scope_notes": [
+    "MR p6 seven SHI display values confirmed; source scale 0–10; x10 only display, not percent",
+    "Both chart pages dated 12 June 2026, report 15 June; data year 2023",
+    "2008 missing in incoming research, not confirmed missing in Pew; historical baseline period not interchangeable",
+    "MR:S27 is follow-up communication, not original OHCHR assessment; original and China response pending",
+    "Pew says it found no overall informational bias in its monitoring; this does not prove every country's reporting is complete",
+    "MR p7 country-specific series not newly verified; prior v9.7B coverage reused, distinct categories and periods not pooled"
+  ],
+  "retained_gaps": [
+    "Full 198-country exact scores/tie audit and machine-readable country-year dataset not acquired; seven selected rows only",
+    "All 119 historical SHI country-year cells not independently checked; six 2008 gaps retained; user handover reported 113/119, not this batch's validated total",
+    "Question-level coding and underlying documents, full China OHCHR assessment and government response, source coverage comparison",
+    "MR p7 Israel/East Jerusalem, China Falun Gong, Nigeria ORFA, Syria site reports and provisional 2026 numbers not rechecked in this batch; W04 follow-up",
+    "No invented 2024–26 scores, exact incident rates or aggregate country harm ranking"
+  ],
+  "limitations": [
+    "Only 14 selected country scores verified; full 198-country table/tie audit not performed. No authenticated dataset download, question-level re-coding, six 2008 annual cells or full 119-cell historical panel recovered.",
+    "Two historical PDF screenshot attempts failed; extracted text only. OHCHR communication, detailed errata and AI blog direct open failed; AI indexed text supports timing example.",
+    "Original MR handover pages not reopened. No independent approval, new parent mappings or canonical promotion; 326 parent gaps and 194 locator candidate groups remain.",
+    "Do not combine GRI/SHI or infer population prevalence, individual harm or causal direction of reporting bias. All previous acquisition gaps and quality gates remain."
+  ],
+  "next": "v9.8B.8: v9.7D historical harm/protection source-anchor audit (32 rows). Retain W05 historical panel, Pew correction details and all earlier acquisition gaps; mandatory v9.8C–E and consolidation block unchanged."
+}
