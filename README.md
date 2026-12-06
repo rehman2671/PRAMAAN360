@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v7.5 (6 December 2026)
+
+- [Critical evidence strengthening audit v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.md) — two critical revisits remain insufficient; two historical lead searches, one specific secondary match; 440 cumulative review events, 650 source records, no independent approvals.
+- [Structured evidence overlay v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json) — judicial aggregate figures, historical source access, bounded lead findings and no status promotion. v7.4 remains consolidated baseline.
+
 ## Current consolidated source of truth — v7.4 (6 December 2026)
 
 - [Master Source of Truth v7.4](docs/PRAMAAN360_Master_Source_of_Truth_v7.4.md) — current authority and complete retained v6.0 master; no release gates waived.
