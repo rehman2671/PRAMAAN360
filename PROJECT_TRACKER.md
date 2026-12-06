@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.9 | checkpoint CP-025.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.10 | checkpoint CP-026.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -179,6 +179,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Register.json): 26 C rows dispositioned; 2 Cambridge publisher excerpt images checked, 11/11 structural/arithmetic checks. June/December Hansard date mapping, seat counts and central vote share variants remain unresolved; no population opinion inference. Cumulative v9.7 disposition coverage 383/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.10** — v9.7B (35 rows), then A (41). Read exact B manifest and preserve original-return acquisition gaps, all earlier gates and consolidation block.
+
+## v9.8B.10 minority incident checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json): 35 B rows dispositioned, 33 reported value matches and 2 derived checks; 14/14 executed structural/arithmetic checks. Five PDF screenshot failures; C95-07 row discrepancy and C95-08 matched-roster gap retained; D98B10-01 EUAA category wording and D98B10-02 GOV.UK version discrepancy provisional. Cumulative v9.7 disposition coverage 418/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.11** — v9.7A (41 rows), then v9.8C–E. All prior acquisition gaps and consolidation block retained.
 
 ## Mandatory handoff workflow
 

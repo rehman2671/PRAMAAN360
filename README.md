@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.9 (7 December 2026)
+## Start here — research checkpoint v9.8B.10 (7 December 2026)
+
+- [Minority incident anchor audit](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json) — 35 B rows dispositioned; unresolved source category and version gaps retained; next v9.8B.11; consolidation blocked.
 
 - [Partition electoral anchor audit](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b9_Partition_Electoral_Anchor_Register.json) — 26 C rows dispositioned; next v9.8B.10; consolidation blocked.
 
