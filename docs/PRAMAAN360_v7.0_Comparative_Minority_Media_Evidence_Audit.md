@@ -129,7 +129,7 @@ A23-01, A36-16, A36-17, A36-18, A36-19, A36-22, A36-23, A37-15, A38-04, A38-13, 
 
 ## Limitations
 
-- Analyst selected 14 of 50 unreviewed answers; eight scoped, five partial and one methodology-only. No independent editorial approval.
+- Analyst selected 14 of 50 unreviewed answers; nine scoped, four partial and one methodology-only. No independent editorial approval.
 - 14 audit source records include 12 previously registered source lineages and two newly referenced articles; not 14 independent works. Full-text access failed for Hapur and Kerala concert reports; Tripura body inaccessible on follow-up.
 - OHCHR canonical host inaccessible; test-host PDF reproduction accessed and printed pp55–56 visually checked. No raw interviews, individual incident census or original police files.
 - No original media forensic replication, raw Facebook posts or comments, new historical lead mapping, implementation or executed software tests. Original Facebook audit remains 0/30 pages and 0/1500 complete threads.
