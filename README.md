@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Demographic evidence audit v5.3](docs/PRAMAAN360_v5.3_Demographic_Evidence_Audit.md) — 15 new unique reviews; 161/411 cumulative; census, fertility, migration and dated immigration law.
+- [Structured demographic overlay v5.3](docs/PRAMAAN360_v5.3_Demographic_Evidence_Audit.json) — 485 source records, 250 unreviewed answers; release gate unchanged.
+
 - [Partial evidence re-verification v5.2](docs/PRAMAAN360_v5.2_Partial_Evidence_Reverification.md) — eight revisits, four upgrades, four unchanged; original parliamentary and hosted court documents recovered.
 - [Structured re-verification overlay v5.2](docs/PRAMAAN360_v5.2_Partial_Evidence_Reverification.json) — 482 source records, 146 unique reviewed, 265 unreviewed, three bounded historical lead searches; release gate unchanged.
 
