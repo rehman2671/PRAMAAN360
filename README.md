@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest design audit — v9.3 (6 December 2026)
+
+- [Atomic claim and investigation contract audit v9.3](docs/PRAMAAN360_v9.3_Atomic_Claim_Contract_Audit.md) — six selected case dry runs, 24 claim candidates, 27 evidence-link candidates, nine graph edges, six counterquestions; six valid-case metadata checks and 12 negative mutation checks passed.
+- [Structured contract v9.3](docs/PRAMAAN360_v9.3_Atomic_Claim_Contract_Audit.json) — relation and scope guards, dependency budgets and fail-closed review policy; no semantic verification, runtime implementation or application tests. v9.0 remains evidence authority; prior design versions preserved.
+
 ## Latest design gap audit — v9.2 (6 December 2026)
 
 - [Knowledge taxonomy audit v9.2](docs/PRAMAAN360_v9.2_Knowledge_Taxonomy_Audit.md) — all 282 previously unmapped answer IDs now have proposed topic mappings; 411/411 candidate-mapped across 32 topics, 569 topic memberships, 135 multi-topic answers.
