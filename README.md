@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Critical and foundational evidence audit v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.md) — 13 review events, 5 new unique answers, 264/411 reviewed; historical commission, parliamentary text and legal records.
+- [Structured audit overlay v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.json) — 505 source records, 147 unreviewed answers; 19 partial and one insufficient-evidence record remain. Release gate unchanged.
+
 - [Master Source of Truth v6.0](docs/PRAMAAN360_Master_Source_of_Truth_v6.0.md) — current consolidated master; 259/411 reviewed, 152 unreviewed, no release gate waived.
 - [Consolidated evidence register v6.0](docs/PRAMAAN360_v6.0_Consolidated_Evidence_Register.json) — 499 source IDs, 278 review events, 24 unresolved answer-quality records and 18 unresolved historical leads; structural reconciliation only.
 
