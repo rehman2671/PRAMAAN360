@@ -1,0 +1,143 @@
+{
+  "version": "8.3",
+  "date": "2026-12-06",
+  "baseline": "8.0 plus v8.1 and v8.2 overlays",
+  "status": "internal_research_only",
+  "public_release_allowed": false,
+  "sources": [
+    {
+      "id": "S83-01",
+      "title": "Supreme Court, Union of India v State of Gujarat, SLP(C) 8519/2006, 5 July 2013",
+      "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1745401.pdf",
+      "locator": "Date in header; paras 3–9, PDF index 3 visually checked",
+      "access": "official_court_pdf_text_and_page_image_checked",
+      "finding": "Court sought updated affidavits as of 30 June 2013, noting absent latest implementation information. Direction is not evidence of completed removal."
+    },
+    {
+      "id": "S83-02",
+      "title": "Allahabad High Court, Abhishek Shukla v High Court of Judicature Allahabad, PIL 13243/2017, 8 November 2017",
+      "url": "https://www.casemine.com/judgement/in/5ab484ae4a93260dc098d7b2",
+      "locator": "Paras 218–224, especially reproduction of 25 October 2013 order and 10 March 2014 stay",
+      "access": "third_party_judgment_html_reviewed",
+      "finding": "2013 figures reported for pre-29 September 2009 structures in 75 districts: 46,181 identified, 88 removed, 47 relocated, 42,381 proposed for regularisation. Allahabad district 381 identified, 19 demolished. Earlier court required religion-category survey, but later Supreme Court stayed specified High Court orders while requiring adherence to Supreme Court orders. Annexure and religion-wise breakdown not acquired."
+    }
+  ],
+  "source_rechecks": [
+    {
+      "id": "S16-08",
+      "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+      "locator": "SLP(C) 8519/2006, 13 Sep 2011, printed pp7–8; PDF indices 0,4,5,6,7 inspected",
+      "access": "official_court_pdf_rechecked",
+      "new_source_record": false,
+      "finding": "2011 affidavit figures confirmed; already registered in v1.6. Earlier A15-08 acquisition queue overlooked available S16-08. Restore link, not new source. Preserve C16-03 wording difference: decision taken vs yet to be taken in later HC summary, not completion."
+    }
+  ],
+  "review_events": [
+    {
+      "answer_id": "A15-08",
+      "previous_status": "insufficient_evidence",
+      "status": "insufficient_evidence",
+      "source_ids": [
+        "S16-08",
+        "S16-01",
+        "S75-01",
+        "S83-01",
+        "S83-02"
+      ],
+      "is_revisit": true,
+      "independent_review": false,
+      "publication_allowed": false,
+      "reviewer": "assistant_self_review",
+      "finding": "2011 official order rechecked; additional 2013 directions and 2017 reproduction of historical 2013 affidavit figures support bounded dated aggregates, not statewide religion-wise demolition totals.",
+      "limitation": "Original 2011/2013 affidavits and annexures, current district religion-wise register, matched enforcement denominators and original 2013 HC order/2014 SC stay not acquired. No current legal effect inferred solely from historical reproduction."
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "S16-08",
+      "as_of": "2011-05-05",
+      "geography": "Uttar Pradesh",
+      "identified": 45152,
+      "removed": 47,
+      "relocated": 26,
+      "regularisation_decision": 27345,
+      "completed_regularisation": null,
+      "religion_breakdown": null,
+      "removed_over_identified_percent": 0.10409284195605953
+    },
+    {
+      "source_id": "S83-02",
+      "record_date": "2013-10-25",
+      "geography": "Uttar Pradesh, 75 districts",
+      "scope": "Structures raised before 2009-09-29",
+      "identified": 46181,
+      "removed": 88,
+      "relocated": 47,
+      "proposed_regularisation": 42381,
+      "completed_regularisation": null,
+      "religion_breakdown": null,
+      "removed_over_identified_percent": 0.19055455706892446
+    },
+    {
+      "source_id": "S83-02",
+      "geography": "Allahabad district",
+      "scope": "Pre-2009-09-29 cohort, reported in paragraph 222",
+      "identified": 381,
+      "demolished": 19,
+      "religion_breakdown": null
+    }
+  ],
+  "correction_actions": [
+    {
+      "id": "C83-01",
+      "type": "prior_source_linkage_correction",
+      "finding": "S16-08 was already included in v1.6 and v8.0; v7.5 and v8.0 A15-08 queue had overlooked this source. Recheck and attach existing ID; do not increment source count.",
+      "status": "linkage_reconciled_in_overlay"
+    },
+    {
+      "id": "C16-03",
+      "type": "prior_discrepancy_reaffirmed",
+      "status": "unresolved",
+      "finding": "Original SC order says decisions taken to regularise 27,345; later summary wording differs. Neither establishes completed regularisation."
+    }
+  ],
+  "proposed_test_specifications": [
+    {
+      "id": "T83-01",
+      "description": "Reuse existing source IDs during revisits; search consolidated register before allocating IDs.",
+      "executed": false
+    },
+    {
+      "id": "T83-02",
+      "description": "Reject conversion of identified or proposed action counts to completed demolitions; distinguish removal from demolition.",
+      "executed": false
+    },
+    {
+      "id": "T83-03",
+      "description": "Reject differences or summed counts across overlapping snapshots without matched cohort and scope.",
+      "executed": false
+    },
+    {
+      "id": "T83-04",
+      "description": "Require religion-specific eligible stock and enforcement data before comparative rates; track stays separately.",
+      "executed": false
+    }
+  ],
+  "counts": {
+    "unique_answers": 411,
+    "review_events": 451,
+    "source_records": 696,
+    "new_source_records": 2,
+    "non_scoped_answers": 130,
+    "independent_approvals": 0,
+    "partial_leads": 276,
+    "unresolved_leads": 16,
+    "facebook_pages_reviewed": 0,
+    "facebook_threads_reviewed": 0,
+    "pdf_page_images_inspected_this_batch": 6
+  },
+  "limitations": [
+    "Overlay arithmetic; v8.0 remains consolidated baseline. No new historical incident count or independent approval.",
+    "No raw social corpus stored or software tests executed. Original Facebook research pending. No RTI filed."
+  ]
+}
