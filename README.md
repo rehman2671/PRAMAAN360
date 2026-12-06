@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## Current consolidated source of truth — v9.0 (6 December 2026)
+
+- [Master Source of Truth v9.0](docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md) — eight overlays reconciled; prior v8.0 master preserved verbatim; no release gates waived.
+- [Consolidated evidence register v9.0](docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json) — 411 answers, 455 review events, 718 source records, 567 normalized URL keys, 277 partial lead links and 15 unresolved; zero remaining structural errors in executed checks, no independent approvals. 59 missing legacy publication flags explicitly default-denied; original fields retained.
+- [Evidence strengthening queue v9.0](docs/PRAMAAN360_v9.0_Evidence_Strengthening_Queue.md) — 130 non-scoped answers, all 411 await independent review; 29 new unexecuted test proposals tracked separately; Facebook research remains 0/30 pages and 0/1,500 threads.
+
 ## Latest evidence strengthening — v8.8 (6 December 2026)
 
 - [Census and fertility evidence audit v8.8](docs/PRAMAAN360_v8.8_Census_Fertility_Evidence_Audit.md) — Census 2027 operational schedule and notified questions, NFHS-6 provisional national indicators and NFHS-5 religion-specific recheck; three revisits, six additional source records, two Gazette page images checked. Cumulative 455 review events and 718 source records.
@@ -40,7 +46,7 @@
 - [Textbook edition evidence audit v8.1](docs/PRAMAAN360_v8.1_Textbook_Edition_Evidence_Audit.md) — one revisit, three source records, five PDF page images checked; cumulative overlay totals 449 review events and 690 source records; no status promotion or independent approval.
 - [Structured evidence overlay v8.1](docs/PRAMAAN360_v8.1_Textbook_Edition_Evidence_Audit.json) — grade and edition boundaries, failed original-list acquisition, two proposed unexecuted test specifications. Consolidated v8.0 remains the baseline.
 
-## Current consolidated source of truth — v8.0 (6 December 2026)
+## Previous consolidated source of truth — v8.0 (6 December 2026)
 
 - [Master Source of Truth v8.0](docs/PRAMAAN360_Master_Source_of_Truth_v8.0.md) — current internal authority, previous v7.4 master preserved verbatim; no release gates waived.
 - [Consolidated evidence register v8.0](docs/PRAMAAN360_v8.0_Consolidated_Evidence_Register.json) — 411 answer IDs, 448 review events, 687 source records, five additional overlays reconciled; 276 partial historical lead links and 16 unresolved; zero independent approvals.
