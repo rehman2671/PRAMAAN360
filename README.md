@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.11 (7 December 2026)
+## Start here — research checkpoint v9.8C.1 (7 December 2026)
+
+- [Source locator/lineage inventory audit](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json) — 194 exact URL groups reproduced; 326 parent gaps retained; next v9.8C.2; consolidation blocked.
 
 - [Demographic anchor audit](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json) — 41 A rows dispositioned; 459/459 bounded disposition coverage, unresolved acquisition gaps remain; next v9.8C; consolidation blocked.
 
