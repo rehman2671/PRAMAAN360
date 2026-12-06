@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.4a (6 December 2026)
+## Start here — research checkpoint v9.8B.4b (7 December 2026)
+
+- [Comparative/media anchor audit](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Register.json) — remaining 30 H rows dispositioned; next v9.8B.5; consolidation blocked.
 
 - [UNDP anchor audit](docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Register.json) — 24 observations rechecked, 30 pending; next v9.8B.4b; consolidation blocked.
 

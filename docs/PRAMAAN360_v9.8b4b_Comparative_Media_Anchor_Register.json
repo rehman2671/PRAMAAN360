@@ -1,0 +1,561 @@
+{
+  "version": "9.8B.4b",
+  "date": "2026-12-07",
+  "base_commit": "87bee178eb2f15c1c25aa3674801bea7cad00b3c",
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Register.json",
+      "sha": "e2d8d92cbe9539da2f0167d3e5d17c706da763c9"
+    }
+  ],
+  "status": "bounded_remaining_H_disposition_audit",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "sources": [
+    {
+      "id": "S97H-03",
+      "title": "Kearns, Betus, Lemieux, Why Do Some Terrorist Attacks Receive More Media Attention Than Others?",
+      "url": "https://erinmkearns.com/uploads/2/4/5/5/24559611/9._kearns_betus___lemieux_2019.jq.pdf",
+      "locator": "DOI 10.1080/07418825.2018.1524507; online 2019; printed pp8–13, Methods, Tables 1–3; text checked, PDF indexes11,12 screenshots failed",
+      "access": "author_pdf_text",
+      "incoming_ref": "TR:S16",
+      "related_source": null,
+      "publication_allowed": false,
+      "current_access": "author PDF extracted text; screenshots indexes11,12 failed"
+    },
+    {
+      "id": "S97H-04",
+      "title": "Betus, Kearns, Lemieux, How Perpetrator Identity (Sometimes) Influences Media Framing",
+      "url": "https://digitalcommons.unomaha.edu/criminaljusticefacpub/114/",
+      "locator": "DOI 10.1177/0093650220971142; 30 Nov 2020 online; repository abstract only, manuscript retrieval failed",
+      "access": "repository_abstract",
+      "incoming_ref": "TR:S19",
+      "related_source": null,
+      "publication_allowed": false,
+      "current_access": "repository abstract; manuscript download failed"
+    },
+    {
+      "id": "S97H-05",
+      "title": "CSIS, The Escalating Terrorism Problem in the United States, June 2020",
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+      "locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S06",
+      "related_source": null,
+      "publication_allowed": false,
+      "current_access": "publisher PDF text and index1 image"
+    },
+    {
+      "id": "S97H-06",
+      "title": "START, Ideological Motivations of Terrorism in the United States, 1970–2016",
+      "url": "https://www.start.umd.edu/pubs/START_IdeologicalMotivationsOfTerrorismInUS_Nov2017.pdf",
+      "locator": "printed pp1–2 extracted; screenshot index0 failed",
+      "access": "publisher_pdf_text",
+      "incoming_ref": "TR:S07",
+      "related_source": null,
+      "publication_allowed": false,
+      "current_access": "publisher PDF text; index0 screenshot failed"
+    },
+    {
+      "id": "S97H-07",
+      "title": "IEP Global Terrorism Index 2026",
+      "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+      "locator": "printed pp4,22,32–33 (indexes5,23,33,34) visually checked; reuse S97G-03",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S02",
+      "related_source": "S97G-03",
+      "publication_allowed": false,
+      "current_access": "publisher PDF text and images indexes5,33,34; p22 text only"
+    },
+    {
+      "id": "S97H-08",
+      "title": "CSIS U.S. Terrorism Incidents Dataset",
+      "url": "https://www.csis.org/programs/warfare-irregular-threats-and-terrorism-program/us-terrorism-incidents-dataset",
+      "locator": "search-indexed dataset catalogue, newer version; no row-level acquisition",
+      "access": "indexed_catalogue",
+      "incoming_ref": null,
+      "related_source": null,
+      "publication_allowed": false,
+      "current_access": "catalogue direct open failed; no data acquired"
+    }
+  ],
+  "reviews": [
+    {
+      "observation_id": "O97H-25",
+      "original_source_ids": [
+        "S97H-07"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "p32, right column, conflict paragraph; PDF index33",
+      "note": "98% over 2007–2025; country conflict classification; not victim identity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "original_source_ids": [
+        "S97H-07"
+      ],
+      "status": "derived_from_image_conflict_retained",
+      "anchor": "p4, Key Findings, right column; PDF index5",
+      "note": "100−1=99%; complement of rounded summary, not exact recomputed statistic.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "original_source_ids": [
+        "S97H-07"
+      ],
+      "status": "publisher_image_match_conflict_retained",
+      "anchor": "p33, Figure2.4 discussion; PDF index34",
+      "note": "98% at minimum 25 battlefield deaths; discrepancy with summary and category totals remains unresolved.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "original_source_ids": [
+        "S97H-07"
+      ],
+      "status": "publisher_text_match_qualified",
+      "anchor": "p22 Niger narrative, extracted lines1734–1745,1778–1783",
+      "note": "Source documents religious-community impact; two descriptions differ in attribution certainty and setting, no operational detail retained; individual religion not verified.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "original_source_ids": [
+        "S97H-07"
+      ],
+      "status": "missingness_retained",
+      "anchor": "pp4,32–33 and p22; scope of examined report",
+      "note": "No comprehensive religion-specific person denominator established by reviewed material; null retained.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2 PDF index1, Trends in U.S. Terrorism",
+      "note": "893, Jan1994–8 May2020, attacks and foiled plots; not current dataset.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "note": "57%; rounded category share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "note": "25%; rounded category share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "note": "15%; ideological classification not personal religious identity.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "note": "3%; rounded category share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "original_source_ids": [
+        "S97H-05"
+      ],
+      "status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "note": "0.7%; sum of rounded reported categories is 100.7%; preserve originals.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "original_source_ids": [
+        "S97H-06"
+      ],
+      "status": "publisher_text_match",
+      "anchor": "START Nov2017 printed p1, lines8–21",
+      "note": "2794; unattempted plots excluded; screenshot failed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "original_source_ids": [
+        "S97H-06"
+      ],
+      "status": "publisher_text_match",
+      "anchor": "START printed p1, lines25–30",
+      "note": "33% with overlapping ideology labels; not mutually exclusive.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "original_source_ids": [
+        "S97H-06"
+      ],
+      "status": "publisher_text_match",
+      "anchor": "START printed p1, lines29–32",
+      "note": "24% unknown ideological motivation; not nonreligious.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. printed p8 Methods, lines284–288",
+      "note": "170 GTD input records; US 2006–2015.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. printed p8 Methods, lines284–288",
+      "note": "136 episodes after grouping records to avoid duplicated coverage; not persons.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. pp8–9 Methods, lines289–300,327–336",
+      "note": "3541 selected articles through end2016; not all media.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line449; p9 coding lines341–344",
+      "note": "17 Muslim-coded episodes; coding applies if any known perpetrator meets category.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_and_arithmetic_match",
+      "anchor": "Kearns et al. p11 Table1 line449; p10 lines378–381",
+      "note": "17/136×100=12.5%.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p10 lines378–381",
+      "note": "50.4% sampled articles, not population share.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p9 lines341–344",
+      "note": "40.4% unknown individual perpetrator; group/motive may be known.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line450",
+      "note": "36 episodes person and group unknown, 26.5% rounded.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line451",
+      "note": "9 episodes person/group/motive unknown, 6.6% rounded.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p12 Table2 Model2 lines469–476,580–583; p9 lines341–344",
+      "note": "357% higher expected article count; model-specific, comparator includes unknowns; no causal intent inference.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "derived_arithmetic_match",
+      "anchor": "Kearns et al. p12 Table2 Model2",
+      "note": "1+357/100=4.57; expected count ratio, not odds ratio.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p12 Table2 Model2 lines474–476",
+      "note": "1.52 rounded log-count coefficient, bootstrapped SE 0.42; exponent approximately 4.57; raw model not refit.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "original_source_ids": [
+        "S97H-03"
+      ],
+      "status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p10 footnote22 lines413–414",
+      "note": "36 episodes zero sampled articles, not zero coverage anywhere.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "original_source_ids": [
+        "S97H-04"
+      ],
+      "status": "repository_abstract_match",
+      "anchor": "Betus et al. repository Abstract lines47–49",
+      "note": "Approximately fivefold adjusted article-level odds; not coverage count ratio; full manuscript retrieval failed.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "original_source_ids": [
+        "S97H-04"
+      ],
+      "status": "repository_abstract_match",
+      "anchor": "Betus et al. repository Abstract lines47–49",
+      "note": "No significant White/non-White difference in mental illness framing; not equivalence or religion comparison.",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "original_source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "status": "missingness_retained",
+      "anchor": "Kearns Methods; Betus repository Abstract",
+      "note": "Both US studies; no India effect estimated by them; no India-specific dataset replicated here.",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "counts": {
+    "publisher_image_match": 7,
+    "derived_from_image_conflict_retained": 1,
+    "publisher_image_match_conflict_retained": 1,
+    "publisher_text_match_qualified": 1,
+    "missingness_retained": 2,
+    "publisher_text_match": 3,
+    "author_pdf_text_match": 11,
+    "author_pdf_text_and_arithmetic_match": 1,
+    "derived_arithmetic_match": 1,
+    "repository_abstract_match": 2
+  },
+  "checks": {
+    "queue30": true,
+    "unique_ids": true,
+    "anchors": true,
+    "refs": true,
+    "complement": true,
+    "episode_share": true,
+    "count_ratio": true,
+    "rounded_coefficient": true,
+    "missingness": true,
+    "no_release": true
+  },
+  "visual_checks": {
+    "successful": [
+      {
+        "source": "S97H-05",
+        "indexes": [
+          1
+        ]
+      },
+      {
+        "source": "S97H-07",
+        "indexes": [
+          5,
+          33,
+          34
+        ]
+      }
+    ],
+    "failed": [
+      {
+        "source": "S97H-03",
+        "indexes": [
+          11,
+          12
+        ]
+      },
+      {
+        "source": "S97H-06",
+        "indexes": [
+          0
+        ]
+      }
+    ]
+  },
+  "refinements": [
+    {
+      "id": "Q98B4B-01",
+      "observations": [
+        "O97H-25",
+        "O97H-26",
+        "O97H-27"
+      ],
+      "finding": "GTI p33 category values 3824 and 1313 total 5137. Compared mechanically with p4 global 5582 this is 92.03%, not 98% or 99%; denominator coverage may differ. Do not infer an actual alternative share without matched country-year rows; request publisher reconciliation.",
+      "calculation": {
+        "numerator": 5137,
+        "comparison_denominator": 5582,
+        "ratio_percent": 92.02794697241133,
+        "matched_denominator": false
+      }
+    },
+    {
+      "id": "Q98B4B-02",
+      "observations": [
+        "O97H-28"
+      ],
+      "finding": "GTI p22 attribution certainty and setting wording differ within page; no individual religion verification; preserve qualified community-impact observation only."
+    },
+    {
+      "id": "Q98B4B-03",
+      "observations": [
+        "O97H-30",
+        "O97H-31",
+        "O97H-32",
+        "O97H-33",
+        "O97H-34",
+        "O97H-35",
+        "O97H-36",
+        "O97H-37",
+        "O97H-38"
+      ],
+      "finding": "CSIS single-category attacks/plots vs START multi-label attempted attacks; incompatible counting schemes; rounded CSIS shares sum 100.7%, not normalized."
+    },
+    {
+      "id": "Q98B4B-04",
+      "observations": [
+        "O97H-48",
+        "O97H-49",
+        "O97H-50",
+        "O97H-52"
+      ],
+      "finding": "Count-model multiplier is not odds ratio; reference category includes unknowns. Related author team/corpus; independent replication not established."
+    }
+  ],
+  "retained_conflicts": [
+    {
+      "id": "C95-15",
+      "status": "revisited_scope_confirmed_india_pending",
+      "finding": "US 357% adjusted coverage effect applies to grouped episodes in historical sampled outlets; not India or universal intent"
+    }
+  ],
+  "retained_scope_candidates": [
+    {
+      "id": "D97H-01",
+      "issue": "UNDP press release 40% urgent livelihoods vs report p120 voluntary graphic 31%; denominator reconciliation pending"
+    },
+    {
+      "id": "D97H-02",
+      "issue": "GTI p4 implied 99% vs p33 explicit 98% for 2025; conflict criterion/rounding reconciliation pending"
+    },
+    {
+      "id": "D97H-03",
+      "issue": "Handover 136 incidents refined to 136 grouped episodes derived from 170 GTD records; not unique persons; comparator includes unknowns"
+    }
+  ],
+  "retained_gaps": [
+    "UNDP item response denominators and 40 vs31 clarification, comparative causal models and microdata not replicated",
+    "GTI 98 vs99 2025 scope clarification; no global person-level religious denominator",
+    "Kearns PDF screenshots failed; extracted text only; author dataset not acquired; model not refitted",
+    "Betus full manuscript inaccessible; abstract only, same authors and related corpus not independent replication",
+    "START screenshot failed; decade-specific percentages not revalidated; CSIS later catalogue not harmonized",
+    "India independent matched media corpus not collected; original social-media milestone remains open; legal Q17–21 and EDTG unresolved"
+  ],
+  "limitations": [
+    "4 PDF page images inspected; 3 screenshot failures. Betus full manuscript and CSIS newer catalogue direct retrieval failed. No raw dataset acquisition or model refitting.",
+    "No TR handover pages reopened, no new parent mapping. Existing 326 parent gaps and 194 duplicate-locator groups remain.",
+    "All 54 H observations dispositioned across B.4a/b; no inference of complete factual verification. UNDP response-base discrepancy and GTI coverage reconciliation remain open.",
+    "No individual profiling or universalization from aggregate ideology/media data; no independent approval, canonical promotion or release."
+  ],
+  "next": "v9.8B.5: v9.7G dataset methodology source-anchor audit (77 rows); split into bounded batches by access. Preserve W06/W07/W10 and all previous evidence acquisition gaps; mandatory v9.8C–E unchanged."
+}
