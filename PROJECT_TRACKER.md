@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.3f.2 | checkpoint CP-038.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.3g | checkpoint CP-039.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -244,6 +244,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Register.json): 26/26 remaining G rows dispositioned; 272/326 cumulative, 54 H pending; all 326 unapproved. 58 parent candidate links, zero exact atomic matches, 58 narrative links, 52 answer context links; 16/16 executed checks. C95-12 variants and cutoff differences preserved; EDTG numerical validation remains blocked.
 - **Next mandatory task: v9.8C.3g** — remaining H (54 recruitment/media observations); then v9.8D/E. All acquisition, contradiction and release gates retained. Consolidation blocked.
+
+## v9.8C.3g recruitment/media claim-mapping checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json): 54/54 H rows dispositioned; 326/326 cumulative, zero undispositioned, all 326 unapproved. 115 parent candidate links, 6 exact-value atomic candidates (three grouped-unit refinements), 147 narrative links, 19 answer context links; 20/20 executed checks. UNDP and GTI variants, media model distinctions, India unknown and acquisition gates retained.
+- **Next mandatory task: v9.8D** — contradiction and unresolved-gap reconciliation, then v9.8E eligibility and requirements reconciliation. v9.8C bounded disposition pass complete, not approved parent mapping or evidence verification. All original research, acquisition, independent-review and release gates retained. Consolidation blocked.
 
 ## Mandatory handoff workflow
 

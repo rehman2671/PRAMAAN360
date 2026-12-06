@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.3f.2 (7 December 2026)
+## Start here — research checkpoint v9.8C.3g (7 December 2026)
+
+- [Recruitment and media claim mapping audit](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json) — 326/326 candidate dispositions, all unapproved; next v9.8D; consolidation blocked.
 
 - [Indian administrative claim mapping audit](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Register.json) — 272/326 candidate dispositions; next v9.8C.3g; no approved assignments; consolidation blocked.
 

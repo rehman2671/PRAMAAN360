@@ -1,0 +1,3697 @@
+{
+  "version": "9.8C.3g",
+  "date": "2026-12-07 IST",
+  "base_commit": "c25cc5a98ca3e861856edfcdd42b85d5814706f9",
+  "status": "candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Register.json",
+      "sha": "e2d8d92cbe9539da2f0167d3e5d17c706da763c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Register.json",
+      "sha": "2cbdb8d03196423dad122f7281bcbd3040e9e705"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Register.json",
+      "sha": "81c52c7260ecad42b4c0d0efcf6f52bf6c332bd6"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json",
+      "sha": "245c5eddcf54ab04993e2efbe215715939b77b09"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Register.json",
+      "sha": "4f422a819de674aa70d749771385e66e92fc4a80"
+    }
+  ],
+  "counts": {
+    "batch_dispositions": 54,
+    "cumulative_dispositions": 326,
+    "original_parent_gaps": 326,
+    "remaining_undispositioned": 0,
+    "approved_assignments": 0,
+    "parent_candidate_links": 115,
+    "atomic_links": 6,
+    "narrative_links": 147,
+    "answer_context_links": 19,
+    "checks_passed": 20,
+    "checks_total": 20
+  },
+  "checks": [
+    {
+      "name": "54 unique H rows",
+      "passed": true
+    },
+    {
+      "name": "all queued and original gap IDs",
+      "passed": true
+    },
+    {
+      "name": "zero undispositioned rows",
+      "passed": true
+    },
+    {
+      "name": "all parent refs resolve",
+      "passed": true
+    },
+    {
+      "name": "all narrative refs resolve",
+      "passed": true
+    },
+    {
+      "name": "all answer refs resolve",
+      "passed": true
+    },
+    {
+      "name": "54 anchor records resolve",
+      "passed": true
+    },
+    {
+      "name": "24 UNDP stored anchor values match",
+      "passed": true
+    },
+    {
+      "name": "six unique exact-value atomic candidates",
+      "passed": true
+    },
+    {
+      "name": "three grouped-unit refinements",
+      "passed": true
+    },
+    {
+      "name": "nested sample arithmetic",
+      "passed": true
+    },
+    {
+      "name": "collection country sum",
+      "passed": true
+    },
+    {
+      "name": "reported variants retained",
+      "passed": true
+    },
+    {
+      "name": "rounded categories not normalized",
+      "passed": true
+    },
+    {
+      "name": "episode share arithmetic",
+      "passed": true
+    },
+    {
+      "name": "expected count multiplier arithmetic",
+      "passed": true
+    },
+    {
+      "name": "rounded coefficient approximate only",
+      "passed": true
+    },
+    {
+      "name": "two null observations preserved",
+      "passed": true
+    },
+    {
+      "name": "all approvals false",
+      "passed": true
+    },
+    {
+      "name": "cumulative gap count",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97H-01",
+      "observation": {
+        "id": "O97H-01",
+        "claim": "UNDP relevant sample",
+        "value": 2196,
+        "unit": "respondents",
+        "scope": "eight countries, nonrepresentative research sample, printed p36",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Descriptive sample, not population estimate; p35 fieldwork May2020–Aug2021; nonrandom reference sample.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Nonrandom study sample and nested recruitment/reference groups; do not sum nested rows as independent samples.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "observation": {
+        "id": "O97H-02",
+        "claim": "UNDP primary group",
+        "value": 1181,
+        "unit": "respondents",
+        "scope": "eight countries, nonrepresentative research sample, printed p36",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Descriptive sample, not population estimate; p35 fieldwork May2020–Aug2021; nonrandom reference sample.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Nonrandom study sample and nested recruitment/reference groups; do not sum nested rows as independent samples.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "observation": {
+        "id": "O97H-03",
+        "claim": "UNDP voluntary recruits",
+        "value": 884,
+        "unit": "respondents",
+        "scope": "eight countries, nonrepresentative research sample, printed p36",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Descriptive sample, not population estimate; p35 fieldwork May2020–Aug2021; nonrandom reference sample.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Nonrandom study sample and nested recruitment/reference groups; do not sum nested rows as independent samples.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "observation": {
+        "id": "O97H-04",
+        "claim": "UNDP forced recruits",
+        "value": 297,
+        "unit": "respondents",
+        "scope": "eight countries, nonrepresentative research sample, printed p36",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Descriptive sample, not population estimate; p35 fieldwork May2020–Aug2021; nonrandom reference sample.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Nonrandom study sample and nested recruitment/reference groups; do not sum nested rows as independent samples.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "observation": {
+        "id": "O97H-05",
+        "claim": "UNDP reference group",
+        "value": 1015,
+        "unit": "respondents",
+        "scope": "eight countries, nonrepresentative research sample, printed p36",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Descriptive sample, not population estimate; p35 fieldwork May2020–Aug2021; nonrandom reference sample.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Nonrandom study sample and nested recruitment/reference groups; do not sum nested rows as independent samples.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "observation": {
+        "id": "O97H-06",
+        "claim": "UNDP sample by collection country Burkina Faso",
+        "value": 214,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "observation": {
+        "id": "O97H-07",
+        "claim": "UNDP sample by collection country Cameroon",
+        "value": 375,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "observation": {
+        "id": "O97H-08",
+        "claim": "UNDP sample by collection country Chad",
+        "value": 187,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "observation": {
+        "id": "O97H-09",
+        "claim": "UNDP sample by collection country Mali",
+        "value": 405,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "observation": {
+        "id": "O97H-10",
+        "claim": "UNDP sample by collection country Niger",
+        "value": 176,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "observation": {
+        "id": "O97H-11",
+        "claim": "UNDP sample by collection country Nigeria",
+        "value": 461,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "observation": {
+        "id": "O97H-12",
+        "claim": "UNDP sample by collection country Somalia",
+        "value": 327,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "observation": {
+        "id": "O97H-13",
+        "claim": "UNDP sample by collection country Sudan",
+        "value": 51,
+        "unit": "respondents",
+        "scope": "Figure 2; collection country not necessarily nationality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP 2023 printed p36 (PDF index36), Figure 2 and adjacent sample paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Country of data collection, not necessarily nationality.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Country of data collection, not respondent nationality or population rate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "observation": {
+        "id": "O97H-14",
+        "claim": "UNDP stated primary reason employment",
+        "value": 25,
+        "unit": "percent",
+        "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_denominator_refinement",
+      "anchor": "UNDP printed pp66–67 (PDF indexes66,67), section2.2.1 and Figure18",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Multiple-answer question; figure reports 519 answered out of 756; percentage of individuals selecting reason, not mutually exclusive shares; no microdata replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-032",
+          "original_question": "Q11 religion sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-033",
+          "original_question": "Q12 poverty/intervention sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-034",
+          "original_question": "Q13 religion completely irrelevant",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0215",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0216",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0217",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Multiple-response item: 519 of 756 answered; no full-sample denominator or mutually exclusive sum.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "observation": {
+        "id": "O97H-15",
+        "claim": "UNDP stated primary reason joining with family/friends",
+        "value": 22,
+        "unit": "percent",
+        "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_denominator_refinement",
+      "anchor": "UNDP printed pp66–67 (PDF indexes66,67), section2.2.1 and Figure18",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Multiple-answer question; figure reports 519 answered out of 756; percentage of individuals selecting reason, not mutually exclusive shares; no microdata replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-032",
+          "original_question": "Q11 religion sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-033",
+          "original_question": "Q12 poverty/intervention sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-034",
+          "original_question": "Q13 religion completely irrelevant",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0215",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0216",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0217",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Multiple-response item: 519 of 756 answered; no full-sample denominator or mutually exclusive sum.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "observation": {
+        "id": "O97H-16",
+        "claim": "UNDP stated primary reason religious ideas",
+        "value": 17,
+        "unit": "percent",
+        "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_denominator_refinement",
+      "anchor": "UNDP printed pp66–67 (PDF indexes66,67), section2.2.1 and Figure18",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Multiple-answer question; figure reports 519 answered out of 756; percentage of individuals selecting reason, not mutually exclusive shares; no microdata replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-032",
+          "original_question": "Q11 religion sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-033",
+          "original_question": "Q12 poverty/intervention sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-034",
+          "original_question": "Q13 religion completely irrelevant",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0215",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0216",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0217",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Multiple-response item: 519 of 756 answered; no full-sample denominator or mutually exclusive sum.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "observation": {
+        "id": "O97H-17",
+        "claim": "UNDP stated primary reason religious leader",
+        "value": 6,
+        "unit": "percent",
+        "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_denominator_refinement",
+      "anchor": "UNDP printed pp66–67 (PDF indexes66,67), section2.2.1 and Figure18",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Multiple-answer question; figure reports 519 answered out of 756; percentage of individuals selecting reason, not mutually exclusive shares; no microdata replication.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-032",
+          "original_question": "Q11 religion sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-033",
+          "original_question": "Q12 poverty/intervention sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-034",
+          "original_question": "Q13 religion completely irrelevant",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0215",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0216",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0217",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Multiple-response item: 519 of 756 answered; no full-sample denominator or mutually exclusive sum.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "observation": {
+        "id": "O97H-18",
+        "claim": "UNDP unemployment association",
+        "value": "not statistically significant in study",
+        "unit": "study_finding",
+        "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "UNDP printed pp17,72,127; lines744–753,4030–4033,7326–7335",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "No significant unemployment association in this dataset; not a universal null or causal estimate.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-032",
+          "original_question": "Q11 religion sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-033",
+          "original_question": "Q12 poverty/intervention sole cause",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-034",
+          "original_question": "Q13 religion completely irrelevant",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0215",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0216",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0217",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Study-specific null association, not proof of universal absence or causal effect.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "observation": {
+        "id": "O97H-19",
+        "claim": "UNDP dissatisfaction with employment provision voluntary",
+        "value": 73,
+        "unit": "percent",
+        "scope": "voluntary group; p18",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP printed p18 (index18), employment service satisfaction paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Voluntary versus reference group responses; item-specific denominator not independently acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Distinct voluntary/reference groups; item-level denominator not acquired.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "observation": {
+        "id": "O97H-20",
+        "claim": "UNDP dissatisfaction with employment provision reference",
+        "value": 71,
+        "unit": "percent",
+        "scope": "reference group; p18",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "UNDP printed p18 (index18), employment service satisfaction paragraph",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Voluntary versus reference group responses; item-specific denominator not independently acquired.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Distinct voluntary/reference groups; item-level denominator not acquired.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "observation": {
+        "id": "O97H-21",
+        "claim": "UNDP urgent livelihoods press release",
+        "value": 40,
+        "unit": "percent",
+        "scope": "press release; precise denominator unclear",
+        "source_ids": [
+          "S97H-02"
+        ],
+        "status": "scope_unresolved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "press_release_text_match_conflict_retained",
+      "anchor": "UNDP Sudan press release 8 Feb2023, line31",
+      "anchor_source_ids": [
+        "S97H-02"
+      ],
+      "anchor_note": "40% reported, precise denominator not supplied; same research lineage as report, not independent study.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "unresolved_source_variant",
+      "rationale": "40% press release versus 31% report; common study lineage, pooled response base not voluntary subgroup denominator.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "observation": {
+        "id": "O97H-22",
+        "claim": "UNDP urgent livelihoods report",
+        "value": 31,
+        "unit": "percent",
+        "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "scope_unresolved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_conflict_retained",
+      "anchor": "UNDP printed p120, lines7038–7042; printed p74 Figure28 and text lines4188–4211,4226–4234",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "31% voluntary subgroup; Figure28 says 792 answered out of 1147 across voluntary/forced groups; subgroup base not separately reported. Both p74 and p120 screenshots failed. 40% press release discrepancy unresolved.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "unresolved_source_variant",
+      "rationale": "40% press release versus 31% report; common study lineage, pooled response base not voluntary subgroup denominator.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "observation": {
+        "id": "O97H-23",
+        "claim": "UNDP trigger event",
+        "value": 48,
+        "unit": "percent",
+        "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+        "source_ids": [
+          "S97H-01"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_scope_refinement",
+      "anchor": "UNDP printed p18 (index18), text pp90,104, lines6060–6072",
+      "anchor_source_ids": [
+        "S97H-01"
+      ],
+      "anchor_note": "Chapter3 clarifies voluntary group, not full 2196 sample; item response count not recovered.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Voluntary pathway subgroup, response denominator unresolved.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "observation": {
+        "id": "O97H-24",
+        "claim": "UNDP government action/abuse among trigger reporters",
+        "value": 71,
+        "unit": "percent",
+        "scope": "conditional subgroup; not all respondents",
+        "source_ids": [
+          "S97H-01",
+          "S97H-02"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_scope_refinement",
+      "anchor": "UNDP printed p18 (index18), text pp90,104, lines6060–6072",
+      "anchor_source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "anchor_note": "Conditional among those reporting a specific event, not all participants; no causal generalization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-018",
+          "original_question": "UNDP recruitment survey",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0199",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0200",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Conditional on reporting a specific event, not all participants or general causal estimate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "observation": {
+        "id": "O97H-25",
+        "claim": "GTI conflict-associated death share 2007–25",
+        "value": 98,
+        "unit": "percent",
+        "scope": "global aggregate; countries in conflict at time, printed p32",
+        "source_ids": [
+          "S97H-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "p32, right column, conflict paragraph; PDF index33",
+      "anchor_source_ids": [
+        "S97H-07"
+      ],
+      "anchor_note": "98% over 2007–2025; country conflict classification; not victim identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-017",
+          "original_question": "Conflict association and terrorism",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0198",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Multi-year country-conflict association, not individual causal or identity evidence.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "observation": {
+        "id": "O97H-26",
+        "claim": "GTI 2025 conflict-associated share summary",
+        "value": 99,
+        "unit": "percent",
+        "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+        "source_ids": [
+          "S97H-07"
+        ],
+        "status": "derived_scope_unresolved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_from_image_conflict_retained",
+      "anchor": "p4, Key Findings, right column; PDF index5",
+      "anchor_source_ids": [
+        "S97H-07"
+      ],
+      "anchor_note": "100−1=99%; complement of rounded summary, not exact recomputed statistic.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-017",
+          "original_question": "Conflict association and terrorism",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0198",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "unresolved_source_variant",
+      "rationale": "2025 summary/detailed conflict criteria and denominators not reconciled; retain printed values.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "observation": {
+        "id": "O97H-27",
+        "claim": "GTI 2025 conflict-associated share detailed",
+        "value": 98,
+        "unit": "percent",
+        "scope": "printed p33: countries with at least 25 battlefield deaths",
+        "source_ids": [
+          "S97H-07"
+        ],
+        "status": "scope_unresolved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match_conflict_retained",
+      "anchor": "p33, Figure2.4 discussion; PDF index34",
+      "anchor_source_ids": [
+        "S97H-07"
+      ],
+      "anchor_note": "98% at minimum 25 battlefield deaths; discrepancy with summary and category totals remains unresolved.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-017",
+          "original_question": "Conflict association and terrorism",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-019",
+          "original_question": "Multiple causal factors",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0198",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0201",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "unresolved_source_variant",
+      "rationale": "2025 summary/detailed conflict criteria and denominators not reconciled; retain printed values.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "observation": {
+        "id": "O97H-28",
+        "claim": "GTI Muslim community victimization",
+        "value": "documented example of religious community affected",
+        "unit": "existence",
+        "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+        "source_ids": [
+          "S97H-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match_qualified",
+      "anchor": "p22 Niger narrative, extracted lines1734–1745,1778–1783",
+      "anchor_source_ids": [
+        "S97H-07"
+      ],
+      "anchor_note": "Source documents religious-community impact; two descriptions differ in attribution certainty and setting, no operational detail retained; individual religion not verified.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-031",
+          "original_question": "Q10 Muslim communities also victims",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0202",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0214",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Qualified community-impact existence evidence only; no personal identity confirmation or global share.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "observation": {
+        "id": "O97H-29",
+        "claim": "Global victim religion percentage",
+        "value": null,
+        "unit": "unknown",
+        "scope": "no comprehensive verified global individual denominator established",
+        "source_ids": [
+          "S97H-07"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "pp4,32–33 and p22; scope of examined report",
+      "anchor_source_ids": [
+        "S97H-07"
+      ],
+      "anchor_note": "No comprehensive religion-specific person denominator established by reviewed material; null retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-031",
+          "original_question": "Q10 Muslim communities also victims",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0202",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0214",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "missingness_retained",
+      "rationale": "Global person-level victim religion denominator not established; null is unknown.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "observation": {
+        "id": "O97H-30",
+        "claim": "CSIS sample",
+        "value": 893,
+        "unit": "attacks_and_plots",
+        "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2 PDF index1, Trends in U.S. Terrorism",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "893, Jan1994–8 May2020, attacks and foiled plots; not current dataset.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Historical study includes attempted attacks and foiled plots; not current series or START denominator.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "observation": {
+        "id": "O97H-31",
+        "claim": "CSIS ideology right-wing",
+        "value": 57,
+        "unit": "rounded_percent",
+        "scope": "same 2020 vintage; not individual religion; not current series",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "57%; rounded category share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Rounded ideology category percentages; no normalization or personal identity inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "observation": {
+        "id": "O97H-32",
+        "claim": "CSIS ideology left-wing",
+        "value": 25,
+        "unit": "rounded_percent",
+        "scope": "same 2020 vintage; not individual religion; not current series",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "25%; rounded category share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Rounded ideology category percentages; no normalization or personal identity inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "observation": {
+        "id": "O97H-33",
+        "claim": "CSIS ideology religious",
+        "value": 15,
+        "unit": "rounded_percent",
+        "scope": "same 2020 vintage; not individual religion; not current series",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "15%; ideological classification not personal religious identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Rounded ideology category percentages; no normalization or personal identity inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "observation": {
+        "id": "O97H-34",
+        "claim": "CSIS ideology ethnonationalist",
+        "value": 3,
+        "unit": "rounded_percent",
+        "scope": "same 2020 vintage; not individual religion; not current series",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "3%; rounded category share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Rounded ideology category percentages; no normalization or personal identity inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "observation": {
+        "id": "O97H-35",
+        "claim": "CSIS ideology other",
+        "value": 0.7,
+        "unit": "rounded_percent",
+        "scope": "same 2020 vintage; not individual religion; not current series",
+        "source_ids": [
+          "S97H-05"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_image_match",
+      "anchor": "CSIS printed p2, Attacks and Plots",
+      "anchor_source_ids": [
+        "S97H-05"
+      ],
+      "anchor_note": "0.7%; sum of rounded reported categories is 100.7%; preserve originals.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-009",
+          "original_question": "US CSIS 1994–2020 ideology study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-025",
+          "original_question": "Q04 religious attack percentage means Muslim person percentage",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0190",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0208",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Rounded ideology category percentages; no normalization or personal identity inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "observation": {
+        "id": "O97H-36",
+        "claim": "START sample",
+        "value": 2794,
+        "unit": "attacks",
+        "scope": "US 1970–2016; no unattempted plots",
+        "source_ids": [
+          "S97H-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START Nov2017 printed p1, lines8–21",
+      "anchor_source_ids": [
+        "S97H-06"
+      ],
+      "anchor_note": "2794; unattempted plots excluded; screenshot failed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-010",
+          "original_question": "US START 1970–2016 multi-motive/unknown study",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0191",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "START historical attempted-attack sample; excludes unattempted plots.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "observation": {
+        "id": "O97H-37",
+        "claim": "START multiple ideologies",
+        "value": 33,
+        "unit": "percent",
+        "scope": "same sample, overlaps",
+        "source_ids": [
+          "S97H-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START printed p1, lines25–30",
+      "anchor_source_ids": [
+        "S97H-06"
+      ],
+      "anchor_note": "33% with overlapping ideology labels; not mutually exclusive.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-010",
+          "original_question": "US START 1970–2016 multi-motive/unknown study",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0191",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Overlapping ideology labels, not mutually exclusive.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "observation": {
+        "id": "O97H-38",
+        "claim": "START unknown ideology",
+        "value": 24,
+        "unit": "percent",
+        "scope": "same sample, missing identity not nonreligious",
+        "source_ids": [
+          "S97H-06"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "START printed p1, lines29–32",
+      "anchor_source_ids": [
+        "S97H-06"
+      ],
+      "anchor_note": "24% unknown ideological motivation; not nonreligious.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-010",
+          "original_question": "US START 1970–2016 multi-motive/unknown study",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0191",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0192",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Unknown ideology remains unknown, not nonreligious.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "observation": {
+        "id": "O97H-39",
+        "claim": "Kearns GTD initial events",
+        "value": 170,
+        "unit": "events",
+        "scope": "US 2006–2015; input records",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. printed p8 Methods, lines284–288",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "170 GTD input records; US 2006–2015.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Input event records, not grouped episode denominator.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "observation": {
+        "id": "O97H-40",
+        "claim": "Kearns grouped units",
+        "value": 136,
+        "unit": "episodes",
+        "scope": "same perpetrator episodes grouped for coverage, methods p8",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. printed p8 Methods, lines284–288",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "136 episodes after grouping records to avoid duplicated coverage; not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0204",
+          "relation": "same_numeric_value_unit_refinement_candidate",
+          "intake_value": 136,
+          "intake_unit": "incidents"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "numeric_overlap_unit_refinement",
+      "rationale": "Grouped episode denominator; intake numeric match with original unit refinement.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "observation": {
+        "id": "O97H-41",
+        "claim": "Kearns article count",
+        "value": 3541,
+        "unit": "news_articles",
+        "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. pp8–9 Methods, lines289–300,327–336",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "3541 selected articles through end2016; not all media.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "scoped_candidate",
+      "rationale": "Sampled news articles only; not all media.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "observation": {
+        "id": "O97H-42",
+        "claim": "Kearns Muslim-coded episodes",
+        "value": 17,
+        "unit": "episodes",
+        "scope": "any known Muslim perpetrator in episode; not unique persons",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line449; p9 coding lines341–344",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "17 Muslim-coded episodes; coding applies if any known perpetrator meets category.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0205",
+          "relation": "same_numeric_value_unit_refinement_candidate",
+          "intake_value": 17,
+          "intake_unit": "incidents"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "numeric_overlap_unit_refinement",
+      "rationale": "Episode-level coding, not person count or population percentage; intake numerical match with scope refinement.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "observation": {
+        "id": "O97H-43",
+        "claim": "Kearns Muslim-coded episode share",
+        "value": 12.5,
+        "unit": "percent",
+        "scope": "17/136; not individual population",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_and_arithmetic_match",
+      "anchor": "Kearns et al. p11 Table1 line449; p10 lines378–381",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "17/136×100=12.5%.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0206",
+          "relation": "same_numeric_value_unit_refinement_candidate",
+          "intake_value": 12.5,
+          "intake_unit": "percent of incidents"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "numeric_overlap_unit_refinement",
+      "rationale": "Episode-level coding, not person count or population percentage; intake numerical match with scope refinement.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "observation": {
+        "id": "O97H-44",
+        "claim": "Kearns coverage share",
+        "value": 50.4,
+        "unit": "percent",
+        "scope": "article coverage of 17 episodes as reported",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p10 lines378–381",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "50.4% sampled articles, not population share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0207",
+          "relation": "same_numeric_value_scoped_candidate",
+          "intake_value": 50.4,
+          "intake_unit": "percent of coverage"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "numeric_overlap_scope_preserved",
+      "rationale": "Share of sampled coverage, not prevalence or intent.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "observation": {
+        "id": "O97H-45",
+        "claim": "Kearns unknown individual perpetrator",
+        "value": 40.4,
+        "unit": "percent",
+        "scope": "p9; group may be known; not necessarily unknown motive",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p9 lines341–344",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "40.4% unknown individual perpetrator; group/motive may be known.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0209",
+          "relation": "same_numeric_value_scoped_candidate",
+          "intake_value": 40.4,
+          "intake_unit": "percent of incidents"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "numeric_overlap_scope_preserved",
+      "rationale": "Unknown individual identity is not unknown motive or non-Muslim identity.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "observation": {
+        "id": "O97H-46",
+        "claim": "Kearns unknown person and group",
+        "value": 36,
+        "unit": "episodes",
+        "scope": "Table1, 26.5% rounded",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line450",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "36 episodes person and group unknown, 26.5% rounded.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Nested missingness categories; do not add as independent groups.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "observation": {
+        "id": "O97H-47",
+        "claim": "Kearns unknown person group and motive",
+        "value": 9,
+        "unit": "episodes",
+        "scope": "Table1, 6.6% rounded",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p11 Table1 line451",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "9 episodes person/group/motive unknown, 6.6% rounded.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-020",
+          "original_question": "Victim religion and personal religion gaps",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0203",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "supported_with_scope"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Nested missingness categories; do not add as independent groups.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "observation": {
+        "id": "O97H-48",
+        "claim": "Kearns adjusted count difference model2",
+        "value": 357,
+        "unit": "percent_more",
+        "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p12 Table2 Model2 lines469–476,580–583; p9 lines341–344",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "357% higher expected article count; model-specific, comparator includes unknowns; no causal intent inference.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-045",
+          "original_question": "Q24 observed media bias means intentional propaganda everywhere",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0208",
+          "relation": "same_numeric_value_scoped_candidate",
+          "intake_value": 357,
+          "intake_unit": "percent increase"
+        }
+      ],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A39-11",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "numeric_overlap_scope_preserved",
+      "rationale": "Model-specific expected article count difference, comparator includes unknowns; not odds or intent.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "observation": {
+        "id": "O97H-49",
+        "claim": "Kearns adjusted count multiplier",
+        "value": 4.57,
+        "unit": "ratio",
+        "scope": "1+357/100; expected article counts, not odds or intent",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "Kearns et al. p12 Table2 Model2",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "1+357/100=4.57; expected count ratio, not odds ratio.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-045",
+          "original_question": "Q24 observed media bias means intentional propaganda everywhere",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A39-11",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Derived expected count ratio and rounded log coefficient; not independent effect estimates.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "observation": {
+        "id": "O97H-50",
+        "claim": "Kearns model2 rounded coefficient",
+        "value": 1.52,
+        "unit": "log_count_coefficient",
+        "scope": "Table2; rounded coefficient not exact raw model",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p12 Table2 Model2 lines474–476",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "1.52 rounded log-count coefficient, bootstrapped SE 0.42; exponent approximately 4.57; raw model not refit.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-045",
+          "original_question": "Q24 observed media bias means intentional propaganda everywhere",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A39-11",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Derived expected count ratio and rounded log coefficient; not independent effect estimates.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "observation": {
+        "id": "O97H-51",
+        "claim": "Kearns no sampled coverage",
+        "value": 36,
+        "unit": "episodes",
+        "scope": "p10; zero articles in searched sources only",
+        "source_ids": [
+          "S97H-03"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "author_pdf_text_match",
+      "anchor": "Kearns et al. p10 footnote22 lines413–414",
+      "anchor_source_ids": [
+        "S97H-03"
+      ],
+      "anchor_note": "36 episodes zero sampled articles, not zero coverage anywhere.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-011",
+          "original_question": "US media coverage disparity 2006–2015",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-035",
+          "original_question": "Q14 US media attention disparity",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-045",
+          "original_question": "Q24 observed media bias means intentional propaganda everywhere",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0227",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A39-11",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "scoped_candidate",
+      "rationale": "Zero articles within searched corpus only.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "observation": {
+        "id": "O97H-52",
+        "claim": "Betus framing terrorism",
+        "value": "approximately 5",
+        "unit": "odds_ratio",
+        "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+        "source_ids": [
+          "S97H-04"
+        ],
+        "status": "abstract_supported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "repository_abstract_match",
+      "anchor": "Betus et al. repository Abstract lines47–49",
+      "anchor_source_ids": [
+        "S97H-04"
+      ],
+      "anchor_note": "Approximately fivefold adjusted article-level odds; not coverage count ratio; full manuscript retrieval failed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-012",
+          "original_question": "US mental illness framing and India replication",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-037",
+          "original_question": "Q16 framing non-Muslim attackers",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0193",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0219",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "abstract_only_candidate",
+      "rationale": "Abstract-only adjusted article-level odds; not count multiplier; related research lineage.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "observation": {
+        "id": "O97H-53",
+        "claim": "Betus mental illness framing",
+        "value": "no statistically significant White/non-White difference",
+        "unit": "study_finding",
+        "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+        "source_ids": [
+          "S97H-04"
+        ],
+        "status": "abstract_supported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "repository_abstract_match",
+      "anchor": "Betus et al. repository Abstract lines47–49",
+      "anchor_source_ids": [
+        "S97H-04"
+      ],
+      "anchor_note": "No significant White/non-White difference in mental illness framing; not equivalence or religion comparison.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-012",
+          "original_question": "US mental illness framing and India replication",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-037",
+          "original_question": "Q16 framing non-Muslim attackers",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0193",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0219",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [],
+      "disposition": "abstract_only_candidate",
+      "rationale": "Race-based non-significance is not religion-based equivalence; abstract only.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "observation": {
+        "id": "O97H-54",
+        "claim": "India media disparity effect",
+        "value": null,
+        "unit": "unknown",
+        "scope": "no India-specific matched study replicated in batch",
+        "source_ids": [
+          "S97H-03",
+          "S97H-04"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "Kearns Methods; Betus repository Abstract",
+      "anchor_source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "anchor_note": "Both US studies; no India effect estimated by them; no India-specific dataset replicated here.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-012",
+          "original_question": "US mental illness framing and India replication",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-036",
+          "original_question": "Q15 India same US coverage estimate",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-046",
+          "original_question": "Outstanding global, India, media and quality gaps",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0193",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0218",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0219",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0228",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A26-14",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        },
+        {
+          "id": "A39-11",
+          "relation": "methodological_context_only_not_empirical_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "missingness_retained",
+      "rationale": "No India-specific matched effect estimated; null retained, no import of US result.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [],
+  "exact_value_candidates": [
+    {
+      "observation_id": "O97H-40",
+      "atomic_id": "OBS96-0204",
+      "overlay_value": 136,
+      "intake_value": 136,
+      "overlay_unit": "episodes",
+      "intake_unit": "incidents",
+      "relation": "same_numeric_value_unit_refinement_candidate"
+    },
+    {
+      "observation_id": "O97H-42",
+      "atomic_id": "OBS96-0205",
+      "overlay_value": 17,
+      "intake_value": 17,
+      "overlay_unit": "episodes",
+      "intake_unit": "incidents",
+      "relation": "same_numeric_value_unit_refinement_candidate"
+    },
+    {
+      "observation_id": "O97H-43",
+      "atomic_id": "OBS96-0206",
+      "overlay_value": 12.5,
+      "intake_value": 12.5,
+      "overlay_unit": "percent",
+      "intake_unit": "percent of incidents",
+      "relation": "same_numeric_value_unit_refinement_candidate"
+    },
+    {
+      "observation_id": "O97H-44",
+      "atomic_id": "OBS96-0207",
+      "overlay_value": 50.4,
+      "intake_value": 50.4,
+      "overlay_unit": "percent",
+      "intake_unit": "percent of coverage",
+      "relation": "same_numeric_value_scoped_candidate"
+    },
+    {
+      "observation_id": "O97H-45",
+      "atomic_id": "OBS96-0209",
+      "overlay_value": 40.4,
+      "intake_value": 40.4,
+      "overlay_unit": "percent",
+      "intake_unit": "percent of incidents",
+      "relation": "same_numeric_value_scoped_candidate"
+    },
+    {
+      "observation_id": "O97H-48",
+      "atomic_id": "OBS96-0208",
+      "overlay_value": 357,
+      "intake_value": 357,
+      "overlay_unit": "percent_more",
+      "intake_unit": "percent increase",
+      "relation": "same_numeric_value_scoped_candidate"
+    }
+  ],
+  "source_lineage_candidates": [
+    {
+      "from": "S97H-01",
+      "to": "TR:S21",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 78,
+      "disposition": "catalogue_report_candidate",
+      "rationale": "UN Digital Library record inaccessible; stored UNDP PDF anchors retained.",
+      "access": "current_access_failed",
+      "from_record": {
+        "id": "S97H-01",
+        "title": "UNDP Journey to Extremism in Africa 2023",
+        "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+        "prior_locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed"
+      },
+      "to_record": {
+        "id": "TR:S21",
+        "title": null,
+        "url": "https://digitallibrary.un.org/record/4010001",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97H-02",
+      "to": "S97H-01",
+      "field": "related_source",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 79,
+      "disposition": "press_release_of_study",
+      "rationale": "UNDP release dated 8 Feb 2023 describes new research; stored report PDF not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "S97H-02",
+        "title": "UNDP Sudan press release, 8 Feb 2023",
+        "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+        "prior_locator": "paras 30–37 in extracted web text"
+      },
+      "to_record": {
+        "id": "S97H-01",
+        "title": "UNDP Journey to Extremism in Africa 2023",
+        "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+        "prior_locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97H-05",
+      "to": "TR:S06",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 80,
+      "disposition": "same_publication_format_candidate",
+      "rationale": "Stored CSIS PDF and incoming HTML title; HTML previously inaccessible.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97H-05",
+        "title": "CSIS, The Escalating Terrorism Problem in the United States, June 2020",
+        "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+        "prior_locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication"
+      },
+      "to_record": {
+        "id": "TR:S06",
+        "title": null,
+        "url": "https://www.csis.org/analysis/escalating-terrorism-problem-united-states",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    }
+  ],
+  "retained_sources": [
+    {
+      "id": "S97H-01",
+      "title": "UNDP Journey to Extremism in Africa 2023",
+      "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+      "locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S21",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-02",
+      "title": "UNDP Sudan press release, 8 Feb 2023",
+      "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+      "locator": "paras 30–37 in extracted web text",
+      "access": "publisher_text",
+      "incoming_ref": "TR:S15",
+      "related_source": "S97H-01",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-03",
+      "title": "Kearns, Betus, Lemieux, Why Do Some Terrorist Attacks Receive More Media Attention Than Others?",
+      "url": "https://erinmkearns.com/uploads/2/4/5/5/24559611/9._kearns_betus___lemieux_2019.jq.pdf",
+      "locator": "DOI 10.1080/07418825.2018.1524507; online 2019; printed pp8–13, Methods, Tables 1–3; text checked, PDF indexes11,12 screenshots failed",
+      "access": "author_pdf_text",
+      "incoming_ref": "TR:S16",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-04",
+      "title": "Betus, Kearns, Lemieux, How Perpetrator Identity (Sometimes) Influences Media Framing",
+      "url": "https://digitalcommons.unomaha.edu/criminaljusticefacpub/114/",
+      "locator": "DOI 10.1177/0093650220971142; 30 Nov 2020 online; repository abstract only, manuscript retrieval failed",
+      "access": "repository_abstract",
+      "incoming_ref": "TR:S19",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-05",
+      "title": "CSIS, The Escalating Terrorism Problem in the United States, June 2020",
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+      "locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S06",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-06",
+      "title": "START, Ideological Motivations of Terrorism in the United States, 1970–2016",
+      "url": "https://www.start.umd.edu/pubs/START_IdeologicalMotivationsOfTerrorismInUS_Nov2017.pdf",
+      "locator": "printed pp1–2 extracted; screenshot index0 failed",
+      "access": "publisher_pdf_text",
+      "incoming_ref": "TR:S07",
+      "related_source": null,
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-07",
+      "title": "IEP Global Terrorism Index 2026",
+      "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+      "locator": "printed pp4,22,32–33 (indexes5,23,33,34) visually checked; reuse S97G-03",
+      "access": "publisher_pdf",
+      "incoming_ref": "TR:S02",
+      "related_source": "S97G-03",
+      "publication_allowed": false
+    },
+    {
+      "id": "S97H-08",
+      "title": "CSIS U.S. Terrorism Incidents Dataset",
+      "url": "https://www.csis.org/programs/warfare-irregular-threats-and-terrorism-program/us-terrorism-incidents-dataset",
+      "locator": "search-indexed dataset catalogue, newer version; no row-level acquisition",
+      "access": "indexed_catalogue",
+      "incoming_ref": null,
+      "related_source": null,
+      "publication_allowed": false
+    }
+  ],
+  "retained_conflicts": [
+    {
+      "id": "C95-15",
+      "status": "revisited_scope_confirmed_india_pending",
+      "finding": "US 357% adjusted coverage effect applies to grouped episodes in historical sampled outlets; not India or universal intent"
+    }
+  ],
+  "retained_scope_candidates": [
+    {
+      "id": "D97H-01",
+      "issue": "UNDP press release 40% urgent livelihoods vs report p120 voluntary graphic 31%; denominator reconciliation pending"
+    },
+    {
+      "id": "D97H-02",
+      "issue": "GTI p4 implied 99% vs p33 explicit 98% for 2025; conflict criterion/rounding reconciliation pending"
+    },
+    {
+      "id": "D97H-03",
+      "issue": "Handover 136 incidents refined to 136 grouped episodes derived from 170 GTD records; not unique persons; comparator includes unknowns"
+    }
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B4A-01",
+      "observations": [
+        "O97H-14",
+        "O97H-15",
+        "O97H-16",
+        "O97H-17"
+      ],
+      "anchor": "p67 Figure18 image",
+      "finding": "Multiple-answer item answered by 519 of 756; not full sample or mutually exclusive shares."
+    },
+    {
+      "id": "Q98B4A-02",
+      "observations": [
+        "O97H-21",
+        "O97H-22"
+      ],
+      "anchor": "press release line31 vs report p74 Figure28, p120",
+      "finding": "40 vs31 retained; pooled item base 792/1147 recovered from text; voluntary subgroup denominator and reason for difference unresolved."
+    },
+    {
+      "id": "Q98B4A-03",
+      "observations": [
+        "O97H-23",
+        "O97H-24"
+      ],
+      "anchor": "p18 and p104",
+      "finding": "48 refers to voluntary group; 71 conditional among respondents reporting a specific event; no all-sample denominator inferred."
+    },
+    {
+      "id": "Q98B4B-01",
+      "observations": [
+        "O97H-25",
+        "O97H-26",
+        "O97H-27"
+      ],
+      "finding": "GTI p33 category values 3824 and 1313 total 5137. Compared mechanically with p4 global 5582 this is 92.03%, not 98% or 99%; denominator coverage may differ. Do not infer an actual alternative share without matched country-year rows; request publisher reconciliation.",
+      "calculation": {
+        "numerator": 5137,
+        "comparison_denominator": 5582,
+        "ratio_percent": 92.02794697241133,
+        "matched_denominator": false
+      }
+    },
+    {
+      "id": "Q98B4B-02",
+      "observations": [
+        "O97H-28"
+      ],
+      "finding": "GTI p22 attribution certainty and setting wording differ within page; no individual religion verification; preserve qualified community-impact observation only."
+    },
+    {
+      "id": "Q98B4B-03",
+      "observations": [
+        "O97H-30",
+        "O97H-31",
+        "O97H-32",
+        "O97H-33",
+        "O97H-34",
+        "O97H-35",
+        "O97H-36",
+        "O97H-37",
+        "O97H-38"
+      ],
+      "finding": "CSIS single-category attacks/plots vs START multi-label attempted attacks; incompatible counting schemes; rounded CSIS shares sum 100.7%, not normalized."
+    },
+    {
+      "id": "Q98B4B-04",
+      "observations": [
+        "O97H-48",
+        "O97H-49",
+        "O97H-50",
+        "O97H-52"
+      ],
+      "finding": "Count-model multiplier is not odds ratio; reference category includes unknowns. Related author team/corpus; independent replication not established."
+    }
+  ],
+  "retained_gaps": [
+    "UNDP item response denominators and 40 vs31 clarification, comparative causal models and microdata not replicated",
+    "GTI 98 vs99 2025 scope clarification; no global person-level religious denominator",
+    "Kearns PDF screenshots failed; extracted text only; author dataset not acquired; model not refitted",
+    "Betus full manuscript inaccessible; abstract only, same authors and related corpus not independent replication",
+    "START screenshot failed; decade-specific percentages not revalidated; CSIS later catalogue not harmonized",
+    "India independent matched media corpus not collected; original social-media milestone remains open; legal Q17–21 and EDTG unresolved"
+  ],
+  "proposed_india_research_protocol": [
+    "Preregister period, outlet and language coverage; distinguish print/digital/broadcast and accessible archives.",
+    "Use independently established event/episode IDs; compare matched evidence, incident scope, coverage window and procedural stage; record missing coverage separately from inaccessible archive.",
+    "Code allegation, attribution, legal outcome and corrections distinctly; do not infer religion from name; use unknown category.",
+    "Double-code coverage and framing; measure agreement; deduplicate syndicated articles; preserve source lineage, uncertainty and model specification.",
+    "Report effect estimates and uncertainty by sampled outlet and period; no universal intent inference, no raw Facebook corpus stored."
+  ],
+  "limitations": [
+    "Bounded internal semantic mapping only, based on stored overlays, anchor records and canonical question/latest-review metadata. No fresh external source access, original TR handover, underlying corpus, survey microdata or model refit. Analyst-selected candidate routes, no exhaustive answer-text review or independent approval. 326/326 means disposition coverage, not approved parent assignments, exhaustive semantic equivalence or factual verification. All 326 remain unapproved. Earlier source-lineage and acquisition gaps retained."
+  ],
+  "next": "v9.8D — contradiction and unresolved-gap reconciliation: inventory all 15 v9.5 conflicts, later discrepancy/scope candidates, source acquisition, parent approval and original research gaps; retain versioned variants and explicit unknowns. Then v9.8E eligibility and requirements reconciliation; no canonical consolidation or release before applicable gates."
+}
