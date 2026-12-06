@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Socioeconomic evidence audit v4.2](docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.md) — 25 additional answer records reviewed, revised NCRB table and source discrepancies; 38/411 cumulatively reviewed.
+- [Structured statistical quality overlay v4.2](docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.json) — two new source entries, four correction records, 373 unreviewed answers; original research gate unchanged.
+
 - [Claim evidence audit v4.1](docs/PRAMAAN360_v4.1_Claim_Evidence_Audit.md) — 13 of 411 answers reviewed, 11 supported within scope, one access-blocked and one methodological; 398 not reviewed in this phase.
 - [Structured quality overlay v4.1](docs/PRAMAAN360_v4.1_Claim_Evidence_Audit.json) — source lineage, discrepancy register, seven additional source entries and four partial lead links (274/292 cumulative; 18 open).
 
