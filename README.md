@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Foundational evidence audit v6.2](docs/PRAMAAN360_v6.2_Foundational_Evidence_Audit.md) — 12 new unique reviews, 276/411 cumulative; census, socioeconomic discrimination, demolition evidence and conversion law.
+- [Structured foundational overlay v6.2](docs/PRAMAAN360_v6.2_Foundational_Evidence_Audit.json) — 512 source records, 135 unreviewed, 21 R1 pending; release gate unchanged.
+
 - [Critical and foundational evidence audit v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.md) — 13 review events, 5 new unique answers, 264/411 reviewed; historical commission, parliamentary text and legal records.
 - [Structured audit overlay v6.1](docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.json) — 505 source records, 147 unreviewed answers; 19 partial and one insufficient-evidence record remain. Release gate unchanged.
 
