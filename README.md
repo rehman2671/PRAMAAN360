@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8D.1 (7 December 2026)
+## Start here — research checkpoint v9.8D.2 (7 December 2026)
+
+- [Later discrepancy reconciliation audit](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json) — 83 unique IDs indexed, no closure; next v9.8D.3; consolidation blocked.
 
 - [Original conflict reconciliation audit](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json) — 15/15 dispositioned, 0 closed; next v9.8D.2; consolidation blocked.
 

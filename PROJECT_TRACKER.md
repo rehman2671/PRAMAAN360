@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8D.1 | checkpoint CP-040.**
+**Checkpoint: 7 December 2026 IST | research v9.8D.2 | checkpoint CP-041.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -254,6 +254,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json): 15/15 original conflicts dispositioned; 13 prior revisits, two without prior updates, 0 closed or approved. 12/12 executed checks. C95-06 stronger canonical review retained, C95-11 original reconstruction acquisition open.
 - **Next mandatory task: v9.8D.2** — later discrepancy/scope/refinement candidates, then D.3 acquisition and gate reconciliation, then E. Consolidation blocked; all existing gates retained.
+
+## v9.8D.2 later discrepancy reconciliation checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json): 39 registers scanned; 83 unique IDs (15 original conflict IDs, 39 later discrepancy/scope IDs, 29 refinement IDs); 296 reference locations retained, six exact scope-note groups, two supplemental legal anchors; 11/11 checks. Zero closures/approvals. Three exact-reference index parts linked by blob SHA. No factual closure; all gates retained.
+- **Next mandatory task: v9.8D.3** — acquisition gaps and outstanding research gates; then v9.8E. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
