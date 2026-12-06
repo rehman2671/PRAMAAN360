@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.4b | checkpoint CP-019.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.5a | checkpoint CP-020.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -149,6 +149,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Register.json): remaining 30 H rows dispositioned; 4 original PDF images inspected, 3 screenshot failures, 10/10 structural/arithmetic checks. GTI summary/detail/category reconciliation, dataset scope and model-unit refinements retained. All 54 H rows dispositioned; cumulative 152/459 v9.7 rows, not factual verification coverage.
 - **Next mandatory task: v9.8B.5** — v9.7G dataset methodology (77 rows); retain W06/W07/W10, all previous acquisition gaps and consolidation block.
+
+## v9.8B.5a GTD/GTI/Europol checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json): 51 of 77 G rows dispositioned, 26 pending; 10 original PDF page images checked, 13/13 structural/arithmetic checks. O97G-20 direct other-category anchor recovered; D98B5A-01 2024 conviction version discrepancy retained. GTD EULA inaccessible. Cumulative v9.7 disposition coverage 203/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.5b** — O97G-51–76 India administrative series and EDTG access retry; preserve all prior acquisition gaps and consolidation block.
 
 ## Mandatory handoff workflow
 

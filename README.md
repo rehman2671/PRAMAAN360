@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.4b (7 December 2026)
+## Start here — research checkpoint v9.8B.5a (7 December 2026)
+
+- [GTD/GTI/Europol anchor audit](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json) — 51 G rows dispositioned, 26 pending; next v9.8B.5b; consolidation blocked.
 
 - [Comparative/media anchor audit](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Register.json) — remaining 30 H rows dispositioned; next v9.8B.5; consolidation blocked.
 
