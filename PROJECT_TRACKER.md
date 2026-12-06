@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9B.4 | checkpoint CP-049.**
+**Checkpoint: 7 December 2026 IST | research v9.9B.5 | checkpoint CP-050.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -304,6 +304,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json): 3 scheduled revisits, 12/15 cumulative; A2-128 shared crosscheck only, 15 source/access records and 6 prior source references reused, 14/14 executed checks. Official DDMA directory and speech post locator found; exact original claim artifacts missing, zero promotions, all 15 canonical leads unresolved.
 - Artifact blobs: `1c3705d18cb2b0c9b9aa8b30f6a26b95ba6c57d4`, `d559bc7866b8258e743e6cf7c3b0a0b59e94a679`.
 - **Next mandatory task: v9.9B.5 — A2-128 UP election run-up (reuse CP-049 shared ledger), A2-130 Malayalam TV content, A2-132 health programme demographic allegation. Complete remaining three scheduled dispositions, then compile residual acquisition queue and decide next research batch without promoting unresolved leads. All 15 canonical leads remain unresolved.** All prior gates retained; consolidation blocked.
+
+## v9.9B.5 acquisition and residual queue checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json): 15/15 scheduled lead revisits, all 15 canonical unresolved. 12 current/65 cumulative source/access records (65 exact URLs), six reused references, 15 residual retry triggers, six prior discrepancy candidates open, 16/16 checks. Official event upload locator found, not played; two PDF screenshots failed; zero promotions.
+- Artifact blobs: `d9efecdd98b34e403577d205d74a818517b8812d`, `6d1ceba461f5e85ef1ceb76a2a4f68cfe1401860`.
+- **Next mandatory task: v9.9C — evidence-strengthening acquisition for 130 non-scoped canonical answers, beginning with two insufficient-evidence records. Read exact v9.0 strengthening queue, original answer records and prior review/source lineage; select bounded acquisition targets. Do not repeat legacy lead searches absent documented new access/identification. No consolidation or production/release gate waiver.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

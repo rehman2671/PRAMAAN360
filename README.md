@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9B.4 (7 December 2026)
+## Start here — research checkpoint v9.9B.5 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json): 15/15 scheduled lead revisits, all 15 canonical unresolved. 12 current/65 cumulative source/access records (65 exact URLs), six reused references, 15 residual retry triggers, six prior discrepancy candidates open, 16/16 checks. Official event upload locator found, not played; two PDF screenshots failed; zero promotions. Next v9.9C; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json): 3 scheduled revisits, 12/15 cumulative; A2-128 shared crosscheck only, 15 source/access records and 6 prior source references reused, 14/14 executed checks. Official DDMA directory and speech post locator found; exact original claim artifacts missing, zero promotions, all 15 canonical leads unresolved. Next v9.9B.5; consolidation blocked.
 

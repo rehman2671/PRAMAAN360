@@ -1,0 +1,851 @@
+{
+  "version": "9.9B.5",
+  "checkpoint": "CP-050",
+  "date": "2026-12-07",
+  "base_commit": "d39ccd095b4254b5fe84f43357ebff6ade77d617",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "prior_registers": [
+    {
+      "path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json",
+      "blob": "4235b0d93c6c9c413f6cc8d61d4437de2711b2b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json",
+      "blob": "d559bc7866b8258e743e6cf7c3b0a0b59e94a679"
+    }
+  ],
+  "canonical_leads_unresolved": 15,
+  "pass_revisited_ids": [
+    "A1-003",
+    "A1-011",
+    "A1-016",
+    "A1-023",
+    "A1-024",
+    "A1-031",
+    "A1-043",
+    "A1-047",
+    "A1-155",
+    "A1-157",
+    "A2-051",
+    "A2-125",
+    "A2-128",
+    "A2-130",
+    "A2-132"
+  ],
+  "pass_remaining": [],
+  "pass_source_access_records": 65,
+  "pass_unique_exact_urls": 65,
+  "public_release_allowed": false,
+  "lead_promotions": 0,
+  "sources": [
+    {
+      "id": "S99B5-01",
+      "url": "https://www.youtube.com/watch?v=T0iR9t055uU",
+      "locator": "Verified Yogi Adityanath channel, event title and 2026-10-07 upload",
+      "access": "metadata; direct open failed",
+      "finding": "Original event upload locator, no playback/completeness/timestamp verification.",
+      "lead_ids": [
+        "A2-128"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-02",
+      "url": "https://newsonair.gov.in/uttar-pradesh-cm-yogi-adityanath-addresses-seva-jyoti-yatra-viksit-bharat-sankalp-sabha-in-lucknow/",
+      "locator": "Akashvani indexed report; regional archive Oct7 2:09 PM",
+      "access": "indexed; direct open failed",
+      "finding": "Reports NDA/PDA context, not measurement or intent.",
+      "lead_ids": [
+        "A2-128"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-03",
+      "url": "https://english.hindusthansamachar.in/Encyc/2026/10/7/Seva-Jyoti-Yatra-UP-CM-PM-Modi.php",
+      "locator": "Oct7 event report",
+      "access": "indexed",
+      "finding": "Event title/place/context, not full transcript.",
+      "lead_ids": [
+        "A2-128"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-04",
+      "url": "https://www.youtube.com/watch?v=OBZ2leKij98",
+      "locator": "News18 Kerala June4 title/date",
+      "access": "metadata; direct open failed",
+      "finding": "Different date/title from target June5 headline.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-05",
+      "url": "https://www.youtube.com/watch?v=T5gykqUj9es",
+      "locator": "POTHUVEDHI indexed title; June5 date from S86-02",
+      "access": "metadata",
+      "finding": "Same work S86-02; no playback.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [
+        "S86-02"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-06",
+      "url": "https://islamophobiawatch.org/islamophobia-of-malayalam-tv-channels/",
+      "locator": "Entry107 June5 indexed",
+      "access": "indexed; direct open failed",
+      "finding": "S86-01 repeat; prior review retained.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [
+        "S86-01"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-07",
+      "url": "https://islamophobiawatch.org/hate-campaign-against-muslim-business-groups/",
+      "locator": "Indexed attributed June5 funding inquiry/complaint headline",
+      "access": "indexed; direct open failed",
+      "finding": "Overlapping monitoring publisher; not original headline or complaint.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-08",
+      "url": "https://www.keraleeyammasika.com/islamophobia-clinic-report-documentation-kerala-events-udf-vd-satheeshan-muslim-league-anshiba-love-jihad-iran-football/",
+      "locator": "Indexed attributed June5 headline",
+      "access": "indexed",
+      "finding": "S86-04 repeat, no independent broadcast verification.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [
+        "S86-04"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-09",
+      "url": "https://www.newindianexpress.com/amp/story/states/kerala/2026/Jun/05/islamic-friendly-gym-triggers-debate-in-kerala",
+      "locator": "June5 HTML lines125–146",
+      "access": "body read",
+      "finding": "Reports original proposal and subsequent all-faiths clarification, headphones/no loud music. Not implementation verification.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-10",
+      "url": "https://www.ndtv.com/india-news/dress-code-no-music-islam-friendly-gym-in-kerala-sparks-debate-11589894",
+      "locator": "June4 syndicated IANS HTML lines200–253",
+      "access": "body read",
+      "finding": "Initial proposal includes dress restrictions and complete music ban; distinguish later clarification, not original broadcast.",
+      "lead_ids": [
+        "A2-130"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-11",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4764_nxboC1.pdf?source=lsapps#page=1",
+      "locator": "Lok Sabha Q4764, March20 2026, extracted lines4–43",
+      "access": "PDF text; screenshots0,1 failed",
+      "finding": "National Family Planning Programme voluntary informed choice; NFHS-5 TFR 2.0 (2019–21) reported; not exact unidentified allegation; context only.",
+      "lead_ids": [
+        "A2-132"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "id": "S99B5-12",
+      "url": "https://indianexpress.com/article/explained/explained-health/nfhs-6-fact-sheet-missing-health-population-anaemia-data-10720634/",
+      "locator": "Indexed NFHS-6 omissions summary",
+      "access": "indexed",
+      "finding": "Adjacent context only, no exact programme allegation.",
+      "lead_ids": [
+        "A2-132"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    }
+  ],
+  "findings": [
+    {
+      "lead_id": "A2-128",
+      "status": "original_publisher_video_locator_playback_missing",
+      "finding": "Verified channel upload found; explicit NDA/PDA context reported. Full playback, transcript, intent and measured support unverified.",
+      "next": "Obtain accessible complete recording/transcript with timestamp and context; reuse A1-157 event key.",
+      "shared_claim_key": "up-lucknow-speech-2026-10-07",
+      "prior": {
+        "lead_id": "A2-128",
+        "neutral_lead": "UP election run-up",
+        "period_label": "2026 partial (12)",
+        "status": "specific_secondary_candidate_not_original",
+        "candidate_source_ids": [
+          "S77-04",
+          "S77-05"
+        ],
+        "reason": "Retrieve complete speech and compare contexts.",
+        "subsequent_searches": [
+          {
+            "lead_id": "A2-128",
+            "status": "specific_secondary_candidate_not_original",
+            "candidate_source_ids": [
+              "S77-04",
+              "S77-05"
+            ],
+            "finding": "7 October 2026 Lucknow speech reportedly revived 80–20 framing ahead of 2027 assembly elections. Indian Express records explicit NDA–PDA context and prior religious interpretation; SAJC classifies speech in anti-Muslim monitoring.",
+            "limitation": "No original recording independently checked; monitoring interpretation is not proof of speaker intent or election outcome.",
+            "next": "Retrieve complete speech and compare contexts.",
+            "promote_to_partial_link": false,
+            "shared_claim_key": "up-lucknow-speech-2026-10-07",
+            "count_as_additional_incident": false,
+            "version": "7.7",
+            "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+            "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+          }
+        ],
+        "latest_search": {
+          "lead_id": "A2-128",
+          "status": "specific_secondary_candidate_not_original",
+          "candidate_source_ids": [
+            "S77-04",
+            "S77-05"
+          ],
+          "finding": "7 October 2026 Lucknow speech reportedly revived 80–20 framing ahead of 2027 assembly elections. Indian Express records explicit NDA–PDA context and prior religious interpretation; SAJC classifies speech in anti-Muslim monitoring.",
+          "limitation": "No original recording independently checked; monitoring interpretation is not proof of speaker intent or election outcome.",
+          "next": "Retrieve complete speech and compare contexts.",
+          "promote_to_partial_link": false,
+          "shared_claim_key": "up-lucknow-speech-2026-10-07",
+          "count_as_additional_incident": false,
+          "version": "7.7",
+          "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+          "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+        }
+      },
+      "source_ids": [
+        "S99B5-01",
+        "S99B5-02",
+        "S99B5-03"
+      ],
+      "candidate_match_source_ids": [
+        "S99B5-01",
+        "S99B5-02",
+        "S99B5-03"
+      ],
+      "prior_overlay_ref": {
+        "path": "docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json",
+        "blob": "d559bc7866b8258e743e6cf7c3b0a0b59e94a679",
+        "source_ids": [
+          "S99B4-01",
+          "S99B4-02",
+          "S99B4-03",
+          "S99B4-04",
+          "S99B4-05",
+          "S99B4-06"
+        ]
+      },
+      "promote_to_partial_link": false,
+      "count_as_incident": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "lead_id": "A2-130",
+      "status": "additional_broadcaster_locator_exact_headline_missing",
+      "finding": "June4/5 broadcaster video metadata and monitoring attribution found; original proposal vs subsequent clarification preserved. Exact target headline, full programme, complaint, correction history and independent coding missing.",
+      "next": "Obtain June5 original headline, full programme, complaint, management response and correction log; independently review translation.",
+      "shared_claim_key": null,
+      "prior": {
+        "lead_id": "A2-130",
+        "neutral_lead": "Malayalam TV content",
+        "period_label": "2026 partial (12)",
+        "status": "specific_dated_monitoring_entry_original_broadcast_missing",
+        "candidate_source_ids": [
+          "S77-06",
+          "S86-01",
+          "S86-02",
+          "S86-03",
+          "S86-04"
+        ],
+        "reason": "Retrieve exact June 5 headline artifact, full programme, correction history and compare with complaint and management response.",
+        "subsequent_searches": [
+          {
+            "lead_id": "A2-130",
+            "status": "related_not_matched",
+            "candidate_source_ids": [
+              "S77-06"
+            ],
+            "finding": "Reporting describes Islamophobia Watch monitoring of 120 presentations between Jan 2024 and Sep 2026, names channels and examples, but precise target 2026 broadcast not isolated.",
+            "limitation": "Primary report and full broadcast corpus not acquired; reported count is publisher classification, not prevalence or independent count.",
+            "next": "Acquire original report, select dated 2026 broadcast and verify full context.",
+            "promote_to_partial_link": false,
+            "shared_claim_key": null,
+            "count_as_additional_incident": false,
+            "version": "7.7",
+            "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+            "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+          },
+          {
+            "lead_id": "A2-130",
+            "status": "specific_dated_monitoring_entry_original_broadcast_missing",
+            "candidate_source_ids": [
+              "S86-01",
+              "S86-02",
+              "S86-03",
+              "S86-04"
+            ],
+            "finding": "Original monitoring report located and selected entry 107 examined. Related broadcaster upload metadata and contextual reporting found.",
+            "limitation": "Exact headline from the broadcaster and full recording not obtained; no independent coding of 120 items, denominator, reach or intent established.",
+            "next": "Retrieve exact June 5 headline artifact, full programme, correction history and compare with complaint and management response.",
+            "promote_to_partial_link": false,
+            "count_as_incident": false,
+            "publication_allowed": false,
+            "version": "8.6",
+            "path": "docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.json",
+            "blob_sha": "c9307499afe2a95e47f3acd29da14ca83da8023a"
+          }
+        ],
+        "latest_search": {
+          "lead_id": "A2-130",
+          "status": "specific_dated_monitoring_entry_original_broadcast_missing",
+          "candidate_source_ids": [
+            "S86-01",
+            "S86-02",
+            "S86-03",
+            "S86-04"
+          ],
+          "finding": "Original monitoring report located and selected entry 107 examined. Related broadcaster upload metadata and contextual reporting found.",
+          "limitation": "Exact headline from the broadcaster and full recording not obtained; no independent coding of 120 items, denominator, reach or intent established.",
+          "next": "Retrieve exact June 5 headline artifact, full programme, correction history and compare with complaint and management response.",
+          "promote_to_partial_link": false,
+          "count_as_incident": false,
+          "publication_allowed": false,
+          "version": "8.6",
+          "path": "docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.json",
+          "blob_sha": "c9307499afe2a95e47f3acd29da14ca83da8023a"
+        }
+      },
+      "source_ids": [
+        "S99B5-04",
+        "S99B5-05",
+        "S99B5-06",
+        "S99B5-07",
+        "S99B5-08",
+        "S99B5-09",
+        "S99B5-10"
+      ],
+      "candidate_match_source_ids": [
+        "S99B5-04",
+        "S99B5-05",
+        "S99B5-06",
+        "S99B5-07",
+        "S99B5-08",
+        "S99B5-09",
+        "S99B5-10"
+      ],
+      "prior_overlay_ref": null,
+      "promote_to_partial_link": false,
+      "count_as_incident": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "lead_id": "A2-132",
+      "status": "unidentified_claim_context_only_no_match",
+      "finding": "Adjacent national family planning answer and survey coverage found; no exact programme-specific allegation identified.",
+      "next": "Recover programme name, exact wording, date, medium and claim origin from original lead input or owner; no broad repeat search until identified.",
+      "shared_claim_key": null,
+      "prior": {
+        "lead_id": "A2-132",
+        "neutral_lead": "health programme demographic allegation",
+        "period_label": "2026 partial (12)",
+        "status": "no_match_in_bounded_search",
+        "candidate_source_ids": [],
+        "reason": "Recover programme name and exact claim before verification.",
+        "subsequent_searches": [
+          {
+            "lead_id": "A2-132",
+            "status": "no_match_in_bounded_search",
+            "candidate_source_ids": [],
+            "finding": "Exploratory search for 2026 health programme demographic allegation did not identify a specific programme/claim match.",
+            "limitation": "No identified programme or dated artifact; search not exhaustive.",
+            "next": "Identify programme name and exact alleged demographic claim before checking official data.",
+            "promote_to_partial_link": false,
+            "shared_claim_key": null,
+            "count_as_additional_incident": false,
+            "version": "7.7",
+            "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+            "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+          },
+          {
+            "lead_id": "A2-132",
+            "status": "no_match_in_bounded_search",
+            "candidate_source_ids": [],
+            "finding": "Health programme and demographic searches returned adjacent fertility narratives but no exact programme-specific 2026 allegation.",
+            "limitation": "No identified scheme or artifact; not proof of absence.",
+            "next": "Recover programme name and exact claim before verification.",
+            "promote_to_partial_link": false,
+            "count_as_incident": false,
+            "publication_allowed": false,
+            "version": "8.6",
+            "path": "docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.json",
+            "blob_sha": "c9307499afe2a95e47f3acd29da14ca83da8023a"
+          }
+        ],
+        "latest_search": {
+          "lead_id": "A2-132",
+          "status": "no_match_in_bounded_search",
+          "candidate_source_ids": [],
+          "finding": "Health programme and demographic searches returned adjacent fertility narratives but no exact programme-specific 2026 allegation.",
+          "limitation": "No identified scheme or artifact; not proof of absence.",
+          "next": "Recover programme name and exact claim before verification.",
+          "promote_to_partial_link": false,
+          "count_as_incident": false,
+          "publication_allowed": false,
+          "version": "8.6",
+          "path": "docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.json",
+          "blob_sha": "c9307499afe2a95e47f3acd29da14ca83da8023a"
+        }
+      },
+      "source_ids": [
+        "S99B5-11",
+        "S99B5-12"
+      ],
+      "candidate_match_source_ids": [],
+      "prior_overlay_ref": null,
+      "promote_to_partial_link": false,
+      "count_as_incident": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "residual_queue": [
+    {
+      "lead_id": "A1-003",
+      "checkpoint": "CP-046",
+      "register_path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb",
+      "latest_disposition": "secondary_topic_match_original_missing",
+      "next": "Acquire Halperin 2014 thesis, Jaffrelot pp181–204 and Legg cited in note26; obtain Patel vol4 pp337–338 and situation report and IOR F164/21. Separate rumour circulation from truth and distinct threats.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire Halperin 2014 thesis, Jaffrelot pp181–204 and Legg cited in note26; obtain Patel vol4 pp337–338 and situation report and IOR F164/21. Separate rumour circulation from truth and distinct threats.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-011",
+      "checkpoint": "CP-046",
+      "register_path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb",
+      "latest_disposition": "period_specific_catalogue_target_original_missing",
+      "next": "Request 1954–55 Organiser microfilm and search dated issues for precise claims; do not backdate later rhetoric.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Request 1954–55 Organiser microfilm and search dated issues for precise claims; do not backdate later rhetoric.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-016",
+      "checkpoint": "CP-046",
+      "register_path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb",
+      "latest_disposition": "specific_edition_and_microfilm_locator_original_missing",
+      "next": "Request Al-Jamiat issues preceding 9 Aug 1952, 1955 Indian edition, 1956 Kanpur paper and original sheets; inspect whole articles, exact attribution and translation.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Request Al-Jamiat issues preceding 9 Aug 1952, 1955 Indian edition, 1956 Kanpur paper and original sheets; inspect whole articles, exact attribution and translation.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-023",
+      "checkpoint": "CP-047",
+      "register_path": "docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "4235b0d93c6c9c413f6cc8d61d4437de2711b2b8",
+      "latest_disposition": "physical_edition_locator_strengthened_original_missing",
+      "next": "Request 1990 book pp37–68 incl notes, then trace contemporaneous source; do not substitute secondary repetitions. Verify edition before using 1992 alternate.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Request 1990 book pp37–68 incl notes, then trace contemporaneous source; do not substitute secondary repetitions. Verify edition before using 1992 alternate.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-024",
+      "checkpoint": "CP-047",
+      "register_path": "docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "4235b0d93c6c9c413f6cc8d61d4437de2711b2b8",
+      "latest_disposition": "additional_contemporaneous_rebuttal_original_proponent_missing",
+      "next": "Acquire official page images or accessible alternate official transcript, original proponent statement, 1967 Bihar assembly records and press; preserve interjections and chronology.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire official page images or accessible alternate official transcript, original proponent statement, 1967 Bihar assembly records and press; preserve interjections and chronology.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-031",
+      "checkpoint": "CP-047",
+      "register_path": "docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "4235b0d93c6c9c413f6cc8d61d4437de2711b2b8",
+      "latest_disposition": "period_matched_rebuttal_context_exact_assertion_missing",
+      "next": "Acquire dated proponent statement or publication; inspect 1980 original press issue and relevant archival 1970s debates; distinguish warnings about communalism from accusations against a community.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire dated proponent statement or publication; inspect 1980 original press issue and relevant archival 1970s debates; distinguish warnings about communalism from accusations against a community.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-043",
+      "checkpoint": "CP-048",
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad",
+      "latest_disposition": "related_work_locator_original_missing",
+      "next": "Acquire full Jeffery references and Gupta 2002 p4/Sarkar 1993 p165; authenticate original pamphlets and dates.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire full Jeffery references and Gupta 2002 p4/Sarkar 1993 p165; authenticate original pamphlets and dates.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-047",
+      "checkpoint": "CP-048",
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad",
+      "latest_disposition": "archive_holdings_locator_exact_label_missing",
+      "next": "Request exact Calcutta Telegraph issues Nov–Dec 1987 via lawful archive access and original panel report; verify precise label and attribution.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Request exact Calcutta Telegraph issues Nov–Dec 1987 via lawful archive access and original panel report; verify precise label and attribution.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-155",
+      "checkpoint": "CP-048",
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad",
+      "latest_disposition": "geography_mismatch_procedural_update",
+      "next": "Acquire exact Delhi-city dated artifact separately; obtain original Saharanpur FIR and court/police procedural record before legal or identity normalization.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire exact Delhi-city dated artifact separately; obtain original Saharanpur FIR and court/police procedural record before legal or identity normalization.",
+      "shared_claim_key": "highway-graffiti-saharanpur-2026-02",
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A1-157",
+      "checkpoint": "CP-049",
+      "register_path": "docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": "d559bc7866b8258e743e6cf7c3b0a0b59e94a679",
+      "latest_disposition": "specific_secondary_candidate_original_recording_missing",
+      "next": "Seek complete publicly accessible original recording/transcript, preserve same event key for A2-128.",
+      "retry_trigger": "New playable full recording or transcript for verified-channel upload T0iR9t055uU; share A2-128 ledger.",
+      "shared_claim_key": "up-lucknow-speech-2026-10-07",
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-051",
+      "checkpoint": "CP-049",
+      "register_path": "docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": "d559bc7866b8258e743e6cf7c3b0a0b59e94a679",
+      "latest_disposition": "official_directory_located_specific_claim_unresolved",
+      "next": "Acquire archived original claim or non-identifying authoritative health clarification and bulletin archive; avoid personal identifiers.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Acquire archived original claim or non-identifying authoritative health clarification and bulletin archive; avoid personal identifiers.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-125",
+      "checkpoint": "CP-049",
+      "register_path": "docs/PRAMAAN360_v9.9b4_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": "d559bc7866b8258e743e6cf7c3b0a0b59e94a679",
+      "latest_disposition": "geography_mismatch_reaffirmed_shared_ledger_reused",
+      "next": "Require exact Delhi city location, dated artifact or police record; seek FIR/court record for Saharanpur only if new access available.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Require exact Delhi city location, dated artifact or police record; seek FIR/court record for Saharanpur only if new access available.",
+      "shared_claim_key": "highway-graffiti-saharanpur-2026-02",
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-128",
+      "checkpoint": "CP-050",
+      "register_path": "docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": null,
+      "latest_disposition": "original_publisher_video_locator_playback_missing",
+      "next": "Obtain accessible complete recording/transcript with timestamp and context; reuse A1-157 event key.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Obtain accessible complete recording/transcript with timestamp and context; reuse A1-157 event key.",
+      "shared_claim_key": "up-lucknow-speech-2026-10-07",
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-130",
+      "checkpoint": "CP-050",
+      "register_path": "docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": null,
+      "latest_disposition": "additional_broadcaster_locator_exact_headline_missing",
+      "next": "Obtain June5 original headline, full programme, complaint, management response and correction log; independently review translation.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Obtain June5 original headline, full programme, complaint, management response and correction log; independently review translation.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    },
+    {
+      "lead_id": "A2-132",
+      "checkpoint": "CP-050",
+      "register_path": "docs/PRAMAAN360_v9.9b5_Contemporary_Lead_Acquisition_Register.json",
+      "register_blob": null,
+      "latest_disposition": "unidentified_claim_context_only_no_match",
+      "next": "Recover programme name, exact wording, date, medium and claim origin from original lead input or owner; no broad repeat search until identified.",
+      "retry_trigger": "New lawful source access or exact claim identification sufficient for: Recover programme name, exact wording, date, medium and claim origin from original lead input or owner; no broad repeat search until identified.",
+      "shared_claim_key": null,
+      "canonical_status": "unresolved",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_incident": false
+    }
+  ],
+  "prior_discrepancy_index": [
+    {
+      "id": "D99B1-01",
+      "source_ids": [
+        "S99B1-09",
+        "S99B1-12"
+      ],
+      "finding": "US first publication year 1940 in archival editorial footnote vs 1942 in Cambridge summary; verify original US title/copyright page. Indian edition 1955 consistent.",
+      "closed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb"
+    },
+    {
+      "id": "D99B1-02",
+      "source_ids": [
+        "S99B1-06"
+      ],
+      "finding": "PMML extracted Al-Jamiat entry14 vs rendered printed p2 entry12; holdings 1949–1957 agree; possible catalogue revision or extraction mismatch, not resolved. Cite rendered locator separately.",
+      "closed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "1a18d30b2fe5fb19dba391e074da8353eeb8debb"
+    },
+    {
+      "id": "D99B3-01",
+      "source_ids": [
+        "S99B3-06",
+        "S99B3-07"
+      ],
+      "finding": "Telegraph panel publication November vs December 1987; may be installments spanning months, unverified. Search both.",
+      "closed": false,
+      "publication_allowed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad"
+    },
+    {
+      "id": "D99B3-02",
+      "source_ids": [
+        "S99B3-09",
+        "S99B3-10",
+        "S99B3-12"
+      ],
+      "finding": "BNS353(2) versus IPC153A/290 reported for same incident; obtain original FIR.",
+      "closed": false,
+      "publication_allowed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad"
+    },
+    {
+      "id": "D99B3-03",
+      "source_ids": [
+        "S99B3-13",
+        "S99B3-14"
+      ],
+      "finding": "Reported names differ across arrest accounts; March12 article body vs March13 caption in Alt News; no identity match inferred, verify police/court records.",
+      "closed": false,
+      "publication_allowed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad"
+    },
+    {
+      "id": "D99B3-04",
+      "source_ids": [
+        "S99B3-13",
+        "S99B3-14"
+      ],
+      "finding": "PTI describes alleged conspiracy charges; Alt News quotes police on BNSS170 challan. Distinguish procedural stages rather than infer exact charges or legal disposition.",
+      "closed": false,
+      "publication_allowed": false,
+      "register_path": "docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json",
+      "register_blob": "62c0ad001e51e7cbddece1fbb593644ddb98afad"
+    }
+  ],
+  "checks": [
+    {
+      "name": "canonical counts",
+      "passed": true
+    },
+    {
+      "name": "15 unique revisits",
+      "passed": true
+    },
+    {
+      "name": "exact canonical coverage",
+      "passed": true
+    },
+    {
+      "name": "15 unique residual rows",
+      "passed": true
+    },
+    {
+      "name": "six reused refs valid",
+      "passed": true
+    },
+    {
+      "name": "UP shared key",
+      "passed": true
+    },
+    {
+      "name": "two shared groups",
+      "passed": true
+    },
+    {
+      "name": "unique pass source IDs",
+      "passed": true
+    },
+    {
+      "name": "no canonical ID collision",
+      "passed": true
+    },
+    {
+      "name": "valid local refs",
+      "passed": true
+    },
+    {
+      "name": "no A2-132 match",
+      "passed": true
+    },
+    {
+      "name": "broadcaster duplicate linked",
+      "passed": true
+    },
+    {
+      "name": "six prior discrepancy candidates open",
+      "passed": true
+    },
+    {
+      "name": "all flags denied",
+      "passed": true
+    },
+    {
+      "name": "zero promotions",
+      "passed": true
+    },
+    {
+      "name": "all retry triggers",
+      "passed": true
+    }
+  ],
+  "limitations": "Public indexed search, two article body reads, one official PDF text extraction; two screenshot failures and five direct-open failures (Akashvani, TV monitoring, official event video, June4 News18 video, business monitoring). No video playback, exact original headline, complaint or identified A2-132 allegation. Residual index derived from five registers, not independent re-verification. No private acquisition, raw corpus, incident count or independent approval. Next batch analyst-selected from existing 130-answer gate.",
+  "next": "v9.9C — evidence-strengthening acquisition for 130 non-scoped canonical answers, beginning with two insufficient-evidence records. Read exact v9.0 strengthening queue, original answer records and prior review/source lineage; select bounded acquisition targets. Do not repeat legacy lead searches absent documented new access/identification. No consolidation or production/release gate waiver."
+}
