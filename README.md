@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v6.4 (6 December 2026)
+## Latest evidence audit — v6.5 (6 December 2026)
+
+- [Legal and procedural evidence audit v6.5](docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.md) — 14 initial reviews, 311/411 reviewed, 100 unreviewed, 542 cumulative source records; six relevant PDF page images checked; zero independent approvals.
+- [Structured evidence overlay v6.5](docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.json) — statutory and court-order scope, methodology limitations, reconciled remaining ID list; internal only.
+
+## Previous evidence audit — v6.4 (6 December 2026)
 
 - [Archival claim evidence audit v6.4](docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.md) — 14 remaining R1 IDs initially reviewed; 297/411 reviewed, 114 pending, 536 cumulative source records; zero independent approvals. Initial R1 triage complete, substantive evidence gaps open.
 - [Structured evidence overlay v6.4](docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json) — archival limitations, chronology correction, source lineage and acquisition requirements; internal only.
