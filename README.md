@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v6.9 (6 December 2026)
+## Latest evidence audit — v7.0 (6 December 2026)
+
+- [Comparative minority and media evidence audit v7.0](docs/PRAMAAN360_v7.0_Comparative_Minority_Media_Evidence_Audit.md) — 14 initial reviews, 375/411 reviewed, 36 unreviewed, 607 cumulative source records; two OHCHR PDF page images checked; zero independent approvals.
+- [Structured evidence overlay v7.0](docs/PRAMAAN360_v7.0_Comparative_Minority_Media_Evidence_Audit.json) — bounded findings, source lineage, access limitations, incomplete category breakdown and remaining IDs; internal only.
+
+## Previous evidence audit — v6.9 (6 December 2026)
 
 - [Manifesto and campaign evidence audit v6.9](docs/PRAMAAN360_v6.9_Manifesto_Campaign_Evidence_Audit.md) — 10 initial reviews, 361/411 reviewed, 50 unreviewed, 593 cumulative source records; zero independent approvals. Historical archive text accessed; page image failed.
 - [Structured evidence overlay v6.9](docs/PRAMAAN360_v6.9_Manifesto_Campaign_Evidence_Audit.json) — exact pledge locators, attribution limits, source access and remaining IDs; internal only.
