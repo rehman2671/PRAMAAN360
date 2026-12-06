@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v6.7 (6 December 2026)
+## Latest evidence audit — v6.8 (6 December 2026)
+
+- [Exclusion and migration evidence audit v6.8](docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.md) — 13 initial reviews, 351/411 reviewed, 60 unreviewed, 581 cumulative source records; two official PDF page images; zero independent approvals.
+- [Structured evidence overlay v6.8](docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json) — conflicting institutional accounts, enforcement denominators, legal outcomes and remaining IDs; internal only.
+
+## Previous evidence audit — v6.7 (6 December 2026)
 
 - [Monitoring dataset evidence audit v6.7](docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.md) — 11 initial reviews, 338/411 reviewed, 73 unreviewed, 565 cumulative source records; 10 PDF page images; zero independent approvals.
 - [Structured evidence overlay v6.7](docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json) — dataset boundaries, overlap arithmetic, source lineage, discrepancy and remaining IDs; internal only.
