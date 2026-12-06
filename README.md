@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical evidence audit v4.6](docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.md) — 19 additional unique reviews, 97/411 cumulative; temple desecration, Aurangzeb, Ayodhya, Nalanda and Somnath.
+- [Structured quality overlay v4.6](docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.json) — two source entries, acquisition queue, 314 unreviewed answers; no release gate waived.
+
 - [Religious institutions, caste and reservation audit v4.5](docs/PRAMAAN360_v4.5_Religious_Institutions_Caste_Audit.md) — 13 new unique reviews, two source discrepancies; 78/411 cumulative.
 - [Structured quality overlay v4.5](docs/PRAMAAN360_v4.5_Religious_Institutions_Caste_Audit.json) — seven related source records, 333 unreviewed answers; original research gate unchanged.
 
