@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.2c (7 December 2026)
+## Start here — research checkpoint v9.8C.3a (7 December 2026)
+
+- [Demographic claim mapping audit](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Register.json) — 41/326 candidate dispositions; next v9.8C.3b; no approved assignments; consolidation blocked.
 
 - [Monitoring/media lineage audit](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Register.json) — 87/87 bounded distinct-URL dispositions; next v9.8C.3a; consolidation blocked.
 

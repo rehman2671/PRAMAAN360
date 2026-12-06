@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.2c | checkpoint CP-031.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.3a | checkpoint CP-032.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -209,6 +209,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Register.json): 44 additional edge dispositions, 87/87 cumulative; 3 fragment groups, 14/14 cumulative; 8 marker fields dispositioned (3 related, 3 new locator, 2 none). 11/11 structural checks; 2 PDF screenshots failed; no full-file identity, approved merge or independent review. 0 literal-classification discrepancy records retained. C2 bounded pass complete; 326 parent gaps unchanged.
 - **Next mandatory task: v9.8C.3a** — 41 A demographic observation gaps to v9.5 parents and v9.6/v9.0 claim candidates, then 285 remaining; v9.8D/E and all existing gates retained. Consolidation blocked.
+
+## v9.8C.3a demographic claim-mapping checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Register.json): 41/326 missing-parent rows dispositioned, 285 pending dispositions, all 326 unapproved. 68 parent candidate links, 35 atomic links, 106 answer candidate links; six numerical variant comparisons, two new discrepancy candidates. 14/14 structural/arithmetic checks; no external re-verification, approved assignments or canonical merges.
+- **Next mandatory task: v9.8C.3b** — 26 C electoral observations, then D/E/F/G/H (259); all acquisition, contradiction and release gates retained. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
