@@ -1,10 +1,10 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.7B (6 December 2026)
+## Start here — research checkpoint v9.7C (6 December 2026)
 
 - [Live project tracker and continuation checkpoint](PROJECT_TRACKER.md) — current status, authorities, artifact integrity manifest, open work, next batch and per-batch commit protocol.
 - [Agent continuation instructions](AGENTS.md) — repository-first handoff; no dependency on prior chat history.
-- [Research expansion plan](docs/PRAMAAN360_Research_Expansion_Integration_Plan.md) and v9.5–v9.7B recovered internal overlays: four-PDF reconciliation, numeric and narrative candidates, demographic and minority incident source rechecks. All 11 generated artifacts indexed by exact blob SHA in the tracker. No canonical merge or publication approval. Next: v9.7C Partition electoral archives.
+- [Research expansion plan](docs/PRAMAAN360_Research_Expansion_Integration_Plan.md) and v9.5–v9.7B recovered internal overlays: four-PDF reconciliation, numeric and narrative candidates, demographic and minority incident source rechecks. All 11 generated artifacts indexed by exact blob SHA in the tracker. No canonical merge or publication approval. v9.7C electoral source recheck: [audit](docs/PRAMAAN360_v9.7c_Partition_Electoral_Audit.md), [overlay](docs/PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json). Official returns and 99% claim provenance remain open. Next: v9.7D historical harm/protection.
 - v9.0 remains canonical evidence authority; v9.4 remains proposed physical design. Historical batch statuses below retained.
 
 ## Latest design audit — v9.4 (6 December 2026)

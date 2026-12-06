@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.7B | recovery checkpoint CP-001.**
+**Checkpoint: 6 December 2026 IST | research v9.7C | checkpoint CP-002.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -23,13 +23,15 @@ Build a neutral, multilingual Independent Evidence Intelligence Platform that in
 | v9.7A | 41 observation candidates, 10 source locators; C95-01–05 revisited; 12/12 reported checks | PDF image checks failed; historical original tables and conflict adjudication open |
 | v9.7B | 35 observation candidates, 10 locators; C95-07–09 revisited; three APCR PDF pages inspected; 15/15 reported checks | CSJ row discrepancy in extracted text (page image unavailable), Bangladesh matched incident rosters unavailable; case-level audit open |
 
+| v9.7C | 26 observation candidates, 12 locator records; 3 correction/discrepancy candidates; 12/12 checks; original PT p2 visually checked, Hansard records rechecked | Official election returns and complete opposition/99% provenance still open |
+
 Eight of fifteen conflicts revisited by v9.7A/B, not eight resolved. Retain C95-06 stronger prior IHL review without fresh verification; other conflicts remain open or unchanged. Do not sum candidate/source counts as unique canonical claims or independent works. No approved publication or independent review. Original Facebook milestone remains 0/30 pages and 0/1,500 complete threads; not waived.
 
 ## Work-package plan and next action
 
 1. **CP-001 persistence recovery**: recover exact 11 generated Markdown/JSON artifacts and index them; retain original historical reports verbatim even where they record that git was not modified in their original batch. This checkpoint changes persistence, not evidence status.
-2. **Next bounded batch v9.7C** (W01, W96B-02): Partition electoral archives, 1937 and 1945–46 original returns, franchise and turnout, votes vs seats vs electorate vs total population, opposition movements and source of 99% claim. Begin with incoming PT page 2, prior answer A18-17, A18-12–16, and existing source register; acquire original sources and record what cannot be established. No inference of all-population opinion from restricted electorate.
-3. Continue original-source research for outstanding work packages W02 historical demographics, W03 historical harm/protection, W04 modern minority rights, W05 global religious indexes, W06 terrorism concepts and datasets, W07 causes/victims/prevention, W08 historical figures and organisations, W09 justice and designation, W10 media/public attitudes. Existing 130 non-scoped answers, 15 unresolved legacy leads and original social-media research remain separately open. See expansion plan and v9.6B work packages for exact acquisition criteria.
+2. **v9.7C completed at bounded scope; W01 remains open** (W01, W96B-02): Partition electoral archives, 1937 and 1945–46 original returns, franchise and turnout, votes vs seats vs electorate vs total population, opposition movements and source of 99% claim. Begin with incoming PT page 2, prior answer A18-17, A18-12–16, and existing source register; acquire original sources and record what cannot be established. No inference of all-population opinion from restricted electorate.
+3. **Next bounded batch v9.7D (W03, W96B-03):** historical harm, protection, displacement, recovery and property; inspect PT pp6–7 and sources S18–24; distinguish attributed estimates, original records and missing case data. Keep W01 and W02 open. Continue original-source research for outstanding work packages W02 historical demographics, W03 historical harm/protection, W04 modern minority rights, W05 global religious indexes, W06 terrorism concepts and datasets, W07 causes/victims/prevention, W08 historical figures and organisations, W09 justice and designation, W10 media/public attitudes. Existing 130 non-scoped answers, 15 unresolved legacy leads and original social-media research remain separately open. See expansion plan and v9.6B work packages for exact acquisition criteria.
 4. W00/W11: finish atomic normalization, semantic and source-lineage deduplication, scope/version and conflict review, then consolidate reviewed overlays into a versioned evidence register and master requirements delta with traceability. Proposed architecture refinements require tests and documented approval; no release until independent review, rights clearance and applicable release gates pass.
 5. Final design review, implementation and testing only under existing research-first gates. No raw social data ingestion or premature architecture freeze.
 
@@ -50,6 +52,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 | [PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json](docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json) | `dd68791ef755001d2d6aef97466c24342fae6508` |
 | [PRAMAAN360_v9.7b_Minority_Incident_Conflict_Audit.md](docs/PRAMAAN360_v9.7b_Minority_Incident_Conflict_Audit.md) | `77f07e4cc4f9d345df30821ed4558cdd9f9a084a` |
 | [PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json](docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json) | `cd569c13e33a29582a2c2ccc7ac8ea0eb071689f` |
+
+## v9.7C committed artifact manifest
+
+- [PRAMAAN360_v9.7c_Partition_Electoral_Audit.md](docs/PRAMAAN360_v9.7c_Partition_Electoral_Audit.md) — `6126f4f80e494d7b86029767d91508139dd5e086`
+- [PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json](docs/PRAMAAN360_v9.7c_Partition_Electoral_Overlay.json) — `493b589154e2cc8d102cb2cc4c8240ad3a9f603f`
 
 ## Mandatory handoff workflow
 
