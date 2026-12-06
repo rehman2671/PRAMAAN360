@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.5 (6 December 2026)
+
+- [Historical propaganda evidence audit v8.5](docs/PRAMAAN360_v8.5_Historical_Propaganda_Evidence_Audit.md) — three historical lead searches, three additional source records (one indexed abstract only), two PDF pages visually checked; contemporary publisher-hosted pamphlet translations located, one bounded partial linkage added. 451 cumulative answer review events, 703 source records, 277/292 partial links and 15 unresolved.
+- [Structured overlay v8.5](docs/PRAMAAN360_v8.5_Historical_Propaganda_Evidence_Audit.json) — original Gujarati pamphlets and complete issue PDF not acquired; three proposed unexecuted tests, no independent approvals or release promotion. Consolidated v8.0 remains baseline pending reconciliation.
+
 ## Latest evidence strengthening — v8.4 (6 December 2026)
 
 - [Historical citation-chain audit v8.4](docs/PRAMAAN360_v8.4_Historical_Citation_Chain_Audit.md) — four historical lead searches, four additional sources, two PDF images checked; Banerjee citation identified and 1966 parliamentary rebuttal located. 451 cumulative answer review events, 700 source records.
