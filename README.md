@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.3 (6 December 2026)
+
+- [Religious structure enforcement audit v8.3](docs/PRAMAAN360_v8.3_Religious_Structure_Enforcement_Audit.md) — one critical revisit, two additional source records, existing official 2011 order linkage restored, six PDF page images inspected; cumulative 451 review events and 696 source records.
+- [Structured overlay v8.3](docs/PRAMAAN360_v8.3_Religious_Structure_Enforcement_Audit.json) — dated UP aggregate observations, procedural stay, source linkage correction and four unexecuted test specifications. Religion-wise totals remain insufficient evidence; no independent approvals or release promotion.
+
 ## Latest evidence strengthening — v8.2 (6 December 2026)
 
 - [Historical attribution evidence audit v8.2](docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.md) — one critical revisit, four additional source records, one existing PDF page image rechecked; 450 cumulative review events, 694 source records; exact duration remains insufficient evidence.
