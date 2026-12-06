@@ -1,0 +1,1674 @@
+{
+  "version": "9.8C.2a",
+  "date": "2026-12-07",
+  "base_commit": "1b996b6ef554ad9c0cffa957d4d4fb28bdd892e1",
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json",
+      "sha": "9a097c04db83f24faf26deaf507a70942fc2b051"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Register.json",
+      "sha": "688473abb0a2b3a0564233e8aa50cff56bba1212"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json",
+      "sha": "647746d776b6ca28baf88726684dc00bb58aaed6"
+    }
+  ],
+  "status": "bounded_census_pew_lineage_review",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "counts": {
+    "distinct_url_edges_dispositioned": 10,
+    "distinct_url_edges_pending": 77,
+    "fragment_groups_dispositioned": 6,
+    "fragment_groups_pending": 8,
+    "ambiguous_reference_records_pending": 8,
+    "work_family_candidates": 12,
+    "source_ids_in_families": 59,
+    "visual_page_successes": 3,
+    "visual_page_failures": 1,
+    "parent_gaps_unchanged": 326,
+    "canonical_merges": 0,
+    "independent_approvals": 0
+  },
+  "checks": {
+    "10 selected declared edges": true,
+    "87 edge records conserved": true,
+    "edge queue indexes disjoint": true,
+    "all reviewed endpoints known": true,
+    "14 fragment groups conserved": true,
+    "all fragment ids retained": true,
+    "all family ids resolve": true,
+    "all 326 parent gaps retained in input": true,
+    "2023 national rows match selected cells": true,
+    "2017 national row arithmetic": true,
+    "2023 national row arithmetic": true,
+    "all merges denied": true,
+    "canonical blob unchanged at base": true
+  },
+  "reviewed_edges": [
+    {
+      "from": "S43-01",
+      "to": "S20-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 0,
+      "disposition": "same_table_lineage_old_locator_redirected",
+      "rationale": "Alternate first page visually checked; old path redirected to homepage. Prior metadata identifies both as 2017 Table 9; not current two-file equivalence.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1"
+      ],
+      "from_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1",
+      "to_url": "https://www.pbs.gov.pk/sites/default/files/population/2017/tables/pakistan/Table09n.pdf",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S43-02",
+      "to": "S20-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 1,
+      "disposition": "same_table_selected_page_visual_match",
+      "rationale": "2023 Table9 first-page headings and national row match visually across domains; no full-file hashes.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+        "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1"
+      ],
+      "from_url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+      "to_url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S53-01",
+      "to": "S20-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 19,
+      "disposition": "same_report_candidate_prior_anchor",
+      "rationale": "Prior v9.8B.11 indexed BBS historical table and S53-01 item10; S20-04 original locator not reopened in this batch. Alternate indexed table3.2.15 retrieved but direct open failed.",
+      "current_public_locators": [
+        "https://file-dhaka.portal.gov.bd/uploads/dc209cde-78b6-4071-8f69-3631fab162e3/657/324/3c5/6573243c57c77085724209.pdf#page=126"
+      ],
+      "from_url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+      "to_url": "https://file.portal.gov.bd/uploads/c213c775-02ca-404c-ad24-94f6276a42f0/668/bba/0f5/668bba0f5c1cd823894649.pdf#page=352",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S62-04",
+      "to": "S20-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 36,
+      "disposition": "secondary_reproduction_prior_anchor",
+      "rationale": "S62-04 stored pinpoint PDF index17 Table3 explicitly cites BBS preliminary report p xvi; not fresh IFAD source review. Keep preliminary distinct from final.",
+      "current_public_locators": [],
+      "from_url": "https://www.ifad.org/documents/48415603/49750747/bangladesh_ctn.pdf/d45e4a1b-adff-a00b-4fff-e238519f3f3d?t=1726641882977",
+      "to_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/d9d2c443940a4f1fb6045854688eb6db.pdf",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S87-04",
+      "to": "S003",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 55,
+      "disposition": "chapter_of_same_report_publisher_confirmed",
+      "rationale": "Publisher contents lines107–114 identify chapter1 within same September report; separate anchors not independent studies.",
+      "current_public_locators": [
+        "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+        "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/"
+      ],
+      "from_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "to_url": "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S87-04",
+      "to": "S20-05",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 56,
+      "disposition": "chapter_of_same_report_publisher_confirmed",
+      "rationale": "Same as prior edge; preserve S20-05 and S003 as distinct legacy IDs sharing exact locator.",
+      "current_public_locators": [
+        "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+        "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/"
+      ],
+      "from_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "to_url": "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S02",
+      "to": "S20-02",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 57,
+      "disposition": "same_table_selected_page_visual_match",
+      "rationale": "MR:S02 base URL plus fragment version compared with pbos domain first-page image; selected national row match.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+        "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1"
+      ],
+      "from_url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+      "to_url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "PT:S09",
+      "to": "S43-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 67,
+      "disposition": "same_table_lineage_old_locator_redirected",
+      "rationale": "PT:S09 old URL redirected; alternate S43-01 image recovered; legacy relationship provisional at whole-file level.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1"
+      ],
+      "from_url": "https://www.pbs.gov.pk/sites/default/files/population/2017/tables/pakistan/Table09n.pdf#page=1",
+      "to_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "PT:S10",
+      "to": "S43-02",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 68,
+      "disposition": "same_table_selected_page_visual_match",
+      "rationale": "Both domain first-page images visually match; do not infer binary identity.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+        "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1"
+      ],
+      "from_url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+      "to_url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "PT:S15",
+      "to": "S20-06",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 69,
+      "disposition": "same_study_bibliographic_candidate",
+      "rationale": "Harvard indexed publication metadata and JSTOR identify authors/title and EPW 2008; HKS direct open failed; registered UCSD PDF not reopened. Working paper and journal edition remain distinct.",
+      "current_public_locators": [
+        "https://www.hks.harvard.edu/publications/big-march-migratory-flows-after-partition-india",
+        "https://www.jstor.org/stable/40278723"
+      ],
+      "from_url": "https://www.hks.harvard.edu/publications/big-march-migratory-flows-after-partition-india",
+      "to_url": "https://econweb.ucsd.edu/~prbharadwaj/index/Papers_files/Bharadwaj_Migration_EPW.pdf",
+      "independent_count_increment": 0
+    }
+  ],
+  "pending_edges": [
+    {
+      "from": "S44-01",
+      "to": "S20-07",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 2
+    },
+    {
+      "from": "S44-02",
+      "to": "S20-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 3
+    },
+    {
+      "from": "S45-01",
+      "to": "S19-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 4
+    },
+    {
+      "from": "S45-02",
+      "to": "S19-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 5
+    },
+    {
+      "from": "S45-03",
+      "to": "S19-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 6
+    },
+    {
+      "from": "S45-04",
+      "to": "S19-13",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 7
+    },
+    {
+      "from": "S45-05",
+      "to": "S19-14",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 8
+    },
+    {
+      "from": "S45-06",
+      "to": "S19-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 9
+    },
+    {
+      "from": "S45-07",
+      "to": "S19-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 10
+    },
+    {
+      "from": "S46-01",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 11
+    },
+    {
+      "from": "S46-02",
+      "to": "S18-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 12
+    },
+    {
+      "from": "S47-01",
+      "to": "S18-15",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 13
+    },
+    {
+      "from": "S47-02",
+      "to": "S18-15",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 14
+    },
+    {
+      "from": "S48-04",
+      "to": "S24-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 15
+    },
+    {
+      "from": "S49-03",
+      "to": "S22-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 16
+    },
+    {
+      "from": "S49-04",
+      "to": "S25-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 17
+    },
+    {
+      "from": "S51-02",
+      "to": "S24-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 18
+    },
+    {
+      "from": "S53-02",
+      "to": "S27-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 20
+    },
+    {
+      "from": "S54-01",
+      "to": "S018",
+      "field": "canonical.related_source_edges",
+      "relationship": "underlying_cited_report_not_independent_confirmation",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 21
+    },
+    {
+      "from": "S55-01",
+      "to": "S32-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 22
+    },
+    {
+      "from": "S55-02",
+      "to": "S32-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "advance_edited_version_same_report_lineage",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 23
+    },
+    {
+      "from": "S56-01",
+      "to": "S34-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 24
+    },
+    {
+      "from": "S57-01",
+      "to": "S34-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 25
+    },
+    {
+      "from": "S58-03",
+      "to": "S58-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "order_reproduced_in_later_judgment_not_independent_event",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 26
+    },
+    {
+      "from": "S59-01",
+      "to": "S22-13",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 27
+    },
+    {
+      "from": "S59-02",
+      "to": "S59-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "separate_opinion_same_case",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 28
+    },
+    {
+      "from": "S59-03",
+      "to": "S36-07",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_police_account",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 29
+    },
+    {
+      "from": "S59-05",
+      "to": "S36-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "republication_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 30
+    },
+    {
+      "from": "S61-01",
+      "to": "S24-05",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 31
+    },
+    {
+      "from": "S61-02",
+      "to": "S24-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 32
+    },
+    {
+      "from": "S61-03",
+      "to": "S28-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_distinct_study_not_alias",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 33
+    },
+    {
+      "from": "S61-04",
+      "to": "S20-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 34
+    },
+    {
+      "from": "S62-03",
+      "to": "S25-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 35
+    },
+    {
+      "from": "S62-06",
+      "to": "S21-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 37
+    },
+    {
+      "from": "S62-07",
+      "to": "S28-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "official_release_related_to_survey_dashboard",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 38
+    },
+    {
+      "from": "S67-01",
+      "to": "S38-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 39
+    },
+    {
+      "from": "S67-01",
+      "to": "S29-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 40
+    },
+    {
+      "from": "S67-03",
+      "to": "S37-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 41
+    },
+    {
+      "from": "S70-07",
+      "to": "S38-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 42
+    },
+    {
+      "from": "S72-07",
+      "to": "S39-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 43
+    },
+    {
+      "from": "S72-09",
+      "to": "S39-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 44
+    },
+    {
+      "from": "S75-02",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 45
+    },
+    {
+      "from": "S77-02",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 46
+    },
+    {
+      "from": "S77-03",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "shares_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 47
+    },
+    {
+      "from": "S77-05",
+      "to": "S77-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "cites_same_speech_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 48
+    },
+    {
+      "from": "S78-06",
+      "to": "S23-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 49
+    },
+    {
+      "from": "S78-07",
+      "to": "S78-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_trial_order_with_separate_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 50
+    },
+    {
+      "from": "S78-08",
+      "to": "S71-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_trial_order",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 51
+    },
+    {
+      "from": "S79-02",
+      "to": "S64-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "parallel_archive_scan_same_debate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 52
+    },
+    {
+      "from": "S82-04",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 53
+    },
+    {
+      "from": "S85-01",
+      "to": "S77-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 54
+    },
+    {
+      "from": "MR:S10",
+      "to": "S010",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 58
+    },
+    {
+      "from": "MR:S10",
+      "to": "S24-10",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 59
+    },
+    {
+      "from": "MR:S10",
+      "to": "S35-11",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 60
+    },
+    {
+      "from": "MR:S12",
+      "to": "S013",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 61
+    },
+    {
+      "from": "MR:S12",
+      "to": "S26-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 62
+    },
+    {
+      "from": "MR:S12",
+      "to": "S41-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 63
+    },
+    {
+      "from": "MR:S12",
+      "to": "S67-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 64
+    },
+    {
+      "from": "MR:S16",
+      "to": "S37-31",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 65
+    },
+    {
+      "from": "MR:S16",
+      "to": "S70-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 66
+    },
+    {
+      "from": "S97D-01",
+      "to": "PT:S18",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 70
+    },
+    {
+      "from": "S97D-07",
+      "to": "PT:S24",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 71
+    },
+    {
+      "from": "S97E-12",
+      "to": "MR:S27",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 72
+    },
+    {
+      "from": "S97F-01",
+      "to": "MR:S29",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 73
+    },
+    {
+      "from": "S97F-02",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 74
+    },
+    {
+      "from": "S97F-05",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 75
+    },
+    {
+      "from": "S97F-08",
+      "to": "MR:S32",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 76
+    },
+    {
+      "from": "S97F-09",
+      "to": "MR:S33",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 77
+    },
+    {
+      "from": "S97H-01",
+      "to": "TR:S21",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 78
+    },
+    {
+      "from": "S97H-02",
+      "to": "S97H-01",
+      "field": "related_source",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 79
+    },
+    {
+      "from": "S97H-05",
+      "to": "TR:S06",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 80
+    },
+    {
+      "from": "S97I-04",
+      "to": "LG:S08",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 81
+    },
+    {
+      "from": "S97I-10",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 82
+    },
+    {
+      "from": "S97I-11",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 83
+    },
+    {
+      "from": "S97J-01",
+      "to": "LG:S01",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 84
+    },
+    {
+      "from": "S97J-05",
+      "to": "LG:S25",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 85
+    },
+    {
+      "from": "S97J-11",
+      "to": "LG:S02",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 86
+    }
+  ],
+  "reviewed_fragments": [
+    {
+      "id": "FRAG98C1-003",
+      "base_url": "https://www.pbs.gov.pk/sites/default/files/population/2017/tables/pakistan/Table09n.pdf",
+      "variants": [
+        {
+          "url": "https://www.pbs.gov.pk/sites/default/files/population/2017/tables/pakistan/Table09n.pdf",
+          "source_ids": [
+            "S20-01"
+          ]
+        },
+        {
+          "url": "https://www.pbs.gov.pk/sites/default/files/population/2017/tables/pakistan/Table09n.pdf#page=1",
+          "source_ids": [
+            "PT:S09"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "old_locator_redirected_preserve_legacy_fragment"
+    },
+    {
+      "id": "FRAG98C1-004",
+      "base_url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+      "variants": [
+        {
+          "url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+          "source_ids": [
+            "S20-02"
+          ]
+        },
+        {
+          "url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+          "source_ids": [
+            "PT:S10"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "base_and_page_anchor_preserved_visual_table_match"
+    },
+    {
+      "id": "FRAG98C1-008",
+      "base_url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+      "variants": [
+        {
+          "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+          "source_ids": [
+            "S43-02"
+          ]
+        },
+        {
+          "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf",
+          "source_ids": [
+            "MR:S02"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "base_and_page_anchor_preserved_visual_table_match"
+    },
+    {
+      "id": "FRAG98C1-009",
+      "base_url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+      "variants": [
+        {
+          "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+          "source_ids": [
+            "S53-01"
+          ]
+        },
+        {
+          "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+          "source_ids": [
+            "S97A-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_anchor_candidate_prior_register_only"
+    },
+    {
+      "id": "FRAG98C1-010",
+      "base_url": "https://www.mappilaheritagelibrary.com/wp-content/uploads/2018/10/Migration-Between-India-and-Pakistan-1951-61.pdf",
+      "variants": [
+        {
+          "url": "https://www.mappilaheritagelibrary.com/wp-content/uploads/2018/10/Migration-Between-India-and-Pakistan-1951-61.pdf#page=10",
+          "source_ids": [
+            "MR:S03"
+          ]
+        },
+        {
+          "url": "https://www.mappilaheritagelibrary.com/wp-content/uploads/2018/10/Migration-Between-India-and-Pakistan-1951-61.pdf",
+          "source_ids": [
+            "S97A-04"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_anchor_candidate_prior_register_only"
+    },
+    {
+      "id": "FRAG98C1-013",
+      "base_url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf",
+      "variants": [
+        {
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf#page=92",
+          "source_ids": [
+            "PT:S07"
+          ]
+        },
+        {
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf",
+          "source_ids": [
+            "S97A-03"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_anchor_candidate_prior_register_only"
+    }
+  ],
+  "pending_fragments": [
+    {
+      "id": "FRAG98C1-001",
+      "base_url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+      "variants": [
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+          "source_ids": [
+            "S004"
+          ]
+        },
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf#page=159",
+          "source_ids": [
+            "S22-18"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-002",
+      "base_url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf",
+      "variants": [
+        {
+          "url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf",
+          "source_ids": [
+            "S16-01"
+          ]
+        },
+        {
+          "url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf#page=4",
+          "source_ids": [
+            "S75-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-005",
+      "base_url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf",
+      "variants": [
+        {
+          "url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf",
+          "source_ids": [
+            "S25-05"
+          ]
+        },
+        {
+          "url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf#page=43",
+          "source_ids": [
+            "S64-01",
+            "S79-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-006",
+      "base_url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf",
+      "variants": [
+        {
+          "url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf#page=58",
+          "source_ids": [
+            "S25-09"
+          ]
+        },
+        {
+          "url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf#page=37",
+          "source_ids": [
+            "S79-03"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-007",
+      "base_url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf",
+      "variants": [
+        {
+          "url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf",
+          "source_ids": [
+            "S39-03"
+          ]
+        },
+        {
+          "url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf#page=42",
+          "source_ids": [
+            "S69-12"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-011",
+      "base_url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+      "variants": [
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf#page=26",
+          "source_ids": [
+            "MR:S13"
+          ]
+        },
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+          "source_ids": [
+            "S97B-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-012",
+      "base_url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+      "variants": [
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf#page=5",
+          "source_ids": [
+            "MR:S33"
+          ]
+        },
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+          "source_ids": [
+            "S97F-11"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-014",
+      "base_url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf",
+      "variants": [
+        {
+          "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf#page=1",
+          "source_ids": [
+            "PT:S22"
+          ]
+        },
+        {
+          "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf#page=3",
+          "source_ids": [
+            "S97D-05"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    }
+  ],
+  "pending_ambiguous_references": [
+    {
+      "from": "S97B-02",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-05",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-07",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-08",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S14",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-09",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-10",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97G-09",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97J-02",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    }
+  ],
+  "work_family_candidates": [
+    {
+      "id": "F98C2A-01",
+      "name": "Pakistan 2017 census Table9",
+      "relation": "same_table_locator_lineage_candidate",
+      "source_ids": [
+        "S20-01",
+        "S43-01",
+        "PT:S09"
+      ],
+      "rationale": "2017 alternate PDF first page visually checked; old URL redirected; 2017 distinct enumeration from 2023.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-02",
+      "name": "Pakistan 2023 census Table9",
+      "relation": "same_table_selected_page_match",
+      "source_ids": [
+        "S20-02",
+        "S43-02",
+        "MR:S02",
+        "PT:S10"
+      ],
+      "rationale": "Two publisher domain versions national row and headers match visually; full-file equality unknown.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+        "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-03",
+      "name": "PBS 2023 Key Findings and national report",
+      "relation": "same_census_data_different_publications",
+      "source_ids": [
+        "S97A-07",
+        "S97A-08"
+      ],
+      "rationale": "Table2.14 repeats 2017/2023 national counts; current alternate text read, image failed; national report not reopened. Link to both census families, not independent confirmation of same cells.",
+      "current_public_locators": [
+        "https://www.pbs.gov.pk/sites/default/files/population/2023/Key_Findings_Report.pdf#page=63"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-04",
+      "name": "Bangladesh 2022 final national report and derivative",
+      "relation": "same_report_candidate_and_derivative",
+      "source_ids": [
+        "S20-04",
+        "S53-01",
+        "S97A-01",
+        "S97A-02"
+      ],
+      "rationale": "Prior B11 exact anchor and same-base fragment; UK Home Office derivative not independent enumeration. Current alternate government table indexed only; original file identity unknown.",
+      "current_public_locators": [
+        "https://file-dhaka.portal.gov.bd/uploads/dc209cde-78b6-4071-8f69-3631fab162e3/657/324/3c5/6573243c57c77085724209.pdf#page=126"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-05",
+      "name": "Bangladesh 2022 preliminary report and IFAD reproduction",
+      "relation": "preliminary_distinct_vintage_derivative",
+      "source_ids": [
+        "S20-03",
+        "S62-04"
+      ],
+      "rationale": "Stored source locator and citation only; keep preliminary separate from final. No fresh source reopening.",
+      "current_public_locators": [],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-06",
+      "name": "Pew September 2021 Religious Composition of India",
+      "relation": "publisher_confirmed_report_chapters",
+      "source_ids": [
+        "S003",
+        "S20-05",
+        "MR:S01",
+        "PT:S12",
+        "S87-04",
+        "PT:S13"
+      ],
+      "rationale": "Publisher report contents 107–114 and chapter1/2 confirm report membership; demographic analysis distinct from June survey report but may reuse survey inputs.",
+      "current_public_locators": [
+        "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+        "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-07",
+      "name": "Pew June 2021 Religion in India: Tolerance and Segregation",
+      "relation": "publisher_confirmed_shared_survey",
+      "source_ids": [
+        "S005",
+        "S006",
+        "S007",
+        "S19-07",
+        "S19-08",
+        "S19-09",
+        "S32-03",
+        "S32-04",
+        "S32-05",
+        "MR:S19",
+        "S97K-02"
+      ],
+      "rationale": "Report contents lines107–123 and methods line124; shared survey of 29,999 adults Nov2019–Mar2020; separate findings, not separate samples.",
+      "current_public_locators": [
+        "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+        "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-08",
+      "name": "The Big March 2008",
+      "relation": "bibliographic_study_candidate",
+      "source_ids": [
+        "PT:S15",
+        "S20-06"
+      ],
+      "rationale": "Publisher-indexed bibliographic match; HKS direct failed, source PDF not freshly reopened; working paper vs EPW version pending.",
+      "current_public_locators": [
+        "https://www.hks.harvard.edu/publications/big-march-migratory-flows-after-partition-india",
+        "https://www.jstor.org/stable/40278723"
+      ],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-09",
+      "name": "1961 Pakistan census and Visaria 1969 analysis",
+      "relation": "distinct_work_shared_census_input",
+      "source_ids": [
+        "PT:S07",
+        "S97A-03",
+        "MR:S03",
+        "S97A-04"
+      ],
+      "rationale": "Prior B11 source anchor only; 1961 primary census distinct from Visaria restricted-denominator research; no independent recount assumed.",
+      "current_public_locators": [],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-10",
+      "name": "Pew global restrictions 2023 release family",
+      "relation": "prior_anchor_family_distinct_measure",
+      "source_ids": [
+        "MR:S20",
+        "MR:S21",
+        "MR:S22",
+        "MR:S23",
+        "MR:S35",
+        "S97E-01",
+        "S97E-02",
+        "S97E-03",
+        "S97E-04",
+        "S97E-09"
+      ],
+      "rationale": "Prior B7 records: report, SHI and GRI tables, methodology and harassment chapter; no fresh reopen in this batch, different metrics; same release not multiple independent studies.",
+      "current_public_locators": [],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-11",
+      "name": "Pew historical restrictions data and methods",
+      "relation": "related_but_not_same_vintage",
+      "source_ids": [
+        "MR:S24",
+        "MR:S25",
+        "MR:S28",
+        "S97E-05",
+        "S97E-06",
+        "S97E-08",
+        "S97E-10",
+        "S97E-11"
+      ],
+      "rationale": "Prior B7 only: 2007–22 dataset separate from 2023 release, interactive subject to revisions, AI methods experiment not new incident count; 2009/2011 historical publications retain period/version.",
+      "current_public_locators": [],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    },
+    {
+      "id": "F98C2A-12",
+      "name": "Pew 2026 projections",
+      "relation": "related_distinct_projection_model",
+      "source_ids": [
+        "S87-01",
+        "S87-02",
+        "S87-03"
+      ],
+      "rationale": "Canonical metadata only; preserve projection model separate from historical enumeration and 2021 demographic publication.",
+      "current_public_locators": [],
+      "merge_approved": false,
+      "publication_allowed": false,
+      "independent_work_count": null
+    }
+  ],
+  "additional_relationships": [
+    {
+      "from": "F98C2A-03",
+      "to": [
+        "F98C2A-01",
+        "F98C2A-02"
+      ],
+      "relation": "summary_reuses_census_data"
+    },
+    {
+      "from": "F98C2A-06",
+      "to": [
+        "F98C2A-07"
+      ],
+      "relation": "related_report_series_possible_shared_inputs_not_same_report"
+    },
+    {
+      "from": "F98C2A-04",
+      "to": [
+        "F98C2A-05"
+      ],
+      "relation": "final_vs_preliminary_vintage_not_alias"
+    }
+  ],
+  "source_access_notes": [
+    {
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1",
+      "access": "PDF p0 visually inspected; national row"
+    },
+    {
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+      "access": "PDF p0 visually inspected"
+    },
+    {
+      "url": "https://www.pbos.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+      "access": "PDF p0 visually inspected"
+    },
+    {
+      "url": "https://www.pbs.gov.pk/sites/default/files/population/2023/Key_Findings_Report.pdf#page=63",
+      "access": "extracted text lines4574–4595,4687–4699; screenshot index62 failed"
+    },
+    {
+      "url": "https://www.pbs.gov.pk/census/",
+      "access": "publisher lines236,269–270: scheduled 1971, held 1972; D98B11-03 chronology clarified, catalogue label itself unresolved"
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/",
+      "access": "HTML lines103–114"
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "access": "HTML lines103–114"
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+      "access": "HTML lines107–139"
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+      "access": "HTML line124"
+    }
+  ],
+  "limitations": [
+    "Only 10 of 87 declared different-URL edges dispositioned. Family membership includes prior anchor/metadata-only candidates; not exhaustive current content verification. Three successful screenshots and one failure; no file hash equivalence. No original handovers acquired, no parent assignments, no evidence count or canonical merges. No independent approvals. D98B11-03 census chronology clarified by publisher; catalogue label itself remains unresolved."
+  ],
+  "next": "v9.8C.2b — legal, historical and archive source lineage; continue remaining 77 distinct-URL edge records, 8 fragment groups and 8 ambiguous reference records in bounded batches; then v9.8C.3 semantic parent/claim mapping. All acquisition gaps and v9.8D/E remain."
+}

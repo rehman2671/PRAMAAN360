@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.1 (7 December 2026)
+## Start here — research checkpoint v9.8C.2a (7 December 2026)
+
+- [Census/Pew lineage audit](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Register.json) — 10/87 distinct-URL edges dispositioned; next v9.8C.2b; consolidation blocked.
 
 - [Source locator/lineage inventory audit](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json) — 194 exact URL groups reproduced; 326 parent gaps retained; next v9.8C.2; consolidation blocked.
 

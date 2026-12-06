@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.1 | checkpoint CP-028.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.2a | checkpoint CP-029.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -194,6 +194,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json): 964 source references, 743 exact URL strings; all 194 duplicate groups reproduced, 14 fragment candidate groups, 287 resolved declared edge records and 8 ambiguous reference records. All 326 missing-parent IDs queued, none assigned. 13/13 executed checks; no source-work equivalence or claim merge approved. v9.8A failed parent check remains open.
 - **Next mandatory task: v9.8C.2** — distinct-URL semantic source-work lineage (census/Pew first), then parent/claim mapping v9.8C.3 in bounded batches; v9.8D/E and all earlier gates retained. Consolidation blocked.
+
+## v9.8C.2a census/Pew lineage checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Register.json): 10/87 distinct-URL edges and 6/14 fragment groups dispositioned; 12 work-family candidates; 3 successful PDF page inspections, 1 failed; 13/13 executed checks. Selected 2023 Table9 national rows match across domains; old 2017 locator redirects; Pew report chapters share work/survey lineage. PBS 1971 scheduled/1972 conducted chronology clarified, catalogue label remains open. No whole-file identity or canonical merge approved. All 326 parent gaps retained.
+- **Next mandatory task: v9.8C.2b** — legal/historical/archive lineage; 77 distinct-URL edge records, 8 fragment groups and 8 ambiguous references pending; then v9.8C.3 and v9.8D/E. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
