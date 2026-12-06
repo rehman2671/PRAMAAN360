@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Historical and religious evidence audit v4.7](docs/PRAMAAN360_v4.7_Historical_Religious_Evidence_Audit.md) — 13 additional unique reviews, 110/411 cumulative; scripture, conversion, Ashoka, colonial census and Partition.
+- [Structured quality overlay v4.7](docs/PRAMAAN360_v4.7_Historical_Religious_Evidence_Audit.json) — two same-work statutory source locators, 301 unreviewed answers; no release gate waived.
+
 - [Historical evidence audit v4.6](docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.md) — 19 additional unique reviews, 97/411 cumulative; temple desecration, Aurangzeb, Ayodhya, Nalanda and Somnath.
 - [Structured quality overlay v4.6](docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.json) — two source entries, acquisition queue, 314 unreviewed answers; no release gate waived.
 
