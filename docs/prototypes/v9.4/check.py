@@ -1,0 +1,62 @@
+import sqlite3, pathlib, json, hashlib
+p=pathlib.Path(__file__).parent/'schema.sql'
+schema=p.read_text()
+# Append-only protection generated explicitly in the harness, not part of standalone SQL.
+# For reproducibility these triggers are included in effective_schema.sql below.
+tables=['source_version','claim_version','passage_link','claim_dependency','review_decision','invalidation']
+extra=''.join(f"CREATE TRIGGER no_{op.lower()}_{t} BEFORE {op} ON {t} BEGIN SELECT RAISE(ABORT,'append only'); END;\n" for t in tables for op in ['UPDATE','DELETE'])
+effective=schema+extra
+(pathlib.Path(__file__).parent/'effective_schema.sql').write_text(effective)
+con=sqlite3.connect(':memory:'); con.executescript(effective)
+def run(sql,args=()): return con.execute(sql,args)
+def visible(): return sorted(x[0] for x in run('select id from release_candidate'))
+def claim(id,cl=None,v=1): run('insert into claim_version values(?,?,?,?,?,?)',(id,cl or id,v,'author','Synthetic proposition','synthetic scope'))
+def src(id,s=None,v=1,rights='cleared'): run('insert into source_version(id,source_id,version,locator_url,rights) values(?,?,?,?,?)',(id,s or id,v,'https://example.invalid/source',rights))
+def link(id,c,s,rel='supports',scope='exact',loc='synthetic p1'): run('insert into passage_link values(?,?,?,?,?,?)',(id,c,s,loc,rel,scope))
+def review(c,who='reviewer',rights=1): run('insert into review_decision values(?,?,?,?)',(c,who,'approve',rights))
+results=[]
+def test(name,fn):
+ try: fn(); results.append({'test':name,'passed':True})
+ except Exception as e: results.append({'test':name,'passed':False,'error':str(e)})
+def reject(fn):
+ try: fn()
+ except sqlite3.IntegrityError: return
+ raise AssertionError('expected rejection')
+def expect(x): assert x, 'condition false'
+src('s1'); claim('c1'); claim('c2'); link('l1','c1','s1'); link('l2','c2','s1'); run("insert into claim_dependency values('c2','c1')")
+test('default deny',lambda:expect(visible()==[]))
+test('cycle rejected',lambda:reject(lambda:run("insert into claim_dependency values('c1','c2')")))
+test('self review rejected',lambda:reject(lambda:review('c1','author')))
+test('unknown source rejected',lambda:reject(lambda:link('bad','c1','missing')))
+test('missing locator rejected',lambda:reject(lambda:link('bad','c1','s1',loc=' ')))
+test('mismatched decisive relation rejected',lambda:reject(lambda:link('bad','c1','s1',scope='partial')))
+review('c1'); review('c2'); run('update release_policy set allowed=1')
+test('synthetic approvals pass',lambda:expect(visible()==['c1','c2']))
+test('sealed link set',lambda:reject(lambda:link('late','c1','s1')))
+claim('unrelated')
+test('sealed dependency set',lambda:reject(lambda:run("insert into claim_dependency values('c1','unrelated')")))
+test('null identity rejected',lambda:reject(lambda:src(None)))
+test('replace cannot overwrite source',lambda:reject(lambda:run("insert or replace into source_version(id,source_id,version,locator_url,rights) values('s1','s1',1,'https://example.invalid/source','denied')")))
+test('immutable source',lambda:reject(lambda:run("update source_version set rights='denied' where id='s1'")))
+test('immutable review',lambda:reject(lambda:run("delete from review_decision where claim_version_id='c1'")))
+run("insert into invalidation values('c1','synthetic correction')")
+test('transitive invalidation',lambda:expect(visible()==[]))
+claim('c3'); link('l3','c3','s1'); review('c3'); expect(visible()==['c3']); src('s2','s1',2)
+test('source supersession blocks',lambda:expect(visible()==[]))
+claim('c4'); link('l4','c4','s2','source_of_claim'); review('c4')
+test('claim occurrence alone insufficient',lambda:expect(visible()==[]))
+claim('c5'); src('s3',rights='unknown'); link('l5','c5','s3'); review('c5')
+test('unknown source rights deny',lambda:expect(visible()==[]))
+claim('c6'); link('l6','c6','s2'); link('l7','c6','s2','contradicts'); review('c6')
+test('contradiction blocks',lambda:expect(visible()==[]))
+claim('c7'); link('l8','c7','s2'); review('c7'); expect(visible()==['c7']); claim('c7v2','c7',2)
+test('claim supersession blocks old version',lambda:expect(visible()==[]))
+claim('c8'); link('l9','c8','s2'); review('c8',rights=0)
+test('missing review rights deny',lambda:expect(visible()==[]))
+claim('c9'); review('c9')
+test('approval without support denies',lambda:expect(visible()==[]))
+claim('c10'); link('l10','c10','s2')
+test('support without review denies',lambda:expect(visible()==[]))
+run('update release_policy set allowed=0')
+test('global denial restored',lambda:expect(visible()==[]))
+print(json.dumps({'sqlite_version':sqlite3.sqlite_version,'schema_sha256':hashlib.sha256(effective.encode()).hexdigest(),'tests':results,'passed':sum(t['passed'] for t in results),'total':len(results)},indent=2))
