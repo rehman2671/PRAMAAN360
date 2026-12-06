@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence strengthening — v7.8 (6 December 2026)
+## Latest evidence strengthening — v7.9 (6 December 2026)
+
+- [Archival and parliamentary evidence audit v7.9](docs/PRAMAAN360_v7.9_Archival_Parliamentary_Evidence_Audit.md) — four revisits, three bounded attribution upgrades, six source records, one visually verified official summary page and one chronology discrepancy; 448 review events, 687 source records; zero independent approvals.
+- [Structured evidence overlay v7.9](docs/PRAMAAN360_v7.9_Archival_Parliamentary_Evidence_Audit.json) — parliamentary attribution, commission summary and acquisition limits. v7.4 remains consolidated baseline.
+
+## Previous evidence strengthening — v7.8 (6 December 2026)
 
 - [Primary evidence strengthening audit v7.8](docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.md) — four partial-answer revisits, three related judicial documents, four PDF page images, ten source records; 444 cumulative review events and 681 source records. No status promotions or independent approvals.
 - [Structured evidence overlay v7.8](docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json) — dated court proceedings, shared source lineage, failed acquisition and exact-document gaps. v7.4 remains consolidated baseline.
