@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.3c (7 December 2026)
+## Start here — research checkpoint v9.8C.3d (7 December 2026)
+
+- [Religious restrictions claim mapping audit](docs/PRAMAAN360_v9.8c3d_Religious_Restrictions_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3d_Religious_Restrictions_Claim_Mapping_Register.json) — 147/326 candidate dispositions; next v9.8C.3e; no approved assignments; consolidation blocked.
 
 - [Historical harm claim mapping audit](docs/PRAMAAN360_v9.8c3c_Historical_Harm_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3c_Historical_Harm_Claim_Mapping_Register.json) — 99/326 candidate dispositions; next v9.8C.3d; no approved assignments; consolidation blocked.
 

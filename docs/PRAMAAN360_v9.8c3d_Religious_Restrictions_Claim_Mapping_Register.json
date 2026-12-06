@@ -1,0 +1,4865 @@
+{
+  "version": "9.8C.3d",
+  "date": "2026-12-07 IST",
+  "base_commit": "6eca73886589b2b2852157520e0189bc14d1a685",
+  "status": "bounded_candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "sha": "eafa34e573d5f771b90349748c46e1dfe889caa4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b7_Religious_Restrictions_Anchor_Register.json",
+      "sha": "647746d776b6ca28baf88726684dc00bb58aaed6"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3c_Historical_Harm_Claim_Mapping_Register.json",
+      "sha": "1e7f2cf44d6fe3a496d795fb34e9a03821ed8ca4"
+    },
+    {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "sha": "27b5613c6c7ce543744648161055658d193f1b6f"
+    }
+  ],
+  "counts": {
+    "rows": 48,
+    "cumulative_dispositioned": 147,
+    "remaining_dispositions": 179,
+    "total_unapproved_parent_gaps": 326,
+    "parent_candidate_links": 55,
+    "atomic_links": 22,
+    "distinct_atomic_ids": 17,
+    "narrative_links": 0,
+    "canonical_answer_candidate_links": 38,
+    "rescaled_value_candidates": 8,
+    "exact_value_candidates": 7,
+    "approved_assignments": 0,
+    "approved_merges": 0,
+    "checks_passed": 19
+  },
+  "checks": [
+    {
+      "name": "48 unique E observations",
+      "passed": true
+    },
+    {
+      "name": "all originally queued",
+      "passed": true
+    },
+    {
+      "name": "all parent refs resolve",
+      "passed": true
+    },
+    {
+      "name": "atomic refs resolve",
+      "passed": true
+    },
+    {
+      "name": "no direct narrative candidates under screened parent set",
+      "passed": true
+    },
+    {
+      "name": "answer refs resolve",
+      "passed": true
+    },
+    {
+      "name": "anchor source refs resolve",
+      "passed": true
+    },
+    {
+      "name": "179 pending disjoint",
+      "passed": true
+    },
+    {
+      "name": "eight rescaled values agree",
+      "passed": true
+    },
+    {
+      "name": "seven exact atomic values agree",
+      "passed": true
+    },
+    {
+      "name": "all relevant atomic IDs represented",
+      "passed": true
+    },
+    {
+      "name": "all selected scores within original scale",
+      "passed": true
+    },
+    {
+      "name": "country partitions and overlaps",
+      "passed": true
+    },
+    {
+      "name": "harassment overlap arithmetic",
+      "passed": true
+    },
+    {
+      "name": "indicator scale maxima",
+      "passed": true
+    },
+    {
+      "name": "six historical cells remain null and share one grouped gap",
+      "passed": true
+    },
+    {
+      "name": "exclusion, corrected value and later score null distinct",
+      "passed": true
+    },
+    {
+      "name": "all review and publication flags false",
+      "passed": true
+    },
+    {
+      "name": "2017 correction and 2021 scope refinement retained",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97E-01",
+      "observation": {
+        "id": "O97E-01",
+        "claim": "India SHI",
+        "value": 8.8,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, India row line 170; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0110",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same India 2023 SHI; 88 display points = 8.8 original points, not percent.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-02",
+      "observation": {
+        "id": "O97E-02",
+        "claim": "India GRI",
+        "value": 6.4,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, India row line 170; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "India GRI distinct from SHI; no older atomic GRI cell identified.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-03",
+      "observation": {
+        "id": "O97E-03",
+        "claim": "Pakistan SHI",
+        "value": 7.5,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, Pakistan row line 188; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0114",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same Pakistan 2023 SHI, rescaled display.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-04",
+      "observation": {
+        "id": "O97E-04",
+        "claim": "Pakistan GRI",
+        "value": 7.1,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, Pakistan row line 188; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "Pakistan GRI distinct construct.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-05",
+      "observation": {
+        "id": "O97E-05",
+        "claim": "Bangladesh SHI",
+        "value": 7.8,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, Bangladesh row line 161; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0113",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same Bangladesh 2023 SHI, rescaled display.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-06",
+      "observation": {
+        "id": "O97E-06",
+        "claim": "Bangladesh GRI",
+        "value": 5.5,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, Bangladesh row line 161; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "Bangladesh GRI distinct construct.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-07",
+      "observation": {
+        "id": "O97E-07",
+        "claim": "China SHI",
+        "value": 0.1,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, China row line 165; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-031",
+          "original_question": "China information restrictions and low SHI",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0115",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same China published SHI; no correction or completeness inference.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-08",
+      "observation": {
+        "id": "O97E-08",
+        "claim": "China GRI",
+        "value": 9.1,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, China row line 165; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-031",
+          "original_question": "China information restrictions and low SHI",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0116",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same China GRI, original 0–10 scale; no combination with SHI.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-09",
+      "observation": {
+        "id": "O97E-09",
+        "claim": "Nigeria SHI",
+        "value": 9,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, Nigeria row line 306; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0109",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same Nigeria 2023 SHI, rescaled display.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-10",
+      "observation": {
+        "id": "O97E-10",
+        "claim": "Nigeria GRI",
+        "value": 4.6,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, Nigeria row line 306; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "Nigeria GRI distinct construct.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-11",
+      "observation": {
+        "id": "O97E-11",
+        "claim": "Israel SHI",
+        "value": 8.4,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, Israel row line 256; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0111",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same Israel SHI, territory coding retained.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-12",
+      "observation": {
+        "id": "O97E-12",
+        "claim": "Israel GRI",
+        "value": 7.5,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, Israel row line 256; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "Israel GRI government actor coding distinct from private actor location coding.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-13",
+      "observation": {
+        "id": "O97E-13",
+        "claim": "Syria SHI",
+        "value": 8.1,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-02"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-02 SHI table, Syria row line 267; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-02"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0112",
+          "relation": "scale_conversion_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "scale_conversion_candidate",
+      "rationale": "Same Syria 2023 SHI, rescaled display.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-14",
+      "observation": {
+        "id": "O97E-14",
+        "claim": "Syria GRI",
+        "value": 7.8,
+        "unit": "index_points_0_10",
+        "scope": "2023; Pew territory rules; 2026 release",
+        "source_ids": [
+          "S97E-03"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_table_match",
+      "anchor": "S97E-03 GRI table, Syria row line 267; calendar 2023, chart dated June 12 2026",
+      "anchor_source_ids": [
+        "S97E-03"
+      ],
+      "anchor_note": "Published index score, not incidence rate, individual prevalence or independent re-coding.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A20-06",
+          "question": "Can population shares alone measure minority persecution?",
+          "review_event_index": 166,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "additional_index_cell",
+      "rationale": "Syria GRI distinct construct.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-15",
+      "observation": {
+        "id": "O97E-15",
+        "claim": "study universe",
+        "value": 198,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line117",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0104",
+          "relation": "same_reported_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_count_candidate",
+      "rationale": "198 country/territory universe, not people.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-16",
+      "observation": {
+        "id": "O97E-16",
+        "claim": "low SHI",
+        "value": 94,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line230",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0105",
+          "relation": "same_reported_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_count_candidate",
+      "rationale": "Low SHI category count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-17",
+      "observation": {
+        "id": "O97E-17",
+        "claim": "moderate SHI",
+        "value": 49,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line230",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0106",
+          "relation": "same_reported_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_count_candidate",
+      "rationale": "Moderate SHI category count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-18",
+      "observation": {
+        "id": "O97E-18",
+        "claim": "high or very high SHI",
+        "value": 55,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0107",
+          "relation": "same_reported_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_count_candidate",
+      "rationale": "High or very high SHI category count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-19",
+      "observation": {
+        "id": "O97E-19",
+        "claim": "high or very high GRI",
+        "value": 58,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0108",
+          "relation": "same_reported_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_reported_count_candidate",
+      "rationale": "High or very high GRI category count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-20",
+      "observation": {
+        "id": "O97E-20",
+        "claim": "both elevated",
+        "value": 27,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "additional_overlap_count",
+      "rationale": "Both elevated indexes; intersecting sets, not incidents.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-21",
+      "observation": {
+        "id": "O97E-21",
+        "claim": "either elevated",
+        "value": 86,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Countries/territories, not persons.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "additional_union_count",
+      "rationale": "Either elevated index; not a summed count of harms.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-22",
+      "observation": {
+        "id": "O97E-22",
+        "claim": "SHI elevated only",
+        "value": 28,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe, derived from overlapping counts",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_disjoint_count",
+      "rationale": "SHI elevated only, derived from intersection.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-23",
+      "observation": {
+        "id": "O97E-23",
+        "claim": "GRI elevated only",
+        "value": 31,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe, derived from overlapping counts",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_disjoint_count",
+      "rationale": "GRI elevated only, derived from intersection.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-24",
+      "observation": {
+        "id": "O97E-24",
+        "claim": "neither elevated",
+        "value": 112,
+        "unit": "countries_or_territories",
+        "scope": "2023 Pew universe, derived from overlapping counts",
+        "source_ids": [
+          "S97E-01"
+        ],
+        "status": "derived",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "derived_arithmetic_match",
+      "anchor": "S97E-01 line311",
+      "anchor_source_ids": [
+        "S97E-01"
+      ],
+      "anchor_note": "Derived disjoint group from published overlap counts, not rank or population share.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "derived_complement_count",
+      "rationale": "Neither elevated, not necessarily no restrictions or hostility.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-25",
+      "observation": {
+        "id": "O97E-25",
+        "claim": "government harassment",
+        "value": 185,
+        "unit": "countries_or_territories",
+        "scope": "2023 reported presence of harassment; not frequency or severity",
+        "source_ids": [
+          "S97E-09"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-09 lines130–134",
+      "anchor_source_ids": [
+        "S97E-09"
+      ],
+      "anchor_note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "topic_context_only_no_direct_parent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "distinct_measure_context",
+      "rationale": "Government harassment presence, not elevated GRI count; direct harassment parent may be needed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-26",
+      "observation": {
+        "id": "O97E-26",
+        "claim": "social harassment",
+        "value": 175,
+        "unit": "countries_or_territories",
+        "scope": "2023 reported presence of harassment; not frequency or severity",
+        "source_ids": [
+          "S97E-09"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-09 lines130–134",
+      "anchor_source_ids": [
+        "S97E-09"
+      ],
+      "anchor_note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "topic_context_only_no_direct_parent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "distinct_measure_context",
+      "rationale": "Social harassment presence, not elevated SHI count.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-27",
+      "observation": {
+        "id": "O97E-27",
+        "claim": "both government and social harassment",
+        "value": 168,
+        "unit": "countries_or_territories",
+        "scope": "2023 reported presence of harassment; not frequency or severity",
+        "source_ids": [
+          "S97E-09"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-09 lines130–134",
+      "anchor_source_ids": [
+        "S97E-09"
+      ],
+      "anchor_note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "topic_context_only_no_direct_parent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "distinct_measure_context",
+      "rationale": "Both harassment categories present; distinct from both elevated indexes.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-28",
+      "observation": {
+        "id": "O97E-28",
+        "claim": "either government or social harassment",
+        "value": 192,
+        "unit": "countries_or_territories",
+        "scope": "2023 reported presence of harassment; not frequency or severity",
+        "source_ids": [
+          "S97E-09"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-09 lines130–134",
+      "anchor_source_ids": [
+        "S97E-09"
+      ],
+      "anchor_note": "Country presence of harassment, physical and nonphysical, not event frequency/severity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "topic_context_only_no_direct_parent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        },
+        {
+          "id": "A29-09",
+          "question": "Can IHL and EFI counts be merged into one hate speech total?",
+          "review_event_index": 360,
+          "review_status": "methodological_review_only",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "distinct_measure_context",
+      "rationale": "Either harassment category present; distinct from either elevated index.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-29",
+      "observation": {
+        "id": "O97E-29",
+        "claim": "SHI components",
+        "value": 13,
+        "unit": "indicators",
+        "scope": "sum divided by 1.3; component coding 0–1",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines282–297",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Component formula and scaling confirmed; no item-level reproduction.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0102",
+          "relation": "same_method_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_method_count_candidate",
+      "rationale": "13 SHI indicators; normalized to 0–10; item-level reproduction not performed.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-30",
+      "observation": {
+        "id": "O97E-30",
+        "claim": "GRI components",
+        "value": 20,
+        "unit": "indicators",
+        "scope": "sum divided by 2; component coding 0–1",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines282–297",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Component formula and scaling confirmed; no item-level reproduction.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0103",
+          "relation": "same_method_count_candidate"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_method_count_candidate",
+      "rationale": "20 GRI indicators; normalized to 0–10.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-31",
+      "observation": {
+        "id": "O97E-31",
+        "claim": "SHI reliability coefficient",
+        "value": 0.87,
+        "unit": "coefficient",
+        "scope": "2023; internal consistency, not completeness",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines282–297",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Reported internal consistency coefficient, not reliability of each source or completeness.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "additional_method_statistic",
+      "rationale": "Internal consistency not complete coverage or source validity.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-32",
+      "observation": {
+        "id": "O97E-32",
+        "claim": "GRI reliability coefficient",
+        "value": 0.91,
+        "unit": "coefficient",
+        "scope": "2023; internal consistency, not completeness",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines282–297",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Reported internal consistency coefficient, not reliability of each source or completeness.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "additional_method_statistic",
+      "rationale": "Internal consistency not independent empirical validation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-33",
+      "observation": {
+        "id": "O97E-33",
+        "claim": "China Freedom on the Net",
+        "value": 9,
+        "unit": "index_points_0_100",
+        "scope": "2023 Freedom House internet freedom; higher means freer; distinct index",
+        "source_ids": [
+          "S97E-07"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-07 lines9–25",
+      "anchor_source_ids": [
+        "S97E-07"
+      ],
+      "anchor_note": "Separate 0–100 internet freedom measure, higher means freer; not quantitative SHI adjustment.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-031",
+          "original_question": "China information restrictions and low SHI",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "separate_construct_context",
+      "rationale": "Freedom House 0–100 internet freedom score, higher means freer; not a Pew correction.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-34",
+      "observation": {
+        "id": "O97E-34",
+        "claim": "SHI lookback",
+        "value": "Q6–13 use prior two calendar years as specified",
+        "unit": "method",
+        "scope": "2023 codebook; do not treat all components as events solely in data year",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 line302",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Q6–13 look at prior two calendar years of US State Department International Religious Freedom reports to capture ongoing hostilities.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "method_scope_extension",
+      "rationale": "Prior two calendar years of State Department reports for Q6–13 as specified; do not count every item as occurring solely in 2023.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-35",
+      "observation": {
+        "id": "O97E-35",
+        "claim": "GTD availability",
+        "value": "not available during 2023 report coding",
+        "unit": "method",
+        "scope": "Pew used alternative annual sources; source change does not quantify direction of bias",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines251–254,323–325",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "GTD unavailable during coding; alternative sources used. Starting 2021 police/military targets excluded under Pew method; do not infer direction or size of effect.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "method_scope_extension",
+      "rationale": "GTD availability and 2021 target coding change distinct; no directional bias estimate.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-36",
+      "observation": {
+        "id": "O97E-36",
+        "claim": "Historical period change",
+        "value": "July–June to calendar year; July–Dec 2010 not directly covered",
+        "unit": "method",
+        "scope": "ongoing impacts captured as described by Pew",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines313–317",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "July–June to calendar year; July–December 2010 not directly covered, ongoing impacts coded.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "method_period_extension",
+      "rationale": "July–June to calendar year; half-year gap and ongoing impacts separately recorded.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-37",
+      "observation": {
+        "id": "O97E-37",
+        "claim": "Historical baseline windows",
+        "value": "mid-2006 to mid-2008 and mid-2007 to mid-2009",
+        "unit": "method",
+        "scope": "2011 publication; overlapping periods, not exact single-year cells",
+        "source_ids": [
+          "S97E-10"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_pdf_text_match",
+      "anchor": "S97E-10 printed p16, lines573–576 and executive summary lines559–561",
+      "anchor_source_ids": [
+        "S97E-10"
+      ],
+      "anchor_note": "Overlapping two-year windows; not exact annual 2008 scores. Screenshots failed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "historical_window_context",
+      "rationale": "Rolling overlapping windows are not annual 2008 values.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-38",
+      "observation": {
+        "id": "O97E-38",
+        "claim": "North Korea index exclusion",
+        "value": null,
+        "unit": "missing",
+        "scope": "Pew excludes due to limited specific timely information, not zero",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "excluded",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "exclusion_retained",
+      "anchor": "S97E-04 line355",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Excluded for insufficient specific timely information; not zero.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-029",
+          "original_question": "Global 198-country/territory SHI and GRI table",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "excluded_missingness",
+      "rationale": "North Korea excluded for insufficient information; not zero or ordinary unretrieved row.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-39",
+      "observation": {
+        "id": "O97E-39",
+        "claim": "Israel/Palestinian territory scope",
+        "value": "Israeli authorities actions coded Israel GRI; private actions location based; East Jerusalem coded Palestinian territories",
+        "unit": "method",
+        "scope": "Pew methodology, not legal sovereignty finding",
+        "source_ids": [
+          "S97E-04"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "publisher_text_match",
+      "anchor": "S97E-04 lines335–339",
+      "anchor_source_ids": [
+        "S97E-04"
+      ],
+      "anchor_note": "Israeli authorities coded Israel GRI, Palestinian Authority coded Palestinian territories GRI, private actor SHI by location; East Jerusalem coded Palestinian territories, West Jerusalem Israel. Coding rule not sovereignty determination.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-MR-030",
+          "original_question": "Selected seven-country 2023 SHI/GRI values",
+          "relation": "method_context_only"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "territory_coding_context",
+      "rationale": "Government attribution and private actor location distinct; not sovereignty adjudication.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-40",
+      "observation": {
+        "id": "O97E-40",
+        "claim": "China corrected SHI",
+        "value": null,
+        "unit": "unknown",
+        "scope": "no quantitative underreporting correction established; no assumption censorship alone causes score",
+        "source_ids": [
+          "S97E-02",
+          "S97E-04",
+          "S97E-07"
+        ],
+        "status": "unknown",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "missingness_retained",
+      "anchor": "S97E-02 China row165; S97E-04 lines353–357; S97E-07 lines9–32",
+      "anchor_source_ids": [
+        "S97E-02",
+        "S97E-04",
+        "S97E-07"
+      ],
+      "anchor_note": "Potential reporting bias not quantifiable from these sources; no corrected value inferred.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-031",
+          "original_question": "China information restrictions and low SHI",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [
+        {
+          "id": "A19-13",
+          "question": "Does reported religious freedom prove discrimination is absent?",
+          "review_event_index": 75,
+          "review_status": "supported_with_scope",
+          "relation": "method_or_construct_context_only_not_empirical_equivalence"
+        }
+      ],
+      "disposition": "unknown_corrected_value",
+      "rationale": "No quantitative SHI correction or causal inference from censorship alone.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-41",
+      "observation": {
+        "id": "O97E-41",
+        "claim": "India 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "India missing 2008 cell, component of six-country gap, not independent new incident.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-42",
+      "observation": {
+        "id": "O97E-42",
+        "claim": "Israel 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "Israel missing 2008 cell, no interpolation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-43",
+      "observation": {
+        "id": "O97E-43",
+        "claim": "Syria 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "Syria missing 2008 cell, no interpolation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-44",
+      "observation": {
+        "id": "O97E-44",
+        "claim": "Bangladesh 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "Bangladesh missing 2008 cell, no interpolation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-45",
+      "observation": {
+        "id": "O97E-45",
+        "claim": "Pakistan 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "Pakistan missing 2008 cell, no interpolation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-46",
+      "observation": {
+        "id": "O97E-46",
+        "claim": "China 2008 annual SHI",
+        "value": null,
+        "unit": "index_points_0_10",
+        "scope": "incoming handover missing cell; not proof Pew lacks a value; account dataset not acquired",
+        "source_ids": [
+          "S97E-05",
+          "S97E-10"
+        ],
+        "status": "unretrieved",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "unretrieved_retained",
+      "anchor": "S97E-05 lines131–146; S97E-10 p16; S97E-06 lines96–105",
+      "anchor_source_ids": [
+        "S97E-05",
+        "S97E-10"
+      ],
+      "anchor_note": "Historical dataset requires account; rolling baseline is not annual cell. No score obtained for this missing 2008 cell.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-032",
+          "original_question": "Historical 2007–23 seven-country panel",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0211",
+          "relation": "grouped_gap_component"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "grouped_gap_component",
+      "rationale": "China missing 2008 cell, no interpolation.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-47",
+      "observation": {
+        "id": "O97E-47",
+        "claim": "2024–2026 official SHI/GRI scores",
+        "value": null,
+        "unit": "unknown",
+        "scope": "2023 latest located during bounded search, not a claim no later data can exist; 2026 year incomplete",
+        "source_ids": [
+          "S97E-01",
+          "S97E-06",
+          "S97E-08"
+        ],
+        "status": "not_located",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "not_located_retained",
+      "anchor": "S97E-06 lines96–101 and fresh public search; latest linked 2023 report",
+      "anchor_source_ids": [
+        "S97E-01",
+        "S97E-06",
+        "S97E-08"
+      ],
+      "anchor_note": "No later scores located within bounded search as of 7 Dec2026. Not proof later data do not exist.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-033",
+          "original_question": "Publication gap 2024–26",
+          "relation": "scoped_parent_candidate"
+        }
+      ],
+      "atomic_links": [
+        {
+          "id": "OBS96-0212",
+          "relation": "same_missingness_scope_refinement"
+        }
+      ],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "same_missingness_scope_refinement",
+      "rationale": "Later scores not located in prior bounded search; not evidence no later publication exists.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97E-48",
+      "observation": {
+        "id": "O97E-48",
+        "claim": "AI citation validation",
+        "value": "Singapore example human coding 4.5h vs verifying NotebookLM 10.5h",
+        "unit": "reported_experiment",
+        "scope": "Pew Nov 2026 experiment, not general benchmark or product release prediction",
+        "source_ids": [
+          "S97E-08"
+        ],
+        "status": "publisher_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "indexed_publisher_text_match",
+      "anchor": "S97E-08 indexed What we learned, human verification timing paragraph",
+      "anchor_source_ids": [
+        "S97E-08"
+      ],
+      "anchor_note": "Singapore example 4.5h coding vs 10.5h verification; direct access failed, search text supports values. Not general benchmark.",
+      "parent_candidates": [
+        {
+          "id": "INT95-MR-028",
+          "original_question": "SHI and GRI definitions and original scales",
+          "relation": "topic_context_only_no_direct_parent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [],
+      "canonical_answer_candidates": [],
+      "disposition": "research_method_context_no_direct_parent",
+      "rationale": "Singapore coding/verification timing example, indexed-only anchor; distinct research workflow claim, no direct intake parent established.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [
+    {
+      "observation_id": "O97F-01",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 total",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-02",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 physical attacks chart",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-03",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 physical attacks executive summary",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-04",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 church properties",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-05",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 public signs",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-06",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 harassment",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-07",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2024 separately displayed FoRB violations",
+      "scope": "Rossing 2024 calendar year, Israel and East Jerusalem, monitored criminal/noncriminal cases, categories by dominant nature",
+      "source_ids": [
+        "S97F-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-08",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 total",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-09",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 physical attacks",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-10",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 church properties",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-11",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 public signs",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-12",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 harassment",
+      "scope": "Rossing 2025 calendar year, same named geography, outreach and classification differ",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-13",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing 2025 separate FoRB category",
+      "scope": "not displayed separately, not zero",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-14",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Rossing change in recorded totals",
+      "scope": "headline arithmetic only, not prevalence",
+      "source_ids": [
+        "S97F-01",
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-15",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "RFDC partial 2026 report",
+      "scope": "as reported by RNS June 23, 2026, primary list unavailable",
+      "source_ids": [
+        "S97F-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-16",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "RFDC joint database",
+      "scope": "Rossing report methodology p30; do not double count joint records",
+      "source_ids": [
+        "S97F-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-17",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA all abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-18",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-19",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA noncivilian abducted",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-20",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian Christian",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-21",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian Muslim",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-22",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian African Traditional Religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-23",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA civilian unknown religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-24",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA unknown identity share",
+      "scope": "observed civilian records only",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-25",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA raw Christian/Muslim ratio",
+      "scope": "source rounded 1.0; unadjusted counts",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-26",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA state-population adjusted ratio",
+      "scope": "publisher estimate, denominators and weighting not replicated; not national all-crime risk or motive",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-27",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed Christian",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-28",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed Muslim",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-29",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "ORFA redistributed African Traditional Religion",
+      "scope": "ORFA 1 Oct 2019–30 Sep 2025 Nigeria, context-of-terror monitoring, six years, not all crime; unknowns allocated by publisher, not observed identities",
+      "source_ids": [
+        "S97F-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-30",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive total sites",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-31",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Alawite shrines",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-32",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive churches",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-33",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Druze shrines",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-34",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive mosques",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-35",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Ismaili shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-36",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Shia shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-37",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian Archive Sufi shrine",
+      "scope": "Syrian Archive indexed dataset analysis, 27 Nov 2024–31 Aug 2025; investigation title starts 1 Dec; site/attack identity not replicated",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-38",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian investigation title start",
+      "scope": "title, not verified dataset start",
+      "source_ids": [
+        "S97F-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-39",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Syrian dataset analysis start",
+      "scope": "indexed body, not verified row-level earliest date",
+      "source_ids": [
+        "S97F-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-40",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 total",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-41",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 arrests",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-42",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2024 harassment",
+      "scope": "publisher says occurred in 2024; Jan 2025 snapshot, not all occurrences",
+      "source_ids": [
+        "S97F-09",
+        "S97F-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-43",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 total",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-44",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 arrests",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-45",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "Minghui 2025 harassment",
+      "scope": "reported in 2025, some occurred earlier; Jan 2026 snapshot",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-46",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "China headline arithmetic change",
+      "scope": "different occurrence/reporting scope; not valid actual annual trend",
+      "source_ids": [
+        "S97F-09",
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-47",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "USCIRF 2026 China chapter",
+      "scope": "2025 conditions; does not independently reproduce Minghui case totals",
+      "source_ids": [
+        "S97F-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97F-48",
+      "register": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "measure": "China complete 2026 occurrence count",
+      "scope": "handover monthly numbers not reverified, calendar year incomplete",
+      "source_ids": [
+        "S97F-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-01",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD main period",
+      "scope": "event-level 1993 missing",
+      "source_ids": [
+        "S97G-01",
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-02",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD additional period",
+      "scope": "partial year",
+      "source_ids": [
+        "S97G-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-03",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD 1993 event count",
+      "scope": "event-level data missing, country aggregates recovered separately",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-04",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD inclusion",
+      "scope": "not comprehensive insurgency or state violence",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-05",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTD redistribution",
+      "scope": "review actual EULA before ingestion or sharing",
+      "source_ids": [
+        "S97G-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-06",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-07",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 deaths",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-08",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries improved",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-09",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 countries deteriorated",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-10",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 IS and affiliates attributed incidents",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-11",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI 2025 country coverage",
+      "scope": "2026 edition; global aggregate, Dragonfly TerrorismTracker",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-12",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI attributed IS share",
+      "scope": "not all Islamist incidents or personal religion; unknown attribution remains",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-13",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI time weighting",
+      "scope": "current year and four preceding years; distinct from SHI/GRI",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-14",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "GTI indicator weighting",
+      "scope": "Table C.1; Table C.2 duplicates injuries label, do not infer new indicator",
+      "source_ids": [
+        "S97G-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-15",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all attacks",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-16",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-17",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 left/anarchist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-18",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 right-wing",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-19",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 separatist",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-20",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 other/unspecified",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-21",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 completed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-22",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 failed",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-23",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 foiled",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-24",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 all arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-25",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist arrests",
+      "scope": "TE-SAT 2024, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-26",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2023 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-27",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all attacks",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-28",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-29",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 left/anarchist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-30",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 right-wing",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-31",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 separatist",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-32",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 other/unspecified",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-33",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 completed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-34",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 failed",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-35",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 foiled",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-36",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 all arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-37",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist arrests",
+      "scope": "TE-SAT 2025, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-38",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2024 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-39",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all attacks",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-40",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-41",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 left/anarchist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-42",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 right-wing",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-43",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 separatist",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-44",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 other/unspecified",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-45",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 completed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-46",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 failed",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-47",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 foiled",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-48",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 all arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-49",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist arrests",
+      "scope": "TE-SAT 2026, EU, not individual religion or matched cohort",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-50",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "EU 2025 jihadist incident share",
+      "scope": "denominator includes completed, failed and foiled",
+      "source_ids": [
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-51",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-52",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-53",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-54",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-55",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "April 2026 reply, national",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-56",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "through 15 March, April reply",
+      "source_ids": [
+        "S97G-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-57",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-58",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-59",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-60",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-61",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2025",
+      "scope": "July 2026 reply, national",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-62",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2026",
+      "scope": "partial year, July reply; exact cutoff not rechecked",
+      "source_ids": [
+        "S97G-08"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-63",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2019",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-64",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2020",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-65",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2021",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-66",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2022",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-67",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2023",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-68",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "India LWE 2024",
+      "scope": "earlier official reply, search-indexed table only",
+      "source_ids": [
+        "S97G-09"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-69",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2018",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-70",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2019",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-71",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2020",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-72",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2021",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-73",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2022",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-74",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2023",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-10"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-75",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2024",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-11"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-76",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "J&K terrorist-initiated incidents 2025",
+      "scope": "administrative category, not all conflict or individual identity",
+      "source_ids": [
+        "S97G-12"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97G-77",
+      "register": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "measure": "Global individual religion share",
+      "scope": "no comprehensive person-level data, cannot infer from group ideology",
+      "source_ids": [
+        "S97G-01",
+        "S97G-03",
+        "S97G-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-01",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP relevant sample",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP primary group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP voluntary recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP forced recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP reference group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Burkina Faso",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Cameroon",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Chad",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Mali",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Niger",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Nigeria",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Somalia",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Sudan",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason employment",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason joining with family/friends",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious ideas",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious leader",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP unemployment association",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision voluntary",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision reference",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods press release",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods report",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP trigger event",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP government action/abuse among trigger reporters",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI conflict-associated death share 2007–25",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share summary",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share detailed",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI Muslim community victimization",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Global victim religion percentage",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS sample",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology right-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology left-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology religious",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology ethnonationalist",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology other",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START sample",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START multiple ideologies",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START unknown ideology",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns GTD initial events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns grouped units",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns article count",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episode share",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns coverage share",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown individual perpetrator",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person and group",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person group and motive",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count difference model2",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count multiplier",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns model2 rounded coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns no sampled coverage",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus framing terrorism",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus mental illness framing",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "India media disparity effect",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    }
+  ],
+  "rescaled_comparisons": [
+    {
+      "observation_id": "O97E-01",
+      "atomic_id": "OBS96-0110",
+      "original_0_10": 8.8,
+      "display_0_100": 88,
+      "calculated_display": 88,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-03",
+      "atomic_id": "OBS96-0114",
+      "original_0_10": 7.5,
+      "display_0_100": 75,
+      "calculated_display": 75,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-05",
+      "atomic_id": "OBS96-0113",
+      "original_0_10": 7.8,
+      "display_0_100": 78,
+      "calculated_display": 78,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-07",
+      "atomic_id": "OBS96-0115",
+      "original_0_10": 0.1,
+      "display_0_100": 1,
+      "calculated_display": 1,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-08",
+      "atomic_id": "OBS96-0116",
+      "original_0_10": 9.1,
+      "display_0_100": 91,
+      "calculated_display": 91,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-09",
+      "atomic_id": "OBS96-0109",
+      "original_0_10": 9,
+      "display_0_100": 90,
+      "calculated_display": 90,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-11",
+      "atomic_id": "OBS96-0111",
+      "original_0_10": 8.4,
+      "display_0_100": 84,
+      "calculated_display": 84,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    },
+    {
+      "observation_id": "O97E-13",
+      "atomic_id": "OBS96-0112",
+      "original_0_10": 8.1,
+      "display_0_100": 81,
+      "calculated_display": 81,
+      "unit": "index points; not percent",
+      "relation": "same_observation_candidate_not_additional_fact"
+    }
+  ],
+  "exact_comparisons": [
+    {
+      "observation_id": "O97E-15",
+      "atomic_id": "OBS96-0104",
+      "new_value": 198,
+      "old_value": 198
+    },
+    {
+      "observation_id": "O97E-16",
+      "atomic_id": "OBS96-0105",
+      "new_value": 94,
+      "old_value": 94
+    },
+    {
+      "observation_id": "O97E-17",
+      "atomic_id": "OBS96-0106",
+      "new_value": 49,
+      "old_value": 49
+    },
+    {
+      "observation_id": "O97E-18",
+      "atomic_id": "OBS96-0107",
+      "new_value": 55,
+      "old_value": 55
+    },
+    {
+      "observation_id": "O97E-19",
+      "atomic_id": "OBS96-0108",
+      "new_value": 58,
+      "old_value": 58
+    },
+    {
+      "observation_id": "O97E-29",
+      "atomic_id": "OBS96-0102",
+      "new_value": 13,
+      "old_value": 13
+    },
+    {
+      "observation_id": "O97E-30",
+      "atomic_id": "OBS96-0103",
+      "new_value": 20,
+      "old_value": 20
+    }
+  ],
+  "numeric_checks": [
+    {
+      "ids": [
+        "O97E-15",
+        "O97E-16",
+        "O97E-17",
+        "O97E-18"
+      ],
+      "calculation": "94+49+55",
+      "result": 198,
+      "expected": 198
+    },
+    {
+      "ids": [
+        "O97E-18",
+        "O97E-19",
+        "O97E-20",
+        "O97E-21"
+      ],
+      "calculation": "55+58-27",
+      "result": 86,
+      "expected": 86
+    },
+    {
+      "ids": [
+        "O97E-18",
+        "O97E-20",
+        "O97E-22"
+      ],
+      "calculation": "55-27",
+      "result": 28,
+      "expected": 28
+    },
+    {
+      "ids": [
+        "O97E-19",
+        "O97E-20",
+        "O97E-23"
+      ],
+      "calculation": "58-27",
+      "result": 31,
+      "expected": 31
+    },
+    {
+      "ids": [
+        "O97E-15",
+        "O97E-21",
+        "O97E-24"
+      ],
+      "calculation": "198-86",
+      "result": 112,
+      "expected": 112
+    },
+    {
+      "ids": [
+        "O97E-25",
+        "O97E-26",
+        "O97E-27",
+        "O97E-28"
+      ],
+      "calculation": "185+175-168",
+      "result": 192,
+      "expected": 192
+    },
+    {
+      "ids": [
+        "O97E-29",
+        "O97E-30"
+      ],
+      "calculation": "13/1.3;20/2",
+      "result": [
+        10,
+        10
+      ],
+      "expected": [
+        10,
+        10
+      ]
+    }
+  ],
+  "retained_scope_notes": [
+    "MR p6 seven SHI display values confirmed; source scale 0–10; x10 only display, not percent",
+    "Both chart pages dated 12 June 2026, report 15 June; data year 2023",
+    "2008 missing in incoming research, not confirmed missing in Pew; historical baseline period not interchangeable",
+    "MR:S27 is follow-up communication, not original OHCHR assessment; original and China response pending",
+    "Pew says it found no overall informational bias in its monitoring; this does not prove every country's reporting is complete",
+    "MR p7 country-specific series not newly verified; prior v9.7B coverage reused, distinct categories and periods not pooled"
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B7-01",
+      "source": "S97E-06",
+      "anchor": "line105, correction dated 15 June 2026",
+      "finding": "Pew interactive correction of six 2017 GRI country scores by at most 0.1 point due to rounding discrepancies. Detailed errata link https://www.pewresearch.org/religion/2026/06/15/errata-religious-restrictions-around-the-world/ direct access failed. Names and exact values not acquired; preserve dataset/version lineage, no inferred changes."
+    },
+    {
+      "id": "Q98B7-02",
+      "source": "S97E-04",
+      "anchor": "lines323–325",
+      "finding": "GTD-based coding included military targets during 2013–2020; from 2021 police/military targets excluded by Pew's noncombatant rule. Scope change separate from GTD availability; no causal direction or magnitude inferred."
+    },
+    {
+      "id": "Q98B7-03",
+      "source": "S97E-04",
+      "anchor": "lines335–339",
+      "finding": "Israel/Palestinian territories private actor location coding distinct from government actor attribution. East Jerusalem coded Palestinian territories; not a sovereignty decision."
+    },
+    {
+      "id": "Q98B7-04",
+      "source": "S97E-08",
+      "anchor": "indexed publisher text, What we learned",
+      "finding": "Retrieval omission, repeatability and verification time are distinct from citation validity. Singapore timing example scoped; not a benchmark for PRAMAAN360. Preserve independent review and full-source checks."
+    }
+  ],
+  "retained_gaps": [
+    "Full 198-country exact scores/tie audit and machine-readable country-year dataset not acquired; seven selected rows only",
+    "All 119 historical SHI country-year cells not independently checked; six 2008 gaps retained; user handover reported 113/119, not this batch's validated total",
+    "Question-level coding and underlying documents, full China OHCHR assessment and government response, source coverage comparison",
+    "MR p7 Israel/East Jerusalem, China Falun Gong, Nigeria ORFA, Syria site reports and provisional 2026 numbers not rechecked in this batch; W04 follow-up",
+    "No invented 2024–26 scores, exact incident rates or aggregate country harm ranking"
+  ],
+  "additional_discrepancy_candidates": [],
+  "limitations": [
+    "Bounded internal candidate mapping of stored intake, normalized/narrative registers, canonical question/latest-review records, and E/B7 anchors. No fresh external source, full dataset or private handover reopened; no exhaustive full answer-text audit or independent approval. Harassment presence and AI timing have only topic-context links, not direct parents. No direct narrative links under screened MR-028–033 parents. All 326 gaps remain unapproved. Full historical panel, six 2008 cells, 2017 GRI errata details, later scores, source coverage and item coding remain unresolved. Later score not-located status is inherited from B7, not a new search."
+  ],
+  "next": "v9.8C.3e — 48 v9.7F comparative minority monitoring observations, then G/H (131), v9.8D/E. All gates retained."
+}
