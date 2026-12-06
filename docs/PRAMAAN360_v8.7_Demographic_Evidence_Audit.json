@@ -1,0 +1,202 @@
+{
+  "version": "8.7",
+  "date": "2026-12-06",
+  "baseline": "8.0 plus v8.1–v8.6 overlays",
+  "status": "internal_research_only",
+  "public_release_allowed": false,
+  "sources": [
+    {
+      "id": "S87-01",
+      "title": "Pew Research Center, The Future of World Religions: Population Growth Projections, 2020–2070, 18 November 2026",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/Future-of-World-Religions-2026-FINAL.pdf",
+      "locator": "Printed pp114–115, PDF indices113–114, including footnote49 and India Hindu/non-Hindu table",
+      "access": "publisher_pdf_text_and_two_page_images_reviewed",
+      "work_lineage": "pew_world_religions_2026",
+      "finding": "India baseline/projected shares Hindu 79.4/75.8, Muslim 15.2/19.6, Christian 2.2/2.2, other religions 2.5/1.8, Buddhist 0.7/0.6; Jewish and unaffiliated groups each below 0.1%. Hindu absolute increase 176 million (+16%), non-Hindu 122 million (+42%). Baseline derived by projecting 2011 Census to 2020. Numbers rounded; no exact current counts."
+    },
+    {
+      "id": "S87-02",
+      "title": "Pew Research Center, 2026 projection methodology",
+      "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+      "locator": "Q1–Q3, lines129–153, 206–241, 276–284, 306–323",
+      "access": "selected_publisher_html_reviewed",
+      "work_lineage": "pew_world_religions_2026",
+      "finding": "Cohort inputs: age, sex, fertility, mortality, migration, switching. Main scenario assumes within-country fertility convergence by 2100, constant religion-specific outmigration rates and switching rates, UN WPP2024 medium national fertility. Alternate equal-fertility, no-migration, no-switching scenarios. Model does not anticipate all future changes; 2015 and 2026 results not directly comparable."
+    },
+    {
+      "id": "S87-03",
+      "title": "Pew Research Center, Future of World Religions Data Explorer: India",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/india/",
+      "locator": "Lines85–111, 149; DOI 10.58094/hffy-jz73",
+      "access": "publisher_html_reviewed",
+      "work_lineage": "pew_world_religions_2026",
+      "finding": "Rounded India 2070 Hindu 76%, Muslim 20%; same project, not independent corroboration. Underlying download not acquired."
+    },
+    {
+      "id": "S87-04",
+      "title": "Pew Research Center, Population growth and religious composition, 21 September 2021",
+      "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "locator": "Lines139–150, 158–162, 171–173",
+      "access": "publisher_html_reviewed",
+      "work_lineage": "pew_india_2021",
+      "related_source_ids": [
+        "S003",
+        "S20-05"
+      ],
+      "finding": "Census-based 1951–2011 trends: Muslim share rises 4.4 percentage points to 14.2%, Hindu falls 4.3 points to 79.8%. Older 2015 model projected approximately 77% Hindu and 18% Muslim in 2050; retain as distinct historical model."
+    }
+  ],
+  "observations": [
+    {
+      "geography": "India",
+      "unit": "percent_of_population",
+      "model": "Pew 2026 main scenario",
+      "baseline_year": 2020,
+      "baseline_type": "estimated_from_2011_census",
+      "projection_year": 2070,
+      "groups": [
+        {
+          "group": "Hindu",
+          "baseline": 79.4,
+          "projected": 75.8,
+          "change_pp": -3.6
+        },
+        {
+          "group": "Muslim",
+          "baseline": 15.2,
+          "projected": 19.6,
+          "change_pp": 4.4
+        },
+        {
+          "group": "Christian",
+          "baseline": 2.2,
+          "projected": 2.2,
+          "change_pp": 0
+        },
+        {
+          "group": "Other religions (includes Sikh and Jain)",
+          "baseline": 2.5,
+          "projected": 1.8,
+          "change_pp": -0.7
+        },
+        {
+          "group": "Buddhist",
+          "baseline": 0.7,
+          "projected": 0.6,
+          "change_pp": -0.1
+        }
+      ],
+      "small_groups": {
+        "Jewish": "<0.1%",
+        "unaffiliated": "<0.1%"
+      },
+      "absolute_changes_millions": {
+        "Hindu": 176,
+        "non_Hindu": 122
+      },
+      "reported_relative_change_percent": {
+        "Hindu": 16,
+        "non_Hindu": 42
+      },
+      "source_id": "S87-01",
+      "rounding": "Published rounded shares and counts; changes computed from displayed shares. Do not derive exact counts or treat small omitted groups as zero."
+    },
+    {
+      "source_id": "S87-04",
+      "data_type": "historical_census_based_rounded_shares",
+      "year": 1951,
+      "Hindu": 84.1,
+      "Muslim": 9.8,
+      "derivation": "Approximate: 2011 share plus/minus reported percentage-point change."
+    },
+    {
+      "source_id": "S87-04",
+      "data_type": "historical_census_based_rounded_shares",
+      "year": 2011,
+      "Hindu": 79.8,
+      "Muslim": 14.2
+    },
+    {
+      "source_id": "S87-04",
+      "data_type": "2015_model_as_reported_2021",
+      "year": 2050,
+      "Hindu": 77,
+      "Muslim": 18
+    }
+  ],
+  "review_events": [
+    {
+      "answer_id": "A35-04",
+      "previous_status": "methodological_review_only",
+      "status": "methodological_review_only",
+      "is_revisit": true,
+      "source_ids": [
+        "S87-01",
+        "S87-02",
+        "S87-04"
+      ],
+      "finding": "India projections illustrate distinct share and count changes and ordinary demographic inputs. The model does not support a claim that Muslims outnumber Hindus by 2070, and growth rates by themselves do not establish organized intent. No assertion beyond modeled horizon.",
+      "limitation": "Model is conditional, not proof that no individual coercion or unlawful activity exists. No historical pamphlet authentication or independent model replication. A1-011 and A1-043 remain unresolved.",
+      "independent_review": false,
+      "publication_allowed": false,
+      "reviewer": "assistant_self_review"
+    }
+  ],
+  "related_answer_ids": [
+    "A27-12",
+    "A38-16",
+    "A22-13",
+    "A37-20"
+  ],
+  "acquisition_attempts": [
+    {
+      "url": "https://www.populationfoundation.in/indias-demographic-future-is-about-development-not-religion-population-projections-offer-no-cause-for-fear/",
+      "status": "indexed_but_direct_open_failed_not_registered_as_new_source"
+    }
+  ],
+  "proposed_test_specifications": [
+    {
+      "id": "T87-01",
+      "description": "Require model publication date, baseline year, projection horizon, geography and scenario ID; never join incompatible models into a continuous series.",
+      "executed": false
+    },
+    {
+      "id": "T87-02",
+      "description": "Differentiate observed census count, estimated baseline and conditional projection.",
+      "executed": false
+    },
+    {
+      "id": "T87-03",
+      "description": "Separate absolute count, percentage share, percentage-point change and relative growth.",
+      "executed": false
+    },
+    {
+      "id": "T87-04",
+      "description": "Preserve group aggregation and rounding; don't treat omitted small groups as zero.",
+      "executed": false
+    },
+    {
+      "id": "T87-05",
+      "description": "Reject unsupported extrapolation beyond model horizon, claims of intent from demographic rates, or national-to-state substitution.",
+      "executed": false
+    }
+  ],
+  "counts": {
+    "unique_answers": 411,
+    "review_events": 452,
+    "source_records": 712,
+    "new_source_records": 4,
+    "non_scoped_answers": 130,
+    "independent_approvals": 0,
+    "partial_leads": 277,
+    "unresolved_leads": 15,
+    "facebook_pages_reviewed": 0,
+    "facebook_threads_reviewed": 0,
+    "pdf_page_images_checked_this_batch": 2
+  },
+  "limitations": [
+    "Three records share 2026 Pew project lineage; fourth is a chapter of existing 2021 report. No independent demographic model replication; source records are not independent studies.",
+    "No original 1980s artifacts acquired; no lead promotion. No new answer IDs, no independent approvals, no application tests executed.",
+    "Consolidated v8.0 remains baseline; counts are overlay arithmetic. No raw social media corpus stored."
+  ]
+}
