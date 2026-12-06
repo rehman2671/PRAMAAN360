@@ -1,0 +1,1036 @@
+{
+  "version": "9.3",
+  "date": "2026-12-06",
+  "status": "proposed_contract_and_in_memory_metadata_dry_run",
+  "public_release_allowed": false,
+  "inputs": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "blob_sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.1_Argument_Intelligence_Gap_Audit.json",
+      "blob_sha": "c14ce2098da3ba9bf5e686bb95093312517ab90b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.2_Knowledge_Taxonomy_Audit.json",
+      "blob_sha": "0fdfaf7dcdc0785d093959cdab3347f7617ca376"
+    }
+  ],
+  "counts": {
+    "cases": 6,
+    "atomic_claim_candidates": 24,
+    "passage_link_candidates": 27,
+    "graph_edges": 9,
+    "counterquestions": 6,
+    "structural_case_checks_passed": 6,
+    "negative_mutation_checks_passed": 12,
+    "negative_mutation_checks": 12,
+    "application_tests_executed": 0,
+    "independent_approvals": 0
+  },
+  "contracts": {
+    "claim": {
+      "identity": "Stable claim ID plus immutable version; canonical proposition and structured scope; language, quantifier, modality, speaker role and translation provenance required when material; unknown distinct from zero.",
+      "assessment": "Candidate state, not evidence truth label. A scoped supported/contradicted assessment requires an exact-scope passage candidate and independent review before approval.",
+      "kinds": [
+        "factual",
+        "reported_observation",
+        "source_attribution",
+        "quantitative",
+        "causal",
+        "methodological",
+        "normative"
+      ]
+    },
+    "passage_link": {
+      "relations": [
+        "supports",
+        "contradicts",
+        "context",
+        "source_of_claim",
+        "insufficient_for_claim"
+      ],
+      "required_fields": [
+        "claim_id",
+        "source_id",
+        "source_version",
+        "source_record_blob_sha",
+        "locator",
+        "relation",
+        "scope_match",
+        "reason",
+        "access_basis",
+        "rights_clearance",
+        "independent_approved"
+      ],
+      "rules": "Exact scope required for decisive relation; relation and locator must be semantically verified by reviewer. Source record blob SHA is not original source content hash. Access rights checked before any fetch or storage."
+    },
+    "graph": {
+      "direction": "from claim requiring evidence toward dependency; requires only participates in dependency DAG; context and investigation edges cannot propagate truth",
+      "visited_key": "canonical proposition + structured scope + claim version (language normalized only with verified meaning)",
+      "limits": {
+        "max_dependency_depth": 4,
+        "max_material_claims": 25,
+        "max_permitted_source_fetches": 30,
+        "max_interactive_seconds": 120,
+        "origin": "v3.1 inherited configurable design defaults; not live capacity guarantees",
+        "budget_stop": "return partial findings and exact unresolved branches"
+      }
+    },
+    "review": {
+      "gate": "Global release allowed AND explicit claim/answer approval AND independent reviewer decision for every material claim AND rights clearance AND applicable scope/version AND no unresolved material contradiction; missing values deny.",
+      "correction": "Source or claim version change marks dependent material findings stale, invalidates release authorization and creates re-review task. Retain prior snapshots."
+    }
+  },
+  "case_dry_runs": [
+    {
+      "id": "CASE93-01",
+      "answer_id": "A15-08",
+      "focus": "Action counts and missing denominator",
+      "claims": [
+        {
+          "id": "C93-01-01",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "The 2011 Supreme Court order records a UP affidavit with 45,152 identified structures and 47 removed.",
+          "scope": "UP; affidavit 2011-05-05; reported aggregate counts",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-01-02",
+          "version": 1,
+          "kind": "factual",
+          "statement": "All 45,152 identified structures had been demolished in that snapshot.",
+          "scope": "Same affidavit and units",
+          "proposed_assessment": "contradicted_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-01-03",
+          "version": 1,
+          "kind": "quantitative",
+          "statement": "Statewide completed demolition counts are known separately for each religion.",
+          "scope": "UP; religion-wise actual demolitions; comparable dated cohort",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Original district action registers",
+            "Religion-specific classified structures and completed actions"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-01-04",
+          "version": 1,
+          "kind": "causal",
+          "statement": "Enforcement was deliberately discriminatory by religion.",
+          "scope": "UP; specified enforcement cohort and authority",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Matched eligibility and enforcement denominators",
+            "Decision criteria, alternatives and evidence of intent"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-01-01",
+          "source_id": "S16-08",
+          "relation": "supports",
+          "locator": "2011 order, printed pp7–8; UP affidavit passage",
+          "scope_match": "exact",
+          "reason": "Records dated aggregate figures, not original affidavit.",
+          "source_version": "1.6",
+          "source_record_blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-01-02",
+          "source_id": "S16-08",
+          "relation": "contradicts",
+          "locator": "2011 order, printed pp7–8; UP affidavit passage",
+          "scope_match": "exact",
+          "reason": "Reported identified and removed categories differ.",
+          "source_version": "1.6",
+          "source_record_blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-01-03",
+          "source_id": "S83-02",
+          "relation": "insufficient_for_claim",
+          "locator": "Paras218–224",
+          "scope_match": "partial",
+          "reason": "Later dated aggregate and district subset lack religion breakdown.",
+          "source_version": "8.3",
+          "source_record_blob_sha": "5c09e16bef63e935da20de7ef837d114a280cc94",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-01-04",
+          "source_id": "S83-02",
+          "relation": "context",
+          "locator": "Paras218–224",
+          "scope_match": "partial",
+          "reason": "Procedure and action categories do not establish intent.",
+          "source_version": "8.3",
+          "source_record_blob_sha": "5c09e16bef63e935da20de7ef837d114a280cc94",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-01-04",
+          "to": "C93-01-03",
+          "type": "requires"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-01-04",
+          "question": "Are comparable eligible inventories and decision criteria available?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "source_review_event_index": 450,
+      "baseline_answer_status": "insufficient_evidence",
+      "proposal_only": true,
+      "publication_allowed": false
+    },
+    {
+      "id": "CASE93-02",
+      "answer_id": "A18-09",
+      "focus": "Historical duration and translation lineage",
+      "claims": [
+        {
+          "id": "C93-02-01",
+          "version": 1,
+          "kind": "source_attribution",
+          "statement": "A reviewed editorial description attributes a months-long fire to the chronicle.",
+          "scope": "S82-03 editorial paragraph; not historical event itself",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-02-02",
+          "version": 1,
+          "kind": "factual",
+          "statement": "The inspected translated Bihar institution passage explicitly names Nalanda.",
+          "scope": "S82-01 specific translated passage",
+          "proposed_assessment": "contradicted_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-02-03",
+          "version": 1,
+          "kind": "factual",
+          "statement": "Nalanda's library burned continuously for months.",
+          "scope": "Historical Nalanda; precise duration",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Dated primary passage establishing fire duration",
+            "Original-language and translation review"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-02-04",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "The reviewed Steinkellner discussion describes damage and subsequent limited teaching.",
+          "scope": "2004 scholarly discussion, p9",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-02-01",
+          "source_id": "S82-03",
+          "relation": "supports",
+          "locator": "Editorial paragraph below book links",
+          "scope_match": "exact",
+          "reason": "Supports occurrence of editorial attribution only.",
+          "source_version": "8.2",
+          "source_record_blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-02-02",
+          "source_id": "S82-01",
+          "relation": "contradicts",
+          "locator": "Muhammad Bakhtiyar Bihar institution passage, extracted lines2153–2155",
+          "scope_match": "exact",
+          "reason": "Specific translated passage does not explicitly name Nalanda.",
+          "source_version": "8.2",
+          "source_record_blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-02-03",
+          "source_id": "S82-03",
+          "relation": "source_of_claim",
+          "locator": "Editorial paragraph below book links",
+          "scope_match": "partial",
+          "reason": "Editorial assertion not proof of historical duration.",
+          "source_version": "8.2",
+          "source_record_blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-02-03",
+          "source_id": "S82-01",
+          "relation": "insufficient_for_claim",
+          "locator": "Bihar institution passage, lines2153–2155",
+          "scope_match": "partial",
+          "reason": "No duration in reviewed passage.",
+          "source_version": "8.2",
+          "source_record_blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-02-03",
+          "source_id": "S82-02",
+          "relation": "insufficient_for_claim",
+          "locator": "pp414–416, notes29–30",
+          "scope_match": "partial",
+          "reason": "Alternative translation shares chronicle lineage, no duration established.",
+          "source_version": "8.2",
+          "source_record_blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-02-04",
+          "source_id": "S51-04",
+          "relation": "supports",
+          "locator": "Printed p9, notes15–20",
+          "scope_match": "exact",
+          "reason": "Scoped scholarly account, not original historical manuscript.",
+          "source_version": "5.1",
+          "source_record_blob_sha": "e5cde70bd773fe364f77bbee76a8f90cb9c55833",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-02-03",
+          "to": "C93-02-01",
+          "type": "investigate_attribution"
+        },
+        {
+          "from": "C93-02-03",
+          "to": "C93-02-02",
+          "type": "investigate_attribution"
+        },
+        {
+          "from": "C93-02-03",
+          "to": "C93-02-04",
+          "type": "context"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-02-03",
+          "question": "Which dated passage establishes the duration rather than the occurrence of damage?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "source_review_event_index": 449,
+      "baseline_answer_status": "insufficient_evidence",
+      "proposal_only": true,
+      "publication_allowed": false
+    },
+    {
+      "id": "CASE93-03",
+      "answer_id": "A22-13",
+      "focus": "Fertility round and group scope",
+      "claims": [
+        {
+          "id": "C93-03-01",
+          "version": 1,
+          "kind": "quantitative",
+          "statement": "NFHS-5 reports Hindu TFR 1.94 and Muslim TFR 2.36.",
+          "scope": "India NFHS-5 2019–21, children per woman",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-03-02",
+          "version": 1,
+          "kind": "methodological",
+          "statement": "Comparing a 1992–93 Muslim TFR to NFHS-5 Hindu TFR measures a contemporaneous group difference.",
+          "scope": "Different survey rounds",
+          "proposed_assessment": "invalid_inference",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-03-03",
+          "version": 1,
+          "kind": "quantitative",
+          "statement": "The reviewed NFHS-6 India fact sheet reports religion-specific TFR.",
+          "scope": "NFHS-6 national fact sheet, selected India indicators",
+          "proposed_assessment": "contradicted_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-03-04",
+          "version": 1,
+          "kind": "quantitative",
+          "statement": "Religion-specific NFHS-6 TFR estimates are established here.",
+          "scope": "NFHS-6 2023–24; religion-specific groups",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Religion-specific NFHS-6 table and scope",
+            "Estimate method and uncertainty"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-03-01",
+          "source_id": "S22-18",
+          "relation": "supports",
+          "locator": "Table4.2 printed p124, extracted text; image failed",
+          "scope_match": "exact",
+          "reason": "Same-round marginal estimates.",
+          "source_version": "2.2",
+          "source_record_blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-03-02",
+          "source_id": "S22-18",
+          "relation": "context",
+          "locator": "Table4.2 printed p124",
+          "scope_match": "partial",
+          "reason": "Identifies NFHS-5 round; logical comparison rule is distinct from factual source.",
+          "source_version": "2.2",
+          "source_record_blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-03-03",
+          "source_id": "S88-03",
+          "relation": "contradicts",
+          "locator": "India introduction p3; key indicators p4, inspected rows",
+          "scope_match": "exact",
+          "reason": "No religion-specific breakdown in inspected national indicators; not an exhaustive statement about all survey files.",
+          "source_version": "8.8",
+          "source_record_blob_sha": "bde5922474528b32cfdf3585767d02b4d9a7760b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-03-04",
+          "source_id": "S88-03",
+          "relation": "insufficient_for_claim",
+          "locator": "India key indicators p4",
+          "scope_match": "partial",
+          "reason": "National TFR cannot substitute for subgroup figures.",
+          "source_version": "8.8",
+          "source_record_blob_sha": "bde5922474528b32cfdf3585767d02b4d9a7760b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-03-02",
+          "to": "C93-03-01",
+          "type": "context"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-03-04",
+          "question": "Is there a same-round religion-wise table with comparable subgroup definitions?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "source_review_event_index": 453,
+      "baseline_answer_status": "supported_with_scope",
+      "proposal_only": true,
+      "publication_allowed": false
+    },
+    {
+      "id": "CASE93-04",
+      "answer_id": "A35-04",
+      "focus": "Conditional projection versus intent",
+      "claims": [
+        {
+          "id": "C93-04-01",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "The recorded 2026 Pew main model projects India Hindu share 75.8% and Muslim share 19.6% in 2070.",
+          "scope": "Pew 2026 main scenario; India; 2070",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-04-02",
+          "version": 1,
+          "kind": "factual",
+          "statement": "That specific model projects Muslims outnumbering Hindus by 2070.",
+          "scope": "Same model, geography and horizon",
+          "proposed_assessment": "contradicted_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-04-03",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "The same model projects an absolute Hindu population increase despite the share decline.",
+          "scope": "Pew 2026 main scenario, India, 2020 baseline to 2070",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-04-04",
+          "version": 1,
+          "kind": "causal",
+          "statement": "A difference in religion-wise growth by itself proves a coordinated demographic conspiracy.",
+          "scope": "Aggregate population figures as sole evidence",
+          "proposed_assessment": "invalid_inference",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-04-01",
+          "source_id": "S87-01",
+          "relation": "supports",
+          "locator": "Printed pp114–115; India table",
+          "scope_match": "exact",
+          "reason": "Conditional model output, not current census.",
+          "source_version": "8.7",
+          "source_record_blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-04-02",
+          "source_id": "S87-01",
+          "relation": "contradicts",
+          "locator": "Printed pp114–115; India table",
+          "scope_match": "exact",
+          "reason": "Projected shares not near reversal within this model horizon.",
+          "source_version": "8.7",
+          "source_record_blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-04-03",
+          "source_id": "S87-01",
+          "relation": "supports",
+          "locator": "Printed pp114–115; Hindu/non-Hindu change table",
+          "scope_match": "exact",
+          "reason": "Reported absolute increase; conditional.",
+          "source_version": "8.7",
+          "source_record_blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-04-04",
+          "source_id": "S87-02",
+          "relation": "context",
+          "locator": "Methodology Q1–Q3",
+          "scope_match": "partial",
+          "reason": "Ordinary demographic inputs and assumptions; not an investigation of individual wrongdoing.",
+          "source_version": "8.7",
+          "source_record_blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-04-04",
+          "to": "C93-04-01",
+          "type": "context"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-04-04",
+          "question": "What independent evidence would demonstrate coordination and intent, apart from rates?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "source_review_event_index": 451,
+      "baseline_answer_status": "methodological_review_only",
+      "proposal_only": true,
+      "publication_allowed": false
+    },
+    {
+      "id": "CASE93-05",
+      "answer_id": "A37-13",
+      "focus": "Edition substitution and universal claim",
+      "claims": [
+        {
+          "id": "C93-05-01",
+          "version": 1,
+          "kind": "source_attribution",
+          "statement": "The 2024 journal analysis describes both removals and retained Mughal content.",
+          "scope": "S81-01 tables1–2, reported comparison",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-05-02",
+          "version": 1,
+          "kind": "factual",
+          "statement": "Every Mughal history chapter was removed across the relevant 2023 schoolbook editions.",
+          "scope": "NCERT 2023; grade- and edition-specific; complete inventory required",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Original 2022 rationalisation lists",
+            "Complete 2023 before/after books"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-05-03",
+          "version": 1,
+          "kind": "factual",
+          "statement": "The 2026–27 textbook reprint contains a theme on agrarian society and the Mughal Empire.",
+          "scope": "NCERT Class XII Theme Eight, 2026–27 reprint",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-05-04",
+          "version": 1,
+          "kind": "methodological",
+          "statement": "Presence in the 2026–27 edition alone establishes contents of the 2023 edition.",
+          "scope": "Different textbook editions",
+          "proposed_assessment": "invalid_inference",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-05-01",
+          "source_id": "S81-01",
+          "relation": "supports",
+          "locator": "Printed pp264–265, tables1–2",
+          "scope_match": "exact",
+          "reason": "Supports what secondary analysis reports.",
+          "source_version": "8.1",
+          "source_record_blob_sha": "20d057e1927ef7ebdaf36a7ca368a3177ffe32d2",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-05-02",
+          "source_id": "S81-01",
+          "relation": "insufficient_for_claim",
+          "locator": "Printed pp264–265, tables1–2",
+          "scope_match": "partial",
+          "reason": "Secondary comparison not complete primary edition inventory.",
+          "source_version": "8.1",
+          "source_record_blob_sha": "20d057e1927ef7ebdaf36a7ca368a3177ffe32d2",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-05-02",
+          "source_id": "S81-03",
+          "relation": "context",
+          "locator": "PDF page1, QR12094CH08, reprint footer",
+          "scope_match": "mismatch",
+          "reason": "Different edition; cannot support or contradict universal 2023 proposition.",
+          "source_version": "8.1",
+          "source_record_blob_sha": "20d057e1927ef7ebdaf36a7ca368a3177ffe32d2",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-05-03",
+          "source_id": "S81-03",
+          "relation": "supports",
+          "locator": "PDF page1, QR12094CH08, reprint footer",
+          "scope_match": "exact",
+          "reason": "Direct evidence for separately dated reprint only.",
+          "source_version": "8.1",
+          "source_record_blob_sha": "20d057e1927ef7ebdaf36a7ca368a3177ffe32d2",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-05-04",
+          "source_id": "S81-02",
+          "relation": "context",
+          "locator": "PDF pp1–2, combined reply (a)–(h)",
+          "scope_match": "partial",
+          "reason": "Official account distinguishes phases; not complete contents audit.",
+          "source_version": "8.1",
+          "source_record_blob_sha": "20d057e1927ef7ebdaf36a7ca368a3177ffe32d2",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-05-02",
+          "to": "C93-05-01",
+          "type": "context"
+        },
+        {
+          "from": "C93-05-04",
+          "to": "C93-05-03",
+          "type": "context"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-05-02",
+          "question": "Which grades and editions were compared, and what is the complete chapter inventory?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "source_review_event_index": 448,
+      "baseline_answer_status": "partial_secondary_support",
+      "proposal_only": true,
+      "publication_allowed": false
+    },
+    {
+      "id": "CASE93-06",
+      "answer_id": "A38-22",
+      "focus": "Geographical scope, duplicate claim and procedural stage",
+      "claims": [
+        {
+          "id": "C93-06-01",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "The reviewed February/March 2026 reports locate the highway graffiti in Saharanpur police jurisdiction, Uttar Pradesh.",
+          "scope": "Specific highway report, Feb–Mar 2026",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-06-02",
+          "version": 1,
+          "kind": "source_attribution",
+          "statement": "Those same reports locate that incident in Delhi city.",
+          "scope": "Same reports and event",
+          "proposed_assessment": "contradicted_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-06-03",
+          "version": 1,
+          "kind": "reported_observation",
+          "statement": "A subsequent report records three arrests.",
+          "scope": "13 March 2026 report; same event",
+          "proposed_assessment": "supported_with_scope",
+          "missing_evidence": [],
+          "independent_approved": false,
+          "publication_allowed": false
+        },
+        {
+          "id": "C93-06-04",
+          "version": 1,
+          "kind": "factual",
+          "statement": "The reported arrests establish final criminal convictions.",
+          "scope": "Same event; final adjudication",
+          "proposed_assessment": "insufficient_evidence",
+          "missing_evidence": [
+            "Original police and final court records"
+          ],
+          "independent_approved": false,
+          "publication_allowed": false
+        }
+      ],
+      "links": [
+        {
+          "claim_id": "C93-06-01",
+          "source_id": "S73-08",
+          "relation": "supports",
+          "locator": "2 March 2026 lines45–49",
+          "scope_match": "exact",
+          "reason": "Reported location in UP.",
+          "source_version": "7.3",
+          "source_record_blob_sha": "14d410951ec210847205b212093d7ab3073377ab",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-06-02",
+          "source_id": "S73-10",
+          "relation": "contradicts",
+          "locator": "27 February 2026 lines52–58",
+          "scope_match": "exact",
+          "reason": "Police jurisdiction reported as Saharanpur, not Delhi city.",
+          "source_version": "7.3",
+          "source_record_blob_sha": "14d410951ec210847205b212093d7ab3073377ab",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-06-03",
+          "source_id": "S73-09",
+          "relation": "supports",
+          "locator": "13 March 2026 lines50–59",
+          "scope_match": "exact",
+          "reason": "Reported arrests, not convictions.",
+          "source_version": "7.3",
+          "source_record_blob_sha": "14d410951ec210847205b212093d7ab3073377ab",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        },
+        {
+          "claim_id": "C93-06-04",
+          "source_id": "S73-09",
+          "relation": "insufficient_for_claim",
+          "locator": "13 March 2026 lines50–59",
+          "scope_match": "partial",
+          "reason": "Arrest report cannot establish final judicial outcome.",
+          "source_version": "7.3",
+          "source_record_blob_sha": "14d410951ec210847205b212093d7ab3073377ab",
+          "access_basis": "inherited_record_not_fetched_this_batch",
+          "rights_clearance": "not_established_for_publication",
+          "independent_approved": false
+        }
+      ],
+      "edges": [
+        {
+          "from": "C93-06-04",
+          "to": "C93-06-03",
+          "type": "context"
+        }
+      ],
+      "counterquestions": [
+        {
+          "target": "C93-06-02",
+          "question": "What actual jurisdiction, rather than route name, is given in the reporting?",
+          "role": "research_task_not_counterevidence"
+        }
+      ],
+      "related_answer_ids": [
+        "A39-22"
+      ],
+      "shared_claim_candidate_key": "highway-graffiti-saharanpur-2026-02",
+      "source_review_event_index": 431,
+      "baseline_answer_status": "supported_with_scope",
+      "proposal_only": true,
+      "publication_allowed": false
+    }
+  ],
+  "structural_validation": {
+    "checks": [
+      {
+        "case_id": "CASE93-01",
+        "errors": []
+      },
+      {
+        "case_id": "CASE93-02",
+        "errors": []
+      },
+      {
+        "case_id": "CASE93-03",
+        "errors": []
+      },
+      {
+        "case_id": "CASE93-04",
+        "errors": []
+      },
+      {
+        "case_id": "CASE93-05",
+        "errors": []
+      },
+      {
+        "case_id": "CASE93-06",
+        "errors": []
+      }
+    ],
+    "negative_mutation_checks": [
+      {
+        "name": "unknown_source",
+        "expected": "unknown_source",
+        "detected": [
+          "unknown_source"
+        ],
+        "passed": true
+      },
+      {
+        "name": "scope_mismatch",
+        "expected": "scope_mismatch_decisive",
+        "detected": [
+          "decisive_relation_missing",
+          "scope_mismatch_decisive"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_locator",
+        "expected": "missing_locator",
+        "detected": [
+          "missing_locator"
+        ],
+        "passed": true
+      },
+      {
+        "name": "claim_as_proof",
+        "expected": "decisive_relation_missing",
+        "detected": [
+          "decisive_relation_missing"
+        ],
+        "passed": true
+      },
+      {
+        "name": "publication_grant",
+        "expected": "claim_publication_gate",
+        "detected": [
+          "claim_publication_gate"
+        ],
+        "passed": true
+      },
+      {
+        "name": "duplicate_claim",
+        "expected": "duplicate_claim_id",
+        "detected": [
+          "duplicate_claim_id"
+        ],
+        "passed": true
+      },
+      {
+        "name": "dependency_cycle",
+        "expected": "dependency_cycle",
+        "detected": [
+          "dependency_cycle"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_evidence_gap",
+        "expected": "missing_gap",
+        "detected": [
+          "missing_gap"
+        ],
+        "passed": true
+      },
+      {
+        "name": "counterquestion_as_proof",
+        "expected": "counterquestion_relation",
+        "detected": [
+          "counterquestion_relation"
+        ],
+        "passed": true
+      },
+      {
+        "name": "dangling_edge",
+        "expected": "unknown_edge_node",
+        "detected": [
+          "unknown_edge_node"
+        ],
+        "passed": true
+      },
+      {
+        "name": "claim_budget",
+        "expected": "claim_budget",
+        "detected": [
+          "claim_budget"
+        ],
+        "passed": true
+      },
+      {
+        "name": "depth_budget",
+        "expected": "depth_budget",
+        "detected": [
+          "depth_budget"
+        ],
+        "passed": true
+      }
+    ],
+    "failures": 0,
+    "scope": "In-memory authored metadata validation, including intentionally malformed copies; no external fetches, semantic entailment or product test execution.",
+    "validator_algorithm": "validate(c): unique claim IDs; case/claim/link flags; source and graph reference integrity; locator nonempty; decisive relations exact scope; supported/contradicted has corresponding relation; insufficient has missing-evidence list; requires DAG DFS cycle/depth; claim limit; counterquestions research-only. Source fetch/time and canonical-key runtime behavior remain specification only."
+  },
+  "limitations": [
+    "All claim statements, links and assessments are newly proposed from stored reviews, not newly verified against originals. Six cases selected by assistant to cover failure modes, not a representative benchmark. Some scope fields are human-readable placeholders, not normalized production schema.",
+    "No semantic entailment, translation fidelity, independent evidence review or runtime fetch/time limit test performed. The 12 negative checks mutate metadata intentionally; no claim of 384 existing tests executed.",
+    "No raw social corpus read/stored, no release, no application/Docker implementation. Baseline 411 answers, 718 sources, 455 reviews, 130 non-scoped answers, 15 unresolved leads unchanged."
+  ]
+}
