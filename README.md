@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Political and media narrative audit v5.8](docs/PRAMAAN360_v5.8_Political_Media_Narrative_Audit.md) — 18 additional unique reviews, 245/411 cumulative; parliamentary evidence, campaign attribution, forensic and viral-media distinctions.
+- [Structured political-media overlay v5.8](docs/PRAMAAN360_v5.8_Political_Media_Narrative_Audit.json) — 494 source records, 166 unreviewed answers; release gate unchanged.
+
 - [Commission and documentary evidence audit v5.7](docs/PRAMAAN360_v5.7_Commission_Documentary_Evidence_Audit.md) — 13 new reviews, 227/411 cumulative; inquiry summaries, parliamentary debates and judicial findings.
 - [Structured commission overlay v5.7](docs/PRAMAAN360_v5.7_Commission_Documentary_Evidence_Audit.json) — 491 source records, 184 unreviewed answers; release gate unchanged.
 
