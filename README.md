@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.7J2 (6 December 2026)
+## Start here — research checkpoint v9.7K (6 December 2026)
+
+- [v9.7K public attitudes and misinformation audit](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Audit.md) and [structured overlay](docs/PRAMAAN360_v9.7k_Public_Attitudes_Misinformation_Overlay.json) — bounded candidate review; W10 remains open. Next mandatory v9.8 quality audit; no consolidation or release until applicable gates pass.
 
 - [Live project tracker and continuation checkpoint](PROJECT_TRACKER.md) — current status, authorities, artifact integrity manifest, open work, next batch and per-batch commit protocol.
 - [Agent continuation instructions](AGENTS.md) — repository-first handoff; no dependency on prior chat history.

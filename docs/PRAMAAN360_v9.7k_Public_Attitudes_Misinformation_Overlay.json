@@ -1,0 +1,570 @@
+{
+  "version": "9.7K",
+  "status": "bounded_internal_candidate",
+  "public_release_allowed": false,
+  "baseline_head": "cbc88ee17e9eed069fbdbfc252167440a0c0c67a",
+  "baseline_register_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "input": {
+    "filename": "Minority_Rights_Research_Handover.pdf",
+    "sha256": "174e942ecdf529775350149ed3f2b50623ea951b757cbe73ad25e3f1d50a09f4",
+    "pages": [
+      8,
+      9,
+      10
+    ],
+    "access": "raw bytes hash checked; pdftotext; visual inspection pending"
+  },
+  "sources": [
+    {
+      "id": "S97K-01",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/misinformation-and-support-for-vigilantism-an-experiment-in-india-and-pakistan/2D7E928A185041D8B7DBAFE710CBE78B",
+      "locator": "Research Design; Table 1 accompanying results text",
+      "kind": "original_article_text",
+      "incoming": "MR:S18"
+    },
+    {
+      "id": "S97K-02",
+      "url": "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/",
+      "locator": "How we did this; overview",
+      "kind": "original_report_text",
+      "incoming": "MR:S19",
+      "baseline": [
+        "S005",
+        "S19-09"
+      ]
+    },
+    {
+      "id": "S97K-03",
+      "url": "https://www.voabangla.com/a/7876311.html",
+      "locator": "29 Nov 2024 report, opening paragraphs, sample description",
+      "kind": "survey_sponsor_report"
+    },
+    {
+      "id": "S97K-04",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/voa-survey-64pc-think-minorities-more-protected-now-3764921",
+      "locator": "29 Nov 2024, subgroup paragraphs",
+      "kind": "secondary_same_survey",
+      "same_work": "S97K-03"
+    }
+  ],
+  "observations": [
+    {
+      "id": "O97K-01",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "India sample",
+      "value": 1800,
+      "unit": "respondents",
+      "scope": "Western UP, Hindu-only",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-02",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "Pakistan sample",
+      "value": 1500,
+      "unit": "respondents",
+      "scope": "Punjab; no religious exclusion; predominantly Sunni",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-03",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "combined sample",
+      "value": 3300,
+      "unit": "respondents",
+      "scope": "September–November 2022",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-04",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "India reported reduction",
+      "value": [
+        8,
+        10
+      ],
+      "unit": "percent as reported",
+      "scope": "10-point outcome scale; not percentage points of population",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-05",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "Pakistan reported reduction",
+      "value": [
+        17,
+        19
+      ],
+      "unit": "percent as reported",
+      "scope": "Same outcome caveat; exact coefficients not transcribed",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-06",
+      "parent": "INT95-MR-054",
+      "source": "S97K-01",
+      "measure": "outcome scale",
+      "value": 10,
+      "unit": "points",
+      "scope": "Personal and perceived neighborhood support separate; respondent-clustered errors",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-07",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "total sample",
+      "value": 29999,
+      "unit": "adult respondents",
+      "scope": "Survey 2019–20; unweighted count",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-08",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Hindu",
+      "value": 22975,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-09",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Muslim",
+      "value": 3336,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-10",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Sikh",
+      "value": 1782,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-11",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Christian",
+      "value": 1011,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-12",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Buddhist",
+      "value": 719,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-13",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "Jain",
+      "value": 109,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-14",
+      "parent": "INT95-MR-055",
+      "source": "S97K-02",
+      "measure": "other/unaffiliated",
+      "value": 67,
+      "unit": "respondents",
+      "scope": "Unweighted subgroup count, not population share",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-15",
+      "parent": "INT95-MR-066",
+      "source": "S97K-03",
+      "measure": "survey sample",
+      "value": 1000,
+      "unit": "respondents",
+      "scope": "Late October 2024",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-16",
+      "parent": "INT95-MR-066",
+      "source": "S97K-03",
+      "measure": "better protection overall",
+      "value": 64.1,
+      "unit": "percent",
+      "scope": "Perception of comparative government performance",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-17",
+      "parent": "INT95-MR-066",
+      "source": "S97K-03",
+      "measure": "worse protection overall",
+      "value": 15.3,
+      "unit": "percent",
+      "scope": "Same survey",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-18",
+      "parent": "INT95-MR-066",
+      "source": "S97K-03",
+      "measure": "unchanged protection overall",
+      "value": 17.9,
+      "unit": "percent",
+      "scope": "Same survey; remaining 2.7 percentage points not classified here",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-19",
+      "parent": "INT95-MR-066",
+      "source": "S97K-04",
+      "measure": "better protection Muslim respondents",
+      "value": 66.1,
+      "unit": "percent",
+      "scope": "Secondary report; subgroup denominator and uncertainty pending",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "O97K-20",
+      "parent": "INT95-MR-066",
+      "source": "S97K-04",
+      "measure": "better protection religious minorities",
+      "value": 39.5,
+      "unit": "percent",
+      "scope": "Same survey; not independent corroboration",
+      "status": "source_reported_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "claim_routes": [
+    {
+      "id": "INT95-MR-042",
+      "page": 8,
+      "disposition": "reuse",
+      "baseline_answer_candidates": [
+        "A20-06",
+        "A20-07"
+      ],
+      "action": "Separate East/West, migration, boundaries and other components; link PT argument 06/10.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-043",
+      "page": 8,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A20-01",
+        "A20-06"
+      ],
+      "action": "Historical data gap; distinguish count from share.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-044",
+      "page": 8,
+      "disposition": "reuse",
+      "baseline_answer_candidates": [
+        "A20-06"
+      ],
+      "action": "Existing methodological answer; new evidence examples link only.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-045",
+      "page": 8,
+      "disposition": "reuse",
+      "baseline_answer_candidates": [
+        "A20-05",
+        "A20-06"
+      ],
+      "action": "No causal inference from share alone.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-046",
+      "page": 8,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A20-06",
+        "A29-09"
+      ],
+      "action": "Comparable legal/social metrics and periods; no unsupported composite.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-047",
+      "page": 8,
+      "disposition": "candidate",
+      "baseline_answer_candidates": [],
+      "action": "Index-vs-survey type guard.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-048",
+      "page": 8,
+      "disposition": "crosslink",
+      "baseline_answer_candidates": [],
+      "action": "Link MR p6 index and reporting scope.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-049",
+      "page": 8,
+      "disposition": "crosslink",
+      "baseline_answer_candidates": [],
+      "action": "Link MR p5 conflict; distinguish classifications and intent.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-050",
+      "page": 8,
+      "disposition": "candidate",
+      "baseline_answer_candidates": [],
+      "action": "Anonymous representative surveys, fear, uncertainty and selection; no private belief inference.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-051",
+      "page": 8,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A33-02",
+        "A37-24"
+      ],
+      "action": "Use documented examples without collective blame or false equivalence.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-052",
+      "page": 8,
+      "disposition": "candidate",
+      "baseline_answer_candidates": [],
+      "action": "Missing reason and publication lag; not zero.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-053",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A23-15",
+        "A35-04",
+        "A39-19"
+      ],
+      "action": "Distinct claim families; original artifacts and frequency unknown; no raw social corpus import.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-054",
+      "page": 9,
+      "disposition": "candidate",
+      "baseline_answer_candidates": [],
+      "action": "Verify denominators, effect units and sample; not national support percentage.",
+      "status": "bounded_source_recheck"
+    },
+    {
+      "id": "INT95-MR-055",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [],
+      "action": "Same URL MR:S19 -> S005/S19-09; check survey questions and weighting.",
+      "status": "bounded_source_recheck"
+    },
+    {
+      "id": "INT95-MR-056",
+      "page": 9,
+      "disposition": "crosslink",
+      "baseline_answer_candidates": [],
+      "action": "Link MR p8 silence question; no individual profiling.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-057",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A24-10",
+        "A23-03"
+      ],
+      "action": "Case-wise response evidence, distinct stages and institutions; avoid causality from bail.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-058",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A26-14"
+      ],
+      "action": "Define lawful reproducible sampling and accessible coverage; 30-page milestone unchanged.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-059",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A29-09",
+        "KB007"
+      ],
+      "action": "Event deduplication and motive evidence; unknowns and denominator.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-060",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "A23-03",
+        "A37-24"
+      ],
+      "action": "Recovery, condemnation, prosecution and acquittal distinct; link LG.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-061",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [],
+      "action": "Link PT p6–7; title, action, damage and restitution different.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-062",
+      "page": 9,
+      "disposition": "extend",
+      "baseline_answer_candidates": [],
+      "action": "Match 292 legacy leads before new IDs; original event and judicial sources needed.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-063",
+      "page": 10,
+      "disposition": "reuse",
+      "baseline_answer_candidates": [
+        "A26-02",
+        "A26-01"
+      ],
+      "action": "Baseline already has 2024 and 2025 inclusive target partition; preserve earlier scope; no new event count.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-064",
+      "page": 10,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "KB001"
+      ],
+      "action": "Estimate not new census; establish denominator and method.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-065",
+      "page": 10,
+      "disposition": "extend",
+      "baseline_answer_candidates": [
+        "KB007",
+        "A29-09"
+      ],
+      "action": "Check original tables, definition and year; avoid overlap.",
+      "status": "routing_only_not_reverified"
+    },
+    {
+      "id": "INT95-MR-066",
+      "page": 10,
+      "disposition": "candidate",
+      "baseline_answer_candidates": [],
+      "action": "Verify source, sample and measurement; not approval or underreporting multiplier.",
+      "status": "bounded_source_recheck"
+    },
+    {
+      "id": "INT95-MR-067",
+      "page": 10,
+      "disposition": "reuse",
+      "baseline_answer_candidates": [
+        "A24-11",
+        "A29-09",
+        "A20-06"
+      ],
+      "action": "Same unit/cohort and documented coverage; denominator and uncertainty guard.",
+      "status": "routing_only_not_reverified"
+    }
+  ],
+  "checks": {
+    "parent_count": true,
+    "pew_sum": true,
+    "experiment_sum": true,
+    "unique_ids": true,
+    "parent_refs": true,
+    "source_refs": true,
+    "pew_lineage": true,
+    "release_flags": true
+  },
+  "limitations": [
+    "Exact Table 1 coefficients and model scaling not transcribed; no microdata replication.",
+    "VOA subgroup denominators, weighting, questionnaire and uncertainty pending.",
+    "No new IHL, China, historical incident, population or riot source recheck; existing crosslinks retained.",
+    "No prevalence inference from comments or silence; original social research gate unchanged.",
+    "No complete semantic or source lineage audit; v9.8 mandatory before consolidation."
+  ],
+  "next": "v9.8 exact source-anchor, numeric transcription, semantic deduplication, contradiction and lineage audit; W10 remains open."
+}
