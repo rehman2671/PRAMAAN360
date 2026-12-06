@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence audit — v7.0 (6 December 2026)
+## Latest evidence audit — v7.1 (6 December 2026)
+
+- [Citizenship and adjudication evidence audit v7.1](docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.md) — 12 initial reviews, 387/411 reviewed, 24 unreviewed, 620 cumulative source records; three PDF page images checked; zero independent approvals.
+- [Structured evidence overlay v7.1](docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json) — nationality, procedural and source-provenance limits and remaining IDs; internal only.
+
+## Previous evidence audit — v7.0 (6 December 2026)
 
 - [Comparative minority and media evidence audit v7.0](docs/PRAMAAN360_v7.0_Comparative_Minority_Media_Evidence_Audit.md) — 14 initial reviews, 375/411 reviewed, 36 unreviewed, 607 cumulative source records; two OHCHR PDF page images checked; zero independent approvals.
 - [Structured evidence overlay v7.0](docs/PRAMAAN360_v7.0_Comparative_Minority_Media_Evidence_Audit.json) — bounded findings, source lineage, access limitations, incomplete category breakdown and remaining IDs; internal only.
