@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.10 | checkpoint CP-026.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.11 | checkpoint CP-027.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -184,6 +184,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json): 35 B rows dispositioned, 33 reported value matches and 2 derived checks; 14/14 executed structural/arithmetic checks. Five PDF screenshot failures; C95-07 row discrepancy and C95-08 matched-roster gap retained; D98B10-01 EUAA category wording and D98B10-02 GOV.UK version discrepancy provisional. Cumulative v9.7 disposition coverage 418/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.11** — v9.7A (41 rows), then v9.8C–E. All prior acquisition gaps and consolidation block retained.
+
+## v9.8B.11 demographic checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json): 41 A rows dispositioned, 30 extracted-text matches including 7 provisional historical cells, 11 derived matches; 16/16 executed checks. One PDF image inspected, five screenshot failures; BBS alternate exact tables recovered, undated PBS table visually confirmed but year pending. Three provisional pinpoint/extraction/catalogue issues retained; C95-01–05 acquisition gaps remain. Cumulative v9.7 disposition coverage 459/459, not factual verification coverage.
+- **Next mandatory task: v9.8C** — semantic duplicate/source-lineage audit, then v9.8D/E. Preserve v9.8A parent gaps, all source-acquisition gaps and consolidation block. v9.8B bounded disposition pass complete, not evidence verification complete.
 
 ## Mandatory handoff workflow
 

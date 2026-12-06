@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.10 (7 December 2026)
+## Start here — research checkpoint v9.8B.11 (7 December 2026)
+
+- [Demographic anchor audit](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json) — 41 A rows dispositioned; 459/459 bounded disposition coverage, unresolved acquisition gaps remain; next v9.8C; consolidation blocked.
 
 - [Minority incident anchor audit](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json) — 35 B rows dispositioned; unresolved source category and version gaps retained; next v9.8B.11; consolidation blocked.
 
