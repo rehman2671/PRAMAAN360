@@ -1,31 +1,37 @@
 # PRAMAAN360
 
-## Latest evidence strengthening — v7.9 (6 December 2026)
+## Current consolidated source of truth — v8.0 (6 December 2026)
+
+- [Master Source of Truth v8.0](docs/PRAMAAN360_Master_Source_of_Truth_v8.0.md) — current internal authority, previous v7.4 master preserved verbatim; no release gates waived.
+- [Consolidated evidence register v8.0](docs/PRAMAAN360_v8.0_Consolidated_Evidence_Register.json) — 411 answer IDs, 448 review events, 687 source records, five additional overlays reconciled; 276 partial historical lead links and 16 unresolved; zero independent approvals.
+- [Evidence-strengthening queue v8.0](docs/PRAMAAN360_v8.0_Evidence_Strengthening_Queue.md) — 130 non-scoped answers, 16 unresolved leads, 19 discrepancy entries, all 411 awaiting independent approval; original Facebook research remains 0/30 pages and 0/1,500 threads.
+
+## Previous evidence strengthening — v7.9 (6 December 2026)
 
 - [Archival and parliamentary evidence audit v7.9](docs/PRAMAAN360_v7.9_Archival_Parliamentary_Evidence_Audit.md) — four revisits, three bounded attribution upgrades, six source records, one visually verified official summary page and one chronology discrepancy; 448 review events, 687 source records; zero independent approvals.
-- [Structured evidence overlay v7.9](docs/PRAMAAN360_v7.9_Archival_Parliamentary_Evidence_Audit.json) — parliamentary attribution, commission summary and acquisition limits. v7.4 remains consolidated baseline.
+- [Structured evidence overlay v7.9](docs/PRAMAAN360_v7.9_Archival_Parliamentary_Evidence_Audit.json) — parliamentary attribution, commission summary and acquisition limits. v7.4 was the baseline for this historical overlay.
 
 ## Previous evidence strengthening — v7.8 (6 December 2026)
 
 - [Primary evidence strengthening audit v7.8](docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.md) — four partial-answer revisits, three related judicial documents, four PDF page images, ten source records; 444 cumulative review events and 681 source records. No status promotions or independent approvals.
-- [Structured evidence overlay v7.8](docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json) — dated court proceedings, shared source lineage, failed acquisition and exact-document gaps. v7.4 remains consolidated baseline.
+- [Structured evidence overlay v7.8](docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json) — dated court proceedings, shared source lineage, failed acquisition and exact-document gaps. v7.4 was the baseline for this historical overlay.
 
 ## Previous evidence strengthening — v7.7 (6 December 2026)
 
 - [Historical and contemporary lead acquisition v7.7](docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.md) — 11 bounded legacy lead searches, 2 partial links to one documented JMI example, 276/292 partial and 16 unresolved; 671 source records, 440 answer review events, zero independent approvals.
-- [Structured evidence overlay v7.7](docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json) — official circular, dated rhetoric and historical candidates, shared example linkage and acquisition limits. v7.4 remains consolidated baseline.
+- [Structured evidence overlay v7.7](docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json) — official circular, dated rhetoric and historical candidates, shared example linkage and acquisition limits. v7.4 was the baseline for this historical overlay.
 
 ## Previous evidence strengthening — v7.6 (6 December 2026)
 
 - [Historical lead strengthening audit v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.md) — six bounded lead searches, eight source records, one date discrepancy; 658 cumulative source records, 440 review events. No lead promotion or independent approval.
-- [Structured evidence overlay v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.json) — historical source lineage, target-period limitations and acquisition tasks. v7.4 remains consolidated baseline.
+- [Structured evidence overlay v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.json) — historical source lineage, target-period limitations and acquisition tasks. v7.4 was the baseline for this historical overlay.
 
 ## Previous evidence strengthening — v7.5 (6 December 2026)
 
 - [Critical evidence strengthening audit v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.md) — two critical revisits remain insufficient; two historical lead searches, one specific secondary match; 440 cumulative review events, 650 source records, no independent approvals.
-- [Structured evidence overlay v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json) — judicial aggregate figures, historical source access, bounded lead findings and no status promotion. v7.4 remains consolidated baseline.
+- [Structured evidence overlay v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json) — judicial aggregate figures, historical source access, bounded lead findings and no status promotion. v7.4 was the baseline for this historical overlay.
 
-## Current consolidated source of truth — v7.4 (6 December 2026)
+## Previous consolidated source of truth — v7.4 (6 December 2026)
 
 - [Master Source of Truth v7.4](docs/PRAMAAN360_Master_Source_of_Truth_v7.4.md) — current authority and complete retained v6.0 master; no release gates waived.
 - [Consolidated evidence register v7.4](docs/PRAMAAN360_v7.4_Consolidated_Evidence_Register.json) — 411 answer IDs, 438 review events, 645 source records, 13 overlays reconciled; no structural reference errors or independent approvals.
