@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.3g (7 December 2026)
+## Start here — research checkpoint v9.8D.1 (7 December 2026)
+
+- [Original conflict reconciliation audit](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json) — 15/15 dispositioned, 0 closed; next v9.8D.2; consolidation blocked.
 
 - [Recruitment and media claim mapping audit](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json) — 326/326 candidate dispositions, all unapproved; next v9.8D; consolidation blocked.
 

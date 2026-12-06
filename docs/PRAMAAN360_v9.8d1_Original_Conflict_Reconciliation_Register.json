@@ -1,0 +1,1939 @@
+{
+  "version": "9.8D.1",
+  "date": "2026-12-07 IST",
+  "base_commit": "7afc35dbfdc87fd19aedbb958e5f6768a187535b",
+  "status": "original_conflict_triage_only",
+  "publication_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json",
+      "sha": "c9bdda2bf5c9b13ede7e11d0fbebe07d7e87adef"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+      "sha": "dd68791ef755001d2d6aef97466c24342fae6508"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+      "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+      "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json",
+      "sha": "3074c353462b25bfe5f8fd3e654c37f9a6e7daed"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf"
+    }
+  ],
+  "counts": {
+    "original_conflicts": 15,
+    "prior_revisited": 13,
+    "without_prior_revisit": 2,
+    "closed": 0,
+    "approved": 0,
+    "checks_passed": 12,
+    "checks_total": 12
+  },
+  "checks": [
+    {
+      "name": "15 unique original IDs",
+      "passed": true
+    },
+    {
+      "name": "original records preserved",
+      "passed": true
+    },
+    {
+      "name": "13 prior revisits",
+      "passed": true
+    },
+    {
+      "name": "only C95-06 and C95-11 no update",
+      "passed": true
+    },
+    {
+      "name": "exit criteria complete",
+      "passed": true
+    },
+    {
+      "name": "canonical refs resolve",
+      "passed": true
+    },
+    {
+      "name": "IHL stored partition arithmetic",
+      "passed": true
+    },
+    {
+      "name": "C95-11 atomic values preserved",
+      "passed": true
+    },
+    {
+      "name": "C95-12 printed versus computed",
+      "passed": true
+    },
+    {
+      "name": "canonical release denied",
+      "passed": true
+    },
+    {
+      "name": "326 unapproved",
+      "passed": true
+    },
+    {
+      "name": "no closures/promotions",
+      "passed": true
+    }
+  ],
+  "original_conflict_dispositions": [
+    {
+      "id": "C95-01",
+      "original_record": {
+        "id": "C95-01",
+        "topic": "Bangladesh 2022 count",
+        "observed": "MR p3: 13,143,749; A20-04: 13,144,204 (difference 455).",
+        "action": "Check final vs preliminary enumeration, table vintage, geographic coverage; neither overwrite nor average.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+          "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+          "record": {
+            "id": "C95-01",
+            "status": "scope_explanation_strongly_supported_pending_review",
+            "finding": "Both figures in same report; all religion counts differ by 8,124 in aggregate, exactly enumerated Hijra total. 455 is the Hindu row residual, not loss or separate census. Scope explanation derived from headings and arithmetic, not explicit BBS correction.",
+            "existing_answer_ids": [
+              "A20-04"
+            ],
+            "source_ids": [
+              "S97A-01",
+              "S97A-02"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97A-01",
+              "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+              "locator": "Key indicators item 10; tables 3.2.1, 3.2.15, 3.2.16"
+            },
+            {
+              "id": "S97A-02",
+              "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes/country-policy-and-information-note-religious-minorities-and-atheists-bangladesh-june-2025",
+              "locator": "7.1.3 and footnote 7"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+          "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf",
+          "record": {
+            "id": "C95-01",
+            "status": "scope_explanation_strongly_supported_pending_review",
+            "finding": "Both figures in same report; all religion counts differ by 8,124 in aggregate, exactly enumerated Hijra total. 455 is the Hindu row residual, not loss or separate census. Scope explanation derived from headings and arithmetic, not explicit BBS correction.",
+            "existing_answer_ids": [
+              "A20-04"
+            ],
+            "source_ids": [
+              "S97A-01",
+              "S97A-02"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-04",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 165,
+            "version": "5.3",
+            "source_ids": [
+              "S53-01"
+            ],
+            "locator": "BBS 2022 national report item10 pxxii extracted table",
+            "finding": "Enumerated Hindu count 9673048 in 1974 and 13144204 in 2022; increase 3471156, 35.88% approximately.",
+            "limitation": "Official alternate copy text accessible, both alternate screenshots failed. Not adjusted census totals; change does not establish persecution or absence."
+          },
+          "source_locators": [
+            {
+              "id": "S53-01",
+              "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+              "title": "Bangladesh BBS Population and Housing Census 2022 National Report Volume I, alternate official copy"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "scope_explanation_pending_review",
+      "handling_rule": "Retain both BBS table scopes; residual not population loss.",
+      "resolution_requirements": "Original BBS page images, headings, Hijra inclusion and independent review.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-02",
+      "original_record": {
+        "id": "C95-02",
+        "topic": "Bangladesh 2022 share",
+        "observed": "MR p3: 7.96%; A20-05: 7.95% preliminary.",
+        "action": "Obtain exact numerator/denominator and final/preliminary labels; 0.01 pp difference not proof of error.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+          "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+          "record": {
+            "id": "C95-02",
+            "status": "report_vintage_distinguished_pending_review",
+            "finding": "2023 national report table 3.2.15 gives 7.96%; preserve earlier 7.95% preliminary record. Both same-report Hindu denominators round to 7.96%; 2011 enumerated ratio 8.54%. No reason for preliminary-to-final change established.",
+            "existing_answer_ids": [
+              "A20-05"
+            ],
+            "source_ids": [
+              "S97A-01"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97A-01",
+              "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+              "locator": "Key indicators item 10; tables 3.2.1, 3.2.15, 3.2.16"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+          "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf",
+          "record": {
+            "id": "C95-02",
+            "status": "report_vintage_distinguished_pending_review",
+            "finding": "2023 national report table 3.2.15 gives 7.96%; preserve earlier 7.95% preliminary record. Both same-report Hindu denominators round to 7.96%; 2011 enumerated ratio 8.54%. No reason for preliminary-to-final change established.",
+            "existing_answer_ids": [
+              "A20-05"
+            ],
+            "source_ids": [
+              "S97A-01"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-05",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 295,
+            "version": "6.2",
+            "source_ids": [
+              "S62-04",
+              "S20-03"
+            ],
+            "locator": "IFAD-hosted note Table3 image index17",
+            "finding": "BBS preliminary census comparison reproduced: Hindu share 8.54% in 2011 and 7.95% in 2022, down 0.59 percentage points. Share is not absolute population count or causal measure.",
+            "limitation": "Original preliminary PDF inaccessible this session; reproduced preliminary values only, not adjusted final totals."
+          },
+          "source_locators": [
+            {
+              "id": "S62-04",
+              "url": "https://www.ifad.org/documents/48415603/49750747/bangladesh_ctn.pdf/d45e4a1b-adff-a00b-4fff-e238519f3f3d?t=1726641882977",
+              "title": "IFAD-hosted Bangladesh country technical note, census religious affiliation table"
+            },
+            {
+              "id": "S20-03",
+              "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/d9d2c443940a4f1fb6045854688eb6db.pdf",
+              "title": "Bangladesh BBS 2022 preliminary report"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "vintage_distinguished",
+      "handling_rule": "Keep preliminary 7.95% and final 7.96% separately.",
+      "resolution_requirements": "Original preliminary and final tables, denominators and revision notes.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-03",
+      "original_record": {
+        "id": "C95-03",
+        "topic": "Hindu Jati vs combined categories",
+        "observed": "A20-01: Hindu Jati count rises, share falls; PT p4: combined Hindu Jati + Scheduled Castes share rises.",
+        "action": "Different measures, not contradiction; store separate category definitions and derived grouping.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+          "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+          "record": {
+            "id": "C95-03",
+            "status": "different_measures_confirmed_pending_review",
+            "finding": "2017/2023 Hindu share falls while combined share rises. PBS states improved differentiation in reporting Scheduled Castes. Restricted-area headcount-only difference 1,041,342; religion denominator is 240,458,089, not 241,499,431.",
+            "existing_answer_ids": [
+              "A20-01",
+              "A20-03",
+              "A20-06"
+            ],
+            "source_ids": [
+              "S97A-07",
+              "S97A-08"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97A-07",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Key_Findings_Report.pdf",
+              "locator": "Table 2.14 and adjacent discussion"
+            },
+            {
+              "id": "S97A-08",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/National-Census-Report-2023-1.pdf",
+              "locator": "4.1.1–4.1.2, Table 4.1, Table 4.13 and adjacent text"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+          "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf",
+          "record": {
+            "id": "C95-03",
+            "status": "different_measures_confirmed_pending_review",
+            "finding": "2017/2023 Hindu share falls while combined share rises. PBS states improved differentiation in reporting Scheduled Castes. Restricted-area headcount-only difference 1,041,342; religion denominator is 240,458,089, not 241,499,431.",
+            "existing_answer_ids": [
+              "A20-01",
+              "A20-03",
+              "A20-06"
+            ],
+            "source_ids": [
+              "S97A-07",
+              "S97A-08"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-01",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 46,
+            "version": "4.3",
+            "source_ids": [
+              "S43-01",
+              "S43-02"
+            ],
+            "locator": "Both national Table 9 first-page images, all sexes/all localities",
+            "finding": "Hindu/Hindu Jati count increased 3,595,256 to 3,867,729 while share fell.",
+            "limitation": "Preserve category labels and each table denominator; no causal inference."
+          },
+          "source_locators": [
+            {
+              "id": "S43-01",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1",
+              "title": "Pakistan Bureau of Statistics, Census 2017 Table 9"
+            },
+            {
+              "id": "S43-02",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+              "title": "Pakistan Bureau of Statistics, Census 2023 Table 9"
+            }
+          ]
+        },
+        {
+          "id": "A20-03",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 48,
+            "version": "4.3",
+            "source_ids": [
+              "S43-01",
+              "S43-02"
+            ],
+            "locator": "Both national Table 9 first-page images",
+            "finding": "Christian count/share rose; Ahmadi count/share fell.",
+            "limitation": "Census classification and disclosure not causal evidence; do not imply agreement with official religious classifications."
+          },
+          "source_locators": [
+            {
+              "id": "S43-01",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Table09n.pdf#page=1",
+              "title": "Pakistan Bureau of Statistics, Census 2017 Table 9"
+            },
+            {
+              "id": "S43-02",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_9_national.pdf#page=1",
+              "title": "Pakistan Bureau of Statistics, Census 2023 Table 9"
+            }
+          ]
+        },
+        {
+          "id": "A20-06",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 166,
+            "version": "5.3",
+            "source_ids": [
+              "S53-01"
+            ],
+            "locator": "BBS historical counts and demographic accounting distinction",
+            "finding": "A religious population share depends on total population and components of change; alone it does not quantify persecution.",
+            "limitation": "No causal decomposition or migration/violence prevalence estimated; compare like-for-like categories."
+          },
+          "source_locators": [
+            {
+              "id": "S53-01",
+              "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+              "title": "Bangladesh BBS Population and Housing Census 2022 National Report Volume I, alternate official copy"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "different_measure_guard",
+      "handling_rule": "Separate Hindu Jati, Scheduled Castes and derived combined share; religion-covered denominator.",
+      "resolution_requirements": "PBS category footnotes, restricted-area coverage and independent arithmetic review.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-04",
+      "original_record": {
+        "id": "C95-04",
+        "topic": "Historical Pakistan baseline",
+        "observed": "PT p3: 38.00 vs 39.82 lakh; MR p3 repeats 14.60% provisional.",
+        "action": "Boundary crosswalk, census vintage and category audit; no exact decline until matched.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+          "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+          "record": {
+            "id": "C95-04",
+            "status": "partial_primary_text_strengthened",
+            "finding": "1961 retrospective Statement 2.19 gives 3.8m for 1941, 0.531m for 1951 and 0.622m for 1961, includes Caste Hindus and Scheduled Caste. Original 3.982m series coverage still unresolved; source extraction contains suspect cells/percentages; no exact cross-series decline.",
+            "existing_answer_ids": [
+              "A20-07",
+              "A20-08",
+              "A20-09"
+            ],
+            "source_ids": [
+              "S97A-03",
+              "S97A-09"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97A-03",
+              "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf",
+              "locator": "Statements 2.18–2.20 and notes II-25; table 3 religion"
+            },
+            {
+              "id": "S97A-09",
+              "url": "https://censusindia.gov.in/nada/index.php/catalog/31311",
+              "locator": "catalogue and download 1422_1951_POP.pdf"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+          "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf",
+          "record": {
+            "id": "C95-04",
+            "status": "partial_primary_text_strengthened",
+            "finding": "1961 retrospective Statement 2.19 gives 3.8m for 1941, 0.531m for 1951 and 0.622m for 1961, includes Caste Hindus and Scheduled Caste. Original 3.982m series coverage still unresolved; source extraction contains suspect cells/percentages; no exact cross-series decline.",
+            "existing_answer_ids": [
+              "A20-07",
+              "A20-08",
+              "A20-09"
+            ],
+            "source_ids": [
+              "S97A-03",
+              "S97A-09"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-07",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 304,
+            "version": "6.3",
+            "source_ids": [
+              "S63-03"
+            ],
+            "locator": "1951 census East Bengal volume, chapter I paragraph 1.1",
+            "finding": "Original census volume expressly covers East Pakistan as a province of 1951 Pakistan; directly comparing historical united-country shares with present Pakistan is geographically inconsistent.",
+            "limitation": "Screenshot failed; extracted primary text only. Exact boundary crosswalk not constructed."
+          },
+          "source_locators": [
+            {
+              "id": "S63-03",
+              "url": "https://censusindia.gov.in/nada/index.php/catalog/30008/download/33189/1370_1951_REP.pdf",
+              "title": "First Census Report of Pakistan 1951, East Bengal volume 3, Census India archive"
+            }
+          ]
+        },
+        {
+          "id": "A20-08",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 167,
+            "version": "5.3",
+            "source_ids": [
+              "S20-06"
+            ],
+            "locator": "EPW 30 Aug 2008 printed p40 image",
+            "finding": "Study reports Muslims in districts forming Indian Punjab 30% in 1931 to 1.75% in 1951; Hindus/Sikhs combined in Pakistani Punjab districts 21.7% to 0.16%.",
+            "limitation": "Published study using mapped census districts; underlying district crosswalk not replicated."
+          },
+          "source_locators": [
+            {
+              "id": "S20-06",
+              "url": "https://econweb.ucsd.edu/~prbharadwaj/index/Papers_files/Bharadwaj_Migration_EPW.pdf",
+              "title": "Bharadwaj, Khwaja and Mian, The Big March, EPW 30 Aug 2008"
+            }
+          ]
+        },
+        {
+          "id": "A20-09",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 168,
+            "version": "5.3",
+            "source_ids": [
+              "S20-06"
+            ],
+            "locator": "EPW p40 image, sections 1–2",
+            "finding": "Study reports 14.5 million in-migrants and estimates 17.9 million out-migrants using regional projections; difference 3.4 million unaccounted for.",
+            "limitation": "Not directly enumerated outflows, not a verified death count; assumptions and raw census data not replicated."
+          },
+          "source_locators": [
+            {
+              "id": "S20-06",
+              "url": "https://econweb.ucsd.edu/~prbharadwaj/index/Papers_files/Bharadwaj_Migration_EPW.pdf",
+              "title": "Bharadwaj, Khwaja and Mian, The Big March, EPW 30 Aug 2008"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "unharmonized_series",
+      "handling_rule": "Retain 3.8m and 3.982m variants; no exact cross-series decline.",
+      "resolution_requirements": "1941 original tables, district crosswalk, 1961 retrospective table image, 3.982m provenance.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-05",
+      "original_record": {
+        "id": "C95-05",
+        "topic": "Pakistan 1951–61 and 1998",
+        "observed": "1.58 vs 1.60%; 1998 1.85% disputed; Visaria exclusions.",
+        "action": "Original numerator/denominator and source footnotes; preserve variants.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7a_Demographic_Evidence_Overlay.json",
+          "sha": "dd68791ef755001d2d6aef97466c24342fae6508",
+          "record": {
+            "id": "C95-05",
+            "status": "partial_denominator_and_category_strengthened",
+            "finding": "Rounded 1951 combined count 531,000 / 33,703,800 (handover/retrospective approximate denominator) ~1.58%; 1961 share 0.48+0.97=1.45%. Visaria restricted subset different (0.530m/31.061m ~1.71%, 0.622m/39.442m ~1.58%). PBS undated table 1.60% Hindu Jati + 0.25% SC=1.85%, secondary 1998 attribution; original dated count table and 1.60% 1951 variant still open.",
+            "existing_answer_ids": [
+              "A20-07",
+              "A20-06"
+            ],
+            "source_ids": [
+              "S97A-03",
+              "S97A-04",
+              "S97A-05",
+              "S97A-06",
+              "S97A-08"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97A-03",
+              "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf",
+              "locator": "Statements 2.18–2.20 and notes II-25; table 3 religion"
+            },
+            {
+              "id": "S97A-04",
+              "url": "https://www.mappilaheritagelibrary.com/wp-content/uploads/2018/10/Migration-Between-India-and-Pakistan-1951-61.pdf",
+              "locator": "printed p331 Table 5 and notes"
+            },
+            {
+              "id": "S97A-05",
+              "url": "https://www.pbs.gov.pk/sites/default/files/tables/population/POPULATION%20BY%20RELIGION.pdf",
+              "locator": "national row p1"
+            },
+            {
+              "id": "S97A-06",
+              "url": "https://indianexpress.com/article/india/2-yrs-after-it-counted-population-pakistan-silent-on-minority-numbers-6203547/",
+              "locator": "1998 census figures"
+            },
+            {
+              "id": "S97A-08",
+              "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/National-Census-Report-2023-1.pdf",
+              "locator": "4.1.1–4.1.2, Table 4.1, Table 4.13 and adjacent text"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+          "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf",
+          "record": {
+            "id": "C95-05",
+            "status": "partial_denominator_and_category_strengthened",
+            "finding": "Rounded 1951 combined count 531,000 / 33,703,800 (handover/retrospective approximate denominator) ~1.58%; 1961 share 0.48+0.97=1.45%. Visaria restricted subset different (0.530m/31.061m ~1.71%, 0.622m/39.442m ~1.58%). PBS undated table 1.60% Hindu Jati + 0.25% SC=1.85%, secondary 1998 attribution; original dated count table and 1.60% 1951 variant still open.",
+            "existing_answer_ids": [
+              "A20-07",
+              "A20-06"
+            ],
+            "source_ids": [
+              "S97A-03",
+              "S97A-04",
+              "S97A-05",
+              "S97A-06",
+              "S97A-08"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-07",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 304,
+            "version": "6.3",
+            "source_ids": [
+              "S63-03"
+            ],
+            "locator": "1951 census East Bengal volume, chapter I paragraph 1.1",
+            "finding": "Original census volume expressly covers East Pakistan as a province of 1951 Pakistan; directly comparing historical united-country shares with present Pakistan is geographically inconsistent.",
+            "limitation": "Screenshot failed; extracted primary text only. Exact boundary crosswalk not constructed."
+          },
+          "source_locators": [
+            {
+              "id": "S63-03",
+              "url": "https://censusindia.gov.in/nada/index.php/catalog/30008/download/33189/1370_1951_REP.pdf",
+              "title": "First Census Report of Pakistan 1951, East Bengal volume 3, Census India archive"
+            }
+          ]
+        },
+        {
+          "id": "A20-06",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 166,
+            "version": "5.3",
+            "source_ids": [
+              "S53-01"
+            ],
+            "locator": "BBS historical counts and demographic accounting distinction",
+            "finding": "A religious population share depends on total population and components of change; alone it does not quantify persecution.",
+            "limitation": "No causal decomposition or migration/violence prevalence estimated; compare like-for-like categories."
+          },
+          "source_locators": [
+            {
+              "id": "S53-01",
+              "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+              "title": "Bangladesh BBS Population and Housing Census 2022 National Report Volume I, alternate official copy"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "unharmonized_denominators",
+      "handling_rule": "Keep Visaria restricted subset and national counts distinct; dated 1998 table unestablished.",
+      "resolution_requirements": "Original dated 1951/1961/1998 tables, inclusion notes and trace 1.60% variant.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-06",
+      "original_record": {
+        "id": "C95-06",
+        "topic": "IHL 2024/25 target counts",
+        "observed": "MR p10 marks 1147/1289 pending; A26-02 has inclusive count partitions with original image checks.",
+        "action": "Retain stronger baseline scoped review, not a new independent verification; 2023 target scope differs.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": null,
+      "canonical_answer_context": [
+        {
+          "id": "A26-02",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 355,
+            "version": "6.7",
+            "source_ids": [
+              "S67-01",
+              "S67-02"
+            ],
+            "locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks; Printed pp4,46; indexes6,48 images",
+            "finding": "2025 partition 1156 Muslim-only, 29 Christian-only, 133 both; 1289+162−133=1318. 2024 partition 1050,18,97; 1147+115−97=1165.",
+            "limitation": "Within each report's classification only; event-level records not independently deduplicated."
+          },
+          "source_locators": [
+            {
+              "id": "S67-01",
+              "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+              "title": "IHL Hate Speech Events in India, Report 2025"
+            },
+            {
+              "id": "S67-02",
+              "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+              "title": "IHL Hate Speech Events in India, Report 2024"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "canonical_scope_retained",
+      "handling_rule": "Retain A26-02 scoped inclusive-count partitions; no fresh revisit; 2023 scope differs.",
+      "resolution_requirements": "Publisher originals, target partitions, event roster overlap, harmonization and independent review.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-07",
+      "original_record": {
+        "id": "C95-07",
+        "topic": "Pakistan conversion reports",
+        "observed": "MR p4: 47 vs 52 Hindu victims in 2024; provisional cumulative sum.",
+        "action": "Case-level records and overlap audit, reported allegations vs adjudicated conversion.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+          "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f",
+          "record": {
+            "id": "C95-07",
+            "status": "scope_distinguished_internal_row_discrepancy_open",
+            "finding": "47 is narrower Hindu abduction/forced-conversion column; 52 is printed broader total. Extracted rows 47+6=53 vs 52 and 21+9=30 vs 31. Both aggregate columns sum to 83. Printed 52/31 repeated in Table 11 and EUAA; no silent repair. Table screenshots failed. Obtain scan and case-level clarification from CSJ.",
+            "parent_ids": [
+              "INT95-MR-014",
+              "INT95-MR-015",
+              "INT95-MR-016"
+            ],
+            "existing_answer_ids": [
+              "A35-02",
+              "A36-24"
+            ],
+            "source_ids": [
+              "S97B-02",
+              "S97B-03",
+              "S97B-04",
+              "S97B-05",
+              "S97B-10"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97B-02",
+              "url": "https://csjpak.org/human-rights-observer-newsletter/Human-Rights-Observer-2025.pdf#page=18"
+            },
+            {
+              "id": "S97B-03",
+              "url": "https://www.csw.org.uk/reports/general-briefing-pakistan-6905/"
+            },
+            {
+              "id": "S97B-04",
+              "url": "https://www.gov.uk/government/publications/pakistan-country-policy-and-information-notes/country-policy-and-information-note-christians-and-christian-converts-pakistan-july-2026-accessible"
+            },
+            {
+              "id": "S97B-05",
+              "url": "https://dip-aws.euaa.europa.eu/pakistan-country-focus/613-individuals-perceived-transgressing-religious-and-moral-codes"
+            },
+            {
+              "id": "S97B-10",
+              "url": "https://www.euaa-preprod-aws.euaa.europa.eu/pakistan-country-focus/612-religious-minorities"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A35-02",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 247,
+            "version": "5.8",
+            "source_ids": [
+              "S35-01",
+              "S35-02"
+            ],
+            "locator": "Same page and Indian Express 11 Dec 2014 article",
+            "finding": "200 persons and 57 families are different units and potentially overlapping reports; cannot sum.",
+            "limitation": "No participant roster, consent or durable conversion verification."
+          },
+          "source_locators": [
+            {
+              "id": "S35-01",
+              "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs",
+              "title": "Lok Sabha, 11 December 2014"
+            },
+            {
+              "id": "S35-02",
+              "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+              "title": "Indian Express, Agra conversion campaign, 11 Dec 2014"
+            }
+          ]
+        },
+        {
+          "id": "A36-24",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 275,
+            "version": "5.9",
+            "source_ids": [
+              "S36-32"
+            ],
+            "locator": "Quint 24 Nov 2022 report opening",
+            "finding": "Publisher documents unrelated media given communal framing after a murder case; single case cannot establish community-wide pattern.",
+            "limitation": "No population denominator, representative sample or causal estimate."
+          },
+          "source_locators": [
+            {
+              "id": "S36-32",
+              "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+              "title": "The Quint, 24 Nov 2022, communal misinformation after murder case"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "internal_row_conflict_open",
+      "handling_rule": "Keep narrow vs broad categories and printed totals; no repair or independent count from same-lineage EUAA.",
+      "resolution_requirements": "Original CSJ Table 7 image, case roster and publisher clarification.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-08",
+      "original_record": {
+        "id": "C95-08",
+        "topic": "Bangladesh police/NGO",
+        "observed": "MR p5: 522 NGO reports vs 645 police-reviewed/71 classified communal.",
+        "action": "Different universes until matched; multiple motives, no intent inference.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+          "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f",
+          "record": {
+            "id": "C95-08",
+            "status": "competing_classifications_confirmed_overlap_unknown",
+            "finding": "NGO publisher confirms at least 522, BSS reproduces police 645 with 71 communal and 574 non-communal. NGO challenges official classification; media-derived collection and police record review differ. No matched roster, no estimate of false positives, undercount or motives. 71/645=11.01% of police universe only.",
+            "parent_ids": [
+              "INT95-MR-026"
+            ],
+            "existing_answer_ids": [
+              "A37-24",
+              "A37-25"
+            ],
+            "source_ids": [
+              "S97B-06",
+              "S97B-07",
+              "S97B-08",
+              "S97B-09"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97B-06",
+              "url": "https://www.bhbcop.org/publications/reports/1770032053007"
+            },
+            {
+              "id": "S97B-07",
+              "url": "https://www.bssnews.net/news-flash/352571"
+            },
+            {
+              "id": "S97B-08",
+              "url": "https://www.dhakatribune.com/bangladesh/402143/522-communal-attacks-in-2025-not-71-says"
+            },
+            {
+              "id": "S97B-09",
+              "url": "https://www.tbsnews.net/bangladesh/crime/most-645-incidents-involving-minorities-last-year-were-criminal-nature-not-communal"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A37-24",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 390,
+            "version": "7.0",
+            "source_ids": [
+              "S70-04"
+            ],
+            "locator": "Printed pp55–56, paras228–237, PDF indexes63,64 visually checked",
+            "finding": "OHCHR reports attacks against Hindu property and religious sites, and describes violence against Ahmadiyya Muslims and vulnerability of indigenous communities.",
+            "limitation": "Fact-finding report with stated evidentiary constraints, not a complete incident census or judicial finding."
+          },
+          "source_locators": [
+            {
+              "id": "S70-04",
+              "url": "https://wapsphp.test.ohchr.un-icc.cloud/sites/default/files/documents/countries/bangladesh/ohchr-fftb-hr-violations-bd.pdf",
+              "title": "OHCHR, Bangladesh July–August 2024 fact-finding, 12 Feb 2025"
+            }
+          ]
+        },
+        {
+          "id": "A37-25",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 391,
+            "version": "7.0",
+            "source_ids": [
+              "S70-04"
+            ],
+            "locator": "Printed pp55–56, paras228–237, PDF indexes63,64 visually checked",
+            "finding": "Paragraph230 describes intersecting religious, ethnic, political, land-related and interpersonal motives; para234 records both reported party-linked attackers and condemnation/protection efforts by party actors.",
+            "limitation": "No universal motive or collective attribution established; preserve case-specific uncertainty."
+          },
+          "source_locators": [
+            {
+              "id": "S70-04",
+              "url": "https://wapsphp.test.ohchr.un-icc.cloud/sites/default/files/documents/countries/bangladesh/ohchr-fftb-hr-violations-bd.pdf",
+              "title": "OHCHR, Bangladesh July–August 2024 fact-finding, 12 Feb 2025"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "different_universes_overlap_unknown",
+      "handling_rule": "Police and NGO universes distinct; police proportion only; no error rate or motive inferred.",
+      "resolution_requirements": "Original police classification and NGO roster, ID match and motive criteria.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-09",
+      "original_record": {
+        "id": "C95-09",
+        "topic": "APCR reporting window",
+        "observed": "MR p4–5 describes Jan–Sep; source locator filename includes Jun-Sep.",
+        "action": "Inspect original report cover and annex scope; filename is clue, not proof of inconsistency.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+          "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f",
+          "record": {
+            "id": "C95-09",
+            "status": "reporting_window_confirmed_document_level",
+            "finding": "Cover and pp2,26 visually checked: Jan–Sep, despite filename Jun-Sep. 322 records; 307/14/1 exclusive target partition, 108/97/117 FIR status partition. 40 reported FIRs against victims, denominator 108 incident records with FIR; not a conviction rate. Source scope is Muslim and Christian cases only. Case-level duplication and legal adjudication unverified.",
+            "parent_ids": [
+              "INT95-MR-020",
+              "INT95-MR-023",
+              "INT95-MR-024"
+            ],
+            "existing_answer_ids": [
+              "A26-02",
+              "A29-09",
+              "A38-06"
+            ],
+            "source_ids": [
+              "S97B-01"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false
+          },
+          "source_locators": [
+            {
+              "id": "S97B-01",
+              "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b10_Minority_Incident_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A26-02",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 355,
+            "version": "6.7",
+            "source_ids": [
+              "S67-01",
+              "S67-02"
+            ],
+            "locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks; Printed pp4,46; indexes6,48 images",
+            "finding": "2025 partition 1156 Muslim-only, 29 Christian-only, 133 both; 1289+162−133=1318. 2024 partition 1050,18,97; 1147+115−97=1165.",
+            "limitation": "Within each report's classification only; event-level records not independently deduplicated."
+          },
+          "source_locators": [
+            {
+              "id": "S67-01",
+              "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+              "title": "IHL Hate Speech Events in India, Report 2025"
+            },
+            {
+              "id": "S67-02",
+              "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+              "title": "IHL Hate Speech Events in India, Report 2024"
+            }
+          ]
+        },
+        {
+          "id": "A29-09",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 360,
+            "version": "6.7",
+            "source_ids": [
+              "S67-01",
+              "S67-04"
+            ],
+            "locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks; Release body, verified subset and incident types",
+            "finding": "EFI reports 747 corroborated incidents selected from over 915 received reports, including intimidation, discrimination, violence and other interference. IHL counts monitored in-person speech events. Totals cannot be summed as unique events.",
+            "limitation": "EFI release only; full report and cross-dataset event linkage not examined."
+          },
+          "source_locators": [
+            {
+              "id": "S67-01",
+              "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+              "title": "IHL Hate Speech Events in India, Report 2025"
+            },
+            {
+              "id": "S67-04",
+              "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+              "title": "EFI Religious Liberty Commission 2025 report release, 24 March 2026"
+            }
+          ]
+        },
+        {
+          "id": "A38-06",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 337,
+            "version": "6.5",
+            "source_ids": [
+              "S65-02"
+            ],
+            "locator": "p10 para13",
+            "finding": "A direction to register an FIR is not a conviction or finding of criminal guilt.",
+            "limitation": "Specific minister-related direction not reviewed this phase; general procedural principle only."
+          },
+          "source_locators": [
+            {
+              "id": "S65-02",
+              "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+              "title": "Supreme Court, Satender Kumar Antil v CBI, 11 July 2022"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "document_window_confirmed_case_audit_open",
+      "handling_rule": "Jan–Sep report scope from prior images; filename not authority. FIR not conviction.",
+      "resolution_requirements": "Case roster, deduplication, legal outcomes and independent review.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-10",
+      "original_record": {
+        "id": "C95-10",
+        "topic": "UAPA aggregates",
+        "observed": "A24-10: 2014–22 cases; LG p6: 2014–24 cases/persons.",
+        "action": "Keep vintages and units; use completed cohorts; do not overwrite older observation.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+          "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9",
+          "record": {
+            "id": "C95-10",
+            "status": "periods_and_units_distinguished_primary_newer_tables_pending",
+            "finding": "Existing 2014–22 8719 cases/222 convicted cases retained; 2014–23 Article14 and 2014–24 HRW secondary national flows, not matched cohorts; no subtraction to infer exact new convictions or pending totals."
+          },
+          "source_locators": [
+            {
+              "id": "S97J-01",
+              "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/1/a1967-37.pdf",
+              "locator": "ss3,4,6,15,16,18,35,36; amendment notes; extracted text, screenshot indexes6,11,18 failed"
+            },
+            {
+              "id": "S97J-02",
+              "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+              "locator": "Article 20(1); indexed passage only, not full document"
+            },
+            {
+              "id": "S97J-03",
+              "url": "https://tribe.article-14.com/post/india-s-terrorism-law-weaponised-against-muslims-under-bjp-in-karnataka-new-research-shows--69800598c5e4f",
+              "locator": "paragraphs on sample and findings, lines26–59"
+            },
+            {
+              "id": "S97J-04",
+              "url": "https://www.hrw.org/report/2026/11/23/so-whats-this-democracy-were-talking-about/modis-authoritarian-playbook-in-india",
+              "locator": "indexed paragraphs on national UAPA counts; direct find failed; NCRB underlying tables not acquired"
+            },
+            {
+              "id": "S97J-05",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883063&lang=2&reg=48",
+              "locator": "indexed answer on religion-wise data; direct open failed"
+            },
+            {
+              "id": "S97J-06",
+              "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2014-pdfs/ls-180214/3981.pdf",
+              "locator": "reply d/e p2, a/b p1; annex headings contain 18.12.2014 variant; screenshot index1 failed"
+            },
+            {
+              "id": "S97J-07",
+              "url": "https://sansad.in/getFile/loksabhaquestions/annex/173/AU1887.pdf?source=pqals",
+              "locator": "reply a–f and annex; extracted indexes0,2,3; screenshot index0 failed"
+            },
+            {
+              "id": "S97J-08",
+              "url": "https://indianexpress.com/article/india/no-maharashtra-proposal-to-ban-sanatan-sanstha-mos-hansraj-gangaram-ahir-5327986/",
+              "locator": "indexed account, no fresh proposal; distinct earlier submissions reported"
+            },
+            {
+              "id": "S97J-09",
+              "url": "https://www.indiatoday.in/india/story/hindu-right-wing-organisations-sanathan-sanstha-hindu-janajagruti-samiti-asaduddin-owaisi-sanatan-sanstha-ban-sanathan-sanstha-ban-hindu-janajagruti-samiti-cent-1555872-2019-06-25",
+              "locator": "indexed account of June answer and Dec2018 CM statement, original legislative records not acquired"
+            },
+            {
+              "id": "S97J-10",
+              "url": "https://www.mha.gov.in/counter-terrorism-counter-radicalization-division",
+              "locator": "indexed listing and PFI notification link; full dated First Schedule snapshot not checked"
+            },
+            {
+              "id": "S97J-11",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2000361&lang=2&reg=48",
+              "locator": "indexed announcement five-year extension section3(1)"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A24-10",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 118,
+            "version": "4.8",
+            "source_ids": [
+              "S24-13"
+            ],
+            "locator": "LS2376 Annexure II p4 image",
+            "finding": "8719 registered,567 acquitted,222 convicted cases in 2014–22.",
+            "limitation": "Cases not persons; not matched cohorts."
+          },
+          "source_locators": [
+            {
+              "id": "S24-13",
+              "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps",
+              "title": "Lok Sabha USQ 2376, 6 August 2024, MHA"
+            }
+          ]
+        },
+        {
+          "id": "A24-11",
+          "review_status": "methodological_review_only",
+          "latest_review": {
+            "event_index": 119,
+            "version": "4.8",
+            "source_ids": [
+              "S24-13"
+            ],
+            "locator": "Annexure II headings and arithmetic",
+            "finding": "222/8719=2.5462% is a ratio of period flows, not final cohort conviction rate.",
+            "limitation": "No cohort linkage or all disposal statuses; do not infer pending count by subtraction."
+          },
+          "source_locators": [
+            {
+              "id": "S24-13",
+              "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps",
+              "title": "Lok Sabha USQ 2376, 6 August 2024, MHA"
+            }
+          ]
+        },
+        {
+          "id": "A24-12",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 120,
+            "version": "4.8",
+            "source_ids": [
+              "S24-13"
+            ],
+            "locator": "Annexure II p4 image",
+            "finding": "No religion field in UAPA table.",
+            "limitation": "No religious inference or presumption of guilt."
+          },
+          "source_locators": [
+            {
+              "id": "S24-13",
+              "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps",
+              "title": "Lok Sabha USQ 2376, 6 August 2024, MHA"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "periods_units_distinguished",
+      "handling_rule": "Keep older case flows and newer secondary cases/persons separate; no final cohort rate.",
+      "resolution_requirements": "Annual NCRB primary tables, full reports and matched completed cohorts.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-11",
+      "original_record": {
+        "id": "C95-11",
+        "topic": "India 1941–51 Muslim reconstruction",
+        "observed": "PT p5 retains two alternative reconstructed count series.",
+        "action": "Original IIPS tables and historical geography; no merged series.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "canonical_answer_context": [
+        {
+          "id": "A20-09",
+          "review_status": "supported_with_scope",
+          "latest_review": {
+            "event_index": 168,
+            "version": "5.3",
+            "source_ids": [
+              "S20-06"
+            ],
+            "locator": "EPW p40 image, sections 1–2",
+            "finding": "Study reports 14.5 million in-migrants and estimates 17.9 million out-migrants using regional projections; difference 3.4 million unaccounted for.",
+            "limitation": "Not directly enumerated outflows, not a verified death count; assumptions and raw census data not replicated."
+          },
+          "source_locators": [
+            {
+              "id": "S20-06",
+              "url": "https://econweb.ucsd.edu/~prbharadwaj/index/Papers_files/Bharadwaj_Migration_EPW.pdf",
+              "title": "Bharadwaj, Khwaja and Mian, The Big March, EPW 30 Aug 2008"
+            }
+          ]
+        }
+      ],
+      "additional_intake_context": {
+        "parent": {
+          "id": "INT95-PT-023",
+          "document": "PT",
+          "page": 5,
+          "claim_or_question": "India Muslim population 1941–51 reconstruction",
+          "disposition": "conflict",
+          "baseline_answer_candidates": [
+            "A20-09"
+          ],
+          "action": "42.4m to 35.4m vs alternate 42.6m to 37.7m; IIPS and geography audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "counts_as_new_incident": false,
+          "verification": "intake_only"
+        },
+        "atomic_candidates": [
+          {
+            "id": "OBS96-0130",
+            "parent_ids": [
+              "INT95-PT-023"
+            ],
+            "document": "PT",
+            "page": 5,
+            "metric": "reconstructed population",
+            "geography": "India as reconstructed",
+            "period": "1941",
+            "category": "Muslim",
+            "value": 42.4,
+            "unit": "million persons",
+            "source_refs": [
+              "PT:S16"
+            ],
+            "source_status": "partial_secondary_support",
+            "scope_note": "Alternative reconstruction not harmonized.",
+            "baseline_answer_candidates": [
+              "A20-09"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false,
+            "count_as_new_incident": false
+          },
+          {
+            "id": "OBS96-0131",
+            "parent_ids": [
+              "INT95-PT-023"
+            ],
+            "document": "PT",
+            "page": 5,
+            "metric": "reconstructed population",
+            "geography": "India as reconstructed",
+            "period": "1951",
+            "category": "Muslim",
+            "value": 35.4,
+            "unit": "million persons",
+            "source_refs": [
+              "PT:S16"
+            ],
+            "source_status": "partial_secondary_support",
+            "scope_note": "Alternative reconstruction not harmonized.",
+            "baseline_answer_candidates": [
+              "A20-09"
+            ],
+            "publication_allowed": false,
+            "independent_approved": false,
+            "count_as_new_incident": false
+          }
+        ]
+      },
+      "additional_reconciliation": null,
+      "disposition": "original_reconstruction_not_reopened",
+      "handling_rule": "Retain 42.4m→35.4m and 42.6m→37.7m intake variants; no average or inferred loss.",
+      "resolution_requirements": "Original IIPS and alternative reconstruction sources, boundaries, adjustment methods.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-12",
+      "original_record": {
+        "id": "C95-12",
+        "topic": "LWE revisions",
+        "observed": "TR p5: 374 vs 375; 2023 earlier 485 vs 486.",
+        "action": "Official replies, scope and revision history; preserve both versions.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+          "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75",
+          "record": {
+            "id": "C95-12",
+            "status": "both_2024_versions_confirmed_2023_earlier_indexed_reason_unknown",
+            "finding": "2023 earlier indexed 485 vs later 486; 2024 April 374 vs July 375; no revision explanation; retain versions"
+          },
+          "source_locators": [
+            {
+              "id": "S97G-01",
+              "url": "https://www.start.umd.edu/gtd-faqs",
+              "locator": "sections on 1993, end of collection, inclusion, redistribution"
+            },
+            {
+              "id": "S97G-02",
+              "url": "https://www.start.umd.edu/download-global-terrorism-database",
+              "locator": "download list, 1970–2020 and Jan–Jun 2021"
+            },
+            {
+              "id": "S97G-03",
+              "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+              "locator": "printed pp2,16,85; PDF indexes3,17,86 visually checked; p1 source statement extracted"
+            },
+            {
+              "id": "S97G-04",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202024%20-%20Executive%20Summary%20-%20EN.pdf",
+              "locator": "printed p2, index1 visually checked; residual 2 other/unspecified not directly labeled here"
+            },
+            {
+              "id": "S97G-05",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202025%20-%20Summary%20-%20EN.pdf",
+              "locator": "printed p2, index1 visually checked"
+            },
+            {
+              "id": "S97G-06",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026.pdf",
+              "locator": "printed pp6,18–21 extracted; p19 index18 visually checked"
+            },
+            {
+              "id": "S97G-07",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247663&lang=2&reg=48",
+              "locator": "Annexure I national totals; Annexure II Bihar distinct"
+            },
+            {
+              "id": "S97G-08",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291043&lang=1&reg=1",
+              "locator": "Annexure I total row; cutoff per incoming handover 21 July not separately confirmed this batch"
+            },
+            {
+              "id": "S97G-09",
+              "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2115170&lang=2&reg=48",
+              "locator": "indexed national total row 2019–24; full body not opened"
+            },
+            {
+              "id": "S97G-10",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003497&lang=2&reg=48",
+              "locator": "CID J&K table, terrorist-initiated incidents, 2019–23"
+            },
+            {
+              "id": "S97G-11",
+              "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154680&lang=1&reg=44",
+              "locator": "sections Article 370 and LWE; 2018/2024 endpoints"
+            },
+            {
+              "id": "S97G-12",
+              "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158949&id=158949&lang=1&reg=1",
+              "locator": "J&K 2018 and 2025 endpoints"
+            },
+            {
+              "id": "S97G-13",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/joes.12494",
+              "locator": "2023 Journal of Economic Surveys 37(2),271–301; full text inaccessible, Table 2 intake-only"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json",
+          "sha": "3074c353462b25bfe5f8fd3e654c37f9a6e7daed",
+          "record": {
+            "id": "C95-12",
+            "status": "both_2024_versions_confirmed_2023_earlier_indexed_reason_unknown",
+            "finding": "2023 earlier indexed 485 vs later 486; 2024 April 374 vs July 375; no revision explanation; retain versions"
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json",
+      "canonical_answer_context": [],
+      "additional_intake_context": null,
+      "additional_reconciliation": {
+        "conflict_id": "C95-12",
+        "status": "both_publication_versions_text_verified_arithmetic_clue_reason_unknown",
+        "earlier": {
+          "publication": "2025-03-26",
+          "source_id": "S97G-09",
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "printed_totals": [
+            501,
+            470,
+            361,
+            413,
+            485,
+            374
+          ],
+          "computed_state_sums": [
+            501,
+            470,
+            361,
+            413,
+            486,
+            374
+          ]
+        },
+        "later": {
+          "publication": "2026-07-29",
+          "source_id": "S97G-08",
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "printed_totals": [
+            361,
+            413,
+            486,
+            375,
+            234,
+            33
+          ],
+          "computed_state_sums": [
+            361,
+            413,
+            486,
+            375,
+            234,
+            33
+          ],
+          "cutoff_2026": "2026-07-21"
+        },
+        "note": "Earlier 2023 national printed total 485 conflicts with its state sum 486; April/July 2026 print 486. Earlier 2024 total 374 and July 375 difference is localized to Chhattisgarh 267 vs268 in the state tables, but correction/reclassification reason unconfirmed. Do not silently replace historical totals."
+      },
+      "disposition": "publication_variants_open",
+      "handling_rule": "Retain 2023 printed vs state sum and 2024 variants; partial-year cutoffs not equivalent.",
+      "resolution_requirements": "Official revision/erratum, exact state tables and independent comparison.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-13",
+      "original_record": {
+        "id": "C95-13",
+        "topic": "Listing proposal history",
+        "observed": "LG p8: apparently conflicting official/public statements about proposals.",
+        "action": "Identify proposal ID, submission dates, decision and jurisdiction; no assumption of suppression.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+          "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9",
+          "record": {
+            "id": "C95-13",
+            "status": "2014_receipt_confirmed_text_later_proposals_unmatched",
+            "finding": "Original 18 Feb 2014 reply explicitly acknowledges proposals and states material not conclusive. 2018–19 reports differ in fresh/earlier scope; original submissions, decisions and IDs needed. No proof of political suppression or equivalent group evidence."
+          },
+          "source_locators": [
+            {
+              "id": "S97J-01",
+              "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/1/a1967-37.pdf",
+              "locator": "ss3,4,6,15,16,18,35,36; amendment notes; extracted text, screenshot indexes6,11,18 failed"
+            },
+            {
+              "id": "S97J-02",
+              "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+              "locator": "Article 20(1); indexed passage only, not full document"
+            },
+            {
+              "id": "S97J-03",
+              "url": "https://tribe.article-14.com/post/india-s-terrorism-law-weaponised-against-muslims-under-bjp-in-karnataka-new-research-shows--69800598c5e4f",
+              "locator": "paragraphs on sample and findings, lines26–59"
+            },
+            {
+              "id": "S97J-04",
+              "url": "https://www.hrw.org/report/2026/11/23/so-whats-this-democracy-were-talking-about/modis-authoritarian-playbook-in-india",
+              "locator": "indexed paragraphs on national UAPA counts; direct find failed; NCRB underlying tables not acquired"
+            },
+            {
+              "id": "S97J-05",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883063&lang=2&reg=48",
+              "locator": "indexed answer on religion-wise data; direct open failed"
+            },
+            {
+              "id": "S97J-06",
+              "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2014-pdfs/ls-180214/3981.pdf",
+              "locator": "reply d/e p2, a/b p1; annex headings contain 18.12.2014 variant; screenshot index1 failed"
+            },
+            {
+              "id": "S97J-07",
+              "url": "https://sansad.in/getFile/loksabhaquestions/annex/173/AU1887.pdf?source=pqals",
+              "locator": "reply a–f and annex; extracted indexes0,2,3; screenshot index0 failed"
+            },
+            {
+              "id": "S97J-08",
+              "url": "https://indianexpress.com/article/india/no-maharashtra-proposal-to-ban-sanatan-sanstha-mos-hansraj-gangaram-ahir-5327986/",
+              "locator": "indexed account, no fresh proposal; distinct earlier submissions reported"
+            },
+            {
+              "id": "S97J-09",
+              "url": "https://www.indiatoday.in/india/story/hindu-right-wing-organisations-sanathan-sanstha-hindu-janajagruti-samiti-asaduddin-owaisi-sanatan-sanstha-ban-sanathan-sanstha-ban-hindu-janajagruti-samiti-cent-1555872-2019-06-25",
+              "locator": "indexed account of June answer and Dec2018 CM statement, original legislative records not acquired"
+            },
+            {
+              "id": "S97J-10",
+              "url": "https://www.mha.gov.in/counter-terrorism-counter-radicalization-division",
+              "locator": "indexed listing and PFI notification link; full dated First Schedule snapshot not checked"
+            },
+            {
+              "id": "S97J-11",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2000361&lang=2&reg=48",
+              "locator": "indexed announcement five-year extension section3(1)"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b2b_Statutory_Parliamentary_Anchor_Register.json",
+      "canonical_answer_context": [],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "proposal_receipt_later_provenance_open",
+      "handling_rule": "Distinguish 2014 receipt and stated insufficiency from later fresh/earlier proposal claims; no suppression inference.",
+      "resolution_requirements": "2018–19 originals, proposal IDs, dates and decisions; annexure header date and scope.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-14",
+      "original_record": {
+        "id": "C95-14",
+        "topic": "SHI/GRI and GTI",
+        "observed": "MR p6 and TR p3/9: distinct index scales and definitions.",
+        "action": "Never convert to population rate or create combined discrimination/terror ranking.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+          "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75",
+          "record": {
+            "id": "C95-14",
+            "status": "methodology_distinguished",
+            "finding": "GTI weighted impact vs SHI/GRI separately coded indices; no pooled score or population rate"
+          },
+          "source_locators": [
+            {
+              "id": "S97G-01",
+              "url": "https://www.start.umd.edu/gtd-faqs",
+              "locator": "sections on 1993, end of collection, inclusion, redistribution"
+            },
+            {
+              "id": "S97G-02",
+              "url": "https://www.start.umd.edu/download-global-terrorism-database",
+              "locator": "download list, 1970–2020 and Jan–Jun 2021"
+            },
+            {
+              "id": "S97G-03",
+              "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+              "locator": "printed pp2,16,85; PDF indexes3,17,86 visually checked; p1 source statement extracted"
+            },
+            {
+              "id": "S97G-04",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202024%20-%20Executive%20Summary%20-%20EN.pdf",
+              "locator": "printed p2, index1 visually checked; residual 2 other/unspecified not directly labeled here"
+            },
+            {
+              "id": "S97G-05",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/TE-SAT%202025%20-%20Summary%20-%20EN.pdf",
+              "locator": "printed p2, index1 visually checked"
+            },
+            {
+              "id": "S97G-06",
+              "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-TE-SAT-2026.pdf",
+              "locator": "printed pp6,18–21 extracted; p19 index18 visually checked"
+            },
+            {
+              "id": "S97G-07",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247663&lang=2&reg=48",
+              "locator": "Annexure I national totals; Annexure II Bihar distinct"
+            },
+            {
+              "id": "S97G-08",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291043&lang=1&reg=1",
+              "locator": "Annexure I total row; cutoff per incoming handover 21 July not separately confirmed this batch"
+            },
+            {
+              "id": "S97G-09",
+              "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2115170&lang=2&reg=48",
+              "locator": "indexed national total row 2019–24; full body not opened"
+            },
+            {
+              "id": "S97G-10",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003497&lang=2&reg=48",
+              "locator": "CID J&K table, terrorist-initiated incidents, 2019–23"
+            },
+            {
+              "id": "S97G-11",
+              "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154680&lang=1&reg=44",
+              "locator": "sections Article 370 and LWE; 2018/2024 endpoints"
+            },
+            {
+              "id": "S97G-12",
+              "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158949&id=158949&lang=1&reg=1",
+              "locator": "J&K 2018 and 2025 endpoints"
+            },
+            {
+              "id": "S97G-13",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/joes.12494",
+              "locator": "2023 Journal of Economic Surveys 37(2),271–301; full text inaccessible, Table 2 intake-only"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [
+        {
+          "path": "docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json",
+          "sha": "3074c353462b25bfe5f8fd3e654c37f9a6e7daed",
+          "record": {
+            "id": "C95-14",
+            "status": "methodology_distinguished",
+            "finding": "GTI weighted impact vs SHI/GRI separately coded indices; no pooled score or population rate"
+          }
+        }
+      ],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json",
+      "canonical_answer_context": [],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "methodology_guard",
+      "handling_rule": "SHI/GRI and GTI separate; no pooled score or population rate.",
+      "resolution_requirements": "Codebooks, exact vintages and correction notes; independent methodology review.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-15",
+      "original_record": {
+        "id": "C95-15",
+        "topic": "US media study vs India",
+        "observed": "TR p4/8: US adjusted coverage finding does not establish India rate or intent.",
+        "action": "Separate population, sample and method; India replication required.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "prior_updates": [
+        {
+          "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+          "sha": "534cb7eac85333413915dcabe04c091f9b5570c9",
+          "record": {
+            "id": "C95-15",
+            "status": "revisited_scope_confirmed_india_pending",
+            "finding": "US 357% adjusted coverage effect applies to grouped episodes in historical sampled outlets; not India or universal intent"
+          },
+          "source_locators": [
+            {
+              "id": "S97H-01",
+              "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+              "locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed"
+            },
+            {
+              "id": "S97H-02",
+              "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+              "locator": "paras 30–37 in extracted web text"
+            },
+            {
+              "id": "S97H-03",
+              "url": "https://erinmkearns.com/uploads/2/4/5/5/24559611/9._kearns_betus___lemieux_2019.jq.pdf",
+              "locator": "DOI 10.1080/07418825.2018.1524507; online 2019; printed pp8–13, Methods, Tables 1–3; text checked, PDF indexes11,12 screenshots failed"
+            },
+            {
+              "id": "S97H-04",
+              "url": "https://digitalcommons.unomaha.edu/criminaljusticefacpub/114/",
+              "locator": "DOI 10.1177/0093650220971142; 30 Nov 2020 online; repository abstract only, manuscript retrieval failed"
+            },
+            {
+              "id": "S97H-05",
+              "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+              "locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication"
+            },
+            {
+              "id": "S97H-06",
+              "url": "https://www.start.umd.edu/pubs/START_IdeologicalMotivationsOfTerrorismInUS_Nov2017.pdf",
+              "locator": "printed pp1–2 extracted; screenshot index0 failed"
+            },
+            {
+              "id": "S97H-07",
+              "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf",
+              "locator": "printed pp4,22,32–33 (indexes5,23,33,34) visually checked; reuse S97G-03"
+            },
+            {
+              "id": "S97H-08",
+              "url": "https://www.csis.org/programs/warfare-irregular-threats-and-terrorism-program/us-terrorism-incidents-dataset",
+              "locator": "search-indexed dataset catalogue, newer version; no row-level acquisition"
+            }
+          ]
+        }
+      ],
+      "later_retained_conflicts": [],
+      "anchor_register_ref": "docs/PRAMAAN360_v9.8b4b_Comparative_Media_Anchor_Register.json",
+      "canonical_answer_context": [],
+      "additional_intake_context": null,
+      "additional_reconciliation": null,
+      "disposition": "india_replication_pending",
+      "handling_rule": "US grouped-episode expected article count effect not Indian magnitude or universal intent.",
+      "resolution_requirements": "Full manuscripts, permitted corpus, model replication and separate preregistered India study.",
+      "closed": false,
+      "independent_approved": false,
+      "canonical_promotion_allowed": false,
+      "publication_allowed": false
+    }
+  ],
+  "retained_gate_snapshot": {
+    "canonical_counts": {
+      "answers": 411,
+      "reviewed_unique": 411,
+      "review_events": 455,
+      "statuses": {
+        "supported_with_scope": 281,
+        "methodological_review_only": 69,
+        "insufficient_evidence": 2,
+        "partial_secondary_support": 59,
+        "unreviewed": 0,
+        "blocked_access": 0,
+        "revision_required": 0
+      },
+      "source_records": 718,
+      "normalized_http_locator_keys": 567,
+      "non_http_or_unparsed_records": 0,
+      "duplicate_locator_groups": 133,
+      "duplicate_locator_records": 284,
+      "excess_locator_records": 151,
+      "declared_related_edges": 171,
+      "documented_discrepancies": 19,
+      "evidence_records": 168,
+      "legacy_leads": 292,
+      "partial_leads": 277,
+      "unresolved_leads": 15,
+      "independent_approvals": 0,
+      "modules": 30,
+      "test_spec_refs": 355,
+      "synthetic_fixtures": 28,
+      "facebook_pages": 0,
+      "facebook_threads": 0,
+      "new_unique_reviews_since_v5": 265,
+      "review_events_since_v5": 308,
+      "non_scoped_answer_records": 130,
+      "new_unique_reviews_since_v6": 152,
+      "review_events_since_v6": 177,
+      "review_events_since_v74": 17,
+      "source_records_since_v74": 73,
+      "lead_searches_since_v74": 31,
+      "new_partial_lead_links_since_v74": 3,
+      "discrepancy_candidates_since_v80": 1,
+      "correction_actions_since_v80": 2,
+      "review_events_since_v80": 7,
+      "source_records_since_v80": 31,
+      "lead_searches_since_v80": 12,
+      "new_partial_lead_links_since_v80": 1,
+      "proposed_new_unexecuted_test_specs_since_v80": 29,
+      "legacy_evidence_missing_publication_flag": 59
+    },
+    "unapproved_parent_gaps": 326,
+    "original_social_research": {
+      "pages": 0,
+      "target_pages": 30,
+      "threads": 0,
+      "target_threads": 1500
+    }
+  },
+  "limitations": [
+    "Bounded internal triage only; no fresh external factual review or original handover images, raw data or independent adjudication. All 15 remain open for source acquisition or independent review. Analyst selected handling rules and split D into D.1–D.3. Later discrepancy and acquisition inventory remains pending. No release gate changed."
+  ],
+  "next": "v9.8D.2 — inventory later discrepancy/scope/refinement IDs from v9.7 and v9.8B/C registers, including text and nested fields; distinguish distinct conflicts from repeated references, then D.3 acquisition and gate reconciliation, then E."
+}

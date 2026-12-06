@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.3g | checkpoint CP-039.**
+**Checkpoint: 7 December 2026 IST | research v9.8D.1 | checkpoint CP-040.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -249,6 +249,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3g_Recruitment_Media_Claim_Mapping_Register.json): 54/54 H rows dispositioned; 326/326 cumulative, zero undispositioned, all 326 unapproved. 115 parent candidate links, 6 exact-value atomic candidates (three grouped-unit refinements), 147 narrative links, 19 answer context links; 20/20 executed checks. UNDP and GTI variants, media model distinctions, India unknown and acquisition gates retained.
 - **Next mandatory task: v9.8D** — contradiction and unresolved-gap reconciliation, then v9.8E eligibility and requirements reconciliation. v9.8C bounded disposition pass complete, not approved parent mapping or evidence verification. All original research, acquisition, independent-review and release gates retained. Consolidation blocked.
+
+## v9.8D.1 original conflict reconciliation checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json): 15/15 original conflicts dispositioned; 13 prior revisits, two without prior updates, 0 closed or approved. 12/12 executed checks. C95-06 stronger canonical review retained, C95-11 original reconstruction acquisition open.
+- **Next mandatory task: v9.8D.2** — later discrepancy/scope/refinement candidates, then D.3 acquisition and gate reconciliation, then E. Consolidation blocked; all existing gates retained.
 
 ## Mandatory handoff workflow
 
