@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8D.2 | checkpoint CP-041.**
+**Checkpoint: 7 December 2026 IST | research v9.8D.3 | checkpoint CP-042.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -259,6 +259,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json): 39 registers scanned; 83 unique IDs (15 original conflict IDs, 39 later discrepancy/scope IDs, 29 refinement IDs); 296 reference locations retained, six exact scope-note groups, two supplemental legal anchors; 11/11 checks. Zero closures/approvals. Three exact-reference index parts linked by blob SHA. No factual closure; all gates retained.
 - **Next mandatory task: v9.8D.3** — acquisition gaps and outstanding research gates; then v9.8E. Consolidation blocked.
+
+## v9.8D.3 acquisition-gap reconciliation checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Register.json): 39 registers scanned; 911 historical reference locations, 257 gap/limitation locations grouped into 150 exact-text groups; latest 459 anchor dispositions from 565 historical review locations. 326 candidate mappings all unapproved; 130 strengthening records, 411 independent answer reviews, 15 unresolved leads, 59 default-denied missing flags, 29 unexecuted proposals and nine pending work packages retained. Eleven gate groupings, zero closed; 15/15 executed checks. Four linked index parts. Historical access records not current unique blockers. No external acquisitions or gates waived.
+- **Next mandatory task: v9.8E** — consolidation eligibility and requirements reconciliation. Canonical consolidation, production freeze, implementation and publication remain blocked.
 
 ## Mandatory handoff workflow
 

@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8D.2 (7 December 2026)
+## Start here — research checkpoint v9.8D.3 (7 December 2026)
+
+- [Acquisition gap reconciliation audit](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d3_Acquisition_Gap_Reconciliation_Register.json) — 39 registers, 11 gate groupings, no closures; next v9.8E; consolidation blocked.
 
 - [Later discrepancy reconciliation audit](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8d2_Later_Discrepancy_Reconciliation_Register.json) — 83 unique IDs indexed, no closure; next v9.8D.3; consolidation blocked.
 
