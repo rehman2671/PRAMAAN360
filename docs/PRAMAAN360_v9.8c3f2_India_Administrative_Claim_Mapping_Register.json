@@ -1,0 +1,2839 @@
+{
+  "version": "9.8C.3f.2",
+  "date": "2026-12-07 IST",
+  "base_commit": "d872a6d363756f8f9f00df8685c4979375b00863",
+  "status": "candidate_mapping_only",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6a_Atomic_Observation_Register.json",
+      "sha": "b850d1f042713581a5dae32ce0bb3b014ec2ca7b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.6b_Narrative_Reconciliation_Register.json",
+      "sha": "0747a89e56f2b47ac4002153a2d0503655d6898d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json",
+      "sha": "3074c353462b25bfe5f8fd3e654c37f9a6e7daed"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c3f1_GTD_GTI_EU_Claim_Mapping_Register.json",
+      "sha": "e70f8957a300ddf65d71f97e9304a2b61b611655"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8a_Register_Integrity_Register.json",
+      "sha": "245c5eddcf54ab04993e2efbe215715939b77b09"
+    }
+  ],
+  "counts": {
+    "batch_dispositions": 26,
+    "cumulative_dispositions": 272,
+    "original_parent_gaps": 326,
+    "remaining_undispositioned": 54,
+    "approved_assignments": 0,
+    "parent_candidate_links": 58,
+    "atomic_links": 0,
+    "narrative_links": 58,
+    "answer_context_links": 52,
+    "checks_passed": 16,
+    "checks_total": 16
+  },
+  "checks": [
+    {
+      "name": "26 unique G rows",
+      "passed": true
+    },
+    {
+      "name": "all previously queued",
+      "passed": true
+    },
+    {
+      "name": "remaining H-only queue",
+      "passed": true
+    },
+    {
+      "name": "all rows in original 326 gaps",
+      "passed": true
+    },
+    {
+      "name": "parent refs resolve",
+      "passed": true
+    },
+    {
+      "name": "narrative refs resolve",
+      "passed": true
+    },
+    {
+      "name": "answer refs resolve",
+      "passed": true
+    },
+    {
+      "name": "no exact atomic row for selected scoped parents",
+      "passed": true
+    },
+    {
+      "name": "26 source-anchor values match stored overlay",
+      "passed": true
+    },
+    {
+      "name": "seven equal and three different pair comparisons",
+      "passed": true
+    },
+    {
+      "name": "2023 variant retained",
+      "passed": true
+    },
+    {
+      "name": "2024 variant retained",
+      "passed": true
+    },
+    {
+      "name": "cutoff comparison not revision",
+      "passed": true
+    },
+    {
+      "name": "EDTG 24 intake rows not validated",
+      "passed": true
+    },
+    {
+      "name": "all approval flags false",
+      "passed": true
+    },
+    {
+      "name": "cumulative disposition arithmetic",
+      "passed": true
+    }
+  ],
+  "mappings": [
+    {
+      "observation_id": "O97G-51",
+      "observation": {
+        "id": "O97G-51",
+        "claim": "India LWE 2021",
+        "value": 361,
+        "unit": "reported_incidents",
+        "scope": "April 2026 reply, national",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2021, violence column, lines62–64",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "National administrative series; not Bihar-only Annexure II.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-52",
+      "observation": {
+        "id": "O97G-52",
+        "claim": "India LWE 2022",
+        "value": 413,
+        "unit": "reported_incidents",
+        "scope": "April 2026 reply, national",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2022, violence column, lines72–74",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "National administrative series; not Bihar-only Annexure II.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-53",
+      "observation": {
+        "id": "O97G-53",
+        "claim": "India LWE 2023",
+        "value": 486,
+        "unit": "reported_incidents",
+        "scope": "April 2026 reply, national",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2023, violence column, lines82–84",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "Publication-specific value; C95-12 revision history retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-54",
+      "observation": {
+        "id": "O97G-54",
+        "claim": "India LWE 2024",
+        "value": 374,
+        "unit": "reported_incidents",
+        "scope": "April 2026 reply, national",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2024, violence column, lines92–94",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "Publication-specific value; C95-12 revision history retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-55",
+      "observation": {
+        "id": "O97G-55",
+        "claim": "India LWE 2025",
+        "value": 234,
+        "unit": "reported_incidents",
+        "scope": "April 2026 reply, national",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2025, violence column, lines102–104",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "National administrative series; not Bihar-only Annexure II.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-56",
+      "observation": {
+        "id": "O97G-56",
+        "claim": "India LWE 2026",
+        "value": 26,
+        "unit": "reported_incidents",
+        "scope": "through 15 March, April reply",
+        "source_ids": [
+          "S97G-07"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2247663, 1 Apr 2026, Annexure I national table, year 2026, violence column, lines112–114",
+      "anchor_source_ids": [
+        "S97G-07"
+      ],
+      "anchor_note": "Partial year through 15 Mar 2026 confirmed.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "partial_period_not_equivalent",
+      "rationale": "Different explicit partial-year cutoffs; no full-year estimate or duplicate merge.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-57",
+      "observation": {
+        "id": "O97G-57",
+        "claim": "India LWE 2021",
+        "value": 361,
+        "unit": "reported_incidents",
+        "scope": "July 2026 reply, national",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2021, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "VPM = violence perpetrated by Maoist; no inference of person-level identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-58",
+      "observation": {
+        "id": "O97G-58",
+        "claim": "India LWE 2022",
+        "value": 413,
+        "unit": "reported_incidents",
+        "scope": "July 2026 reply, national",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2022, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "VPM = violence perpetrated by Maoist; no inference of person-level identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-59",
+      "observation": {
+        "id": "O97G-59",
+        "claim": "India LWE 2023",
+        "value": 486,
+        "unit": "reported_incidents",
+        "scope": "July 2026 reply, national",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2023, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "Publication-specific value; C95-12 retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-60",
+      "observation": {
+        "id": "O97G-60",
+        "claim": "India LWE 2024",
+        "value": 375,
+        "unit": "reported_incidents",
+        "scope": "July 2026 reply, national",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2024, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "Publication-specific value; C95-12 retained.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-61",
+      "observation": {
+        "id": "O97G-61",
+        "claim": "India LWE 2025",
+        "value": 234,
+        "unit": "reported_incidents",
+        "scope": "July 2026 reply, national",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2025, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "VPM = violence perpetrated by Maoist; no inference of person-level identity.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-62",
+      "observation": {
+        "id": "O97G-62",
+        "claim": "India LWE 2026",
+        "value": 33,
+        "unit": "reported_incidents",
+        "scope": "partial year, July reply; exact cutoff not rechecked",
+        "source_ids": [
+          "S97G-08"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2291043, 29 Jul 2026, Annexure I, year 2026, VPM total row line71; header lines59–60",
+      "anchor_source_ids": [
+        "S97G-08"
+      ],
+      "anchor_note": "Cutoff 21 Jul 2026 explicitly confirmed in column header; no annualization.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "partial_period_not_equivalent",
+      "rationale": "Different explicit partial-year cutoffs; no full-year estimate or duplicate merge.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-63",
+      "observation": {
+        "id": "O97G-63",
+        "claim": "India LWE 2019",
+        "value": 501,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_match_anchor_recovered",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2019",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Previously indexed-only value now supported by accessible official table. Same work/PRID, not independent corroboration.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-64",
+      "observation": {
+        "id": "O97G-64",
+        "claim": "India LWE 2020",
+        "value": 470,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_match_anchor_recovered",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2020",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Previously indexed-only value now supported by accessible official table. Same work/PRID, not independent corroboration.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-65",
+      "observation": {
+        "id": "O97G-65",
+        "claim": "India LWE 2021",
+        "value": 361,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_match_anchor_recovered",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2021",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Previously indexed-only value now supported by accessible official table. Same work/PRID, not independent corroboration.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-66",
+      "observation": {
+        "id": "O97G-66",
+        "claim": "India LWE 2022",
+        "value": 413,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_match_anchor_recovered",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2022",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Previously indexed-only value now supported by accessible official table. Same work/PRID, not independent corroboration.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "administrative_series_candidate",
+      "rationale": "Same administrative series by vintage; matching counts do not establish independent corroboration.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-67",
+      "observation": {
+        "id": "O97G-67",
+        "claim": "India LWE 2023",
+        "value": 485,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_printed_value_match_internal_sum_conflict",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2023",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Printed 485 matches existing value; independently summing the published state columns yields 486. Preserve both; reason unknown.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-68",
+      "observation": {
+        "id": "O97G-68",
+        "claim": "India LWE 2024",
+        "value": 374,
+        "unit": "reported_incidents",
+        "scope": "earlier official reply, search-indexed table only",
+        "source_ids": [
+          "S97G-09"
+        ],
+        "status": "indexed_provisional",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_match_anchor_recovered",
+      "anchor": "PIB PRID2115170, 26 Mar 2025, alternate official mobile URL, state-wise table TOTAL row lines247–259, year 2024",
+      "anchor_source_ids": [
+        "S97G-09"
+      ],
+      "anchor_note": "Previously indexed-only value now supported by accessible official table. Same work/PRID, not independent corroboration.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-013",
+          "original_question": "India LWE series and 374/375 variant",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        },
+        {
+          "id": "INT95-TR-047",
+          "original_question": "Correction ledger and missing attribution",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0194",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0230",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "publication_variant_retained",
+      "rationale": "Retain publication vintage and C95-12 printed vs computed differences; no silent overwrite.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-69",
+      "observation": {
+        "id": "O97G-69",
+        "claim": "J&K terrorist-initiated incidents 2018",
+        "value": 228,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-11"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB Note154680, Bharat’s Global Footprint, 18 Jun 2025, Article 370 section line255",
+      "anchor_source_ids": [
+        "S97G-11"
+      ],
+      "anchor_note": "Official backgrounder reports endpoints; not event-level source or causal evidence.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-70",
+      "observation": {
+        "id": "O97G-70",
+        "claim": "J&K terrorist-initiated incidents 2019",
+        "value": 153,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2003497, 7 Feb 2024, CID J&K table, year 2019, terrorist-initiated incidents row lines25–35",
+      "anchor_source_ids": [
+        "S97G-10"
+      ],
+      "anchor_note": "J&K-specific administrative count, separate from encounters/counterterrorism operations; source separately reports Ladakh.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-71",
+      "observation": {
+        "id": "O97G-71",
+        "claim": "J&K terrorist-initiated incidents 2020",
+        "value": 126,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2003497, 7 Feb 2024, CID J&K table, year 2020, terrorist-initiated incidents row lines25–35",
+      "anchor_source_ids": [
+        "S97G-10"
+      ],
+      "anchor_note": "J&K-specific administrative count, separate from encounters/counterterrorism operations; source separately reports Ladakh.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-72",
+      "observation": {
+        "id": "O97G-72",
+        "claim": "J&K terrorist-initiated incidents 2021",
+        "value": 129,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2003497, 7 Feb 2024, CID J&K table, year 2021, terrorist-initiated incidents row lines25–35",
+      "anchor_source_ids": [
+        "S97G-10"
+      ],
+      "anchor_note": "J&K-specific administrative count, separate from encounters/counterterrorism operations; source separately reports Ladakh.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-73",
+      "observation": {
+        "id": "O97G-73",
+        "claim": "J&K terrorist-initiated incidents 2022",
+        "value": 125,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2003497, 7 Feb 2024, CID J&K table, year 2022, terrorist-initiated incidents row lines25–35",
+      "anchor_source_ids": [
+        "S97G-10"
+      ],
+      "anchor_note": "J&K-specific administrative count, separate from encounters/counterterrorism operations; source separately reports Ladakh.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-74",
+      "observation": {
+        "id": "O97G-74",
+        "claim": "J&K terrorist-initiated incidents 2023",
+        "value": 46,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-10"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB PRID2003497, 7 Feb 2024, CID J&K table, year 2023, terrorist-initiated incidents row lines25–35",
+      "anchor_source_ids": [
+        "S97G-10"
+      ],
+      "anchor_note": "J&K-specific administrative count, separate from encounters/counterterrorism operations; source separately reports Ladakh.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-75",
+      "observation": {
+        "id": "O97G-75",
+        "claim": "J&K terrorist-initiated incidents 2024",
+        "value": 28,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-11"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB Note154680, Bharat’s Global Footprint, 18 Jun 2025, Article 370 section line255",
+      "anchor_source_ids": [
+        "S97G-11"
+      ],
+      "anchor_note": "Official backgrounder reports endpoints; not event-level source or causal evidence.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "observation_id": "O97G-76",
+      "observation": {
+        "id": "O97G-76",
+        "claim": "J&K terrorist-initiated incidents 2025",
+        "value": 12,
+        "unit": "reported_incidents",
+        "scope": "administrative category, not all conflict or individual identity",
+        "source_ids": [
+          "S97G-12"
+        ],
+        "status": "source_reported",
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "anchor_review_status": "official_html_text_match",
+      "anchor": "PIB Note158949, Securing the Nation, 19 Jun 2026, line272",
+      "anchor_source_ids": [
+        "S97G-12"
+      ],
+      "anchor_note": "Official backgrounder reports 2025 endpoint; not event-level verification or proof of a particular causal attribution.",
+      "parent_candidates": [
+        {
+          "id": "INT95-TR-014",
+          "original_question": "J&K administrative incident series",
+          "relation": "scoped_parent_candidate"
+        },
+        {
+          "id": "INT95-TR-016",
+          "original_question": "India all-region coverage and legal outcomes",
+          "relation": "context_only_not_equivalent"
+        }
+      ],
+      "atomic_links": [],
+      "narrative_links": [
+        {
+          "id": "NAR96B-0195",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        },
+        {
+          "id": "NAR96B-0197",
+          "relation": "related_proposition_or_gap_not_empirical_equivalence"
+        }
+      ],
+      "canonical_answer_candidates": [
+        {
+          "id": "A24-12",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "supported_with_scope"
+        },
+        {
+          "id": "A38-03",
+          "relation": "identity_or_collective_guilt_guard_only_not_numeric_equivalence",
+          "review_status": "methodological_review_only"
+        }
+      ],
+      "disposition": "regional_administrative_series_candidate",
+      "rationale": "J&K terrorist-initiated incidents, not all conflict, personal religion or causal policy evaluation; backgrounder endpoints distinct from table.",
+      "approved_parent_assignment": false,
+      "approved_merge": false,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "remaining_parent_gap_queue": [
+    {
+      "observation_id": "O97H-01",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP relevant sample",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-02",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP primary group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-03",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP voluntary recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-04",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP forced recruits",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-05",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP reference group",
+      "scope": "eight countries, nonrepresentative research sample, printed p36",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-06",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Burkina Faso",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-07",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Cameroon",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-08",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Chad",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-09",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Mali",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-10",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Niger",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-11",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Nigeria",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-12",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Somalia",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-13",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP sample by collection country Sudan",
+      "scope": "Figure 2; collection country not necessarily nationality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-14",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason employment",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-15",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason joining with family/friends",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-16",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious ideas",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-17",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP stated primary reason religious leader",
+      "scope": "voluntary group; question-specific denominators not individually replicated; multi-answer wording",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-18",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP unemployment association",
+      "scope": "p17 and p127; self-reported employment incentive not proof of unemployment causality",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-19",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision voluntary",
+      "scope": "voluntary group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-20",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP dissatisfaction with employment provision reference",
+      "scope": "reference group; p18",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-21",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods press release",
+      "scope": "press release; precise denominator unclear",
+      "source_ids": [
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-22",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP urgent livelihoods report",
+      "scope": "p120 voluntary recruitment graphic, extraction only; item base unresolved",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-23",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP trigger event",
+      "scope": "p18, respondents; voluntary pathway graphic; item denominator not replicated",
+      "source_ids": [
+        "S97H-01"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-24",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "UNDP government action/abuse among trigger reporters",
+      "scope": "conditional subgroup; not all respondents",
+      "source_ids": [
+        "S97H-01",
+        "S97H-02"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-25",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI conflict-associated death share 2007–25",
+      "scope": "global aggregate; countries in conflict at time, printed p32",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-26",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share summary",
+      "scope": "derived complement of summary 1% outside conflict countries, printed p4",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-27",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI 2025 conflict-associated share detailed",
+      "scope": "printed p33: countries with at least 25 battlefield deaths",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-28",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "GTI Muslim community victimization",
+      "scope": "Niger narrative p22, attribution reported, precise individual identities not independently confirmed; no case operational detail",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-29",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Global victim religion percentage",
+      "scope": "no comprehensive verified global individual denominator established",
+      "source_ids": [
+        "S97H-07"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-30",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS sample",
+      "scope": "US Jan 1994 to 8 May 2020; includes foiled plots",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-31",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology right-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-32",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology left-wing",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-33",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology religious",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-34",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology ethnonationalist",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-35",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "CSIS ideology other",
+      "scope": "same 2020 vintage; not individual religion; not current series",
+      "source_ids": [
+        "S97H-05"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-36",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START sample",
+      "scope": "US 1970–2016; no unattempted plots",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-37",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START multiple ideologies",
+      "scope": "same sample, overlaps",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-38",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "START unknown ideology",
+      "scope": "same sample, missing identity not nonreligious",
+      "source_ids": [
+        "S97H-06"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-39",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns GTD initial events",
+      "scope": "US 2006–2015; input records",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-40",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns grouped units",
+      "scope": "same perpetrator episodes grouped for coverage, methods p8",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-41",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns article count",
+      "scope": "US newspaper and CNN.com sources through end 2016; not broadcast/social",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-42",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episodes",
+      "scope": "any known Muslim perpetrator in episode; not unique persons",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-43",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns Muslim-coded episode share",
+      "scope": "17/136; not individual population",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-44",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns coverage share",
+      "scope": "article coverage of 17 episodes as reported",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-45",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown individual perpetrator",
+      "scope": "p9; group may be known; not necessarily unknown motive",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-46",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person and group",
+      "scope": "Table1, 26.5% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-47",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns unknown person group and motive",
+      "scope": "Table1, 6.6% rounded",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-48",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count difference model2",
+      "scope": "negative binomial model; unknown and known non-Muslim coded together in reference; robustness alternatives tested",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-49",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns adjusted count multiplier",
+      "scope": "1+357/100; expected article counts, not odds or intent",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-50",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns model2 rounded coefficient",
+      "scope": "Table2; rounded coefficient not exact raw model",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-51",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Kearns no sampled coverage",
+      "scope": "p10; zero articles in searched sources only",
+      "source_ids": [
+        "S97H-03"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-52",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus framing terrorism",
+      "scope": "US 2006–2015 print corpus; adjusted article-level odds; abstract only",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-53",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "Betus mental illness framing",
+      "scope": "race comparison not religion comparison; abstract only; no equivalence claim",
+      "source_ids": [
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    },
+    {
+      "observation_id": "O97H-54",
+      "register": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "measure": "India media disparity effect",
+      "scope": "no India-specific matched study replicated in batch",
+      "source_ids": [
+        "S97H-03",
+        "S97H-04"
+      ],
+      "parent_status": "unassigned_requires_semantic_review",
+      "proposed_parent_ids": [],
+      "publication_allowed": false
+    }
+  ],
+  "version_comparisons": [
+    {
+      "observation_ids": [
+        "O97G-51",
+        "O97G-57"
+      ],
+      "left": 361,
+      "right": 361,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-52",
+        "O97G-58"
+      ],
+      "left": 413,
+      "right": 413,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-53",
+        "O97G-59"
+      ],
+      "left": 486,
+      "right": 486,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-55",
+        "O97G-61"
+      ],
+      "left": 234,
+      "right": 234,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-51",
+        "O97G-65"
+      ],
+      "left": 361,
+      "right": 361,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-52",
+        "O97G-66"
+      ],
+      "left": 413,
+      "right": 413,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-54",
+        "O97G-68"
+      ],
+      "left": 374,
+      "right": 374,
+      "difference": 0,
+      "relationship": "matching_reported_value_not_independent"
+    },
+    {
+      "observation_ids": [
+        "O97G-53",
+        "O97G-67"
+      ],
+      "left": 486,
+      "right": 485,
+      "difference": -1,
+      "relationship": "publication_variant_not_merge"
+    },
+    {
+      "observation_ids": [
+        "O97G-54",
+        "O97G-60"
+      ],
+      "left": 374,
+      "right": 375,
+      "difference": 1,
+      "relationship": "publication_variant_not_merge"
+    },
+    {
+      "observation_ids": [
+        "O97G-56",
+        "O97G-62"
+      ],
+      "left": 26,
+      "right": 33,
+      "difference": 7,
+      "relationship": "different_cutoff_not_revision"
+    }
+  ],
+  "source_lineage_candidates": [
+    {
+      "id": "S97G-07",
+      "title": "PIB LWE parliamentary reply 1 April 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247663&lang=2&reg=48",
+      "locator": "Annexure I national totals; Annexure II Bihar distinct",
+      "access": "official_text",
+      "incoming_ref": "TR:S08",
+      "publication_allowed": false,
+      "current_access": "official HTML full text, Annexure I lines41–124"
+    },
+    {
+      "id": "S97G-08",
+      "title": "PIB LWE parliamentary reply 29 July 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291043&lang=1&reg=1",
+      "locator": "Annexure I total row; cutoff per incoming handover 21 July not separately confirmed this batch",
+      "access": "official_text",
+      "incoming_ref": "TR:S09",
+      "publication_allowed": false,
+      "current_access": "official HTML full text, Annexure I lines56–72"
+    },
+    {
+      "id": "S97G-09",
+      "title": "PIB earlier LWE reply",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2115170&lang=2&reg=48",
+      "locator": "indexed national total row 2019–24; full body not opened",
+      "access": "official_indexed",
+      "incoming_ref": "none",
+      "publication_allowed": false,
+      "current_access": "original iframe inaccessible; official alternate mobile and release URLs accessible, same PRID and table",
+      "alternate_urls": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2115170&lang=2&reg=48",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115170&reg=48&lang=2"
+      ]
+    },
+    {
+      "id": "S97G-10",
+      "title": "PIB J&K and Ladakh security 7 February 2024",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003497&lang=2&reg=48",
+      "locator": "CID J&K table, terrorist-initiated incidents, 2019–23",
+      "access": "official_text",
+      "incoming_ref": "TR:S10",
+      "publication_allowed": false,
+      "current_access": "official HTML full text, CID J&K table lines13–35, source line84, Ladakh line86"
+    },
+    {
+      "id": "S97G-11",
+      "title": "PIB press note 154680",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154680&lang=1&reg=44",
+      "locator": "sections Article 370 and LWE; 2018/2024 endpoints",
+      "access": "official_text",
+      "incoming_ref": "TR:S11",
+      "publication_allowed": false,
+      "current_access": "official backgrounder 18 Jun 2025, lines229–255, date line84"
+    },
+    {
+      "id": "S97G-12",
+      "title": "PIB press note 158949",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158949&id=158949&lang=1&reg=1",
+      "locator": "J&K 2018 and 2025 endpoints",
+      "access": "official_text",
+      "incoming_ref": "TR:S12",
+      "publication_allowed": false,
+      "current_access": "official backgrounder 19 Jun 2026, lines270–272, date line66"
+    },
+    {
+      "id": "S97G-13",
+      "title": "Gaibulloev and Sandler, Common myths of terrorism",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/joes.12494",
+      "locator": "2023 Journal of Economic Surveys 37(2),271–301; full text inaccessible, Table 2 intake-only",
+      "access": "blocked_full_text",
+      "incoming_ref": "TR:S01",
+      "publication_allowed": false,
+      "current_access": "publisher full and ePDF direct access failed; public ResearchGate HTML reproduction with corrupted numeral glyphs; no reliable numerical transcription",
+      "alternate_urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/joes.12494",
+        "https://onlinelibrary.wiley.com/doi/epdf/10.1111/joes.12494",
+        "https://www.researchgate.net/publication/358641707_Common_myths_of_terrorism"
+      ]
+    }
+  ],
+  "retained_conflicts": [
+    {
+      "id": "C95-12",
+      "status": "both_2024_versions_confirmed_2023_earlier_indexed_reason_unknown",
+      "finding": "2023 earlier indexed 485 vs later 486; 2024 April 374 vs July 375; no revision explanation; retain versions"
+    },
+    {
+      "id": "C95-14",
+      "status": "methodology_distinguished",
+      "finding": "GTI weighted impact vs SHI/GRI separately coded indices; no pooled score or population rate"
+    }
+  ],
+  "retained_discrepancies": [
+    {
+      "id": "D97G-01",
+      "issue": "GTI printed p85 Table C.2 duplicates injuries label; C.1 and prose specify hostages as fourth component. Preserve typo; no formula redesign."
+    }
+  ],
+  "retained_anchor_refinements": [
+    {
+      "id": "Q98B5B-01",
+      "observations": [
+        "O97G-63",
+        "O97G-64",
+        "O97G-65",
+        "O97G-66",
+        "O97G-67",
+        "O97G-68"
+      ],
+      "finding": "Alternate official mobile page provides full table, provenance strengthened; printed 2023 total mismatch discovered, see C95-12."
+    },
+    {
+      "id": "Q98B5B-02",
+      "observations": [
+        "O97G-56",
+        "O97G-62"
+      ],
+      "finding": "Both partial-year cutoffs explicit: 15 Mar and 21 Jul 2026; non-equivalent observation windows, no year projection."
+    },
+    {
+      "id": "Q98B5B-03",
+      "observations": [
+        "O97G-69",
+        "O97G-70",
+        "O97G-71",
+        "O97G-72",
+        "O97G-73",
+        "O97G-74",
+        "O97G-75",
+        "O97G-76"
+      ],
+      "finding": "Distinguish source-reported J&K terrorist-initiated incident series from other administrative categories and official backgrounder policy interpretations; endpoints not original annual tables."
+    }
+  ],
+  "retained_gaps": [
+    "EDTG original Table 2 full text blocked; intake numbers not fresh verified; raw replication pending",
+    "Full GTD/EDTG/Dragonfly datasets not downloaded, licensing and comparable filters pending; 1993 event records missing",
+    "EU 2023 other label not directly verified (2 residual), full member-state and judicial outcome cohort audit pending",
+    "Earlier 485 indexed source full body, LWE revision rationale, July cutoff recheck, and national all-region data pending",
+    "UAPA C95-10 unchanged; legal designation and individual religion not inferred",
+    "No exact global unattributed incident share or religion-wise individual denominator"
+  ],
+  "retained_reconciliation": {
+    "conflict_id": "C95-12",
+    "status": "both_publication_versions_text_verified_arithmetic_clue_reason_unknown",
+    "earlier": {
+      "publication": "2025-03-26",
+      "source_id": "S97G-09",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "printed_totals": [
+        501,
+        470,
+        361,
+        413,
+        485,
+        374
+      ],
+      "computed_state_sums": [
+        501,
+        470,
+        361,
+        413,
+        486,
+        374
+      ]
+    },
+    "later": {
+      "publication": "2026-07-29",
+      "source_id": "S97G-08",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "printed_totals": [
+        361,
+        413,
+        486,
+        375,
+        234,
+        33
+      ],
+      "computed_state_sums": [
+        361,
+        413,
+        486,
+        375,
+        234,
+        33
+      ],
+      "cutoff_2026": "2026-07-21"
+    },
+    "note": "Earlier 2023 national printed total 485 conflicts with its state sum 486; April/July 2026 print 486. Earlier 2024 total 374 and July 375 difference is localized to Chhattisgarh 267 vs268 in the state tables, but correction/reclassification reason unconfirmed. Do not silently replace historical totals."
+  },
+  "academic_access_retry": {
+    "source_id": "S97G-13",
+    "status": "partial_text_reproduction_numeric_verification_blocked",
+    "bibliographic": "Gaibulloev and Sandler, Common myths of terrorism, first online 15 Feb 2022; Journal of Economic Surveys 37(2), Apr 2023, pp271–301; DOI 10.1111/joes.12494",
+    "anchor": "ResearchGate HTML transcription, p278 Table 2, lines574–651; numeral glyphs corrupted; period headings 1970–1989, 1990–2001, 2002–2016; active groups, group ideology, incidents and casualties distinct measures. Do not decode corrupted numerals or import numerical rows.",
+    "raw_data_acquired": false,
+    "table_image_inspected": false,
+    "numerical_validation": false
+  },
+  "edtG_unvalidated_intake_ids": [
+    "OBS96-0150",
+    "OBS96-0151",
+    "OBS96-0152",
+    "OBS96-0153",
+    "OBS96-0154",
+    "OBS96-0155",
+    "OBS96-0156",
+    "OBS96-0157",
+    "OBS96-0158",
+    "OBS96-0159",
+    "OBS96-0160",
+    "OBS96-0161",
+    "OBS96-0162",
+    "OBS96-0163",
+    "OBS96-0164",
+    "OBS96-0165",
+    "OBS96-0166",
+    "OBS96-0167",
+    "OBS96-0168",
+    "OBS96-0169",
+    "OBS96-0170",
+    "OBS96-0171",
+    "OBS96-0172",
+    "OBS96-0173"
+  ],
+  "limitations": [
+    "Internal bounded semantic reconciliation only; no original handover, fresh external publication, raw dataset or EDTG full table reopened. Stored source-anchor findings inherited, not freshly verified. Candidate routes selected by analyst; no exact numerical atomic matches, no exhaustive answer text or independent review. 26 queued rows are exclusively Indian administrative observations; EDTG is an inherited separate access gap, not a new observation or completed validation. All 326 parent gaps remain unapproved. Historical canonical files unchanged."
+  ],
+  "next": "v9.8C.3g — map 54 remaining H recruitment/media observations to v9.5 parents, v9.6 candidates and v9.0 answer context; then v9.8D/E; retain all acquisition and release gates."
+}

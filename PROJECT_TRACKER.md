@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.3f.1 | checkpoint CP-037.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.3f.2 | checkpoint CP-038.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -239,6 +239,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c3f1_GTD_GTI_EU_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3f1_GTD_GTI_EU_Claim_Mapping_Register.json): 51/77 G rows dispositioned, 246/326 cumulative, 80 pending; all 326 unapproved. 81 parent candidate links, 31 atomic links (30 numeric matches and one missingness), 56 narrative links, 25 answer context links; 10 arithmetic comparisons, 17/17 executed checks. GTD rights and missingness, GTI typo and EU version/denominator distinctions retained; no approved assignment or merge.
 - **Next mandatory task: v9.8C.3f.2** — remaining O97G-51–76 (26 Indian administrative/EDTG observations), then H (54); all acquisition, contradiction and release gates retained. Consolidation blocked.
+
+## v9.8C.3f.2 Indian administrative claim-mapping checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3f2_India_Administrative_Claim_Mapping_Register.json): 26/26 remaining G rows dispositioned; 272/326 cumulative, 54 H pending; all 326 unapproved. 58 parent candidate links, zero exact atomic matches, 58 narrative links, 52 answer context links; 16/16 executed checks. C95-12 variants and cutoff differences preserved; EDTG numerical validation remains blocked.
+- **Next mandatory task: v9.8C.3g** — remaining H (54 recruitment/media observations); then v9.8D/E. All acquisition, contradiction and release gates retained. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
