@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.3a (7 December 2026)
+## Start here — research checkpoint v9.8C.3b (7 December 2026)
+
+- [Partition electoral claim mapping audit](docs/PRAMAAN360_v9.8c3b_Partition_Electoral_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3b_Partition_Electoral_Claim_Mapping_Register.json) — 67/326 candidate dispositions; next v9.8C.3c; no approved assignments; consolidation blocked.
 
 - [Demographic claim mapping audit](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Audit.md) and [register](docs/PRAMAAN360_v9.8c3a_Demographic_Claim_Mapping_Register.json) — 41/326 candidate dispositions; next v9.8C.3b; no approved assignments; consolidation blocked.
 
