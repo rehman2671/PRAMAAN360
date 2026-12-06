@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.1 (6 December 2026)
+## Start here — research checkpoint v9.8B.2a (6 December 2026)
+
+- [Partial legal anchor audit](docs/PRAMAAN360_v9.8b2a_Legal_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2a_Legal_Anchor_Register.json) — 58 J/J2 rows triaged; next v9.8B.2b; no consolidation.
 
 - [v9.8B.1 source-anchor audit](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Register.json) — 20 existing observations rechecked; next v9.8B.2; no canonical promotion.
 

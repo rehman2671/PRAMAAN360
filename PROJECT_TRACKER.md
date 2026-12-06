@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.8B.1 | checkpoint CP-013.**
+**Checkpoint: 6 December 2026 IST | research v9.8B.2a | checkpoint CP-014.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -119,6 +119,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b1_Public_Attitudes_Anchor_Register.json): 20/20 v9.7K values match original source text, four refinements, 7/7 executed checks; no table-image transcription or independent approval. VOA methodology recovered. v9.8B remains open.
 - **Next mandatory task: v9.8B.2**, v9.7J2/J exact source anchors and numbers, then remaining overlays. Preserve all v9.8A gaps; consolidation blocked.
+
+## v9.8B.2a partial legal anchor audit
+
+- [Audit](docs/PRAMAAN360_v9.8b2a_Legal_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2a_Legal_Anchor_Register.json): 58 rows triaged; 17 publisher text matches, 3 reproduced judgment text matches, 3 derived checks, 2 indexed official statements, 6 access failures, 2 missingness rows, 25 not reopened. 7/7 structural/arithmetic checks; no independent approvals.
+- **Next mandatory task: v9.8B.2b**, complete remaining J/J2 anchor rechecks at bounded scope before earlier overlays. All prior gaps and consolidation block retained.
 
 ## Mandatory handoff workflow
 
