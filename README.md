@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.4 (6 December 2026)
+
+- [Historical citation-chain audit v8.4](docs/PRAMAAN360_v8.4_Historical_Citation_Chain_Audit.md) — four historical lead searches, four additional sources, two PDF images checked; Banerjee citation identified and 1966 parliamentary rebuttal located. 451 cumulative answer review events, 700 source records.
+- [Structured overlay v8.4](docs/PRAMAAN360_v8.4_Historical_Citation_Chain_Audit.json) — underlying artifacts still missing, no lead promotion, 16 unresolved leads, three proposed unexecuted test specifications; no independent approvals or release promotion.
+
 ## Latest evidence strengthening — v8.3 (6 December 2026)
 
 - [Religious structure enforcement audit v8.3](docs/PRAMAAN360_v8.3_Religious_Structure_Enforcement_Audit.md) — one critical revisit, two additional source records, existing official 2011 order linkage restored, six PDF page images inspected; cumulative 451 review events and 696 source records.
