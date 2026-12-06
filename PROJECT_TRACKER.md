@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9A | checkpoint CP-044.**
+**Checkpoint: 7 December 2026 IST | research v9.9A.2 | checkpoint CP-045.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -274,6 +274,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Register.json): Fresh external acquisition: 14 source/access records, 15 scoped observation candidates, 3 conflicts revisited, zero closed; IIPS Figure1 extracted values recovered, CPS indexed alternate series, dated PBS 1998 national row and same-lineage HRCP reproduction recovered, 1941 tertiary denominator and original Sind classification notes identified. Six screenshot failures; 12/12 executed arithmetic/structural checks. No canonical promotion or independent approval.
 - **Next mandatory task: v9.9A.2** — original upstream India reconstruction and 1951 Pakistan religion table acquisition; bounded retries, then historical lead acquisition if blocked. All research gates retained.
+
+## v9.9A.2 upstream demographic acquisition checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Register.json): 9 source/access records, 10 provisional observations, three conflicts revisited, zero closed; official India 1963 retrospective counts and exclusions, Pakistan 1951 regional method and 1961 upstream table notes recovered; five screenshot failures; 12/12 executed checks. No canonical promotion or gate waiver.
+- Artifact blobs: `9432589e31ba3a5ca247e41523a765cd1034ec77`, `0f94a4d0950c71d32a3344c1981e62b2d17a86dc`.
+- **Next mandatory task: v9.9B — bounded original historical lead acquisition for 15 unresolved canonical leads, first A1-003/A1-011/A1-016; read exact legacy lead records and prior partial-link searches. Keep W02/C95-04/05/11 open; targeted retry only when new source access is available (1951 Table6 archive locator, Roy, CPS book, district tables, original 1998 p207).** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
