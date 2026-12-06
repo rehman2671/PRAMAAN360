@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence strengthening — v7.5 (6 December 2026)
+## Latest evidence strengthening — v7.6 (6 December 2026)
+
+- [Historical lead strengthening audit v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.md) — six bounded lead searches, eight source records, one date discrepancy; 658 cumulative source records, 440 review events. No lead promotion or independent approval.
+- [Structured evidence overlay v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.json) — historical source lineage, target-period limitations and acquisition tasks. v7.4 remains consolidated baseline.
+
+## Previous evidence strengthening — v7.5 (6 December 2026)
 
 - [Critical evidence strengthening audit v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.md) — two critical revisits remain insufficient; two historical lead searches, one specific secondary match; 440 cumulative review events, 650 source records, no independent approvals.
 - [Structured evidence overlay v7.5](docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json) — judicial aggregate figures, historical source access, bounded lead findings and no status promotion. v7.4 remains consolidated baseline.
