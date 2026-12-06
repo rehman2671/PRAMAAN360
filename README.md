@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.7 (6 December 2026)
+
+- [Demographic evidence audit v8.7](docs/PRAMAAN360_v8.7_Demographic_Evidence_Audit.md) — November 2026 Pew projections, original PDF pp114–115 visually checked, methodology and historical model comparison; one methodological answer revisit, four additional source records, cumulative 452 review events and 712 source records.
+- [Structured overlay v8.7](docs/PRAMAAN360_v8.7_Demographic_Evidence_Audit.json) — conditional projection observations, shared work lineages, five proposed unexecuted tests; 277/292 partial links, 15 unresolved, no independent approvals or release promotion. Consolidated v8.0 remains baseline pending reconciliation.
+
 ## Latest evidence strengthening — v8.6 (6 December 2026)
 
 - [Contemporary media evidence audit v8.6](docs/PRAMAAN360_v8.6_Contemporary_Media_Evidence_Audit.md) — five lead searches, five additional source records including indexed video metadata; original Malayalam monitoring report and specific dated entry located. 451 cumulative review events, 708 source records, 277/292 partial links and 15 unresolved.
