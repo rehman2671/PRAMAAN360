@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.8B.3 | checkpoint CP-017.**
+**Checkpoint: 6 December 2026 IST | research v9.8B.4a | checkpoint CP-018.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -139,6 +139,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b3_Historical_Accountability_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b3_Historical_Accountability_Anchor_Register.json): 20 v9.7I rows dispositioned, 11 existing locator records rechecked or attempted; two original Supreme Court pages visually inspected, four screenshot failures; 7/7 structural/arithmetic checks. Historical chronology conflict, original archive and legal acquisition gaps retained. Cumulative v9.7 disposition coverage 98/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.4** — v9.7H recruitment/media source-anchor audit (54 rows). Preserve W08/W09, v9.8A gaps and all mandatory consolidation gates.
+
+## v9.8B.4a UNDP anchor checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b4a_UNDP_Recruitment_Anchor_Register.json): 24 of 54 v9.7H rows rechecked, 30 pending detailed review; 24 recorded values match source wording/numbers at their scoped evidence level. Four original UNDP pages visually checked, two screenshot failures; 9/9 structural/arithmetic checks. Figure18 response base and Figure28 pooled item base recovered; 40/31 discrepancy unresolved. Cumulative v9.7 disposition coverage 122/459, not verification coverage.
+- **Next mandatory task: v9.8B.4b** — remaining O97H-25–54, GTI, CSIS/START, media studies. Preserve all previous gaps and consolidation block.
 
 ## Mandatory handoff workflow
 
