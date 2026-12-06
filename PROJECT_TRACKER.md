@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.8B.2c | checkpoint CP-016.**
+**Checkpoint: 6 December 2026 IST | research v9.8B.3 | checkpoint CP-017.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -134,6 +134,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Register.json): remaining 19 J/J2 observations dispositioned; 7/7 structural/arithmetic checks; 14 locator records, no claim of independent source identities. Indexed statistics and current dockets remain provisional; five screenshot attempts failed. No canonical promotion.
 - **Next mandatory task: v9.8B.3** — v9.7I historical accountability source anchors. All outstanding legal evidence acquisition, W09, and mandatory v9.8 gates retained; consolidation blocked.
+
+## v9.8B.3 historical accountability checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b3_Historical_Accountability_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b3_Historical_Accountability_Anchor_Register.json): 20 v9.7I rows dispositioned, 11 existing locator records rechecked or attempted; two original Supreme Court pages visually inspected, four screenshot failures; 7/7 structural/arithmetic checks. Historical chronology conflict, original archive and legal acquisition gaps retained. Cumulative v9.7 disposition coverage 98/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.4** — v9.7H recruitment/media source-anchor audit (54 rows). Preserve W08/W09, v9.8A gaps and all mandatory consolidation gates.
 
 ## Mandatory handoff workflow
 
