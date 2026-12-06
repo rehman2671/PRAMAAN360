@@ -1,0 +1,1725 @@
+{
+  "version": "9.8C.2b",
+  "date": "2026-12-07",
+  "base_commit": "545a59d59de86a80bcce7af05a47e95ad88f1b74",
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Register.json",
+      "sha": "01954b14f0c0b019884af74054d8b7bb95c502d1"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json",
+      "sha": "9a097c04db83f24faf26deaf507a70942fc2b051"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "status": "bounded_legal_historical_lineage_disposition",
+  "canonical_promotion_allowed": false,
+  "public_release_allowed": false,
+  "counts": {
+    "batch_edge_dispositions": 33,
+    "cumulative_edge_dispositions": 43,
+    "edge_pending": 44,
+    "batch_fragment_dispositions": 5,
+    "cumulative_fragment_dispositions": 11,
+    "fragment_pending": 3,
+    "ambiguous_reference_pending": 8,
+    "parent_gaps_unchanged": 326,
+    "visual_successes": 3,
+    "visual_failures": 1,
+    "access_record_breakdown": {
+      "partial_current_source": 4,
+      "current_identifier_match": 1,
+      "stored_anchor_only": 23,
+      "current_catalogue_match": 3,
+      "partial_access_failed": 2
+    },
+    "canonical_merges": 0,
+    "independent_approvals": 0
+  },
+  "checks": {
+    "selected entries correspond to pending queue": true,
+    "all 87 edge records conserved": true,
+    "all selected endpoints resolve": true,
+    "selected source URLs preserved": true,
+    "all 14 fragment groups conserved": true,
+    "all 8 ambiguous records retained": true,
+    "326 parent gaps unchanged": true,
+    "all selected edges deny merge and publication": true,
+    "all selected fragments deny merge": true,
+    "access classifications partition selected records": true,
+    "canonical blob pinned": true,
+    "source notes all registered IDs": true
+  },
+  "reviewed_edges": [
+    {
+      "from": "S44-01",
+      "to": "S20-07",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 2,
+      "disposition": "same_statute_version_candidate",
+      "rationale": "Official Act 43 of 1954 current PDF title and 15 Apr 2026 cover text retrieved; alternate registered URL failed; same act, edition equivalence not established.",
+      "access": "partial_current_source",
+      "from_record": {
+        "id": "S44-01",
+        "title": "India Code, Special Marriage Act 1954, alternate official PDF",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20574/1/special_marriage_act.pdf#page=9",
+        "prior_locator": "printed pp5,8,9 images verified"
+      },
+      "to_record": {
+        "id": "S20-07",
+        "title": "Special Marriage Act 1954, India Code",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1387/1/A1954-43E.pdf",
+        "prior_locator": "copy as on 15 April 2026, ss4,19–21A, pp7,10,11 images checked"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S44-02",
+      "to": "S20-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "alias_candidate_of",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 3,
+      "disposition": "same_judgment_reproduction",
+      "rationale": "Official PDF index0 visually checked, 2024 INSC 506 and appeal 2842/2024 match CaseMine judgment text lines636–662. Not a second decision; CaseMine editorial summary is separate.",
+      "access": "current_identifier_match",
+      "from_record": {
+        "id": "S44-02",
+        "title": "CaseMine reproduction, Mohd Abdul Samad v State of Telangana, 2024 INSC 506",
+        "url": "https://www.casemine.com/judgement/in/6694c0e7221f9f771a2de688?locale=en_US",
+        "prior_locator": "concurring opinion para40(i),(v),(ix),(x), pp40–48"
+      },
+      "to_record": {
+        "id": "S20-09",
+        "title": "Mohd Abdul Samad v State of Telangana, Supreme Court, 10 July 2024",
+        "url": "https://api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf",
+        "prior_locator": "concurring opinion printed p40 of 53 image checked, selected text on s125 CrPC and 1986 Act"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-01",
+      "to": "S19-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 4,
+      "disposition": "same_original_gazette_scan_candidate",
+      "rationale": "Prior anchors both printed p163 para3; original scans not reopened; do not conflate original with consolidated amendments.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-01",
+        "title": "Original 1950 SC Order alternate official scan",
+        "url": "https://socialjustice.gov.in/public/ckeditor/upload/17701673325183.pdf#page=1",
+        "prior_locator": "p163 para3 extracted; screenshot failed"
+      },
+      "to_record": {
+        "id": "S19-02",
+        "title": "Constitution (Scheduled Castes) Order 1950, original Gazette",
+        "url": "https://socialjustice.gov.in/writereaddata/UploadFile/CONSTITUTION%20%28SC%29%20ORDER%201950%20dated%2010081950.pdf",
+        "prior_locator": "p163 para3, image reviewed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-02",
+      "to": "S19-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 5,
+      "disposition": "amendment_vs_consolidated_not_alias",
+      "rationale": "Consolidated order printed p149 para3 and footnotes4–5 visually checked; cites Act15/1990 s2. Original amendment URL failed. Distinct legal instrument and consolidated version.",
+      "access": "partial_current_source",
+      "from_record": {
+        "id": "S45-02",
+        "title": "Legislative Department consolidated SC Order",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/722ae6c80ea08f3d6cc942d137711cc9.pdf#page=1",
+        "prior_locator": "p149 para3 and footnotes4–5 image checked"
+      },
+      "to_record": {
+        "id": "S19-03",
+        "title": "Constitution (Scheduled Castes) Orders (Amendment) Act 1990",
+        "url": "https://socialjustice.gov.in/public/ckeditor/upload/74301733141100.pdf",
+        "prior_locator": "s2 text reviewed; image access failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-03",
+      "to": "S19-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 6,
+      "disposition": "same_list_entry_candidate",
+      "rationale": "Prior stored entry217 anchors; list versions and later changes unverified.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-03",
+        "title": "NCBC Maharashtra central OBC list",
+        "url": "https://ncbc.nic.in/Writereaddata/maharashtra.pdf#page=10",
+        "prior_locator": "entry217 extracted; screenshot failed"
+      },
+      "to_record": {
+        "id": "S19-06",
+        "title": "NCBC central OBC list Maharashtra",
+        "url": "https://ncbc.nic.in/user_panel/GazetteResolution.aspx?Value=mPICjsL1aLsN%2BCCWgSsv8%2BuAyaBuDqnRoSLrvXbEEJTY%2By0eazrlMjhC5BUvBdUU",
+        "prior_locator": "entry 217 indexed only, direct open failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-04",
+      "to": "S19-13",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 7,
+      "disposition": "same_statute_different_copy_candidate",
+      "rationale": "Prior s24 anchor shared, not a current amendment audit.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-04",
+        "title": "India Code Delhi Sikh Gurdwaras Act alternate copy",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/13649/1/the_delhi_sikh_gurdwaras_act%2C_1971.pdf#page=3",
+        "prior_locator": "s24 extracted; screenshot failed"
+      },
+      "to_record": {
+        "id": "S19-13",
+        "title": "Delhi Sikh Gurdwaras Act 1971",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1598/1/A1971-82.pdf",
+        "prior_locator": "ss16,24–29, p11 image reviewed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-05",
+      "to": "S19-14",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 8,
+      "disposition": "same_statute_version_candidate",
+      "rationale": "Prior s2(13) anchors; consolidation versions and later laws unverified.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-05",
+        "title": "Bombay High Court library Maharashtra Public Trusts Act",
+        "url": "https://www.bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1950.29.pdf#page=13",
+        "prior_locator": "s2(13) extracted; screenshot failed"
+      },
+      "to_record": {
+        "id": "S19-14",
+        "title": "Maharashtra Public Trusts Act 1950, consolidated copy",
+        "url": "https://upload.indiacode.nic.in/showfile?actid=AC_MH_166_855_00012_00012_1548240087450&filename=h_800_%28mah._public_trust%29.pdf&type=actfile",
+        "prior_locator": "s2(13) text reviewed, image failed; applicability/exclusions and later laws need reconciliation"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-06",
+      "to": "S19-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 9,
+      "disposition": "same_judgment_reproduction_candidate",
+      "rationale": "Prior para209 pp124–127 anchors in both source records; preserve dated interim posture, later orders unknown.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-06",
+        "title": "LiveLaw-hosted reproduction of 2025 INSC 1116",
+        "url": "https://www.livelaw.in/pdf_upload/judgment-182612025-15-09-20251-620586.pdf#page=125",
+        "prior_locator": "para209 pp124–127 images checked"
+      },
+      "to_record": {
+        "id": "S19-12",
+        "title": "Supreme Court Waqf interim judgment, 15 Sep 2025",
+        "url": "https://api.sci.gov.in/supremecourt/2025/18261/18261_2025_1_1501_64403_Judgement_15-Sep-2025.pdf",
+        "prior_locator": "para209 pp124–127, pp125–127 images reviewed; dated order only, subsequent orders not reconciled"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S45-07",
+      "to": "S19-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 10,
+      "disposition": "secondary_summary_of_judgment",
+      "rationale": "Summary distinct from judicial text; not independent judicial finding.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S45-07",
+        "title": "Supreme Court Observer interim judgment summary",
+        "url": "https://www.scobserver.in/reports/constitutionality-of-the-waqf-amendment-act-2025-interim-plea-judgement-summary/",
+        "prior_locator": "Mandatory practice and inclusion sections; compare operative order"
+      },
+      "to_record": {
+        "id": "S19-12",
+        "title": "Supreme Court Waqf interim judgment, 15 Sep 2025",
+        "url": "https://api.sci.gov.in/supremecourt/2025/18261/18261_2025_1_1501_64403_Judgement_15-Sep-2025.pdf",
+        "prior_locator": "para209 pp124–127, pp125–127 images reviewed; dated order only, subsequent orders not reconciled"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S46-01",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 11,
+      "disposition": "catalogue_to_digital_file",
+      "rationale": "Zenodo DOI10.5281/zenodo.1213643 listing names Dharmasvamin OCR.pdf and MD5 12d0e76e4838d6f8526c76984abf557f; not downloaded or hash verified.",
+      "access": "current_catalogue_match",
+      "from_record": {
+        "id": "S46-01",
+        "title": "Zenodo catalogue, Biography of Dharmasvamin, 1959",
+        "url": "https://zenodo.org/records/1213643",
+        "prior_locator": "Catalogue metadata and file listing; file download failed"
+      },
+      "to_record": {
+        "id": "S18-08",
+        "title": "Biography of Dharmasvamin, Roerich translation, 1959",
+        "url": "https://zenodo.org/record/1213643/files/Dharmasvamin%20OCR.pdf",
+        "prior_locator": "indexed editorial introduction; direct PDF inaccessible"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S46-02",
+      "to": "S18-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 12,
+      "disposition": "distinct_related_commentary",
+      "rationale": "Separate UCLA MANAS articles on related historical topics; do not infer independent underlying primary evidence.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S46-02",
+        "title": "UCLA MANAS, Aurangzeb, Akbar, and the Communalization of History",
+        "url": "https://southasia.ucla.edu/history-politics/mughals-and-medieval/aurangzeb/communalization-of-history/",
+        "prior_locator": "Indexed 1679 poll-tax passage and discussion of Sarkar interpretation"
+      },
+      "to_record": {
+        "id": "S18-04",
+        "title": "Vinay Lal, Aurangzeb: Religious Policies, UCLA MANAS",
+        "url": "https://southasia.ucla.edu/history-politics/mughals-and-medieval/aurangzeb/religious-policies/",
+        "prior_locator": "indexed policy summary; temple grants and restrictions"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S47-01",
+      "to": "S18-15",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 13,
+      "disposition": "same_enacted_act_scan_candidate",
+      "rationale": "Prior s1(1)–(2) anchors; PDF current access failed. No current page image.",
+      "access": "partial_access_failed",
+      "from_record": {
+        "id": "S47-01",
+        "title": "UK National Archives, Indian Independence Act 1947 original printed copy",
+        "url": "https://www.legislation.gov.uk/ukpga/1947/30/pdfs/ukpga_19470030_en.pdf",
+        "prior_locator": "printed p1, PDF index2 image; s1(1)–(2)"
+      },
+      "to_record": {
+        "id": "S18-15",
+        "title": "Indian Independence Act 1947, as enacted",
+        "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted",
+        "prior_locator": "section 1 indexed official statutory text; direct open sparse"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S47-02",
+      "to": "S18-15",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 14,
+      "disposition": "section_of_same_enacted_act_candidate",
+      "rationale": "Prior s1 HTML anchor; registered section URL current access failed.",
+      "access": "partial_access_failed",
+      "from_record": {
+        "id": "S47-02",
+        "title": "UK National Archives, Indian Independence Act 1947 section 1 as enacted",
+        "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted?timeline=false",
+        "prior_locator": "s1(1)–(2), official HTML"
+      },
+      "to_record": {
+        "id": "S18-15",
+        "title": "Indian Independence Act 1947, as enacted",
+        "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/body/enacted",
+        "prior_locator": "section 1 indexed official statutory text; direct open sparse"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S48-04",
+      "to": "S24-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 15,
+      "disposition": "judgment_vs_catalogue_summary",
+      "rationale": "Prior case/date matches; NDLI summary not judicial text.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S48-04",
+        "title": "Supreme Court Tehseen S Poonawalla v Union of India, 17 July 2018",
+        "url": "https://api.sci.gov.in/supremecourt/2016/27263/27263_2016_Judgement_17-Jul-2018.pdf",
+        "prior_locator": "paras17,38–40 extracted; pp35–36 images"
+      },
+      "to_record": {
+        "id": "S24-11",
+        "title": "Tehseen S Poonawalla v Union of India, 17 July 2018, NDLI case record",
+        "url": "https://ndl.iitkgp.ac.in/lw_document/supreme_court_india/supreme_court/2514",
+        "prior_locator": "case summary reviewed, full operative judgment not acquired in this phase"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S49-03",
+      "to": "S22-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 16,
+      "disposition": "same_case_order_reproduced_in_reasons",
+      "rationale": "CLPR reproduction p1 date 9 Apr 2018, p3 para2 visually checked reproducing 8 Mar 2018 order. Official registered URL failed. Keep document/date distinct from outcome and filename metadata.",
+      "access": "partial_current_source",
+      "from_record": {
+        "id": "S49-03",
+        "title": "Shafin Jahan v Asokan, 9 April 2018, Manupatra reproduction hosted by CLPR",
+        "url": "https://clpr.org.in/wp-content/uploads/2024/12/70.-Shafin_Jahan_vs_Asokan_KM_and_Ors_09042018__SCSC20181004181712234COM56571.pdf#page=3",
+        "prior_locator": "Para2, reproduced 8 Mar operative order, PDF index2 image"
+      },
+      "to_record": {
+        "id": "S22-06",
+        "title": "Supreme Court Shafin Jahan v Asokan",
+        "url": "https://api.sci.gov.in/supremecourt/2017/19702/19702_2017_Judgement_08-Mar-2018.pdf",
+        "prior_locator": "p3 image checked; operative 8 March 2018 order reproduced in reasons"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S49-04",
+      "to": "S25-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 17,
+      "disposition": "secondary_report_of_interim_order",
+      "rationale": "Prior operative paras5–10 and news report; counsel statement separate from judicial direction; later docket pending.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S49-04",
+        "title": "LiveLaw, Supreme Court stays West Bengal ban of The Kerala Story, 18 May 2023",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994?infinitescroll=1",
+        "prior_locator": "Report paragraphs on interim directions and producer counsel's disclaimer"
+      },
+      "to_record": {
+        "id": "S25-01",
+        "title": "Supreme Court, Sunshine Pictures v Union of India, 18 May 2023",
+        "url": "https://api.sci.gov.in/supremecourt/2023/20012/20012_2023_1_22_44569_Order_18-May-2023.pdf#page=3",
+        "prior_locator": "paras 5–10; pages 5–6 visually verified; interim order, subsequent docket pending"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S51-02",
+      "to": "S24-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 18,
+      "disposition": "same_statute_different_format_candidate",
+      "rationale": "Prior ss103(2),117(4); portal HTML and official PDF distinct snapshots.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S51-02",
+        "title": "NCRB Sankalan portal BNS statutory HTML",
+        "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+        "prior_locator": "ss103(2),117(4)"
+      },
+      "to_record": {
+        "id": "S24-12",
+        "title": "Bharatiya Nyaya Sanhita 2023",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+        "prior_locator": "s103(2), printed p45 image checked; s117(4) extracted text only"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S53-02",
+      "to": "S27-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 20,
+      "disposition": "gazette_reproduction_same_act_candidate",
+      "rationale": "Prior Act2025 s36 anchors, not proof of current commencement or all amendments.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S53-02",
+        "title": "Immigration and Foreigners Act 2025, Gazette dated 4 April 2025, PRS-hosted copy",
+        "url": "https://prsindia.org/files/bills_acts/acts_parliament/2025/The_Immigration_and_Foreigners_Act%2C_2025.pdf#page=13",
+        "prior_locator": "printed p13, PDF index12, s36(1)–(3) image checked"
+      },
+      "to_record": {
+        "id": "S27-09",
+        "title": "Immigration and Foreigners Act 2025",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+        "prior_locator": "printed p5 image verified; s36 extracted text; commencement 1 Sep 2025"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S55-01",
+      "to": "S32-12",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 22,
+      "disposition": "same_icj_provisional_order_reproduction_candidate",
+      "rationale": "Prior paras84–86 same date 23 Jan 2020; not final merits judgment or latest docket status.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S55-01",
+        "title": "ICJ order 23 January 2020, The Gambia v Myanmar, Sapienza-hosted reproduction",
+        "url": "https://masterdirittiumanisapienza.it/wp-content/uploads/ICJ_Order-23-January-2020_Application-of-the-Convention-on-the-Prevention-and-Punishment-of-the-Crime-of-Genocide-The-Gambia-v.-Myanmar.pdf",
+        "prior_locator": "Printed pp24–25, PDF indexes25–26, paras84–86 images"
+      },
+      "to_record": {
+        "id": "S32-12",
+        "title": "ICJ, The Gambia v Myanmar, Order 23 Jan 2020",
+        "url": "https://api.icj-cij.org/sites/default/files/case-related/178/178-20200123-ORD-01-00-EN.pdf",
+        "prior_locator": "Paras79–86 extracted text; screenshot failed; dated provisional measures, no current docket audit"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S55-02",
+      "to": "S32-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "advance_edited_version_same_report_lineage",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 23,
+      "disposition": "same_report_lineage_distinct_edition",
+      "rationale": "Advance edited vs official A/HRC/39/64; preserve edition differences and paragraph anchors, not a criminal verdict.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S55-02",
+        "title": "UN A/HRC/39/64, advance edited version, 12 September 2018, DGVN-hosted copy",
+        "url": "https://dgvn.de/fileadmin/user_upload/frieden_sichern/Dokumente/Rohingya_in_Myanmar/2019-04-03_Report_on_Myanmar_Situation_A_HRC_39_64.pdf",
+        "prior_locator": "Printed p3, PDF index2, methodology paras3–7 image"
+      },
+      "to_record": {
+        "id": "S32-11",
+        "title": "UN Independent International Fact-Finding Mission on Myanmar, A/HRC/39/64, 2018",
+        "url": "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf",
+        "prior_locator": "Printed pp9–10, paras37–49; screenshots verified; report findings not criminal verdict"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S56-01",
+      "to": "S34-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 24,
+      "disposition": "same_accord_reproduction_candidate",
+      "rationale": "Prior clause5 anchors; UN reproduction vs Assam government text, separate later implementation evidence.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S56-01",
+        "title": "UN Peacemaker, Assam Accord, 15 August 1985",
+        "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850815assam20accord.pdf#page=1",
+        "prior_locator": "Clause 5.1–5.9 extracted text; PDF page 0 screenshot attempted, failed"
+      },
+      "to_record": {
+        "id": "S34-01",
+        "title": "Government of Assam, Assam Accord clauses",
+        "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+        "prior_locator": "Indexed official text, clause 5; direct open failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S57-01",
+      "to": "S34-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 25,
+      "disposition": "same_judgment_reproduction_candidate",
+      "rationale": "Official same URL as S20-09 confirmed citation 2024 INSC 506; Verdictum current access failed; prior Masih opinion anchor retained.",
+      "access": "partial_current_source",
+      "from_record": {
+        "id": "S57-01",
+        "title": "Mohd Abdul Samad v State of Telangana, 10 July 2024, 2024 INSC 506, Verdictum-hosted judgment",
+        "url": "https://www.verdictum.in/pdf_upload/mohd-abdul-samad-verdictum-1637129.pdf#page=44",
+        "prior_locator": "Masih J., printed p42 PDF index41, paras37–39 image; pp41–43 extracted"
+      },
+      "to_record": {
+        "id": "S34-04",
+        "title": "Supreme Court, Mohd Abdul Samad v State of Telangana, 10 July 2024",
+        "url": "https://api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf",
+        "prior_locator": "Extracted second opinion paras17–19 and p41 conclusion; screenshot failed; prior v2.0 related answer"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S58-03",
+      "to": "S58-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "order_reproduced_in_later_judgment_not_independent_event",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 26,
+      "disposition": "earlier_order_reproduced_in_later_judgment",
+      "rationale": "Prior separate opinion para30 reproduces 6 July order; 27 September judgment distinct legal document, not second occurrence of earlier order.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S58-03",
+        "title": "Jyoti Jagran Mandal v NDMC, CA5820/2018, 6 July 2018, Bar & Bench-hosted record of proceedings",
+        "url": "https://images.assettype.com/barandbench/import/2018/07/Jyoti-Jagran-Mandal-v.-NDMC.pdf#page=1",
+        "prior_locator": "Sole page image checked, party and counsel listing, operative order"
+      },
+      "to_record": {
+        "id": "S58-02",
+        "title": "M. Siddiq v Mahant Suresh Das, 27 September 2018, Supreme Court",
+        "url": "https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_Judgement_27-Sep-2018.pdf#page=151",
+        "prior_locator": "Separate opinion para30 reproduces 6 July 2018 order in CA5820/2018; extracted text, screenshots failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S59-01",
+      "to": "S22-13",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_source_id",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 27,
+      "disposition": "news_reporting_of_case",
+      "rationale": "Prior article and hosted operative judgment; reporting is not a new judgment.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S59-01",
+        "title": "Konan Kodio Ganstone and others v State of Maharashtra, Bombay HC, 21 August 2020, hosted judgment",
+        "url": "https://images.assettype.com/barandbench/2020-08/f61e07e4-273b-42fe-9ead-2de545c33787/Konan_Kodio_Ganstone_and_Ors__v__State_of_Maharashtra___Allied_Petitions___Judgment_dated_August_21_.pdf",
+        "prior_locator": "Printed p57 PDF index56 visually checked, operative orders of both judges"
+      },
+      "to_record": {
+        "id": "S22-13",
+        "title": "Indian Express, Tablighi Jamaat court proceedings, Aug 2020",
+        "url": "https://indianexpress.com/article/india/tablighi-jamaat-case-firs-bombay-hc-coronavirus-6565460/",
+        "prior_locator": "indexed report; separate judicial observations and agreement on quashing; original order pending"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S59-02",
+      "to": "S59-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "separate_opinion_same_case",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 28,
+      "disposition": "separate_opinions_same_case_not_alias",
+      "rationale": "Prior separate reasons explicitly disagree with para35, operative outcome shared; preserve judge-specific reasoning.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S59-02",
+        "title": "Konan Kodio Ganstone, M G Sewlikar J separate reasons, uploaded 27 August 2020",
+        "url": "https://images.assettype.com/barandbench/2020-08/011bf51a-a784-41c0-8ae7-b3dd7dd8cebe/Justice_MG_Sewlikar_s_judgment___Bombay_HC.pdf",
+        "prior_locator": "Printed pp3–4 indexes2–3 images; paras3–6, disagreement with para35 of other opinion"
+      },
+      "to_record": {
+        "id": "S59-01",
+        "title": "Konan Kodio Ganstone and others v State of Maharashtra, Bombay HC, 21 August 2020, hosted judgment",
+        "url": "https://images.assettype.com/barandbench/2020-08/f61e07e4-273b-42fe-9ead-2de545c33787/Konan_Kodio_Ganstone_and_Ors__v__State_of_Maharashtra___Allied_Petitions___Judgment_dated_August_21_.pdf",
+        "prior_locator": "Printed p57 PDF index56 visually checked, operative orders of both judges"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S61-01",
+      "to": "S24-05",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 31,
+      "disposition": "parallel_scan_same_debate_candidate",
+      "rationale": "Prior same date and printed cols137–138; ID/PD scan distinction retained.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S61-01",
+        "title": "Rajya Sabha official debate, 12 May 1970, alternate PD scan",
+        "url": "https://rsdebate.nic.in/bitstream/123456789/492131/1/PD_72_12051970_12_p107_p150_1.pdf#page=16",
+        "prior_locator": "Printed columns 137–138; extracted text; screenshot index15 redirected"
+      },
+      "to_record": {
+        "id": "S24-05",
+        "title": "Rajya Sabha debate, 12 May 1970",
+        "url": "https://rsdebate.nic.in/bitstream/123456789/492131/2/ID_72_12051970_12_p107_p150_1.pdf",
+        "prior_locator": "printed cols 137–138; text extracted; screenshot redirected/failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S61-02",
+      "to": "S24-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 32,
+      "disposition": "archive_catalogue_to_report_file",
+      "rationale": "Prior same GIPE handle10973/51450; catalogue is metadata not separate substantive evidence.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S61-02",
+        "title": "Jitendra Narain Commission report on Jamshedpur 1979, dated 31 August 1981, GIPE digitized copy",
+        "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/51450/GIPE-230848.pdf?isAllowed=y&sequence=1#page=2",
+        "prior_locator": "Preface, ch14(b) paras3–6, printed pp108–109; annexure discussion preceding p140; extracted text; screenshots indexes1 and112 failed"
+      },
+      "to_record": {
+        "id": "S24-08",
+        "title": "Jitendra Narain Commission report, 1981, GIPE archive",
+        "url": "https://dspace.gipe.ac.in/xmlui/handle/10973/51450",
+        "prior_locator": "catalogue reviewed, contents PDF retrieval failed; report itself not reviewed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S61-04",
+      "to": "S20-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 34,
+      "disposition": "gazette_reproduction_same_base_act_candidate",
+      "rationale": "Prior ss1–2; base act not later rules/amendments.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S61-04",
+        "title": "Uniform Civil Code of Uttarakhand 2024, PRS-hosted Gazette reproduction",
+        "url": "https://prsindia.org/files/bills_acts/acts_states/uttarakhand/2024/Act3of2024UK.pdf#page=23",
+        "prior_locator": "Gazette printed p225 PDF index22 image, sections1–2"
+      },
+      "to_record": {
+        "id": "S20-11",
+        "title": "Uniform Civil Code Uttarakhand 2024, Gazette 12 March 2024",
+        "url": "https://ucc.uk.gov.in/server/file/uploads/shared-files/ucc-acts-en-final.pdf",
+        "prior_locator": "ss1–2,390 selected text; image failed; base act only"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S62-03",
+      "to": "S25-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 35,
+      "disposition": "amendment_and_base_vs_consolidated",
+      "rationale": "Prior 2021 Gazette and 2024 amending Gazette anchors versus consolidated version; preserve distinct instruments and dates.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S62-03",
+        "title": "UP Prohibition of Unlawful Conversion of Religion Act 2021 and 2024 Amendment, PRS-hosted Gazette copies",
+        "url": "https://prsindia.org/files/bills_acts/acts_states/uttar-pradesh/2021/Act3of2021UP.pdf",
+        "prior_locator": "2021 printed Gazette p9 index9; 2024 Gazette p4 index19; both page images reviewed"
+      },
+      "to_record": {
+        "id": "S25-06",
+        "title": "Uttar Pradesh Prohibition of Unlawful Conversion of Religion Act 2021, amended 2024",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20999/1/3of2021_english.pdf#page=2",
+        "prior_locator": "sections 1–5 selected text; printed page 4 visually verified; consolidated version, not comprehensive later-law audit"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S72-07",
+      "to": "S39-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 43,
+      "disposition": "same_un_report_symbol_candidate",
+      "rationale": "Prior E/CN.4/2001/52, p11 para24 anchors; alternate publication locator only.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S72-07",
+        "title": "UN Special Rapporteur on education E/CN.4/2001/52, 11 Jan 2001",
+        "url": "https://digitallibrary.un.org/record/432638/files/E_CN.4_2001_52-EN.pdf#page=11",
+        "prior_locator": "Printed p11 para24, lines 662–670; screenshot index10 failed"
+      },
+      "to_record": {
+        "id": "S39-09",
+        "title": "UN Special Rapporteur on education, E/CN.4/2001/52",
+        "url": "https://digitallibrary.un.org/nanna/record/432638/files/E_CN.4_2001_52-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+        "prior_locator": "Extracted printed p11 para24, 12 Sep and 8 Dec 2000 correspondence; screenshot failed"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S75-02",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 45,
+      "disposition": "catalogue_to_digital_file",
+      "rationale": "Same Zenodo catalogue URL as S46-01; record lists OCR PDF and repository-stated MD5, not independently computed.",
+      "access": "current_catalogue_match",
+      "from_record": {
+        "id": "S75-02",
+        "title": "Roerich and Altekar, Biography of Dharmasvamin (1959), Zenodo catalogue",
+        "url": "https://zenodo.org/records/1213643",
+        "prior_locator": "Bibliographic description and file listing; file download failed"
+      },
+      "to_record": {
+        "id": "S18-08",
+        "title": "Biography of Dharmasvamin, Roerich translation, 1959",
+        "url": "https://zenodo.org/record/1213643/files/Dharmasvamin%20OCR.pdf",
+        "prior_locator": "indexed editorial introduction; direct PDF inaccessible"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S79-02",
+      "to": "S64-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "parallel_archive_scan_same_debate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 52,
+      "disposition": "parallel_scan_same_debate_candidate",
+      "rationale": "Prior same date/columns, distinct ID/PD scan and distinct speech speakers; not extra debate.",
+      "access": "stored_anchor_only",
+      "from_record": {
+        "id": "S79-02",
+        "title": "Rajya Sabha, 25 July 1984, calling attention debate",
+        "url": "https://rsdebate.nic.in/bitstream/123456789/337915/1/PD_131_25071984_3_p275_p397_14.pdf#page=12",
+        "prior_locator": "Cols275–276 ministerial statement, cols295–300 member's response; extracted lines76–113,187–215,327–338,1666–1733; screenshots indexes0,11 redirected"
+      },
+      "to_record": {
+        "id": "S64-08",
+        "title": "Rajya Sabha, 25 July 1984, calling attention",
+        "url": "https://rsdebate.nic.in/bitstream/123456789/337915/2/ID_131_25071984_3_p275_p397_14.pdf#page=12",
+        "prior_locator": "Cols 297–298, member's response to ministerial chronology; indexed text; not original speech"
+      },
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S82-04",
+      "to": "S18-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 53,
+      "disposition": "catalogue_of_same_edition_candidate",
+      "rationale": "SDSU title/creator/publisher/year and Altekar introduction match Zenodo bibliographic record; catalogue cannot authenticate text or file identity.",
+      "access": "current_catalogue_match",
+      "from_record": {
+        "id": "S82-04",
+        "title": "San Diego State University Humanities Hub, Biography of Dharmasvamin catalogue",
+        "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+        "prior_locator": "Dublin Core metadata, 1959, Roerich and Altekar"
+      },
+      "to_record": {
+        "id": "S18-08",
+        "title": "Biography of Dharmasvamin, Roerich translation, 1959",
+        "url": "https://zenodo.org/record/1213643/files/Dharmasvamin%20OCR.pdf",
+        "prior_locator": "indexed editorial introduction; direct PDF inaccessible"
+      },
+      "independent_count_increment": 0
+    }
+  ],
+  "prior_reviewed_edge_indices": [
+    0,
+    1,
+    19,
+    36,
+    55,
+    56,
+    57,
+    67,
+    68,
+    69
+  ],
+  "pending_edges": [
+    {
+      "from": "S54-01",
+      "to": "S018",
+      "field": "canonical.related_source_edges",
+      "relationship": "underlying_cited_report_not_independent_confirmation",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 21
+    },
+    {
+      "from": "S59-03",
+      "to": "S36-07",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_police_account",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 29
+    },
+    {
+      "from": "S59-05",
+      "to": "S36-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "republication_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 30
+    },
+    {
+      "from": "S61-03",
+      "to": "S28-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_distinct_study_not_alias",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 33
+    },
+    {
+      "from": "S62-06",
+      "to": "S21-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 37
+    },
+    {
+      "from": "S62-07",
+      "to": "S28-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "official_release_related_to_survey_dashboard",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 38
+    },
+    {
+      "from": "S67-01",
+      "to": "S38-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 39
+    },
+    {
+      "from": "S67-01",
+      "to": "S29-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 40
+    },
+    {
+      "from": "S67-03",
+      "to": "S37-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 41
+    },
+    {
+      "from": "S70-07",
+      "to": "S38-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 42
+    },
+    {
+      "from": "S72-09",
+      "to": "S39-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 44
+    },
+    {
+      "from": "S77-02",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 46
+    },
+    {
+      "from": "S77-03",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "shares_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 47
+    },
+    {
+      "from": "S77-05",
+      "to": "S77-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "cites_same_speech_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 48
+    },
+    {
+      "from": "S78-06",
+      "to": "S23-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 49
+    },
+    {
+      "from": "S78-07",
+      "to": "S78-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_trial_order_with_separate_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 50
+    },
+    {
+      "from": "S78-08",
+      "to": "S71-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_trial_order",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 51
+    },
+    {
+      "from": "S85-01",
+      "to": "S77-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 54
+    },
+    {
+      "from": "MR:S10",
+      "to": "S010",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 58
+    },
+    {
+      "from": "MR:S10",
+      "to": "S24-10",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 59
+    },
+    {
+      "from": "MR:S10",
+      "to": "S35-11",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 60
+    },
+    {
+      "from": "MR:S12",
+      "to": "S013",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 61
+    },
+    {
+      "from": "MR:S12",
+      "to": "S26-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 62
+    },
+    {
+      "from": "MR:S12",
+      "to": "S41-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 63
+    },
+    {
+      "from": "MR:S12",
+      "to": "S67-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 64
+    },
+    {
+      "from": "MR:S16",
+      "to": "S37-31",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 65
+    },
+    {
+      "from": "MR:S16",
+      "to": "S70-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 66
+    },
+    {
+      "from": "S97D-01",
+      "to": "PT:S18",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 70
+    },
+    {
+      "from": "S97D-07",
+      "to": "PT:S24",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 71
+    },
+    {
+      "from": "S97E-12",
+      "to": "MR:S27",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 72
+    },
+    {
+      "from": "S97F-01",
+      "to": "MR:S29",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 73
+    },
+    {
+      "from": "S97F-02",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 74
+    },
+    {
+      "from": "S97F-05",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 75
+    },
+    {
+      "from": "S97F-08",
+      "to": "MR:S32",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 76
+    },
+    {
+      "from": "S97F-09",
+      "to": "MR:S33",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 77
+    },
+    {
+      "from": "S97H-01",
+      "to": "TR:S21",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 78
+    },
+    {
+      "from": "S97H-02",
+      "to": "S97H-01",
+      "field": "related_source",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 79
+    },
+    {
+      "from": "S97H-05",
+      "to": "TR:S06",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 80
+    },
+    {
+      "from": "S97I-04",
+      "to": "LG:S08",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 81
+    },
+    {
+      "from": "S97I-10",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 82
+    },
+    {
+      "from": "S97I-11",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 83
+    },
+    {
+      "from": "S97J-01",
+      "to": "LG:S01",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 84
+    },
+    {
+      "from": "S97J-05",
+      "to": "LG:S25",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 85
+    },
+    {
+      "from": "S97J-11",
+      "to": "LG:S02",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 86
+    }
+  ],
+  "reviewed_fragments": [
+    {
+      "id": "FRAG98C1-002",
+      "base_url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf",
+      "variants": [
+        {
+          "url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf",
+          "source_ids": [
+            "S16-01"
+          ]
+        },
+        {
+          "url": "https://images.assettype.com/barandbench/2025-09-30/xkpklre6/Anupam_Mittal_v_State_of_UP_and_2_Others.pdf#page=4",
+          "source_ids": [
+            "S75-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_locator_distinct_anchor_retained",
+      "access": "stored_locator_only_not_current_document_identity",
+      "rationale": "Preserve each page fragment and original source ID; different pages may support distinct claims; no additional work count inferred."
+    },
+    {
+      "id": "FRAG98C1-005",
+      "base_url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf",
+      "variants": [
+        {
+          "url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf",
+          "source_ids": [
+            "S25-05"
+          ]
+        },
+        {
+          "url": "https://rsdebate.nic.in/bitstream/123456789/384004/1/PD_119_15091981_22_p241_p353_7.pdf#page=43",
+          "source_ids": [
+            "S64-01",
+            "S79-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_locator_distinct_anchor_retained",
+      "access": "stored_locator_only_not_current_document_identity",
+      "rationale": "Preserve each page fragment and original source ID; different pages may support distinct claims; no additional work count inferred."
+    },
+    {
+      "id": "FRAG98C1-006",
+      "base_url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf",
+      "variants": [
+        {
+          "url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf#page=58",
+          "source_ids": [
+            "S25-09"
+          ]
+        },
+        {
+          "url": "https://www.mha.gov.in/sites/default/files/NIC-W-Group.pdf#page=37",
+          "source_ids": [
+            "S79-03"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_locator_distinct_anchor_retained",
+      "access": "stored_locator_only_not_current_document_identity",
+      "rationale": "Preserve each page fragment and original source ID; different pages may support distinct claims; no additional work count inferred."
+    },
+    {
+      "id": "FRAG98C1-007",
+      "base_url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf",
+      "variants": [
+        {
+          "url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf",
+          "source_ids": [
+            "S39-03"
+          ]
+        },
+        {
+          "url": "https://library.bjp.org/jspui/bitstream/123456789/195/1/VOL%201-%20PRINCIPLES%20%20AND%20%20POLICIES%20%20MANIFESTOS%20%20CONSTITUTION.pdf#page=42",
+          "source_ids": [
+            "S69-12"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_locator_distinct_anchor_retained",
+      "access": "stored_locator_only_not_current_document_identity",
+      "rationale": "Preserve each page fragment and original source ID; different pages may support distinct claims; no additional work count inferred."
+    },
+    {
+      "id": "FRAG98C1-014",
+      "base_url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf",
+      "variants": [
+        {
+          "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf#page=1",
+          "source_ids": [
+            "PT:S22"
+          ]
+        },
+        {
+          "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA50B1228.pdf#page=3",
+          "source_ids": [
+            "S97D-05"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_locator_distinct_anchor_retained",
+      "access": "stored_locator_only_not_current_document_identity",
+      "rationale": "Preserve each page fragment and original source ID; different pages may support distinct claims; no additional work count inferred."
+    }
+  ],
+  "prior_reviewed_fragment_ids": [
+    "FRAG98C1-003",
+    "FRAG98C1-004",
+    "FRAG98C1-008",
+    "FRAG98C1-009",
+    "FRAG98C1-010",
+    "FRAG98C1-013"
+  ],
+  "pending_fragments": [
+    {
+      "id": "FRAG98C1-001",
+      "base_url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+      "variants": [
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+          "source_ids": [
+            "S004"
+          ]
+        },
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf#page=159",
+          "source_ids": [
+            "S22-18"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-011",
+      "base_url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+      "variants": [
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf#page=26",
+          "source_ids": [
+            "MR:S13"
+          ]
+        },
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+          "source_ids": [
+            "S97B-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "FRAG98C1-012",
+      "base_url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+      "variants": [
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf#page=5",
+          "source_ids": [
+            "MR:S33"
+          ]
+        },
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+          "source_ids": [
+            "S97F-11"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false
+    }
+  ],
+  "pending_ambiguous_references": [
+    {
+      "from": "S97B-02",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-05",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-07",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-08",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S14",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-09",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97B-10",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97G-09",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    },
+    {
+      "from": "S97J-02",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved"
+    }
+  ],
+  "source_access_notes": [
+    {
+      "source_ids": [
+        "S20-09",
+        "S34-04",
+        "S44-02"
+      ],
+      "url": "https://api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf",
+      "access": "official PDF 99 pages; index0 screenshot succeeded; citation and appeal number, lines0–14"
+    },
+    {
+      "source_ids": [
+        "S44-02"
+      ],
+      "url": "https://www.casemine.com/judgement/in/6694c0e7221f9f771a2de688?locale=en_US",
+      "access": "HTML lines634–662 judgment reproduction identifiers; editorial summary lines613–625 separate; original PDF sign-in"
+    },
+    {
+      "source_ids": [
+        "S45-02"
+      ],
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/722ae6c80ea08f3d6cc942d137711cc9.pdf#page=1",
+      "access": "official PDF index0 screenshot succeeded, printed p149 para3, footnotes4–5, lines13–26"
+    },
+    {
+      "source_ids": [
+        "S19-03"
+      ],
+      "url": "https://socialjustice.gov.in/public/ckeditor/upload/74301733141100.pdf",
+      "access": "current direct access failed"
+    },
+    {
+      "source_ids": [
+        "S49-03"
+      ],
+      "url": "https://clpr.org.in/wp-content/uploads/2024/12/70.-Shafin_Jahan_vs_Asokan_KM_and_Ors_09042018__SCSC20181004181712234COM56571.pdf#page=3",
+      "access": "reproduction PDF index2 screenshot succeeded; page1 lines5–7 date 9 Apr; page3 para2 lines93–117 reproduces 8 Mar order"
+    },
+    {
+      "source_ids": [
+        "S22-06"
+      ],
+      "url": "https://api.sci.gov.in/supremecourt/2017/19702/19702_2017_Judgement_08-Mar-2018.pdf",
+      "access": "current official URL failed; date in filename not sufficient proof of document date"
+    },
+    {
+      "source_ids": [
+        "S46-01",
+        "S75-02"
+      ],
+      "url": "https://zenodo.org/records/1213643",
+      "access": "catalogue HTML lines10–39,89–98; repository listed MD5, not locally calculated"
+    },
+    {
+      "source_ids": [
+        "S82-04"
+      ],
+      "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+      "access": "catalogue HTML lines12–30; Roerich, Patna publisher, 1959, Altekar introduction"
+    },
+    {
+      "source_ids": [
+        "S20-07"
+      ],
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/1387/1/A1954-43E.pdf",
+      "access": "official PDF extracted lines0–14 Act43/1954 as on 15 Apr 2026; index0 screenshot failed"
+    },
+    {
+      "source_ids": [
+        "S44-01"
+      ],
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/20574/1/special_marriage_act.pdf#page=9",
+      "access": "current direct access failed"
+    },
+    {
+      "source_ids": [
+        "S57-01"
+      ],
+      "url": "https://www.verdictum.in/pdf_upload/mohd-abdul-samad-verdictum-1637129.pdf#page=44",
+      "access": "current direct access failed"
+    },
+    {
+      "source_ids": [
+        "S47-01"
+      ],
+      "url": "https://www.legislation.gov.uk/ukpga/1947/30/pdfs/ukpga_19470030_en.pdf",
+      "access": "current direct access failed"
+    },
+    {
+      "source_ids": [
+        "S47-02"
+      ],
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted?timeline=false",
+      "access": "current direct access failed"
+    }
+  ],
+  "limitations": [
+    "Stored anchor-only dispositions are candidate classifications, not new factual or source verification; access attempts failed for 6 distinct registered URLs (S19-03, S22-06, S44-01, S57-01, S47-01, S47-02). Three PDF screenshots succeeded, one failed. No binary identity checks or current legal docket audit. No independent approvals, new canonical merges, source deletions, or new incident counts. Original handovers not reacquired; all acquisition gaps and publication gates remain. Prior C2a selected-row check was recorded as arithmetic/text comparison, not independently computed document equality; no upgrade."
+  ],
+  "next": "v9.8C.2c — remaining 44 distinct-URL records (monitoring, media, academic, international and remaining legal sources), 3 fragment groups, 8 ambiguous references; bounded batches, then v9.8C.3 parent/claim mapping and v9.8D/E. Prior unresolved current-access and edition gaps remain."
+}

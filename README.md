@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.2a (7 December 2026)
+## Start here — research checkpoint v9.8C.2b (7 December 2026)
+
+- [Legal/historical lineage audit](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Register.json) — 43/87 distinct-URL edge dispositions; next v9.8C.2c; consolidation blocked.
 
 - [Census/Pew lineage audit](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2a_Census_Pew_Lineage_Register.json) — 10/87 distinct-URL edges dispositioned; next v9.8C.2b; consolidation blocked.
 
