@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.1 (6 December 2026)
+
+- [Textbook edition evidence audit v8.1](docs/PRAMAAN360_v8.1_Textbook_Edition_Evidence_Audit.md) — one revisit, three source records, five PDF page images checked; cumulative overlay totals 449 review events and 690 source records; no status promotion or independent approval.
+- [Structured evidence overlay v8.1](docs/PRAMAAN360_v8.1_Textbook_Edition_Evidence_Audit.json) — grade and edition boundaries, failed original-list acquisition, two proposed unexecuted test specifications. Consolidated v8.0 remains the baseline.
+
 ## Current consolidated source of truth — v8.0 (6 December 2026)
 
 - [Master Source of Truth v8.0](docs/PRAMAAN360_Master_Source_of_Truth_v8.0.md) — current internal authority, previous v7.4 master preserved verbatim; no release gates waived.
