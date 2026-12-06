@@ -278,7 +278,7 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 ## v9.9A.2 upstream demographic acquisition checkpoint
 
 - [Audit](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Register.json): 9 source/access records, 10 provisional observations, three conflicts revisited, zero closed; official India 1963 retrospective counts and exclusions, Pakistan 1951 regional method and 1961 upstream table notes recovered; five screenshot failures; 12/12 executed checks. No canonical promotion or gate waiver.
-- Artifact blobs: `9432589e31ba3a5ca247e41523a765cd1034ec77`, `0f94a4d0950c71d32a3344c1981e62b2d17a86dc`.
+- Artifact blobs: `5b3c5be3be584deaa1102c3c5310dc1f2bb05bd2`, `13b832b76661d74649d235cc973ed0d25a2695fa`.
 - **Next mandatory task: v9.9B — bounded original historical lead acquisition for 15 unresolved canonical leads, first A1-003/A1-011/A1-016; read exact legacy lead records and prior partial-link searches. Keep W02/C95-04/05/11 open; targeted retry only when new source access is available (1951 Table6 archive locator, Roy, CPS book, district tables, original 1998 p207).** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
