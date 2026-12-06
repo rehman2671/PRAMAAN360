@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9B.2 | checkpoint CP-047.**
+**Checkpoint: 7 December 2026 IST | research v9.9B.3 | checkpoint CP-048.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -292,6 +292,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json): 3 additional historical lead revisits, 6/15 cumulative bounded pass; 11 source/access records, 6 failed PDF screenshots, 12/12 executed checks. 1990 book physical locator and 1967/1971 parliamentary rebuttals recovered; original assertions not acquired, zero promotions, all 15 canonical leads unresolved.
 - Artifact blobs: `0a9e4944fbda2fbc2ec88473424b7e81b32cf29f`, `4235b0d93c6c9c413f6cc8d61d4437de2711b2b8`.
 - **Next mandatory task: v9.9B.3 — A1-043 (planned population-growth claim), A1-047 (Pakistan-labelled neighbourhoods), A1-155 (Delhi graffiti); check possible shared claim with A2-125 before any linkage or incident counting. Nine remaining bounded revisits, all fifteen canonical leads remain unresolved. Preserve prior archive requests.** All prior gates retained; consolidation blocked.
+
+## v9.9B.3 historical and contemporary acquisition checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b3_Historical_Lead_Acquisition_Register.json): 3 scheduled lead revisits, 9/15 cumulative; A2-125 shared crosscheck only; 14 source/access records, 4 open discrepancy candidates, 1 failed screenshot, 13/13 executed checks. Calcutta Telegraph holdings locator and Saharanpur March arrest update recovered; no original artifact or canonical promotion, all 15 canonical leads unresolved.
+- Artifact blobs: `58c743ac65a2cca5d28aaa97d85532e1aef71371`, `62c0ad001e51e7cbddece1fbb593644ddb98afad`.
+- **Next mandatory task: v9.9B.4 — A1-157 (UP election run-up rhetoric), A2-051 (Shaheen Bagh COVID claims), A2-125 (Delhi graffiti scheduled disposition; reuse CP-048 shared source ledger and seek city-specific evidence, no duplicate acquisition or incident count). Six scheduled revisits remain; all 15 canonical leads unresolved.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
