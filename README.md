@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Comparative survey and census evidence audit v4.3](docs/PRAMAAN360_v4.3_Comparative_Survey_Census_Audit.md) — 11 additional records reviewed, 49/411 cumulative; historical Pew survey scope and Pakistan census category comparisons.
+- [Structured quality overlay v4.3](docs/PRAMAAN360_v4.3_Comparative_Survey_Census_Audit.json) — two alternate official source locators, 362 unreviewed answers; original research gate unchanged.
+
 - [Socioeconomic evidence audit v4.2](docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.md) — 25 additional answer records reviewed, revised NCRB table and source discrepancies; 38/411 cumulatively reviewed.
 - [Structured statistical quality overlay v4.2](docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.json) — two new source entries, four correction records, 373 unreviewed answers; original research gate unchanged.
 
