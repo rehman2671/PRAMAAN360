@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence strengthening — v8.2 (6 December 2026)
+
+- [Historical attribution evidence audit v8.2](docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.md) — one critical revisit, four additional source records, one existing PDF page image rechecked; 450 cumulative review events, 694 source records; exact duration remains insufficient evidence.
+- [Structured overlay v8.2](docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.json) — translation lineage, attribution discrepancy candidate and three unexecuted test specifications; no independent approvals or release promotion. Consolidated v8.0 plus v8.1 is the baseline.
+
 ## Latest evidence strengthening — v8.1 (6 December 2026)
 
 - [Textbook edition evidence audit v8.1](docs/PRAMAAN360_v8.1_Textbook_Edition_Evidence_Audit.md) — one revisit, three source records, five PDF page images checked; cumulative overlay totals 449 review events and 690 source records; no status promotion or independent approval.
