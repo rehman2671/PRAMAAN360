@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9A.2 (7 December 2026)
+## Start here — research checkpoint v9.9B.1 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json): 3/15 historical leads revisited, 13 source/access records, two discrepancy candidates, zero promotions; PMML Al-Jamiat/Organiser holdings visually confirmed, two relevant PDF page images inspected, one screenshot failed; 12/12 executed checks. Original artifacts missing, 15 canonical leads unresolved. Next v9.9B.2; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Register.json): 9 source/access records, 10 provisional observations, three conflicts revisited, zero closed; official India 1963 retrospective counts and exclusions, Pakistan 1951 regional method and 1961 upstream table notes recovered; five screenshot failures; 12/12 executed checks. No canonical promotion or gate waiver. Next v9.9B; consolidation blocked.
 

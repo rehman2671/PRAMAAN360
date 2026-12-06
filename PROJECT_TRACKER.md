@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9A.2 | checkpoint CP-045.**
+**Checkpoint: 7 December 2026 IST | research v9.9B.1 | checkpoint CP-046.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -280,6 +280,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a2_Upstream_Demographic_Acquisition_Register.json): 9 source/access records, 10 provisional observations, three conflicts revisited, zero closed; official India 1963 retrospective counts and exclusions, Pakistan 1951 regional method and 1961 upstream table notes recovered; five screenshot failures; 12/12 executed checks. No canonical promotion or gate waiver.
 - Artifact blobs: `5b3c5be3be584deaa1102c3c5310dc1f2bb05bd2`, `13b832b76661d74649d235cc973ed0d25a2695fa`.
 - **Next mandatory task: v9.9B — bounded original historical lead acquisition for 15 unresolved canonical leads, first A1-003/A1-011/A1-016; read exact legacy lead records and prior partial-link searches. Keep W02/C95-04/05/11 open; targeted retry only when new source access is available (1951 Table6 archive locator, Roy, CPS book, district tables, original 1998 p207).** All prior gates retained; consolidation blocked.
+
+## v9.9B.1 historical lead acquisition checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json): 3/15 historical leads revisited, 13 source/access records, two discrepancy candidates, zero promotions; PMML Al-Jamiat/Organiser holdings visually confirmed, two relevant PDF page images inspected, one screenshot failed; 12/12 executed checks. Original artifacts missing, 15 canonical leads unresolved.
+- Artifact blobs: `7339f21d7f0e6a55d26723605acb6c1b077b5a8c`, `1a18d30b2fe5fb19dba391e074da8353eeb8debb`.
+- **Next mandatory task: v9.9B.2 — A1-023, A1-024 and A1-031; continue remaining 12 leads in bounded batches; 15 canonical unresolved leads remain until approved reconciliation. Preserve targeted archive acquisition requests above.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
