@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 6 December 2026 IST | research v9.8B.2b | checkpoint CP-015.**
+**Checkpoint: 6 December 2026 IST | research v9.8B.2c | checkpoint CP-016.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -129,6 +129,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b2b_Statutory_Parliamentary_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2b_Statutory_Parliamentary_Anchor_Register.json): 12 of 31 prior outstanding J/J2 rows revisited, 19 not reopened; five page images inspected, five screenshots failed; 7/7 structural checks. Older MHA statute version flagged, 2004 wording correction, original parliamentary text and BNS page images recovered. Residual statutory gaps retained.
 - **Next mandatory task: v9.8B.2c** — remaining 19 J/J2 rows, NCRB tables, judicial orders and other legal anchors. Consolidation blocked.
+
+## v9.8B.2c judicial/statistical checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Register.json): remaining 19 J/J2 observations dispositioned; 7/7 structural/arithmetic checks; 14 locator records, no claim of independent source identities. Indexed statistics and current dockets remain provisional; five screenshot attempts failed. No canonical promotion.
+- **Next mandatory task: v9.8B.3** — v9.7I historical accountability source anchors. All outstanding legal evidence acquisition, W09, and mandatory v9.8 gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

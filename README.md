@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.2b (6 December 2026)
+## Start here — research checkpoint v9.8B.2c (6 December 2026)
+
+- [Judicial/statistical anchor audit](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2c_Judicial_Statistical_Anchor_Register.json) — remaining 19 legal rows dispositioned, residual source gaps retained; next v9.8B.3; consolidation blocked.
 
 - [Statutory/parliamentary anchor audit](docs/PRAMAAN360_v9.8b2b_Statutory_Parliamentary_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b2b_Statutory_Parliamentary_Anchor_Register.json) — 12 prior outstanding observations revisited; next v9.8B.2c; consolidation blocked.
 
