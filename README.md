@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8C.2b (7 December 2026)
+## Start here — research checkpoint v9.8C.2c (7 December 2026)
+
+- [Monitoring/media lineage audit](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Register.json) — 87/87 bounded distinct-URL dispositions; next v9.8C.3a; consolidation blocked.
 
 - [Legal/historical lineage audit](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Register.json) — 43/87 distinct-URL edge dispositions; next v9.8C.2c; consolidation blocked.
 

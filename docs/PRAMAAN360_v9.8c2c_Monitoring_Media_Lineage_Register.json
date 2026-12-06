@@ -1,0 +1,1614 @@
+{
+  "version": "9.8C.2c",
+  "date": "2026-12-07",
+  "base_commit": "1c9d97cd6be44bd62d556da0041b0c387968e881",
+  "status": "bounded_source_lineage_disposition_complete",
+  "public_release_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Register.json",
+      "sha": "355e7290b37bfe6126d3b063aa9fabb15e936a4d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8c1_Source_Locator_Lineage_Register.json",
+      "sha": "9a097c04db83f24faf26deaf507a70942fc2b051"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "PROJECT_TRACKER.md",
+      "sha": "33bb4d63ae68c8a0553f9cb482e1f84c6a81fa11"
+    },
+    {
+      "path": "README.md",
+      "sha": "c86b21620842b9252ffa341079dd310c65f9bf23"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7b_Minority_Incident_Evidence_Overlay.json",
+      "sha": "cd569c13e33a29582a2c2ccc7ac8ea0eb071689f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7d_Historical_Harm_Protection_Overlay.json",
+      "sha": "2c42c8ec9a3fcf9bb6eba61180a130e2cc38c6a3"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7e_Religious_Restrictions_Index_Overlay.json",
+      "sha": "eafa34e573d5f771b90349748c46e1dfe889caa4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7f_Comparative_Minority_Monitoring_Overlay.json",
+      "sha": "08bf37a83a706ddb85cd452190e3968aaf329fb6"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7g_Terrorism_Dataset_Overlay.json",
+      "sha": "c0783e64e1346296463a6e8e1e4b23eeef2adf75"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7h_Recruitment_Media_Overlay.json",
+      "sha": "534cb7eac85333413915dcabe04c091f9b5570c9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7i_Historical_Accountability_Overlay.json",
+      "sha": "db03e32769bdc5d82c96993313f308ee5d3622f9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.7j_Legal_Statistics_Designation_Overlay.json",
+      "sha": "b720db224cd5d322c6a146f15a4e7d8e2b2b0df9"
+    }
+  ],
+  "counts": {
+    "batch_edge_dispositions": 44,
+    "cumulative_edge_dispositions": 87,
+    "edge_pending": 0,
+    "batch_fragment_dispositions": 3,
+    "cumulative_fragment_dispositions": 14,
+    "fragment_pending": 0,
+    "ambiguous_fields_dispositioned": 8,
+    "related_markers_parsed": 3,
+    "new_locator_markers": 3,
+    "no_incoming_reference_markers": 2,
+    "unparsed_marker_fields": 0,
+    "literal_relation_discrepancies": 0,
+    "parent_gaps_unchanged": 326,
+    "visual_successes": 0,
+    "visual_failures": 2,
+    "access_breakdown": {
+      "stored_metadata_anchor_only": 28,
+      "current_two_pdf_text": 1,
+      "current_publisher": 4,
+      "current_access_failed": 4,
+      "partial_current": 6,
+      "current_redirect": 1
+    },
+    "canonical_merges": 0,
+    "independent_approvals": 0
+  },
+  "checks": {
+    "44 pending edges dispositioned": true,
+    "87 queue indexes conserved": true,
+    "14 fragment groups conserved": true,
+    "8 raw marker fields conserved": true,
+    "marker categories conserved": true,
+    "parsed targets resolve": true,
+    "source endpoints resolve": true,
+    "access strata conserved": true,
+    "parent queue unchanged": true,
+    "no merge or publication allowed": true,
+    "canonical hash pinned": true
+  },
+  "reviewed_edges": [
+    {
+      "from": "S54-01",
+      "to": "S018",
+      "field": "canonical.related_source_edges",
+      "relationship": "underlying_cited_report_not_independent_confirmation",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 21,
+      "disposition": "cited_underlying_reporting",
+      "rationale": "Stored HRW note206 cites PTI/Rediff; dependence limited to cited proposition.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S54-01",
+        "title": "PTI via Rediff, Pamphlet calling for boycott of Muslims causing concern in Ahmedabad, 12 March 2002",
+        "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+        "prior_locator": "Dated article paragraphs 1–2; cited by HRW 2002 note206"
+      },
+      "to_record": {
+        "id": "S018",
+        "title": "HRW: Economic Boycotts and Hate Propaganda, Gujarat",
+        "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "prior_locator": "Economic boycott pamphlets, discussion and references"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S59-03",
+      "to": "S36-07",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_police_account",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 29,
+      "disposition": "shared_police_account",
+      "rationale": "Stored fact-checks cite police account; separate reporting not independent confirmation of same statement.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S59-03",
+        "title": "The Quint, Indore currency notes, published 20 April 2020",
+        "url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+        "prior_locator": "What We Found section, reported station officer interview"
+      },
+      "to_record": {
+        "id": "S36-07",
+        "title": "Alt News, 20 Apr 2020, Indore notes",
+        "url": "https://www.altnews.in/video-of-currency-notes-found-on-indore-road-shared-with-false-claim-that-it-was-muslims-conspiracy-to-spread-coronavirus/",
+        "prior_locator": "HTML fact-check cites Apr 17 report; CCTV did not identify suspect; not positive proof of who dropped notes"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S59-05",
+      "to": "S36-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "republication_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 30,
+      "disposition": "republication",
+      "rationale": "Stored Wire credit to Alt News; no new investigation inferred.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S59-05",
+        "title": "The Wire, republication of Alt News preacher video fact-check, 17 April 2020",
+        "url": "https://m.thewire.in/article/media/india-tv-tablighi-jamaat-spit-fake-news",
+        "prior_locator": "Fact-check section; source credits original Alt News article"
+      },
+      "to_record": {
+        "id": "S36-11",
+        "title": "Alt News, 16 Apr 2020, old preacher footage",
+        "url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+        "prior_locator": "Indexed report of 2017 footage used in Apr 11 broadcast"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S61-03",
+      "to": "S28-09",
+      "field": "canonical.related_source_edges",
+      "relationship": "related_distinct_study_not_alias",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 33,
+      "disposition": "related_distinct_study",
+      "rationale": "Different working paper and journal article; shared data/author overlap unverified.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S61-03",
+        "title": "A Comprehensive Analysis of Poverty in India, World Bank Policy Research Working Paper 6714",
+        "url": "https://documents.worldbank.org/curated/en/389241468283507057/pdf/WPS6714.pdf",
+        "prior_locator": "Printed p2 image checked; Appendix B Table B13 and B14 extracted text; 2009–10 state rows"
+      },
+      "to_record": {
+        "id": "S28-09",
+        "title": "Poverty by social, religious and economic groups",
+        "url": "https://www.emerald.com/igdr/article-abstract/7/2/202/103981/Poverty-by-social-religious-and-economic-groups-in?redirectedFrom=fulltext",
+        "prior_locator": "Indexed abstract only; academic estimates using Tendulkar threshold; full text not audited"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S62-06",
+      "to": "S21-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 37,
+      "disposition": "same_article_bibliographic_candidate",
+      "rationale": "Same Thorat/Attewell title and year; abstract vs reproduced PDF; version unverified.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S62-06",
+        "title": "Thorat and Attewell, The Legacy of Social Exclusion, EPW 13 October 2007",
+        "url": "https://akscusa.org/wp-content/uploads/2020/08/ThoratAttwellSocialExclusion.pdf",
+        "prior_locator": "Printed p4144 index3 image, Table2 and Discussion; methods text"
+      },
+      "to_record": {
+        "id": "S21-11",
+        "title": "Thorat and Attewell, The Legacy of Social Exclusion, EPW 2007",
+        "url": "https://www.researchgate.net/publication/261890055_The_Legacy_of_Social_Exclusion_A_Correspondence_Study_of_Job_Discrimination_in_India",
+        "prior_locator": "indexed abstract; full original study not audited"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S62-07",
+      "to": "S28-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "official_release_related_to_survey_dashboard",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 38,
+      "disposition": "shared_survey_release_dashboard",
+      "rationale": "HCES 2023–24 release and dynamic dashboard; preserve price base, imputation and period.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S62-07",
+        "title": "MoSPI via PIB, Household Consumption Expenditure Survey 2023–24",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+        "prior_locator": "Table1 current and 2011–12 prices, with/without imputation bullets, Table6"
+      },
+      "to_record": {
+        "id": "S28-08",
+        "title": "MoSPI eSankhyiki HCES",
+        "url": "https://esankhyiki.mospi.gov.in/",
+        "prior_locator": "Indexed dashboard 2023–24 MPCE without imputation; direct survey microdata not acquired"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S67-01",
+      "to": "S38-02",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 39,
+      "disposition": "same_report_selected_text_match",
+      "rationale": "Both PDFs return 115 pages and 3629 extracted lines; opening lines0–25 match. Both index0 screenshots fail; not whole-file comparison.",
+      "access": "current_two_pdf_text",
+      "from_record": {
+        "id": "S67-01",
+        "title": "IHL Hate Speech Events in India, Report 2025",
+        "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "prior_locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks"
+      },
+      "to_record": {
+        "id": "S38-02",
+        "title": "IHL 2025 annual report, January 2026",
+        "url": "https://www.csohate.org/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025-3.pdf",
+        "prior_locator": "Printed p33 PDF index35 visually checked; same work as S26-01 and S29-06"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S67-01",
+      "to": "S29-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 40,
+      "disposition": "press_release_of_report",
+      "rationale": "CSOH 13 Jan 2026 release explicitly identifies IHL annual report; PDF opening publisher metadata matches.",
+      "access": "current_publisher",
+      "from_record": {
+        "id": "S67-01",
+        "title": "IHL Hate Speech Events in India, Report 2025",
+        "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "prior_locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks"
+      },
+      "to_record": {
+        "id": "S29-06",
+        "title": "CSOH 2025 report release",
+        "url": "https://www.csohate.org/press-releases/new-report-1318-anti-muslim-and-anti-christian-hate-speech-incidents-in-india-in-2025/",
+        "prior_locator": "Indexed release; same IHL lineage as S26-01, not independent corpus"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S67-03",
+      "to": "S37-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 41,
+      "disposition": "annual_report_landing_candidate",
+      "rationale": "Stored 2023 report and indexed release; distinct annual period from 2025.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S67-03",
+        "title": "IHL Hate Speech Events in India, Report 2023",
+        "url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+        "prior_locator": "Executive summary, indexes2,3 images"
+      },
+      "to_record": {
+        "id": "S37-10",
+        "title": "IHL, 2023 annual report",
+        "url": "https://ec2-54-197-163-188.compute-1.amazonaws.com/2024/02/25/hate-speech-events-in-india-2023-annual-report/",
+        "prior_locator": "Indexed key findings only, direct open failed; 668 events, 420 conspiracy references, 41/193 Israel-Gaza references; prior IHL work lineage"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S70-07",
+      "to": "S38-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 42,
+      "disposition": "amp_variant_same_article_candidate",
+      "rationale": "Same article slug/id28907 and date; no new reporting.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S70-07",
+        "title": "BOOM, Hapur domestic violence, 27 Jun 2025",
+        "url": "https://www.boomlive.in/amp/fact-check/viral-video-man-beating-woman-hindu-muslim-communal-claim-fact-check-28907",
+        "prior_locator": "Indexed extract of police interview; direct open failed"
+      },
+      "to_record": {
+        "id": "S38-08",
+        "title": "BOOM, Hapur domestic abuse clip, 27 Jun 2025",
+        "url": "https://www.boomlive.in/fact-check/viral-video-man-beating-woman-hindu-muslim-communal-claim-fact-check-28907",
+        "prior_locator": "HTML police confirmation of same community, January FIR and later charge sheet; not final adjudication"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S72-09",
+      "to": "S39-11",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 44,
+      "disposition": "reproduction_same_report_candidate",
+      "rationale": "Stored CPA report headline examples; original newspaper editions missing.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S72-09",
+        "title": "Centre for Policy Analysis, Muzaffarnagar 2013, Kafila reproduction 18 Sep 2013",
+        "url": "https://kafila.online/2013/09/18/muzaffarnagar-2013-violence-by-political-design-centre-for-policy-analysis/",
+        "prior_locator": "Lines 124–129, two altered headlines dated 8 and 9 Sep"
+      },
+      "to_record": {
+        "id": "S39-11",
+        "title": "Muzaffarnagar 2013, scholarly article reproduction",
+        "url": "https://www.academia.edu/4508823/Muzaffarnagar_2013",
+        "prior_locator": "HTML extracted article, 8 and 9 September altered Dainik Jagran headlines; original editions not acquired"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S77-02",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 46,
+      "disposition": "reports_official_clarification",
+      "rationale": "Stored article references registrar circular; no extra occurrence.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S77-02",
+        "title": "New Indian Express, fake Jamia circular, 24 Feb 2026",
+        "url": "https://www.newindianexpress.com/cities/delhi/2026/Feb/24/from-forced-nikah-notice-to-full-blown-meme-fest-how-a-fake-jmi-circular-took-over-social-media",
+        "prior_locator": "Body lines63–70"
+      },
+      "to_record": {
+        "id": "S77-01",
+        "title": "Jamia Millia Islamia Registrar circular Gen-04/JMI/RO/E-T/2026, 24 Feb 2026",
+        "url": "https://jmi.ac.in/upload/advertisement/circular_fake_notification_2026february24.pdf",
+        "prior_locator": "Single page, PDF index0 visually verified; alleged notification dated 20 Feb 2026"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S77-03",
+      "to": "S77-01",
+      "field": "canonical.related_source_edges",
+      "relationship": "shares_official_clarification",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 47,
+      "disposition": "shared_clarification_with_additional_reporting",
+      "rationale": "Spokesperson contact may be separately gathered; shared circular not independent documentary finding.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S77-03",
+        "title": "Vishvas News, Jamia fake notice, 24 Feb 2026",
+        "url": "https://www.vishvasnews.com/education/fact-check-the-viral-nikah-notice-in-the-name-of-jamia-millia-islamia-is-fake/",
+        "prior_locator": "Lines63–92; attributed spokesperson contact and document comparison"
+      },
+      "to_record": {
+        "id": "S77-01",
+        "title": "Jamia Millia Islamia Registrar circular Gen-04/JMI/RO/E-T/2026, 24 Feb 2026",
+        "url": "https://jmi.ac.in/upload/advertisement/circular_fake_notification_2026february24.pdf",
+        "prior_locator": "Single page, PDF index0 visually verified; alleged notification dated 20 Feb 2026"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S77-05",
+      "to": "S77-04",
+      "field": "canonical.related_source_edges",
+      "relationship": "cites_same_speech_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 48,
+      "disposition": "monitoring_cites_news",
+      "rationale": "Stored monitoring and news speech reporting; preserve attributed interpretation versus statement.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S77-05",
+        "title": "South Asia Justice Campaign, Election Watch edition 2, October 2026 coverage",
+        "url": "https://southasiajusticecampaign.org/ew-oct-2026/",
+        "prior_locator": "Lines76–84,92–99; publisher monitoring classifications"
+      },
+      "to_record": {
+        "id": "S77-04",
+        "title": "Indian Express, UP 80-20 statement, first published 7 Oct 2026, updated 19 Oct",
+        "url": "https://indianexpress.com/article/cities/lucknow/yogi-adityanath-80-20-up-assembly-polls-rajya-sabha-10910746/",
+        "prior_locator": "Lines17–32, Lucknow speech and 2022 interpretation/response"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S78-06",
+      "to": "S23-10",
+      "field": "canonical.related_source_edges",
+      "relationship": "prior_source_record_not_independent",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 49,
+      "disposition": "amp_variant_same_article_candidate",
+      "rationale": "Same Scroll article id1070672/date; AMP versus standard.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S78-06",
+        "title": "Scroll, Purola acquittal, 17 July 2024",
+        "url": "https://amp.scroll.in/article/1070672/scroll_in",
+        "prior_locator": "HTML lines37–46, 10 May acquittal and reported testimony"
+      },
+      "to_record": {
+        "id": "S23-10",
+        "title": "Scroll, Purola acquittal, 17 July 2024",
+        "url": "https://scroll.in/article/1070672/love-jihad-drove-out-muslims-from-an-uttarakhand-town-in-court-it-turned-out-to-be-a-hoax",
+        "prior_locator": "selected text reviewed; reports May 2024 acquittal; judgment not acquired"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S78-07",
+      "to": "S78-06",
+      "field": "canonical.related_source_edges",
+      "relationship": "shared_trial_order_with_separate_reporting",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 50,
+      "disposition": "shared_trial_order_separate_reporting",
+      "rationale": "Separate interviews may support other propositions; shared trial outcome counted once; judgment acquisition gap.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S78-07",
+        "title": "Indian Express, Purola aftermath, 22 July 2024",
+        "url": "https://indianexpress.com/article/india/purola-love-jihad-families-grapple-new-normal-9467770/",
+        "prior_locator": "HTML lines20,44–57; quoted court order and separately interviewed witness and family"
+      },
+      "to_record": {
+        "id": "S78-06",
+        "title": "Scroll, Purola acquittal, 17 July 2024",
+        "url": "https://amp.scroll.in/article/1070672/scroll_in",
+        "prior_locator": "HTML lines37–46, 10 May acquittal and reported testimony"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S78-08",
+      "to": "S71-03",
+      "field": "canonical.related_source_edges",
+      "relationship": "reports_same_trial_order",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 51,
+      "disposition": "shared_trial_order",
+      "rationale": "Stored reports of same 16 Apr 2025 order; original pending.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S78-08",
+        "title": "Maktoob, Haridwar acquittal, 24 April 2025",
+        "url": "https://maktoobmedia.com/post?id=101343&slug=haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case",
+        "prior_locator": "HTML lines70–76, quotes attributed to 16 April order"
+      },
+      "to_record": {
+        "id": "S71-03",
+        "title": "Indian Express, 21 Apr 2025, Haridwar acquittal",
+        "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "prior_locator": "21 April 2025, paragraphs reporting 16 April trial order"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S85-01",
+      "to": "S77-08",
+      "field": "canonical.related_source_edges",
+      "relationship": "declared_related_source_not_independent_proof",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 54,
+      "disposition": "thesis_cites_published_translation",
+      "rationale": "Stored thesis notes68–69 cite magazine; translated texts not authenticated originals.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S85-01",
+        "title": "Communalism Combat, Pamphlet Poison, March–April 2002, Year 8 issue 76",
+        "url": "https://sabrang.com/cc/archive/2002/marapril/pamphlet.htm",
+        "prior_locator": "Publisher issue index https://sabrang.com/cc/archive/2002/marapril/index.html; editorial introduction and translated samples 1–2, HTML lines6–11, 26–34, 54–66"
+      },
+      "to_record": {
+        "id": "S77-08",
+        "title": "Megha Kumar, Oxford repository thesis",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A2b06b4e0-afac-4571-ab46-44968d36b17c/files/m3c38039b5192276bd90cb8e2cb390987#page=208",
+        "prior_locator": "Printed pp198–200; footnotes68–69 cite Communalism Combat March–April 2002 pp133,135; PDF index207 screenshot failed"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S10",
+      "to": "S010",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 58,
+      "disposition": "same_report_locator_candidate",
+      "rationale": "Direct HRW locator inaccessible; prior summary anchors retained.",
+      "access": "current_access_failed",
+      "from_record": {
+        "id": "MR:S10",
+        "title": null,
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india-vigilante-groups-attack-minorities",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S010",
+        "title": "Human Rights Watch: Violent Cow Protection in India",
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india/vigilante-groups-attack-minorities",
+        "prior_locator": "Summary, Hate Crime Watch statistics"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S10",
+      "to": "S24-10",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 59,
+      "disposition": "same_report_locator_candidate",
+      "rationale": "Direct HRW locator inaccessible; prior methodology anchors retained.",
+      "access": "current_access_failed",
+      "from_record": {
+        "id": "MR:S10",
+        "title": null,
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india-vigilante-groups-attack-minorities",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S24-10",
+        "title": "Human Rights Watch, Violent Cow Protection in India, 19 February 2019",
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india/vigilante-groups-attack-minorities",
+        "prior_locator": "methodology and Politics of Cow Protection sections reviewed; selected case research and secondary media database"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S10",
+      "to": "S35-11",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 60,
+      "disposition": "same_report_locator_candidate",
+      "rationale": "Direct HRW locator inaccessible; prior case anchors retained.",
+      "access": "current_access_failed",
+      "from_record": {
+        "id": "MR:S10",
+        "title": null,
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india-vigilante-groups-attack-minorities",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S35-11",
+        "title": "HRW, Violent Cow Protection in India, 2019",
+        "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india/vigilante-groups-attack-minorities",
+        "prior_locator": "HTML selected methodology, case narratives, 2015 cattle confiscation caption, footnotes; same work as S010/S24-10; no nationwide census"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S12",
+      "to": "S013",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 61,
+      "disposition": "report_page_and_press_release",
+      "rationale": "CSOH report page/release dated 13 Jan 2026; same annual work.",
+      "access": "current_publisher",
+      "from_record": {
+        "id": "MR:S12",
+        "title": null,
+        "url": "https://www.csohate.org/2026/01/13/hate-speech-events-in-india-2025/",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S013",
+        "title": "CSOH/India Hate Lab: 2025 report release",
+        "url": "https://www.csohate.org/press-releases/new-report-1318-anti-muslim-and-anti-christian-hate-speech-incidents-in-india-in-2025/",
+        "prior_locator": "Reported totals, overlap, governing jurisdictions"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S12",
+      "to": "S26-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 62,
+      "disposition": "report_page_and_pdf",
+      "rationale": "CSOH report page includes download; extracted PDF identifies IHL/CSOH. No binary identity.",
+      "access": "current_publisher",
+      "from_record": {
+        "id": "MR:S12",
+        "title": null,
+        "url": "https://www.csohate.org/2026/01/13/hate-speech-events-in-india-2025/",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S26-01",
+        "title": "India Hate Lab, Hate Speech Events in India 2025, January 2026",
+        "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "prior_locator": "printed pp7,14–16 images reviewed; pp8–9 limitations and pp11–13 state data text; figure 9 thematic counts; underlying individual events not audited"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S12",
+      "to": "S41-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 63,
+      "disposition": "same_report_landing_candidate",
+      "rationale": "CSOH page retrieved; stored IHL page same title/date; alternate page not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "MR:S12",
+        "title": null,
+        "url": "https://www.csohate.org/2026/01/13/hate-speech-events-in-india-2025/",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S41-04",
+        "title": "India Hate Lab, Report 2025, 13 January 2026",
+        "url": "https://www.indiahatelab.com/2026/01/13/hate-speech-events-in-india-2025/",
+        "prior_locator": "Key findings and introduction; same report lineage as S26-01/S38-02; not separate event dataset"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S12",
+      "to": "S67-01",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 64,
+      "disposition": "report_page_and_pdf",
+      "rationale": "CSOH report page and PDF opening metadata; no binary identity.",
+      "access": "current_publisher",
+      "from_record": {
+        "id": "MR:S12",
+        "title": null,
+        "url": "https://www.csohate.org/2026/01/13/hate-speech-events-in-india-2025/",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S67-01",
+        "title": "IHL Hate Speech Events in India, Report 2025",
+        "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "prior_locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S16",
+      "to": "S37-31",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 65,
+      "disposition": "press_release_of_factfinding",
+      "rationale": "UN Bangladesh release 12 Feb 2025 identifies OHCHR report; test-host PDF not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "MR:S16",
+        "title": null,
+        "url": "https://bangladesh.un.org/en/289108-bangladesh-un-report-finds-brutal-systematic-repression-protests-calls-justice-serious",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S37-31",
+        "title": "OHCHR, Bangladesh July–August 2024 fact-finding, 2025",
+        "url": "https://wapsphp.test.ohchr.un-icc.cloud/sites/default/files/documents/countries/bangladesh/ohchr-fftb-hr-violations-bd.pdf",
+        "prior_locator": "Printed p55 paras228–232 visually checked, paras233–236 extracted; UN test-host URL, official publication canonical URL not checked"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "MR:S16",
+      "to": "S70-04",
+      "field": "intake.related_work_candidates",
+      "relationship": "declared_related_work_candidate",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 66,
+      "disposition": "press_release_of_factfinding",
+      "rationale": "Same release and stored same test-host PDF, not separate inquiry.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "MR:S16",
+        "title": null,
+        "url": "https://bangladesh.un.org/en/289108-bangladesh-un-report-finds-brutal-systematic-repression-protests-calls-justice-serious",
+        "prior_locator": null
+      },
+      "to_record": {
+        "id": "S70-04",
+        "title": "OHCHR, Bangladesh July–August 2024 fact-finding, 12 Feb 2025",
+        "url": "https://wapsphp.test.ohchr.un-icc.cloud/sites/default/files/documents/countries/bangladesh/ohchr-fftb-hr-violations-bd.pdf",
+        "prior_locator": "Printed pp55–56, paras228–237, PDF indexes63,64 visually checked"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97D-01",
+      "to": "PT:S18",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 70,
+      "disposition": "chapter_reproduction_candidate",
+      "rationale": "Stored chapter and author-hosted text; publisher DOI failed in prior pass.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97D-01",
+        "title": "Mukesh Kumar, Between Muslim Pīr and Hindu Saint, chapter 3",
+        "url": "https://www.academia.edu/114987824/Between_Muslim_P%C4%ABr_and_Hindu_Saint",
+        "prior_locator": "pp 89–91, especially printed p90; Mayaram 1997a pp178–83 and Copland 1998 pp202,215; author text via alternate host; publisher DOI failed"
+      },
+      "to_record": {
+        "id": "PT:S18",
+        "title": null,
+        "url": "https://doi.org/10.1017/9781009423991.003",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97D-07",
+      "to": "PT:S24",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 71,
+      "disposition": "doi_resolves_to_registered_article",
+      "rationale": "DOI redirects to exact Cambridge Core article registered as S97D-07.",
+      "access": "current_redirect",
+      "from_record": {
+        "id": "S97D-07",
+        "title": "Uttara Shahani, Bonded citizenship: Caste, Partition, and the prevention of exit",
+        "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/bonded-citizenship-caste-partition-and-the-prevention-of-exit/1A5AE7961CCCF1388545EFDE2B9015B7",
+        "prior_locator": "2025, pp427–454; web text paragraphs around notes 80–88, 139, 159–160"
+      },
+      "to_record": {
+        "id": "PT:S24",
+        "title": null,
+        "url": "https://doi.org/10.1017/S0026749X25000034",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97E-12",
+      "to": "MR:S27",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 72,
+      "disposition": "communication_index_to_pdf_candidate",
+      "rationale": "Stored code AL CHN12/2022; full communication not acquired; not original August assessment.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97E-12",
+        "title": "OHCHR special procedures follow-up AL CHN 12/2022",
+        "url": "https://spcommreports.ohchr.org/TmSearch/RelCom?code=CHN+12%2F2022",
+        "prior_locator": "search-indexed 19 Dec 2022 communication; incoming MR:S27 links this communication's PDF, not the original August assessment; full document not read"
+      },
+      "to_record": {
+        "id": "MR:S27",
+        "title": null,
+        "url": "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=27725",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97F-01",
+      "to": "MR:S29",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 73,
+      "disposition": "landing_page_report_download",
+      "rationale": "Rossing 27 Mar 2025 page identifies 2024 report and PDF download; PDF not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "S97F-01",
+        "title": "Rossing Center 2024 annual report",
+        "url": "https://rossingcenter.org/wp-content/uploads/2025/03/Web-Harassment-Christians-in-Jlem-report-ENG-2024-1.pdf",
+        "prior_locator": "printed pp6–7,10–11 (PDF indexes 3,5) visually checked"
+      },
+      "to_record": {
+        "id": "MR:S29",
+        "title": null,
+        "url": "https://rossingcenter.org/the-2024-annual-report/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97F-02",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 74,
+      "disposition": "landing_page_report_download",
+      "rationale": "Rossing page identifies 2025 report, 30 Mar 2026 launch and download; PDF not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "S97F-02",
+        "title": "Rossing Center 2025 annual report",
+        "url": "https://rossingcenter.org/wp-content/uploads/2026/03/Harrasment-Christians-report-ENG-2025-WEB.pdf",
+        "prior_locator": "printed pp10,30 (PDF indexes9,29) visually checked"
+      },
+      "to_record": {
+        "id": "MR:S30",
+        "title": null,
+        "url": "https://rossingcenter.org/attacks-on-christians-in-israel-and-east-jerusalem-annual-report-2025/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97F-05",
+      "to": "MR:S30",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 75,
+      "disposition": "related_news_different_monitoring_period",
+      "rationale": "Stored RNS RFDC 2026 data not necessarily same Rossing 2025 dataset; overlap unresolved.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97F-05",
+        "title": "Religion News Service, 23 June 2026",
+        "url": "https://religionnews.com/2026/06/23/as-reports-of-anti-christian-incidents-in-israel-increase-advocates-press-police-to-act/",
+        "prior_locator": "indexed report: RFDC 88 so far, 63 April–June; underlying list not acquired"
+      },
+      "to_record": {
+        "id": "MR:S30",
+        "title": null,
+        "url": "https://rossingcenter.org/attacks-on-christians-in-israel-and-east-jerusalem-annual-report-2025/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97F-08",
+      "to": "MR:S32",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 76,
+      "disposition": "related_dataset_analysis_scope_unresolved",
+      "rationale": "Two Syrian Archive analyses differ in period start; record-level overlap unacquired.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97F-08",
+        "title": "Syrian Archive dataset analysis",
+        "url": "https://syrianarchive.org/en/investigations/attacks-against-religious-sites-dataset-analysis/",
+        "prior_locator": "15 Dec 2025 title and contents; indexed paragraph on 55 sites and categories, 27 Nov start; full methodology and row data not retrieved"
+      },
+      "to_record": {
+        "id": "MR:S32",
+        "title": null,
+        "url": "https://syrianarchive.org/en/investigations/attacks-on-religious-sites-from-1-december-2024-to-31-august-2025/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97F-09",
+      "to": "MR:S33",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 77,
+      "disposition": "underlying_advocacy_data_cited_in_testimony",
+      "rationale": "Stored testimony credits Minghui; USCIRF hosting not Commission finding.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97F-09",
+        "title": "Minghui annual 2024 report",
+        "url": "https://en.minghui.org/html/articles/2025/1/20/223746.html",
+        "prior_locator": "20 Jan 2025 indexed headline and passage, 2024 occurrence scope"
+      },
+      "to_record": {
+        "id": "MR:S33",
+        "title": null,
+        "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf#page=5",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97H-01",
+      "to": "TR:S21",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 78,
+      "disposition": "catalogue_report_candidate",
+      "rationale": "UN Digital Library record inaccessible; stored UNDP PDF anchors retained.",
+      "access": "current_access_failed",
+      "from_record": {
+        "id": "S97H-01",
+        "title": "UNDP Journey to Extremism in Africa 2023",
+        "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+        "prior_locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed"
+      },
+      "to_record": {
+        "id": "TR:S21",
+        "title": null,
+        "url": "https://digitallibrary.un.org/record/4010001",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97H-02",
+      "to": "S97H-01",
+      "field": "related_source",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 79,
+      "disposition": "press_release_of_study",
+      "rationale": "UNDP release dated 8 Feb 2023 describes new research; stored report PDF not reopened.",
+      "access": "partial_current",
+      "from_record": {
+        "id": "S97H-02",
+        "title": "UNDP Sudan press release, 8 Feb 2023",
+        "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+        "prior_locator": "paras 30–37 in extracted web text"
+      },
+      "to_record": {
+        "id": "S97H-01",
+        "title": "UNDP Journey to Extremism in Africa 2023",
+        "url": "https://journey-to-extremism.undp.org/content/v2/downloads/UNDP-JourneyToExtremism-report-2023-english.pdf",
+        "prior_locator": "printed pp18,36,66 visually checked (indexes18,36,66); pp17,120,127 extracted; p120 screenshot failed"
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97H-05",
+      "to": "TR:S06",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 80,
+      "disposition": "same_publication_format_candidate",
+      "rationale": "Stored CSIS PDF and incoming HTML title; HTML previously inaccessible.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97H-05",
+        "title": "CSIS, The Escalating Terrorism Problem in the United States, June 2020",
+        "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/200612_Jones_DomesticTerrorism_v6.pdf",
+        "prior_locator": "printed p2 PDF index1 visually checked; incoming HTML inaccessible directly, same publication"
+      },
+      "to_record": {
+        "id": "TR:S06",
+        "title": null,
+        "url": "https://www.csis.org/analysis/escalating-terrorism-problem-united-states",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97I-04",
+      "to": "LG:S08",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 81,
+      "disposition": "language_variant_chronology_candidate",
+      "rationale": "Stored English chronology and Malayalam locator; translation not independent document.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97I-04",
+        "title": "Gandhi Heritage Portal, Gandhi-Irwin Pact chronology",
+        "url": "https://gandhiheritageportal.org/gandhi-irwin-pact",
+        "prior_locator": "indexed 23 March 1931 entry; incoming Malayalam and alternate Marathi direct pages failed"
+      },
+      "to_record": {
+        "id": "LG:S08",
+        "title": null,
+        "url": "https://www.gandhiheritageportal.org/ml/gandhi-irwin-pact",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97I-10",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 82,
+      "disposition": "wire_syndication_candidate",
+      "rationale": "Stored TOI PTI syndication; incoming Indian Express inaccessible in prior pass.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97I-10",
+        "title": "PTI, Kodagu relief, 25 August 2018, Times of India syndication",
+        "url": "https://timesofindia.indiatimes.com/india/joint-op-by-rss-ngo-run-by-muslims-gives-hope-to-flood-hit-people-of-kodagu/articleshow/65540502.cms",
+        "prior_locator": "indexed article excerpt on Seva Bharati and Usmaniya Charitable Trust; original incoming Indian Express URL failed direct open"
+      },
+      "to_record": {
+        "id": "LG:S12",
+        "title": null,
+        "url": "https://indianexpress.com/article/india/kodagu-floods-joint-operation-by-rss-ngo-run-by-muslims-gives-hope-to-flood-hit-people-5324470/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97I-11",
+      "to": "LG:S12",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 83,
+      "disposition": "wire_syndication_candidate",
+      "rationale": "Stored Moneycontrol PTI byline and same wire as TOI; original not acquired.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97I-11",
+        "title": "PTI Kodagu relief, Moneycontrol syndication",
+        "url": "https://www.moneycontrol.com/news/india/joint-op-by-rss-ngo-run-by-muslims-gives-hope-to-flood-hit-people-of-kodagu-2881031.html",
+        "prior_locator": "indexed PTI byline and same joint relief finding; same wire lineage S97I-10"
+      },
+      "to_record": {
+        "id": "LG:S12",
+        "title": null,
+        "url": "https://indianexpress.com/article/india/kodagu-floods-joint-operation-by-rss-ngo-run-by-muslims-gives-hope-to-flood-hit-people-5324470/",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97J-01",
+      "to": "LG:S01",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 84,
+      "disposition": "statute_catalogue_to_pdf",
+      "rationale": "India Code handle and bitstream share 123456789/1470; no current-law audit.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97J-01",
+        "title": "India Code UAPA consolidated statutory text",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/1470/1/a1967-37.pdf",
+        "prior_locator": "ss3,4,6,15,16,18,35,36; amendment notes; extracted text, screenshot indexes6,11,18 failed"
+      },
+      "to_record": {
+        "id": "LG:S01",
+        "title": null,
+        "url": "https://www.indiacode.nic.in/handle/123456789/1470",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97J-05",
+      "to": "LG:S25",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 85,
+      "disposition": "same_release_query_variant",
+      "rationale": "Identical PIB PRID1883063; language parameters retained; content/version not freshly compared.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97J-05",
+        "title": "PIB Arrest Under UAPA, 13 Dec 2022",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883063&lang=2&reg=48",
+        "prior_locator": "indexed answer on religion-wise data; direct open failed"
+      },
+      "to_record": {
+        "id": "LG:S25",
+        "title": null,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1883063",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    },
+    {
+      "from": "S97J-11",
+      "to": "LG:S02",
+      "field": "incoming_ref",
+      "relationship": "declared_reference_not_identity",
+      "locator_relation": "different_url",
+      "approved_merge": false,
+      "publication_allowed": false,
+      "queue_index": 86,
+      "disposition": "distinct_legal_document_related_designation",
+      "rationale": "Dated UAPA extension versus NIA list; distinct instruments; no current-status inference.",
+      "access": "stored_metadata_anchor_only",
+      "from_record": {
+        "id": "S97J-11",
+        "title": "PIB SIMI unlawful association extension 2024",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2000361&lang=2&reg=48",
+        "prior_locator": "indexed announcement five-year extension section3(1)"
+      },
+      "to_record": {
+        "id": "LG:S02",
+        "title": null,
+        "url": "https://www.nia.mha.gov.in/en/banned-terrorist-organisations",
+        "prior_locator": null
+      },
+      "recomputed_literal_relation": "different_url",
+      "independent_count_increment": 0
+    }
+  ],
+  "prior_reviewed_edge_indices": [
+    0,
+    1,
+    19,
+    36,
+    55,
+    56,
+    57,
+    67,
+    68,
+    69,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    31,
+    32,
+    34,
+    35,
+    43,
+    45,
+    52,
+    53
+  ],
+  "pending_edges": [],
+  "reviewed_fragments": [
+    {
+      "id": "FRAG98C1-001",
+      "base_url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+      "variants": [
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf",
+          "source_ids": [
+            "S004"
+          ]
+        },
+        {
+          "url": "https://healthnutritionindia.in/reports/documents/35/NFHS-5_INDIA_REPORT.pdf#page=159",
+          "source_ids": [
+            "S22-18"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_distinct_pinpoint_candidate",
+      "access": "stored_locator_only",
+      "rationale": "Preserve fragments and whole document locator separately; no work count increase or current byte comparison."
+    },
+    {
+      "id": "FRAG98C1-011",
+      "base_url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+      "variants": [
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf#page=26",
+          "source_ids": [
+            "MR:S13"
+          ]
+        },
+        {
+          "url": "https://apcrindia.in/wp-content/uploads/2026/11/HCT-Jun-Sep-2026.pdf",
+          "source_ids": [
+            "S97B-01"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_distinct_pinpoint_candidate",
+      "access": "stored_locator_only",
+      "rationale": "Preserve fragments and whole document locator separately; no work count increase or current byte comparison."
+    },
+    {
+      "id": "FRAG98C1-012",
+      "base_url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+      "variants": [
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf#page=5",
+          "source_ids": [
+            "MR:S33"
+          ]
+        },
+        {
+          "url": "https://www.uscirf.gov/sites/default/files/Falun%20Gong--USCIRF%20Testimony%20Freedom%20Forsaken.pdf",
+          "source_ids": [
+            "S97F-11"
+          ]
+        }
+      ],
+      "status": "shared_base_locator_distinct_fragment_candidate",
+      "merge_approved": false,
+      "publication_allowed": false,
+      "review_disposition": "same_base_distinct_pinpoint_candidate",
+      "access": "stored_locator_only",
+      "rationale": "Preserve fragments and whole document locator separately; no work count increase or current byte comparison."
+    }
+  ],
+  "prior_reviewed_fragment_ids": [
+    "FRAG98C1-003",
+    "FRAG98C1-004",
+    "FRAG98C1-008",
+    "FRAG98C1-009",
+    "FRAG98C1-010",
+    "FRAG98C1-013",
+    "FRAG98C1-002",
+    "FRAG98C1-005",
+    "FRAG98C1-006",
+    "FRAG98C1-007",
+    "FRAG98C1-014"
+  ],
+  "pending_fragments": [],
+  "ambiguous_field_dispositions": [
+    {
+      "from": "S97B-02",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://csjpak.org/human-rights-observer-newsletter/Human-Rights-Observer-2025.pdf#page=18",
+      "disposition": "new_locator_marker_not_source_id",
+      "parsed_target_id": null,
+      "target_url": null,
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "CSJ original work; possible print or extraction error in Table 7"
+    },
+    {
+      "from": "S97B-05",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://dip-aws.euaa.europa.eu/pakistan-country-focus/613-individuals-perceived-transgressing-religious-and-moral-codes",
+      "disposition": "new_locator_marker_not_source_id",
+      "parsed_target_id": null,
+      "target_url": null,
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Cites CSJ 2025; not independent case count"
+    },
+    {
+      "from": "S97B-07",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.bssnews.net/news-flash/352571",
+      "disposition": "explicit_related_reference_marker_not_identity",
+      "parsed_target_id": "MR:S15",
+      "target_url": "https://www.thedailystar.net/news/bangladesh/news/govt-says-out-645-minority-related-incidents-2025-only-71-were-communal-4084916",
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Government statement as reproduced by state news agency; not raw police records"
+    },
+    {
+      "from": "S97B-08",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S14",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.dhakatribune.com/bangladesh/402143/522-communal-attacks-in-2025-not-71-says",
+      "disposition": "explicit_related_reference_marker_not_identity",
+      "parsed_target_id": "MR:S14",
+      "target_url": "https://www.bhbcop.org/publications/reports/1770032053007",
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Reports NGO press conference, same lineage for 522"
+    },
+    {
+      "from": "S97B-09",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate_related_to_MR:S15",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.tbsnews.net/bangladesh/crime/most-645-incidents-involving-minorities-last-year-were-criminal-nature-not-communal",
+      "disposition": "explicit_related_reference_marker_not_identity",
+      "parsed_target_id": "MR:S15",
+      "target_url": "https://www.thedailystar.net/news/bangladesh/news/govt-says-out-645-minority-related-incidents-2025-only-71-were-communal-4084916",
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Same government statement lineage"
+    },
+    {
+      "from": "S97B-10",
+      "field": "incoming_ref",
+      "raw": "new_locator_candidate",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.euaa-preprod-aws.euaa.europa.eu/pakistan-country-focus/612-religious-minorities",
+      "disposition": "new_locator_marker_not_source_id",
+      "parsed_target_id": null,
+      "target_url": null,
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Same CSJ data"
+    },
+    {
+      "from": "S97G-09",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2115170&lang=2&reg=48",
+      "disposition": "no_incoming_reference_declared",
+      "parsed_target_id": null,
+      "target_url": null,
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "indexed national total row 2019–24; full body not opened"
+    },
+    {
+      "from": "S97J-02",
+      "field": "incoming_ref",
+      "raw": "none",
+      "embedded_known_ids": [],
+      "reason": "composite_or_ambiguous_reference_preserved",
+      "source_url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+      "disposition": "no_incoming_reference_declared",
+      "parsed_target_id": null,
+      "target_url": null,
+      "reference_gap_remaining": false,
+      "publication_allowed": false,
+      "approved_merge": false,
+      "prior_lineage_note": "Article 20(1); indexed passage only, not full document"
+    }
+  ],
+  "literal_relation_discrepancies": [],
+  "source_access_notes": [
+    {
+      "source_id": "MR:S12",
+      "url": "https://www.csohate.org/2026/01/13/hate-speech-events-in-india-2025/",
+      "locator": "HTML lines49–59: report title/date/download"
+    },
+    {
+      "source_id": "S013",
+      "url": "https://www.csohate.org/press-releases/new-report-1318-anti-muslim-and-anti-christian-hate-speech-incidents-in-india-in-2025/",
+      "locator": "HTML lines45–52: IHL annual report attribution"
+    },
+    {
+      "source_id": "S67-01",
+      "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "locator": "PDF 115 pages, 3629 extracted lines, opening0–25; screenshot0 failed"
+    },
+    {
+      "source_id": "S38-02",
+      "url": "https://www.csohate.org/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025-3.pdf",
+      "locator": "PDF 115 pages, 3629 extracted lines, opening0–25; screenshot0 failed"
+    },
+    {
+      "source_id": "MR:S10",
+      "url": "https://www.hrw.org/report/2019/02/19/violent-cow-protection-india-vigilante-groups-attack-minorities",
+      "locator": "Direct access failed"
+    },
+    {
+      "source_id": "PT:S24",
+      "url": "https://doi.org/10.1017/S0026749X25000034",
+      "locator": "DOI redirect exact registered Cambridge article"
+    },
+    {
+      "source_id": "MR:S16",
+      "url": "https://bangladesh.un.org/en/289108-bangladesh-un-report-finds-brutal-systematic-repression-protests-calls-justice-serious",
+      "locator": "HTML lines2–19: OHCHR report attribution and date"
+    },
+    {
+      "source_id": "MR:S29",
+      "url": "https://rossingcenter.org/the-2024-annual-report/",
+      "locator": "HTML lines50–64: 2024 report/date/download"
+    },
+    {
+      "source_id": "MR:S30",
+      "url": "https://rossingcenter.org/attacks-on-christians-in-israel-and-east-jerusalem-annual-report-2025/",
+      "locator": "HTML lines50–56: 2025 report/date/download"
+    },
+    {
+      "source_id": "TR:S21",
+      "url": "https://digitallibrary.un.org/record/4010001",
+      "locator": "Direct access failed"
+    },
+    {
+      "source_id": "S97H-02",
+      "url": "https://www.undp.org/sudan/press-releases/hope-better-jobs-eclipses-religious-ideology-main-driver-recruitment-violent-extremist-groups-sub-saharan-africa",
+      "locator": "HTML lines23–37: release date and study description"
+    }
+  ],
+  "limitations": [
+    "87/87 edge and 14/14 fragment disposition coverage is not verified independent-work identity or factual accuracy. Selected PDF opening text only; 2 screenshots failed and 2 distinct direct HTML accesses failed. Stored-anchor classifications are not fresh verification. Original handovers not reacquired; no raw social corpus, canonical merge or independent review. Parsed marker relationships remain candidates. All 326 parent gaps and acquisition/release gates retained."
+  ],
+  "next": "v9.8C.3a — semantic parent/claim mapping; 41 v9.7A demographic gaps against 224 v9.5 parent groups, v9.6A/B atomic/narrative records and v9.0 answer IDs. Candidate-only mappings; distinguish same observation/scope, derived value, related questions and genuinely new claim. Then remaining 285 gaps, v9.8D/E. No C2 approved work identities."
+}

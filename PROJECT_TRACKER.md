@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8C.2b | checkpoint CP-030.**
+**Checkpoint: 7 December 2026 IST | research v9.8C.2c | checkpoint CP-031.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -204,6 +204,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2b_Legal_Historical_Lineage_Register.json): 33 additional distinct-URL edge dispositions (43/87 cumulative), 5 fragment groups (11/14 cumulative); 3 PDF images checked, 1 screenshot failed; 12/12 executed structural checks. Current identifier, catalogue and partial-document checks distinguished from stored-anchor-only dispositions. Original/derivative, amendment/consolidation, separate opinion and dated order retained; no canonical merge. 326 parent gaps unchanged.
 - **Next mandatory task: v9.8C.2c** — 44 distinct-URL edge records, 3 fragment groups, 8 ambiguous references pending; then v9.8C.3, v9.8D/E; all prior acquisition and consolidation gates retained.
+
+## v9.8C.2c monitoring/media lineage checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Audit.md) and [register](docs/PRAMAAN360_v9.8c2c_Monitoring_Media_Lineage_Register.json): 44 additional edge dispositions, 87/87 cumulative; 3 fragment groups, 14/14 cumulative; 8 marker fields dispositioned (3 related, 3 new locator, 2 none). 11/11 structural checks; 2 PDF screenshots failed; no full-file identity, approved merge or independent review. 0 literal-classification discrepancy records retained. C2 bounded pass complete; 326 parent gaps unchanged.
+- **Next mandatory task: v9.8C.3a** — 41 A demographic observation gaps to v9.5 parents and v9.6/v9.0 claim candidates, then 285 remaining; v9.8D/E and all existing gates retained. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
