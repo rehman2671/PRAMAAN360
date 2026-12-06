@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8E (7 December 2026)
+## Start here — research checkpoint v9.9A (7 December 2026)
+
+- [Historical demographic acquisition audit](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Register.json) — 3 conflicts revisited, 0 closed; next v9.9A.2; consolidation blocked.
 
 - [Eligibility and requirements reconciliation audit](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Register.json) — 11 gates crosswalked, zero promotions; next v9.9A acquisition execution; consolidation blocked.
 

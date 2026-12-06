@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8E | checkpoint CP-043.**
+**Checkpoint: 7 December 2026 IST | research v9.9A | checkpoint CP-044.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -269,6 +269,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Register.json): 11/11 acquisition gate groups crosswalked to master, existing gap/test IDs and proposed design; 8 readiness gates retained, 16 eligibility families, 17 unexecuted scenario crosswalks; 17/17 structural checks. 384 distinct existing test IDs are references, not executions. Zero canonical promotions, zero gates closed; v9.0 unchanged.
 - **Next mandatory task: v9.9A** — bounded evidence acquisition execution, first C95-11 original IIPS reconstruction and C95-04/05 historical census sources; retain all unresolved variants, permissions and acquisition limits. v9.8A–E bounded audit complete, not verified evidence completion. Original social research, independent approvals, owner decisions and production/release gates remain open.
+
+## v9.9A historical demographic acquisition checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9a_Historical_Demographic_Acquisition_Register.json): Fresh external acquisition: 14 source/access records, 15 scoped observation candidates, 3 conflicts revisited, zero closed; IIPS Figure1 extracted values recovered, CPS indexed alternate series, dated PBS 1998 national row and same-lineage HRCP reproduction recovered, 1941 tertiary denominator and original Sind classification notes identified. Six screenshot failures; 12/12 executed arithmetic/structural checks. No canonical promotion or independent approval.
+- **Next mandatory task: v9.9A.2** — original upstream India reconstruction and 1951 Pakistan religion table acquisition; bounded retries, then historical lead acquisition if blocked. All research gates retained.
 
 ## Mandatory handoff workflow
 

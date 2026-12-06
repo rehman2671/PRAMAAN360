@@ -1,0 +1,597 @@
+{
+  "version": "9.9A",
+  "date": "2026-12-07 IST",
+  "base_commit": "7c919182c817ba9446ee27535f41d9dfacc3eae4",
+  "status": "bounded_external_acquisition_partial",
+  "publication_allowed": false,
+  "canonical_promotion_allowed": false,
+  "input_inventory": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8d1_Original_Conflict_Reconciliation_Register.json",
+      "sha": "55113800e8deb4c7365584e52be2a2ad65edd5bf"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.5_Reconciliation_Register.json",
+      "sha": "aba595c285312051f7a2d69f597e07f64de4ba17"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8b11_Demographic_Anchor_Register.json",
+      "sha": "2defdd4cd69372a71451fe4157b2b3cea71a4faf"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.8e_Eligibility_Requirements_Reconciliation_Register.json",
+      "sha": "eaa75c55d23981fd3bca9dda6efcee9d722c0b3a"
+    }
+  ],
+  "counts": {
+    "acquisition_records": 14,
+    "observation_candidates": 15,
+    "conflicts_revisited": 3,
+    "conflicts_closed": 0,
+    "independent_approvals": 0,
+    "pdf_screenshots_success": 0,
+    "pdf_screenshots_failed": 6,
+    "checks_passed": 12,
+    "checks_total": 12
+  },
+  "sources": [
+    {
+      "id": "S99A-01",
+      "title": "Ponnapalli and Ram, Religious Taxonomy of States and Districts in India, IIPS Working Paper 2, July 2010",
+      "url": "https://iipsindia.ac.in/sites/default/files/IIPS%20Working_PaperNo.2%281%29.pdf#page=9",
+      "locator": "printed p5 Figure 1, p6 item v, p7 continuation, refs p20; extracted lines155–175, 194–199",
+      "access": "Publisher-indexed PDF extraction retrieved via www and non-www fragments; direct unfragmented www and 3 screenshot attempts failed; no page image or bytes acquired.",
+      "lineage": "PT:S16 same work; cites Roy 1989, Banthia 2004 and Premi 2004; not independent census.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-02",
+      "title": "Centre for Policy Studies, Religion Data of Census 2011: XXXIV Indian Subcontinent, January 2017",
+      "url": "https://blog.cpsindia.org/2017/01/religion-data-of-census-2011-xxxiv.html",
+      "locator": "India table 1941 and 1951 rows, indexed excerpts",
+      "access": "Search snippets reproduce both rows; direct standard and mobile-variant URL opens failed.",
+      "lineage": "Alternative secondary reconstruction; relation to IIPS underlying census sources not established.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-03",
+      "title": "Centre for Policy Studies February 2016 archive",
+      "url": "https://blog.cpsindia.org/2016/02/",
+      "locator": "Indexed Jammu and Kashmir population series methodology paragraph",
+      "access": "Indexed excerpt; direct open failed.",
+      "lineage": "Related CPS methodology lead, not proof exact adjustment in S99A-02.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-04",
+      "title": "Pakistan Bureau of Statistics Yearbook 2007 table 16.16, Population Distribution by Religion, 1998 Census",
+      "url": "https://www.pbs.gov.pk/sites/default/files/other/yearbooks/yearbook2007/population/16.16.pdf#page=1",
+      "locator": "printed p327, national row, lines0–21",
+      "access": "Publisher PDF indexed extraction retrieved; screenshot failed.",
+      "lineage": "1998 census lineage; related S97A-05 undated percentage table. Not new independent enumeration.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-05",
+      "title": "HRCP Life at risk, 2011",
+      "url": "https://hrcp-web.org/hrcpweb/wp-content/uploads/2020/09/2011-Life-at-risk.pdf#page=13",
+      "locator": "printed p14 Tables 2/3 and note2, lines125–154; cites Census Report of Pakistan 1998 p207",
+      "access": "Publisher PDF extraction retrieved; screenshot failed.",
+      "lineage": "Reproduction of same 1998 census, not independent count; original report p207 not acquired.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-06",
+      "title": "West Pakistan, tertiary compilation",
+      "url": "https://en.wikipedia.org/wiki/West_Pakistan",
+      "locator": "1941 religion table lines336–357",
+      "access": "Direct HTML table retrieved; tertiary only.",
+      "lineage": "Related PT:S11; aggregate province/state geography and response count not independently validated.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-07",
+      "title": "1941 Census Sind Vol XII, archived by Census India",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/32071/download/35252/40138_1941_TAB.pdf#page=30",
+      "locator": "printed p25 Table XIII Community notes, lines2463–2479",
+      "access": "Original historical census indexed text retrieved, screenshot failed.",
+      "lineage": "Primary classification documentation; not full district crosswalk or validation of aggregate tertiary count.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-08",
+      "title": "1951 Census Pakistan Population According to Religion Table 6 catalogue",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31311",
+      "locator": "catalogue 31311, filename 1422_1951_POP.pdf; categories in indexed description",
+      "access": "Catalogue snippet only; direct original and alternate MHA catalogue opens failed; table not acquired.",
+      "lineage": "Existing S97A-09 / PT:S08, no new original table.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-09",
+      "title": "1941 Punjab Vol VI census tables catalogue",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31663",
+      "locator": "Catalogue and district/tehsil community tables description",
+      "access": "Indexed catalogue only; underlying table not inspected in this batch.",
+      "lineage": "Primary acquisition lead.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-10",
+      "title": "1941 NWFP Vol X census catalogue",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31334",
+      "locator": "Catalogue community tables description",
+      "access": "Indexed catalogue only; no table inspected.",
+      "lineage": "Primary acquisition lead.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-11",
+      "title": "1941 Baluchistan Vol XIV census catalogue",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31041/study-description",
+      "locator": "Catalogue political agency/tehsil community tables description",
+      "access": "Indexed catalogue only; no table inspected.",
+      "lineage": "Primary acquisition lead.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-12",
+      "title": "Pakistan census 1961 Population Vol I retrospective table",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf#page=93",
+      "locator": "printed II-24 Statement 2.19, prior extracted record S97A-03",
+      "access": "Current direct retry failed; earlier extracted values retained, not fresh verified.",
+      "lineage": "S97A-03 same work.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-13",
+      "title": "Pew Research Center Religious Composition of India, 2021",
+      "url": "https://www.pewresearch.org/short-reads/2021/09/21/key-findings-about-the-religious-composition-of-india/",
+      "locator": "Indexed key findings 1951 rounded population",
+      "access": "Indexed excerpt only.",
+      "lineage": "Related existing census-derived Pew sources; not independent count.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "S99A-14",
+      "title": "Pakistan Bureau of Statistics census archive",
+      "url": "https://www.pbs.gov.pk/censusarchive/",
+      "locator": "Census archive, national and district tables",
+      "access": "Direct HTML opened; no historical report downloaded via this page.",
+      "lineage": "Archive locator; no new count.",
+      "rights": "Publicly indexed material; republication rights not established; retain citation and minimal derived facts only.",
+      "content_sha256": null,
+      "independent_approved": false,
+      "publication_allowed": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "O99A-01",
+      "source_id": "S99A-01",
+      "metric": "Muslim population",
+      "year": 1941,
+      "value": 42.4,
+      "unit": "million persons",
+      "scope": "India as plotted; harmonized reconstruction boundary not established",
+      "status": "publisher_extracted_figure_match",
+      "related_existing_ids": [
+        "OBS96-0130",
+        "INT95-PT-023"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-02",
+      "source_id": "S99A-01",
+      "metric": "Muslim population",
+      "year": 1951,
+      "value": 35.4,
+      "unit": "million persons",
+      "scope": "India as plotted; precise exclusions pending",
+      "status": "publisher_extracted_figure_match",
+      "related_existing_ids": [
+        "OBS96-0131",
+        "INT95-PT-023"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-03",
+      "source_id": "S99A-02",
+      "metric": "Muslim population",
+      "year": 1941,
+      "value": 42645,
+      "unit": "thousand persons",
+      "scope": "CPS reconstructed India table; scope unharmonized",
+      "status": "indexed_secondary_match",
+      "related_existing_ids": [
+        "INT95-PT-023"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-04",
+      "source_id": "S99A-02",
+      "metric": "Muslim population",
+      "year": 1951,
+      "value": 37728,
+      "unit": "thousand persons",
+      "scope": "CPS reconstructed India table; scope unharmonized",
+      "status": "indexed_secondary_match",
+      "related_existing_ids": [
+        "INT95-PT-023"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-05",
+      "source_id": "S99A-04",
+      "metric": "total",
+      "year": 1998,
+      "value": 132352279,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-06",
+      "source_id": "S99A-04",
+      "metric": "Muslim",
+      "year": 1998,
+      "value": 127433409,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-07",
+      "source_id": "S99A-04",
+      "metric": "Christian",
+      "year": 1998,
+      "value": 2092902,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-08",
+      "source_id": "S99A-04",
+      "metric": "Hindu Jati",
+      "year": 1998,
+      "value": 2111271,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-09",
+      "source_id": "S99A-04",
+      "metric": "Qadiani (Ahmedi)",
+      "year": 1998,
+      "value": 286212,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-10",
+      "source_id": "S99A-04",
+      "metric": "Scheduled Castes",
+      "year": 1998,
+      "value": 332343,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-11",
+      "source_id": "S99A-04",
+      "metric": "Others",
+      "year": 1998,
+      "value": 96142,
+      "unit": "persons",
+      "scope": "Pakistan national row; categories as reported; religion coverage per table",
+      "status": "publisher_extracted_table_match",
+      "related_existing_ids": [
+        "INT95-PT-011",
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-12",
+      "source_id": "S99A-04",
+      "metric": "Hindu Jati + Scheduled Castes",
+      "year": 1998,
+      "value": 2443614,
+      "unit": "persons",
+      "scope": "derived analytical grouping, not self-identified category",
+      "status": "derived_sum",
+      "related_existing_ids": [
+        "C95-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-13",
+      "source_id": "S99A-06",
+      "metric": "Hinduism",
+      "year": 1941,
+      "value": 3981565,
+      "unit": "persons",
+      "scope": "tertiary reconstructed West Pakistan response universe includes AJK and Gilgit-Baltistan",
+      "status": "tertiary_locator_only",
+      "related_existing_ids": [
+        "C95-04",
+        "OBS96-0013"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-14",
+      "source_id": "S99A-06",
+      "metric": "religion responses",
+      "year": 1941,
+      "value": 27266001,
+      "unit": "persons",
+      "scope": "tertiary table response count, not total population",
+      "status": "tertiary_locator_only",
+      "related_existing_ids": [
+        "C95-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    },
+    {
+      "id": "O99A-15",
+      "source_id": "S99A-06",
+      "metric": "total population",
+      "year": 1941,
+      "value": 29643600,
+      "unit": "persons",
+      "scope": "tertiary table total population, not responses",
+      "status": "tertiary_locator_only",
+      "related_existing_ids": [
+        "C95-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "count_as_new_incident": false
+    }
+  ],
+  "calculations": {
+    "iips_difference_million": 7,
+    "cps_difference_thousand": 4917,
+    "series_1941_difference_thousand": 245,
+    "series_1951_difference_thousand": 2328,
+    "pbs_category_sum": 132352279,
+    "hindu_jati_pct": 1.5951905142487195,
+    "scheduled_castes_pct": 0.25110485630549667,
+    "combined_pct": 1.846295370554216,
+    "tertiary_hindu_component_sum": 3981565,
+    "tertiary_response_pct": 14.602673123939224,
+    "tertiary_total_population_pct": 13.431448946821572
+  },
+  "conflict_updates": [
+    {
+      "id": "C95-11",
+      "status": "two_published_series_located_scope_unharmonized",
+      "finding": "IIPS figure and prose retrieved via publisher-indexed PDF; CPS 42.645m and 37.728m rows indexed only. Difference 1951 2.328m is approximate relative to rounded IIPS value. CPS related methodology indicates extrapolation for Kashmir 1951/1991; no exact bridge established. Preserve both series and source-specific values; no implied outmigration/death count.",
+      "next": "Acquire Roy 1989 pp383–392, Banthia 2004, Premi 2004 pp4297–4302, CPS full reconstruction and census 1951 religion paper; compare exact scope and estimation.",
+      "prior": {
+        "id": "C95-11",
+        "topic": "India 1941–51 Muslim reconstruction",
+        "observed": "PT p5 retains two alternative reconstructed count series.",
+        "action": "Original IIPS tables and historical geography; no merged series.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "closed": false,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-04",
+      "status": "tertiary_provenance_and_primary_classification_strengthened",
+      "finding": "Tertiary exact total 3,981,565 rounds to 39.82 lakh. The table includes AJK and Gilgit-Baltistan, and 14.6% uses 27,266,001 religion responses rather than 29,643,600 total. Original Sind notes show classification changes between 1931 and 1941. Prior 3.8m retrospective count retained; no matched comparison or original aggregate reconstruction.",
+      "next": "Acquire original district/agency tables for Punjab/Sind/NWFP/Baluchistan and historical Kashmir/other territory coverage; derive independently with exact definition and boundary crosswalk; recheck 1961 original image.",
+      "prior": {
+        "id": "C95-04",
+        "topic": "Historical Pakistan baseline",
+        "observed": "PT p3: 38.00 vs 39.82 lakh; MR p3 repeats 14.60% provisional.",
+        "action": "Boundary crosswalk, census vintage and category audit; no exact decline until matched.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "closed": false,
+      "independent_approved": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "C95-05",
+      "status": "dated_1998_national_count_anchor_recovered_earlier_years_open",
+      "finding": "PBS Table16.16 explicitly labels 1998 and gives national counts; HRCP Table2 reproduces all cells and points to report p207. Derived combined share rounds to 1.85%; Jati alone rounds to 1.60%. This strengthens year/denominator for the 1998 subissue only; 1951 1.58 vs1.60 and 1961/Visaria exclusions remain open.",
+      "next": "Original 1998 report p207 and table image, original 1951/1961 religion tables and 1951 denominator variants; independent review.",
+      "prior": {
+        "id": "C95-05",
+        "topic": "Pakistan 1951–61 and 1998",
+        "observed": "1.58 vs 1.60%; 1998 1.85% disputed; Visaria exclusions.",
+        "action": "Original numerator/denominator and source footnotes; preserve variants.",
+        "status": "open_candidate",
+        "publication_allowed": false
+      },
+      "closed": false,
+      "independent_approved": false,
+      "publication_allowed": false
+    }
+  ],
+  "discrepancy_candidates": [
+    {
+      "id": "D99A-01",
+      "related_ids": [
+        "C95-11"
+      ],
+      "source_id": "S99A-01",
+      "locator": "printed p7 continuation of p6 item v",
+      "finding": "Paper reverses present-day labels for East and West Pakistan. Historical East Pakistan became Bangladesh; West Pakistan corresponds to present Pakistan. Preserve original wording issue as source error, not a correction to quantitative series or publisher erratum.",
+      "status": "source_wording_error_candidate",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "three existing conflicts preserved",
+      "passed": true
+    },
+    {
+      "name": "IIPS source matches intake URL variant",
+      "passed": true
+    },
+    {
+      "name": "IIPS intake values retained",
+      "passed": true
+    },
+    {
+      "name": "PBS national category partition equals total",
+      "passed": true
+    },
+    {
+      "name": "PBS analytical sum",
+      "passed": true
+    },
+    {
+      "name": "PBS rounded Jati and combined percentages",
+      "passed": true
+    },
+    {
+      "name": "tertiary components sum to reported numerator",
+      "passed": true
+    },
+    {
+      "name": "tertiary denominator distinction",
+      "passed": true
+    },
+    {
+      "name": "unique source and observation IDs",
+      "passed": true
+    },
+    {
+      "name": "all source and observation candidates deny release",
+      "passed": true
+    },
+    {
+      "name": "canonical gate unchanged",
+      "passed": true
+    },
+    {
+      "name": "prior 1961 acquisition gap retained",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "External search and publisher-indexed extracted text performed, not actual file download, full visual inspection or independent approval. Six PDF screenshot attempts failed (IIPS three, PBS one, Sind one, HRCP one). CPS full HTML and historical 1951 catalogue direct opens failed; excerpts only. 1961 direct retry failed. No original 1951/1998 full report, historical district crosswalk, microdata, rights clearance or original handover PDF reopened. Tertiary count not upgraded; scope explanation is a lead. Source IDs are acquisition records including repeats and catalogue leads, not 14 independent works. The follow-up packet selected by analyst to close the specific gaps; no release gate waived."
+  ],
+  "next": "v9.9A.2 — bounded original 1951 India religion paper and Roy/Banthia/Premi upstream reconstruction acquisition; 1951 Pakistan Table6 and 1961 retrospective table image retry, 1998 original report p207 if accessible. Stop repeated inaccessible paths after bounded retries; move to historical lead acquisition with explicit unresolved blockers if no further gain. No canonical consolidation."
+}
