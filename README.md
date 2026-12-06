@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## Latest evidence audit — v6.3 (6 December 2026)
+
+- [Media and representation evidence audit v6.3](docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.md) — seven new unique reviews; 283/411 reviewed, 128 pending, 14 R1 pending; 524 cumulative source records, zero independent approvals.
+- [Structured evidence overlay v6.3](docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json) — source locators, discrepancy, limitations and remaining R1 IDs; internal only.
+
 **Question Everything. Follow the Evidence.**
 
 Independent Evidence Intelligence Platform for neutral historical, political, social and religious research, reproducible statistics, and evidence-backed claim verification.
