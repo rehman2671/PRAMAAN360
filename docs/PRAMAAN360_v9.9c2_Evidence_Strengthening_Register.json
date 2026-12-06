@@ -1,0 +1,660 @@
+{
+  "version": "9.9C.2",
+  "checkpoint": "CP-052",
+  "date": "2026-12-07",
+  "base_commit": "649d6d44d813256aaa85db9a7be213a82a8e138e",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "queue_blob": "82738c43490f41ebf6a9a9292e47c738e902ed24",
+  "prior_register_blob": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+  "canonical_non_scoped": 130,
+  "pass_revisited_ids": [
+    "A15-08",
+    "A18-09",
+    "A21-15",
+    "A21-17",
+    "A22-04"
+  ],
+  "pass_remaining": 125,
+  "public_release_allowed": false,
+  "sources": [
+    {
+      "id": "S99C2-01",
+      "title": "ECI Atlas 2024 p27 (printed p3)",
+      "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page27.html",
+      "locator": "HTML lines36–73",
+      "access": "official HTML read",
+      "finding": "543 constituencies including uncontested Surat; official seat denominator, not religious classification.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-02",
+      "title": "ECI Gazette notification 308/2024/EPS, 6 June 2024",
+      "url": "https://elections24.eci.gov.in/docs/50qq4HbUXP.pdf#page=23",
+      "locator": "Printed p23, PDF index22 image checked, extracted lines759–773",
+      "access": "official PDF selected image/text",
+      "finding": "Section73 notice and schedule fields constituency, elected member, party; no religion field. Not exhaustive row audit.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-03",
+      "title": "Gazette of India same notification",
+      "url": "https://egazette.gov.in/WriteReadData/2024/254573.pdf#page=38",
+      "locator": "Printed p38 lines1534–1557; screenshot index37 failed",
+      "access": "official PDF text",
+      "finding": "Same notification as preceding record, last serial543. No second independent evidence or religious identity inference.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-04",
+      "title": "PRS Profile of 18th Lok Sabha, 5 June 2024",
+      "url": "https://prsindia.org/files/parliament/vital_stats/Profile-18th_LS.pdf#page=1",
+      "locator": "p1 index0 visually checked; lines4,48–50,88–92",
+      "access": "PDF image/text",
+      "finding": "543 constituency results declared; one person elected in two constituencies, so denominator is seats not unique persons; correction dated June7 retained. No religious count.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-05",
+      "title": "Indian Express June8 2024",
+      "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "locator": "HTML lines13–24",
+      "access": "body read; repeat",
+      "finding": "24 reported, party vector INC9 TMC5 SP4 IUML2 NC1 AIMIM1 independent2; 82 candidates from 11 major parties, not all candidates.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [
+        "S21-14",
+        "S63-04"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-06",
+      "title": "The Quint fact-check June11 2024",
+      "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+      "locator": "HTML lines49–68, archive links14,15",
+      "access": "body read; repeat",
+      "finding": "Reports 110 claim and rejects using 24; cites own June5 article, Indian Express and ABP; 76 candidates reported, differs from own underlying report. Archive pointers visible, not opened; no raw posts copied.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [
+        "S21-16",
+        "S63-05"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-07",
+      "title": "The Quint June5 2024 winner article",
+      "url": "https://www.thequint.com/elections/muslim-winners-lok-sabha-elections-2024-congress-samajwadi-party-trinamool",
+      "locator": "HTML lines48–65,67–127",
+      "access": "body read",
+      "finding": "24 listed, INC7 TMC5 SP4 IUML3 NC2 AIMIM1 independent2; 78 candidates reported. Source-attributed classifications only; no individual religion records stored.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-08",
+      "title": "ABP June5 2024 winner article",
+      "url": "https://news.abplive.com/elections/muslim-mps-lok-sabha-2024-yusuf-pathan-iqra-choudhary-asaduddin-owaisi-1693508",
+      "locator": "HTML lines95–105,111–153",
+      "access": "body read",
+      "finding": "24 in current headline/body and list; indexed headline had 22, not immutable version. Same party vector as Quint June5; lineage independence unknown.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-09",
+      "title": "Newschecker June11 2024",
+      "url": "https://newschecker.in/election-watch/false-claim-of-110-muslim-mps-elected-to-lok-sabha-goes-viral",
+      "locator": "HTML lines45–66; archive link19",
+      "access": "body read",
+      "finding": "110 claim documented, cites Indian Express, ABP, Mint, Print; derivative evidence; archive link not opened.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-10",
+      "title": "The India Forum Sept2 2024",
+      "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "locator": "Printed p2 lines25–39; screenshot index1 failed",
+      "access": "PDF text; repeat",
+      "finding": "Prose 24/545 and 94 nominated candidates; preserve denominator and scope difference, no replacement of ECI 543 or historical series.",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "canonical_exact_url_matches": [
+        "S21-13",
+        "S63-06"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-11",
+      "title": "Indian Express Aug23 2014 premeeting",
+      "url": "https://indianexpress.com/article/political-pulse/love-jihad-on-official-agenda-of-bjps-up-unit-meet-today/",
+      "locator": "Indexed article first published Aug23 updated Aug24",
+      "access": "indexed repeat",
+      "finding": "Premeeting report attributes planned discussion; prior S61-05 body review retained, not fresh body read.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [
+        "S61-05"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-12",
+      "title": "Indian Express Aug24 2014 postmeeting",
+      "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+      "locator": "Indexed report and attributed state party chief denial",
+      "access": "indexed; direct and lite opens failed",
+      "finding": "Reported final omission and denial of agenda status; original document not acquired.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [
+        "S61-06"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-13",
+      "title": "PTI Economic Times Aug24 2014",
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+      "locator": "Indexed headline and statement",
+      "access": "indexed; direct open failed",
+      "finding": "Same S22-08 prior reviewed report; phrase omission not proof issue absent.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [
+        "S22-08"
+      ],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-14",
+      "title": "PTI Business Standard Aug24 2014",
+      "url": "https://www.business-standard.com/article/pti-stories/bjp-drops-mention-of-love-jihad-from-resolution-114082400595_1.html",
+      "locator": "Indexed wire report",
+      "access": "indexed; direct open failed",
+      "finding": "Same PTI lineage as ET, not independent corroboration.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-15",
+      "title": "NDTV IANS Aug24 2014 morning",
+      "url": "https://www.ndtv.com/india-news/bjp-accuses-akhilesh-yadav-government-of-promoting-love-jihad-in-up-652754",
+      "locator": "HTML lines254–284",
+      "access": "body read",
+      "finding": "Reports first-day speeches and accusations; not evidence allegations true or adopted resolution wording.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-16",
+      "title": "NDTV Aug24 2014 evening",
+      "url": "https://www.ndtv.com/india-news/love-jihad-is-now-part-of-bjps-uttar-pradesh-agenda-653044",
+      "locator": "Indexed 23:02 report",
+      "access": "indexed; direct open failed",
+      "finding": "Reports issue addressed without exact phrase; distinguishes substantive topic from literal wording.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-17",
+      "title": "Times of India Aug24 2014",
+      "url": "https://timesofindia.indiatimes.com/india/love-jihad-not-in-up-bjps-agenda-but-dominates-panel-meet/articleshow/40860161.cms",
+      "locator": "Indexed article excerpt",
+      "access": "indexed; direct open failed",
+      "finding": "Reports exact term omitted but related allegations addressed; original resolution not acquired.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "S99C2-18",
+      "title": "Financial Express Aug25 2014",
+      "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+      "locator": "Indexed syndicated report",
+      "access": "indexed; direct open failed",
+      "finding": "Likely same Indian Express report; not independent original text.",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "canonical_exact_url_matches": [],
+      "prior_overlay_exact_url_matches": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "findings": [
+    {
+      "answer_id": "A21-15",
+      "original_answer": {
+        "id": "A21-15",
+        "question": "How many Muslim MPs were elected at the 2024 general election?",
+        "answer": "Secondary reporting identifies 24 of 543, approximately 4.42%, including 21 INDIA bloc members, one AIMIM and two independents at election snapshot. Not current membership or an official religion classification.",
+        "source_ids": [
+          "S21-13",
+          "S21-14"
+        ],
+        "editorial_status": "draft",
+        "public_release_allowed": false
+      },
+      "original_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+      "prior_queue": {
+        "answer_id": "A21-15",
+        "question": "How many Muslim MPs were elected at the 2024 general election?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 305,
+        "source_ids": [
+          "S63-04",
+          "S63-05",
+          "S21-13",
+          "S21-14"
+        ],
+        "prior_review_source_ids": [
+          "S63-04",
+          "S63-05"
+        ],
+        "limitation": "Election-date secondary classification, not current membership or official religion-wise tally; no individual identity roster independently checked.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "status": "partial_secondary_support",
+      "prior_status": "partial_secondary_support",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-03",
+        "S99C2-04",
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-09",
+        "S99C2-10"
+      ],
+      "shared_evidence_key": "lok-sabha-2024-election-seat-representation",
+      "finding": "Official seat denominator 543 and Gazette schedule schema confirmed; 24 source-reported seat count, party vectors disagree. No independently reconstructed religion count; no current membership claim.",
+      "next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A21-17",
+      "original_answer": {
+        "id": "A21-17",
+        "question": "Were 110 Muslim MPs elected in 2024 as a viral claim asserted?",
+        "answer": "Reviewed reporting and fact-check identify 24 rather than 110. Original individual roster coding pending. Claim occurrence supported by published fact-check, not raw Facebook archive.",
+        "source_ids": [
+          "S21-14",
+          "S21-16"
+        ],
+        "editorial_status": "draft",
+        "public_release_allowed": false
+      },
+      "original_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+      "prior_queue": {
+        "answer_id": "A21-17",
+        "question": "Were 110 Muslim MPs elected in 2024 as a viral claim asserted?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 307,
+        "source_ids": [
+          "S63-04",
+          "S63-05",
+          "S21-14",
+          "S21-16"
+        ],
+        "prior_review_source_ids": [
+          "S63-04",
+          "S63-05"
+        ],
+        "limitation": "Raw post and comments not accessed. Count not independently reconstructed; these outlets may share sources.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "status": "partial_secondary_support",
+      "prior_status": "partial_secondary_support",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-03",
+        "S99C2-04",
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-09",
+        "S99C2-10"
+      ],
+      "shared_evidence_key": "lok-sabha-2024-election-seat-representation",
+      "finding": "Fact-checks reject 110 using 24 source-reported count; explicit derivative citations and archive pointers found but archives not opened. No raw post/comment evidence.",
+      "next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A22-04",
+      "original_answer": {
+        "id": "A22-04",
+        "question": "Was the 2014 term part of the final UP BJP resolution?",
+        "answer": "Contemporary reporting documents discussion, but PTI reports omission from final resolution. Obtain meeting record before final agenda claim.",
+        "source_ids": [
+          "S22-07",
+          "S22-08"
+        ],
+        "editorial_status": "draft",
+        "public_release_allowed": false
+      },
+      "original_blob": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+      "prior_queue": {
+        "answer_id": "A22-04",
+        "question": "Was the 2014 term part of the final UP BJP resolution?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 283,
+        "source_ids": [
+          "S22-08",
+          "S61-05",
+          "S61-06",
+          "S22-07"
+        ],
+        "prior_review_source_ids": [
+          "S22-08",
+          "S61-05",
+          "S61-06"
+        ],
+        "limitation": "Original agenda, signed resolution, and direct 24 Aug article not acquired.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "status": "partial_secondary_support",
+      "prior_status": "partial_secondary_support",
+      "source_ids": [
+        "S99C2-11",
+        "S99C2-12",
+        "S99C2-13",
+        "S99C2-14",
+        "S99C2-15",
+        "S99C2-16",
+        "S99C2-17",
+        "S99C2-18"
+      ],
+      "shared_evidence_key": null,
+      "finding": "First-day speech report body and indexed postmeeting reports distinguish literal term omission from discussion of related issue. Original agenda, signed resolution and minutes missing; disputed agenda status retained.",
+      "next": "Acquire original dated agenda, adopted resolution, meeting minutes or official full text; distinguish premeeting discussion, first-day speeches, final wording and reported issue framing.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "observations": [
+    {
+      "seat_denominator": 543,
+      "reported_seats": 24,
+      "viral_claim_seats": 110,
+      "reported_share_pct": 4.41988950276243,
+      "viral_share_pct": 20.257826887661142,
+      "official_religion_count": null,
+      "unique_person_count": null,
+      "party_variants": [
+        {
+          "party": "INC",
+          "indian_express": 9,
+          "quint": 7,
+          "abp": 7
+        },
+        {
+          "party": "TMC",
+          "indian_express": 5,
+          "quint": 5,
+          "abp": 5
+        },
+        {
+          "party": "SP",
+          "indian_express": 4,
+          "quint": 4,
+          "abp": 4
+        },
+        {
+          "party": "IUML",
+          "indian_express": 2,
+          "quint": 3,
+          "abp": 3
+        },
+        {
+          "party": "NC",
+          "indian_express": 1,
+          "quint": 2,
+          "abp": 2
+        },
+        {
+          "party": "AIMIM",
+          "indian_express": 1,
+          "quint": 1,
+          "abp": 1
+        },
+        {
+          "party": "Independent",
+          "indian_express": 2,
+          "quint": 2,
+          "abp": 2
+        }
+      ],
+      "publication_allowed": false
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D99C2-01",
+      "source_ids": [
+        "S99C2-05",
+        "S99C2-07",
+        "S99C2-08"
+      ],
+      "finding": "24 aggregate agrees but party vectors differ (INC9 vs7, IUML2 vs3, NC1 vs2). Quint/ABP lists agree at aggregate party level; not proof independent classifications. Obtain source coding and independently check political affiliations using Gazette; no name-based religion.",
+      "closed": false
+    },
+    {
+      "id": "D99C2-02",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-04",
+        "S99C2-10"
+      ],
+      "finding": "India Forum prose uses 545 vs official 543 constituency seats. PRS notes one person elected twice; keep seat denominator distinct from unique persons and later membership. Retain earlier S21-13 prose/table scope discrepancy.",
+      "closed": false
+    },
+    {
+      "id": "D99C2-03",
+      "source_ids": [
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-10"
+      ],
+      "finding": "Candidate counts 76,78,82 (11 major parties),94 (India Forum nominated) differ, scope/method not harmonized. ABP indexed headline22 vs current24 is access/version variance; no immutable snapshot. Do not use any of these as all-candidate denominator.",
+      "closed": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "exact scheduled IDs",
+      "passed": true
+    },
+    {
+      "name": "original answers found",
+      "passed": true
+    },
+    {
+      "name": "five unique revisits",
+      "passed": true
+    },
+    {
+      "name": "125 remaining",
+      "passed": true
+    },
+    {
+      "name": "canonical counts",
+      "passed": true
+    },
+    {
+      "name": "unique source IDs",
+      "passed": true
+    },
+    {
+      "name": "no source ID collision",
+      "passed": true
+    },
+    {
+      "name": "shared source references valid",
+      "passed": true
+    },
+    {
+      "name": "known repeat links",
+      "passed": true
+    },
+    {
+      "name": "party vectors sum 24",
+      "passed": true
+    },
+    {
+      "name": "party difference preserved",
+      "passed": true
+    },
+    {
+      "name": "share arithmetic",
+      "passed": true
+    },
+    {
+      "name": "official religion and unique persons not inferred",
+      "passed": true
+    },
+    {
+      "name": "discrepancies valid and open",
+      "passed": true
+    },
+    {
+      "name": "no status promotion",
+      "passed": true
+    },
+    {
+      "name": "all gates denied",
+      "passed": true
+    },
+    {
+      "name": "next exact",
+      "passed": true
+    }
+  ],
+  "limitations": "Selected public HTML and PDF extraction; 2 page images checked (ECI p23 and PRS p1); 2 screenshot failures (Gazette alternate p38 and India Forum p2). Direct access failures include ECI results portal, Indian Express postmeeting both variants, ET, Business Standard, NDTV evening, TOI, Financial Express, IndiaTomorrow, Amar Ujala. No exhaustive Gazette row matching, no individual religious identity roster or original claim archive opened, no original 2014 party document. No external requests sent, no independent approval. Analyst selected next three in queue order. Structural/arithmetic checks only, no production test.",
+  "next": "v9.9C.3 — A22-07 Raisen COVID footage, A22-08 Bijnor vendor allegation, A22-09 old salon footage; original police/clinical/footage context, no graphic or raw social corpus retention, no unsupported health or intent inference. 125 scheduled revisits remain; all 130 canonical strengthening entries open."
+}

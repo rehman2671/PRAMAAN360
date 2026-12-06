@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9C.1 | checkpoint CP-051.**
+**Checkpoint: 7 December 2026 IST | research v9.9C.2 | checkpoint CP-052.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -316,6 +316,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json): 2/130 strengthening revisits, both insufficient statuses retained; 16 source/access records, one discrepancy candidate (233 listed vs 236 reported border identifications), six screenshot failures, 17/17 executed checks. Official court-hosted version and library/Persian catalogue locators found; exact statewide counts and fire duration still unverified. 130 canonical needs open, zero promotions.
 - Artifact blobs: `9252ee971b27075e1f58e99c18ff4561865d6e78`, `22ec1d7f7eb6be371df2b33e10e71b3d53371207`.
 - **Next mandatory task: v9.9C.2 — first three partial-secondary answers A21-15, A21-17 and A22-04; cross-check overlapping MP-count questions and official election returns without inferring individual religion from names. 128 scheduled strengthening revisits remain; all 130 canonical strengthening entries remain open. P0 original social research and independent-review gates unchanged.** All prior gates retained; consolidation blocked.
+
+## v9.9C.2 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json): 3 additional/5 of 130 cumulative strengthening revisits, 18 source/access records, 3 open discrepancy candidates, 2 page images checked and 2 screenshot failures, 17/17 checks. Official 543-seat Gazette recovered, secondary party-count variants preserved; original 2014 resolution missing. All 130 needs open, zero promotions.
+- Artifact blobs: `1ea0e8c4cc44e533aba67c98bcecc8ef404e9510`, `425a64bd3ef1910c088c2d61526ceadedcb563b0`.
+- **Next mandatory task: v9.9C.3 — A22-07 Raisen COVID footage, A22-08 Bijnor vendor allegation, A22-09 old salon footage; original police/clinical/footage context, no graphic or raw social corpus retention, no unsupported health or intent inference. 125 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

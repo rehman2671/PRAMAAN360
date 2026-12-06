@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.1 (7 December 2026)
+## Start here — research checkpoint v9.9C.2 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json): 3 additional/5 of 130 cumulative strengthening revisits, 18 source/access records, 3 open discrepancy candidates, 2 page images checked and 2 screenshot failures, 17/17 checks. Official 543-seat Gazette recovered, secondary party-count variants preserved; original 2014 resolution missing. All 130 needs open, zero promotions. Next v9.9C.3; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json): 2/130 strengthening revisits, both insufficient statuses retained; 16 source/access records, one discrepancy candidate (233 listed vs 236 reported border identifications), six screenshot failures, 17/17 executed checks. Official court-hosted version and library/Persian catalogue locators found; exact statewide counts and fire duration still unverified. 130 canonical needs open, zero promotions. Next v9.9C.2; consolidation blocked.
 
