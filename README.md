@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Claim evidence audit v4.1](docs/PRAMAAN360_v4.1_Claim_Evidence_Audit.md) — 13 of 411 answers reviewed, 11 supported within scope, one access-blocked and one methodological; 398 not reviewed in this phase.
+- [Structured quality overlay v4.1](docs/PRAMAAN360_v4.1_Claim_Evidence_Audit.json) — source lineage, discrepancy register, seven additional source entries and four partial lead links (274/292 cumulative; 18 open).
+
 - [Master Source of Truth v4.0](docs/PRAMAAN360_Master_Source_of_Truth_v4.0.md) — current consolidated master; complete v3.0 retained verbatim, research gates unchanged.
 - [Answer/source index v4.0](docs/PRAMAAN360_v4.0_Answer_Source_Index.json) — 411 draft answers, 436 source records, URL duplicate candidates and routing metadata.
 - [Evidence/lead index v4.0](docs/PRAMAAN360_v4.0_Evidence_Lead_Index.json) — 163 evidence records, 270/292 partial lead links and 22 unresolved IDs.
