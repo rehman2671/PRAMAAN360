@@ -1,0 +1,131 @@
+{
+  "version": "8.2",
+  "date": "2026-12-06",
+  "baseline": "8.0 plus v8.1 overlay",
+  "public_release_allowed": false,
+  "status": "internal_research_only",
+  "sources": [
+    {
+      "id": "S82-01",
+      "title": "Elliot and Dowson, The History of India as Told by Its Own Historians, vol II, Tabaqat-i Nasiri extract",
+      "url": "https://persian.packhum.org/text/080201012/all",
+      "locator": "Digital text, section on Muhammad Bakhtiyar, passage on Bihar educational institution, lines 2153–2155 in retrieved representation",
+      "access": "translated_primary_passage_html_reviewed",
+      "work_lineage": "juzjani_tabaqat_i_nasiri",
+      "finding": "Accounts of violence and books found; no explicit Nalanda name or fire duration in the inspected passage. English translation, not a Persian manuscript or independent eyewitness account."
+    },
+    {
+      "id": "S82-02",
+      "title": "Audrey Truschke, The Power of the Islamic Sword in Narrating the Death of Indian Buddhism (2018)",
+      "url": "https://www.academia.edu/36543162/The_Power_of_the_Islamic_Sword_in_Narrating_the_Death_of_Indian_Buddhism",
+      "locator": "Printed pp414–416, especially p415 notes 29–30",
+      "access": "article_html_text_reviewed",
+      "work_lineage": "juzjani_tabaqat_i_nasiri",
+      "finding": "Alternative translation of 1864 Persian edition vol1 pp147–148 and analysis of translation choices; same underlying chronicle as S82-01. No duration in translated passage."
+    },
+    {
+      "id": "S82-03",
+      "title": "Rare Books Society of India, Tabaqat-i-Nasiri catalogue post and editorial description",
+      "url": "https://www.rarebooksocietyofindia.org/postDetail.php?id=196174216674_10151613788306675",
+      "locator": "Editorial paragraph below book links",
+      "access": "html_reviewed_claim_artifact",
+      "finding": "Public editorial description explicitly attributes months-long fire and smoke imagery to chronicle. Inspected chronicle translation does not contain these statements in relevant passage. Earliest origin not established; editorial claim not historical proof."
+    },
+    {
+      "id": "S82-04",
+      "title": "San Diego State University Humanities Hub, Biography of Dharmasvamin catalogue",
+      "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+      "locator": "Dublin Core metadata, 1959, Roerich and Altekar",
+      "access": "catalogue_only",
+      "work_lineage": "dharmasvamin_roerich_1959",
+      "related_source_id": "S18-08",
+      "finding": "Bibliographic corroboration only; no translation pages accessible."
+    }
+  ],
+  "review_events": [
+    {
+      "answer_id": "A18-09",
+      "previous_status": "insufficient_evidence",
+      "status": "insufficient_evidence",
+      "source_ids": [
+        "S82-01",
+        "S82-02",
+        "S82-03",
+        "S82-04",
+        "S51-04",
+        "S75-02"
+      ],
+      "is_revisit": true,
+      "independent_review": false,
+      "publication_allowed": false,
+      "reviewer": "assistant_self_review",
+      "finding": "Compared two English renditions of one historical passage with a public editorial attribution. Neither rendition establishes explicit Nalanda identification or months-long fire. Steinkellner p9 rechecked, acknowledges damage and continued teaching, no exact duration.",
+      "limitation": "1959 Roerich translation remains inaccessible; Persian original not independently inspected; no comprehensive historical corpus or earliest origin of duration claim established. Do not deny documented historical violence or transfer culpability to modern communities."
+    }
+  ],
+  "source_rechecks": [
+    {
+      "id": "S51-04",
+      "locator": "Printed p9, PDF index8, notes15–21",
+      "access": "pdf_page_image_rechecked",
+      "new_source_record": false
+    },
+    {
+      "id": "S75-02",
+      "access": "catalogue_rechecked_pdf_failed",
+      "new_source_record": false
+    }
+  ],
+  "acquisition_attempts": [
+    {
+      "url": "https://zenodo.org/records/1213643/files/Dharmasvamin%20OCR.pdf?download=1",
+      "status": "open_failed"
+    }
+  ],
+  "discrepancy_candidates": [
+    {
+      "id": "C82-01",
+      "status": "attribution_not_supported_by_inspected_passage",
+      "claim_source": "S82-03",
+      "comparison_sources": [
+        "S82-01",
+        "S82-02"
+      ],
+      "limitation": "Not a whole-work or original-language negative proof; candidate pending editorial review."
+    }
+  ],
+  "proposed_test_specifications": [
+    {
+      "id": "T82-01",
+      "description": "Require exact source passage and duration before accepting quantified historical fire claim.",
+      "executed": false
+    },
+    {
+      "id": "T82-02",
+      "description": "Collapse translations into shared evidence lineage without treating them as independent eyewitnesses.",
+      "executed": false
+    },
+    {
+      "id": "T82-03",
+      "description": "Separate existence of damage from precise duration and attribution; reject collective blame.",
+      "executed": false
+    }
+  ],
+  "counts": {
+    "unique_answers": 411,
+    "review_events": 450,
+    "source_records": 694,
+    "new_source_records": 4,
+    "non_scoped_answers": 130,
+    "independent_approvals": 0,
+    "partial_leads": 276,
+    "unresolved_leads": 16,
+    "facebook_pages_reviewed": 0,
+    "facebook_threads_reviewed": 0,
+    "pdf_page_images_rechecked_this_batch": 1
+  },
+  "limitations": [
+    "Counts are overlay arithmetic; v8.0 register not rebuilt. Four additional source records are not four independent historical sources.",
+    "No new incident count, no raw social-media content, no executed software tests. Original Facebook research pending."
+  ]
+}
