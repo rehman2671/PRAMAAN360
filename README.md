@@ -1,6 +1,11 @@
 # PRAMAAN360
 
-## Latest evidence strengthening — v7.6 (6 December 2026)
+## Latest evidence strengthening — v7.7 (6 December 2026)
+
+- [Historical and contemporary lead acquisition v7.7](docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.md) — 11 bounded legacy lead searches, 2 partial links to one documented JMI example, 276/292 partial and 16 unresolved; 671 source records, 440 answer review events, zero independent approvals.
+- [Structured evidence overlay v7.7](docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json) — official circular, dated rhetoric and historical candidates, shared example linkage and acquisition limits. v7.4 remains consolidated baseline.
+
+## Previous evidence strengthening — v7.6 (6 December 2026)
 
 - [Historical lead strengthening audit v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.md) — six bounded lead searches, eight source records, one date discrepancy; 658 cumulative source records, 440 review events. No lead promotion or independent approval.
 - [Structured evidence overlay v7.6](docs/PRAMAAN360_v7.6_Historical_Lead_Strengthening_Audit.json) — historical source lineage, target-period limitations and acquisition tasks. v7.4 remains consolidated baseline.
