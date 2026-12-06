@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9B.1 (7 December 2026)
+## Start here — research checkpoint v9.9B.2 (7 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json): 3 additional historical lead revisits, 6/15 cumulative bounded pass; 11 source/access records, 6 failed PDF screenshots, 12/12 executed checks. 1990 book physical locator and 1967/1971 parliamentary rebuttals recovered; original assertions not acquired, zero promotions, all 15 canonical leads unresolved. Next v9.9B.3; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json): 3/15 historical leads revisited, 13 source/access records, two discrepancy candidates, zero promotions; PMML Al-Jamiat/Organiser holdings visually confirmed, two relevant PDF page images inspected, one screenshot failed; 12/12 executed checks. Original artifacts missing, 15 canonical leads unresolved. Next v9.9B.2; consolidation blocked.
 

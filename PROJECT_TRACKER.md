@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.9B.1 | checkpoint CP-046.**
+**Checkpoint: 7 December 2026 IST | research v9.9B.2 | checkpoint CP-047.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -286,6 +286,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b1_Historical_Lead_Acquisition_Register.json): 3/15 historical leads revisited, 13 source/access records, two discrepancy candidates, zero promotions; PMML Al-Jamiat/Organiser holdings visually confirmed, two relevant PDF page images inspected, one screenshot failed; 12/12 executed checks. Original artifacts missing, 15 canonical leads unresolved.
 - Artifact blobs: `7339f21d7f0e6a55d26723605acb6c1b077b5a8c`, `1a18d30b2fe5fb19dba391e074da8353eeb8debb`.
 - **Next mandatory task: v9.9B.2 — A1-023, A1-024 and A1-031; continue remaining 12 leads in bounded batches; 15 canonical unresolved leads remain until approved reconciliation. Preserve targeted archive acquisition requests above.** All prior gates retained; consolidation blocked.
+
+## v9.9B.2 historical lead acquisition checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Audit.md) and [register](docs/PRAMAAN360_v9.9b2_Historical_Lead_Acquisition_Register.json): 3 additional historical lead revisits, 6/15 cumulative bounded pass; 11 source/access records, 6 failed PDF screenshots, 12/12 executed checks. 1990 book physical locator and 1967/1971 parliamentary rebuttals recovered; original assertions not acquired, zero promotions, all 15 canonical leads unresolved.
+- Artifact blobs: `0a9e4944fbda2fbc2ec88473424b7e81b32cf29f`, `4235b0d93c6c9c413f6cc8d61d4437de2711b2b8`.
+- **Next mandatory task: v9.9B.3 — A1-043 (planned population-growth claim), A1-047 (Pakistan-labelled neighbourhoods), A1-155 (Delhi graffiti); check possible shared claim with A2-125 before any linkage or incident counting. Nine remaining bounded revisits, all fifteen canonical leads remain unresolved. Preserve prior archive requests.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
