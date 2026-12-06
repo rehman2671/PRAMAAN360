@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.8B.5a (7 December 2026)
+## Start here — research checkpoint v9.8B.5b (7 December 2026)
+
+- [Indian administrative anchor audit](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json) — 26 remaining G rows dispositioned; C95-12 reconciliation clue documented; next v9.8B.6; consolidation blocked.
 
 - [GTD/GTI/Europol anchor audit](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json) — 51 G rows dispositioned, 26 pending; next v9.8B.5b; consolidation blocked.
 

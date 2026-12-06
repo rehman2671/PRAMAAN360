@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 7 December 2026 IST | research v9.8B.5a | checkpoint CP-020.**
+**Checkpoint: 7 December 2026 IST | research v9.8B.5b | checkpoint CP-021.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -154,6 +154,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5a_GTD_GTI_EU_Anchor_Register.json): 51 of 77 G rows dispositioned, 26 pending; 10 original PDF page images checked, 13/13 structural/arithmetic checks. O97G-20 direct other-category anchor recovered; D98B5A-01 2024 conviction version discrepancy retained. GTD EULA inaccessible. Cumulative v9.7 disposition coverage 203/459, not factual verification coverage.
 - **Next mandatory task: v9.8B.5b** — O97G-51–76 India administrative series and EDTG access retry; preserve all prior acquisition gaps and consolidation block.
+
+## v9.8B.5b Indian administrative statistics checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Audit.md) and [register](docs/PRAMAAN360_v9.8b5b_India_Administrative_Anchor_Register.json): remaining 26 G rows dispositioned, all source-reported values matched; 10/10 structural/arithmetic checks, including reproducible 2023 printed-total discrepancy. Earlier official full table recovered, July cutoff confirmed, 2024 revision localized in source tables; reason unresolved. EDTG numeric verification still blocked. Cumulative v9.7 disposition coverage 229/459, not factual verification coverage.
+- **Next mandatory task: v9.8B.6** — v9.7F comparative minority monitoring (48 rows); preserve all prior acquisition gaps, C95-12 and mandatory v9.8C–E gates. Consolidation blocked.
 
 ## Mandatory handoff workflow
 
