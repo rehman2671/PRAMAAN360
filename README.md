@@ -6,6 +6,9 @@ Independent Evidence Intelligence Platform for neutral historical, political, so
 
 ## Documentation
 
+- [Partial evidence re-verification v5.2](docs/PRAMAAN360_v5.2_Partial_Evidence_Reverification.md) — eight revisits, four upgrades, four unchanged; original parliamentary and hosted court documents recovered.
+- [Structured re-verification overlay v5.2](docs/PRAMAAN360_v5.2_Partial_Evidence_Reverification.json) — 482 source records, 146 unique reviewed, 265 unreviewed, three bounded historical lead searches; release gate unchanged.
+
 - [Critical correction audit v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.md) — 10 revisits, nine upgrades, 146 unique reviewed; corrected prison statistics, BNS, NSS and historical/court evidence.
 - [Structured correction overlay v5.1](docs/PRAMAAN360_v5.1_Critical_Correction_Audit.json) — 472 source records including four additions; latest status supersedes v5.0 snapshot only for reviewed IDs. Release gate unchanged.
 
