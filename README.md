@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.8 (8 December 2026)
+## Start here — research checkpoint v9.9C.9 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json): 3 additional/26 of 130 cumulative strengthening revisits, 13 source/access records, five PDF screenshot failures, 16/16 structural checks. Madon volume VII exhibit index, PUCL introductory extract, MHA report-submission confirmation and 1982 parliamentary debate text recovered; original exhibits, complete reports and speech records pending. All 130 needs open, zero promotions. Next v9.9C.10; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json): 3 additional/23 of 130 cumulative strengthening revisits, 10 source/access records, one open edition discrepancy candidate, four PDF screenshot failures, 16/16 structural checks. 1961 district administrative transcription and MHA locator recovered; Badr 1965 and Reddy Commission page/edition locators identified. All 130 needs open, zero promotions. Next v9.9C.9; consolidation blocked.
 
