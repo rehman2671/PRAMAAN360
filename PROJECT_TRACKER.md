@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.3 | checkpoint CP-053.**
+**Checkpoint: 8 December 2026 IST | research v9.9C.4 | checkpoint CP-054.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -328,6 +328,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json): 3 additional/8 of 130 cumulative strengthening revisits, 19 source/access records, one open date discrepancy, 13/13 structural checks. Police/broadcaster and older upload locators traced; no original playback, authenticated FIR, clinical result or final adjudication. All 130 needs open, zero promotions.
 - Artifact blobs: `4c2979d49ec7860d6466c446c979f2e0abdd11f0`, `18cb84452b1edd480b67b077202e6bfc6c610798`.
 - **Next mandatory task: v9.9C.4 — A22-12 Karnataka fair vendor exclusion, A23-01 Silchar police religious conspiracy allegation, A23-06 Purola commercial disruption. Retrieve exact original answer and source lineage, differentiate local cases from statewide claims, police statements from adjudication, reported disruption from exhaustive economic measures. 122 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.4 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json): 3 additional/11 of 130 cumulative strengthening revisits, 17 source/access records, 3 open discrepancy candidates, 3 PDF screenshot failures, 14/14 checks. Government flood data and preventive Purola order text recovered; local stall and shop records, final adjudication pending. All 130 needs open, zero promotions.
+- Artifact blobs: `f52185caadc5c9b2372ff973e8599b9445c084ea`, `191c3385a2ed842edc174e3b1d339d14279a7714`.
+- **Next mandatory task: v9.9C.5 — A23-07 Purola reported trial outcome (reuse CP-054 event context, do not confuse preventive PIL with criminal trial), A23-09 Kerala college flag, A23-15 May2024 campaign phrase. Seek actual trial order, original flag/provenance and complete speech; preserve minor privacy and no collective blame. 119 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
