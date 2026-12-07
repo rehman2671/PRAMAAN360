@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.5 (8 December 2026)
+## Start here — research checkpoint v9.9C.6 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json): 3 additional/17 of 130 cumulative strengthening revisits, 15 source/access records, two open discrepancy candidates, two PDF screenshot failures, 16/16 structural checks. 2014 court paragraph and reported 2021 closure, manifesto speech/pledge distinction and original published sample methodology recovered. All 130 needs open, zero promotions. Next v9.9C.7; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json): 3 additional/14 of 130 cumulative strengthening revisits, 16 source/access records, two open discrepancy candidates, 14/14 structural checks. Speaker-published Hindi speech passage recovered, police clarification attributed; original trial order, flag and recording pending. All 130 needs open, zero promotions. Next v9.9C.6; consolidation blocked.
 
