@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.10 | checkpoint CP-060.**
+**Checkpoint: 8 December 2026 IST | research v9.9C.11 | checkpoint CP-061.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -364,6 +364,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json): 3 additional/29 of 130 cumulative strengthening revisits, 10 source/access records, one open procedural chronology discrepancy, one PDF screenshot failure, 19/19 structural/arithmetic checks. WPHC158/2009 locator recovered, six reported categories sum to 229; original CID reports/order and coercion data pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.11 — A35-09 (Were Dadri meat test findings consistently reported?); A35-17 (Did police confirm the circulated 2018 Gurugram school-bus arrest names?); A35-19 (Did the reported Baghpat police response confirm an institutional mosque decree?). Read exact original answers and latest review/source histories; seek primary records for next three partial-secondary claims. Preserve claim scope, attribution and source lineage. 101 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.11 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json): 3 additional/32 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 16/16 structural checks. Dadri test/publication dates and further lab status, three unreadable official police locators, and two Baghpat case identifiers recovered. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.12 — A35-20 (Did the December 2018 video establish a recent Rajasthan election celebration?); A36-01 (Did the Rampur video establish fraud in the 2019 Muzaffarnagar general election?); A36-02 (Did the second polling-booth video show India?). Read exact original answers and prior source histories; bounded source provenance and primary record acquisition; no raw or graphic media, preserve privacy and claim scope. 98 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
