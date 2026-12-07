@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.9 (8 December 2026)
+## Start here — research checkpoint v9.9C.10 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json): 3 additional/29 of 130 cumulative strengthening revisits, 10 source/access records, one open procedural chronology discrepancy, one PDF screenshot failure, 19/19 structural/arithmetic checks. WPHC158/2009 locator recovered, six reported categories sum to 229; original CID reports/order and coercion data pending. All 130 needs open, zero promotions. Next v9.9C.11; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json): 3 additional/26 of 130 cumulative strengthening revisits, 13 source/access records, five PDF screenshot failures, 16/16 structural checks. Madon volume VII exhibit index, PUCL introductory extract, MHA report-submission confirmation and 1982 parliamentary debate text recovered; original exhibits, complete reports and speech records pending. All 130 needs open, zero promotions. Next v9.9C.10; consolidation blocked.
 

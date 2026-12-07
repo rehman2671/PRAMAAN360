@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.9 | checkpoint CP-059.**
+**Checkpoint: 8 December 2026 IST | research v9.9C.10 | checkpoint CP-060.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -359,6 +359,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json): 3 additional/26 of 130 cumulative strengthening revisits, 13 source/access records, five PDF screenshot failures, 16/16 structural checks. Madon volume VII exhibit index, PUCL introductory extract, MHA report-submission confirmation and 1982 parliamentary debate text recovered; original exhibits, complete reports and speech records pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.10 — A34-14 (What did the November 2009 interim Karnataka investigation report?); A34-15 (What did later reporting say about the 31 December 2009 Karnataka CID report?); A34-16 (What was the reported sample in that investigation?). Read original answer rows and prior source histories, perform bounded primary-source acquisition in queue order; distinguish allegations, findings and source lineage. 104 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.10 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json): 3 additional/29 of 130 cumulative strengthening revisits, 10 source/access records, one open procedural chronology discrepancy, one PDF screenshot failure, 19/19 structural/arithmetic checks. WPHC158/2009 locator recovered, six reported categories sum to 229; original CID reports/order and coercion data pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.11 — A35-09 (Were Dadri meat test findings consistently reported?); A35-17 (Did police confirm the circulated 2018 Gurugram school-bus arrest names?); A35-19 (Did the reported Baghpat police response confirm an institutional mosque decree?). Read exact original answers and latest review/source histories; seek primary records for next three partial-secondary claims. Preserve claim scope, attribution and source lineage. 101 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
