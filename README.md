@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.2 (7 December 2026)
+## Start here — research checkpoint v9.9C.3 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json): 3 additional/8 of 130 cumulative strengthening revisits, 19 source/access records, one open date discrepancy, 13/13 structural checks. Police/broadcaster and older upload locators traced; no original playback, authenticated FIR, clinical result or final adjudication. All 130 needs open, zero promotions. Next v9.9C.4; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json): 3 additional/5 of 130 cumulative strengthening revisits, 18 source/access records, 3 open discrepancy candidates, 2 page images checked and 2 screenshot failures, 17/17 checks. Official 543-seat Gazette recovered, secondary party-count variants preserved; original 2014 resolution missing. All 130 needs open, zero promotions. Next v9.9C.3; consolidation blocked.
 
