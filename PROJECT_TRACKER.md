@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.7 | checkpoint CP-057.**
+**Checkpoint: 8 December 2026 IST | research v9.9C.8 | checkpoint CP-058.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -349,6 +349,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Register.json): 3 additional/20 of 130 cumulative strengthening revisits, 15 source/access records, one open discrepancy candidate, 16/16 structural checks. Exact police post locator (unreadable), local Sri Lanka and Guatemala contemporary reports recovered; no original footage playback or case judgment. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.8 — A33-08 (Was an Aligarh campus death rumour documented in 1961?); A33-09 (Do secondary accounts record religious suspicion during the 1965 war?); A33-10 (Were religious-insult and temple-related allegations reported in Ahmedabad in 1969?). Read exact original answer records and prior reviews; seek primary sources for next three partial-secondary records in canonical order. Preserve privacy, scope, lineage and release gates. 110 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.8 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json): 3 additional/23 of 130 cumulative strengthening revisits, 10 source/access records, one open edition discrepancy candidate, four PDF screenshot failures, 16/16 structural checks. 1961 district administrative transcription and MHA locator recovered; Badr 1965 and Reddy Commission page/edition locators identified. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.9 — A33-11 (Was religious exclusion associated with Shiv Jayanti mobilization documented?); A33-12 (What kinds of mobilization were reported in Aligarh in 1978?); A33-14 (Did 1982 Pune and Solapur unrest involve post-conversion rhetoric?). Read exact original answer records and prior reviews; seek original historical inquiry and contemporaneous source records for next three partial-secondary claims. Preserve allegations vs findings, edition and lineage. 107 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

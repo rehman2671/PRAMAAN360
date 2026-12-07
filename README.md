@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.7 (8 December 2026)
+## Start here — research checkpoint v9.9C.8 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json): 3 additional/23 of 130 cumulative strengthening revisits, 10 source/access records, one open edition discrepancy candidate, four PDF screenshot failures, 16/16 structural checks. 1961 district administrative transcription and MHA locator recovered; Badr 1965 and Reddy Commission page/edition locators identified. All 130 needs open, zero promotions. Next v9.9C.9; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Register.json): 3 additional/20 of 130 cumulative strengthening revisits, 15 source/access records, one open discrepancy candidate, 16/16 structural checks. Exact police post locator (unreadable), local Sri Lanka and Guatemala contemporary reports recovered; no original footage playback or case judgment. All 130 needs open, zero promotions. Next v9.9C.8; consolidation blocked.
 
