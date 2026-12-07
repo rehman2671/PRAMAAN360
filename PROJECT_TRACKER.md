@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.4 | checkpoint CP-054.**
+**Checkpoint: 8 December 2026 IST | research v9.9C.5 | checkpoint CP-055.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -334,6 +334,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json): 3 additional/11 of 130 cumulative strengthening revisits, 17 source/access records, 3 open discrepancy candidates, 3 PDF screenshot failures, 14/14 checks. Government flood data and preventive Purola order text recovered; local stall and shop records, final adjudication pending. All 130 needs open, zero promotions.
 - Artifact blobs: `f52185caadc5c9b2372ff973e8599b9445c084ea`, `191c3385a2ed842edc174e3b1d339d14279a7714`.
 - **Next mandatory task: v9.9C.5 — A23-07 Purola reported trial outcome (reuse CP-054 event context, do not confuse preventive PIL with criminal trial), A23-09 Kerala college flag, A23-15 May2024 campaign phrase. Seek actual trial order, original flag/provenance and complete speech; preserve minor privacy and no collective blame. 119 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.5 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json): 3 additional/14 of 130 cumulative strengthening revisits, 16 source/access records, two open discrepancy candidates, 14/14 structural checks. Speaker-published Hindi speech passage recovered, police clarification attributed; original trial order, flag and recording pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.6 — A26-09, A26-12, A27-13. Acquire 2017 migration campaign manifesto and speech, 2013 miscaptioned footage provenance and case context without graphic media, and Assam 2025 synthetic political imagery study methodology and sampling. Do not infer intent or causal effects without evidence. 116 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

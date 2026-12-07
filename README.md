@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.4 (8 December 2026)
+## Start here — research checkpoint v9.9C.5 (8 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json): 3 additional/14 of 130 cumulative strengthening revisits, 16 source/access records, two open discrepancy candidates, 14/14 structural checks. Speaker-published Hindi speech passage recovered, police clarification attributed; original trial order, flag and recording pending. All 130 needs open, zero promotions. Next v9.9C.6; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json): 3 additional/11 of 130 cumulative strengthening revisits, 17 source/access records, 3 open discrepancy candidates, 3 PDF screenshot failures, 14/14 checks. Government flood data and preventive Purola order text recovered; local stall and shop records, final adjudication pending. All 130 needs open, zero promotions. Next v9.9C.5; consolidation blocked.
 
