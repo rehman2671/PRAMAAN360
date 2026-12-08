@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.24 (9 December 2026)
+## Start here — research checkpoint v9.9C.25 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json): 3 additional/73 of 130 cumulative strengthening revisits, 11 source/access records, 12/12 bounded numerical/logical checks, 16/16 structural checks, four PDF screenshot failures. Revised NCRB text and UNODC stock/flow definitions, conflicting MP series and contemporary boycott-related reporting rechecked. C.24 residual URL screening completed (10 vs 336 prior records). All 130 needs open, zero promotions. Next v9.9C.26; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json): 3 additional/70 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (6 synthetic, 6 source/arithmetic), 16/16 structural checks, one PDF page visually checked and seven screenshot failures. Official commission extension, Article341, actual summer2015 fieldwork and BBS historical enumerated series recovered. All 130 needs open, zero promotions. Next v9.9C.25; consolidation blocked.
 
