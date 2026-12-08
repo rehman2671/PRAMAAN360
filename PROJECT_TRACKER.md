@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.25 | checkpoint CP-075.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.26 | checkpoint CP-076.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -439,6 +439,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json): 3 additional/73 of 130 cumulative strengthening revisits, 11 source/access records, 12/12 bounded numerical/logical checks, 16/16 structural checks, four PDF screenshot failures. Revised NCRB text and UNODC stock/flow definitions, conflicting MP series and contemporary boycott-related reporting rechecked. C.24 residual URL screening completed (10 vs 336 prior records). All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.26 — A23-04 (Do the April survey and December demolition reports permit religion-wise risk ratios?); A23-12 (Are all claims involving Pakistani flags false because the flag is religious?); A24-11 (Is 222 divided by 8719 the final UAPA conviction rate?).** Continue in canonical evidence_strengthening_queue order, skipping the 73 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. 57 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.26 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json): 3 additional/76 of 130 cumulative strengthening revisits, 9 source/access records, 14/14 bounded logical/arithmetic checks, 16/16 structural checks, four PDF screenshot failures. October forest removal report, AFP provenance and UAPA Annex II annual case flows rechecked; original enforcement cohorts and media archives still unavailable. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.27 — A25-03 (Does IFFI criticism of The Kashmir Files disprove Kashmiri Pandit displacement?); A26-03 (Does IHL represent every religion equally?); A26-05 (Can these totals prove that a ruling party caused each speech?).** Continue in canonical evidence_strengthening_queue order, skipping the 76 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. 54 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
