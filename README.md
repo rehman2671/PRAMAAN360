@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.42 (9 December 2026)
+## Start here — research checkpoint v9.9C.43 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json): 3 additional/127 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source-date), 18/18 structural checks, three PDF screenshot failures. Frøystad search-hit table and limitations, Rajsamand contemporaneous and chargesheet reporting, Himachal complaints and Aadhaar statutory distinctions rechecked. C.42 residual screening completed against 494 records, four exact URL match pairs involving two target records; C.43 C.1–41 pending. All 130 needs open, zero promotions. Next v9.9C.44; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json): 3 additional/124 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (10 synthetic, 2 source-date), 18/18 structural checks, three PDF screenshot failures. Madhi vendor/admin accounts and candidate case locator, Sciences Po Gulf-remittance context, RBI sixth survey, HRW historical allegations and SCI 2022/2025 dated records rechecked. C.41 residual screening completed against 484 records, one normalized WIDER match; C.42 C.1–40 pending. All 130 needs open, zero promotions. Next v9.9C.43; consolidation blocked.
 
