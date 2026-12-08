@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.29 (9 December 2026)
+## Start here — research checkpoint v9.9C.30 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json): 3 additional/88 of 130 cumulative strengthening revisits, 9 source/access records, 11/11 bounded checks (8 synthetic, 3 source/arithmetic), 16/16 structural checks, two BNS PDF pages visually checked and one NSS screenshot failure. Historical NSS552 Statement3.8 text, HCES Table1, World Bank headcount methodology and OHCHR guidance rechecked. All 130 needs open, zero promotions. Next v9.9C.31; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json): 3 additional/85 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 16/16 structural checks, one PDF page visually checked and three screenshot failures. Assam census migration metadata, dated MHA replies, APEDA July2026 schema and FY25 national export aggregate, MCA ownership distinctions rechecked. All 130 needs open, zero promotions. Next v9.9C.30; consolidation blocked.
 
