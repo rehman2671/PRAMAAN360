@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.39 | checkpoint CP-089.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.40 | checkpoint CP-090.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -509,6 +509,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json): 3 additional/115 of 130 cumulative strengthening revisits, 10 source/access records, 11/11 bounded checks (10 synthetic, 1 source/date), 18/18 structural checks, three statutory PDF pages visually checked. Reuters 2024 speech attribution, Citizenship Act s2, 2025 immigration commencement and ss2–3, Tigra contemporary reports, Haryana approval service listing and HRW local assistance report rechecked. C.38 residual screening completed against 457 records, no URL matches; C.39 C.1–37 residual pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.40 — A38-04 (Does Chhaava's release prove it caused every instance of Nagpur violence?); A38-06 (Does an FIR direction concerning a minister's remarks establish criminal guilt?); A38-13 (Can Bengali language establish Bangladeshi nationality?).** Continue canonical methodology queue skipping 115 revisits; complete residual C.39 vs C.1–37 locator screening before consolidation. 15 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.40 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json): 3 additional/118 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (10 synthetic, 2 source/date/arithmetic), 18/18 structural checks, one SCI PDF page visually checked and two screenshot failures. Nagpur reporting date corrected as candidate, original MP HC FIR direction text recovered, Census Bengali mother-tongue row and SCI nationality verification rechecked. C.39 residual screening completed against 467 records, one exact HRW URL match; C.40 C.1–38 pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.41 — A38-17 (Does a 2026 forecast of 40% establish the percentage of foreign nationals in Assam?); A38-18 (Does electoral-roll rhetoric prove particular names were unlawfully deleted?); A38-23 (Does field reporting on UP housing establish statewide discrimination prevalence?).** Continue canonical methodology queue skipping 118 revisits; complete residual C.40 vs C.1–38 locator screening before consolidation. 12 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

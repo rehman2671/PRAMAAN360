@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.39 (9 December 2026)
+## Start here — research checkpoint v9.9C.40 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json): 3 additional/118 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (10 synthetic, 2 source/date/arithmetic), 18/18 structural checks, one SCI PDF page visually checked and two screenshot failures. Nagpur reporting date corrected as candidate, original MP HC FIR direction text recovered, Census Bengali mother-tongue row and SCI nationality verification rechecked. C.39 residual screening completed against 467 records, one exact HRW URL match; C.40 C.1–38 pending. All 130 needs open, zero promotions. Next v9.9C.41; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json): 3 additional/115 of 130 cumulative strengthening revisits, 10 source/access records, 11/11 bounded checks (10 synthetic, 1 source/date), 18/18 structural checks, three statutory PDF pages visually checked. Reuters 2024 speech attribution, Citizenship Act s2, 2025 immigration commencement and ss2–3, Tigra contemporary reports, Haryana approval service listing and HRW local assistance report rechecked. C.38 residual screening completed against 457 records, no URL matches; C.39 C.1–37 residual pending. All 130 needs open, zero promotions. Next v9.9C.40; consolidation blocked.
 
