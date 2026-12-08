@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.16 | checkpoint CP-066.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.17 | checkpoint CP-067.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -394,6 +394,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c16_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c16_Evidence_Strengthening_Register.json): 3 additional/47 of 130 cumulative strengthening revisits, 20 source/access records, four open discrepancy/scope candidates, three PDF page images checked and two screenshot failures, 18/18 structural checks. Reported village withdrawals and interim stay, official May2022 Class VII list and dated 2023–24 textbook mirrors recovered; original resolutions, Mangaluru docket, official Class XII booklet and full edition comparison pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.17 — A37-14 (Texas video recirculated as Indian food conspiracy), A37-19 (2024 popcorn contamination allegation), A37-21 (May2024 election animation removal). Reopen exact answers and prior histories; obtain non-graphic provenance, laboratory/case records, original notice and platform disposition; no identity or intent inference, preserve privacy. 83 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.17 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Register.json): 3 additional/50 of 130 cumulative strengthening revisits, 19 source/access records, two open scope/procedural candidates, one PDF page image checked and two screenshot failures, 18/18 structural checks. Contemporary US and Bengaluru reporting, ECI para15 and interim bail order text recovered; separate Malleshwaram case excluded. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.18 — A38-01 (HRW reporting after Pahalgam), A38-07 (Hapur interfaith allegation), A38-08 (Kerala concert interruption). Seek underlying reporting, redacted official records and non-graphic provenance; no collective blame or unsupported motive. Complete residual C.1–14 URL screening for CP-067 before any consolidation. 80 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
