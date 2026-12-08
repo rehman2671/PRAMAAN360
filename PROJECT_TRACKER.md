@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.35 | checkpoint CP-085.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.36 | checkpoint CP-086.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -489,6 +489,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json): 3 additional/103 of 130 cumulative strengthening revisits, 12 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 17/17 structural checks, one PDF screenshot failure. Agra same-event person/family linkage, RGI census growth, Pew causes chapter and campaign reports rechecked. C.34 residual screening completed against 420 records with one exact HRW overlap; C.35 residual C.1–33 pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.36 — A35-10 (Does identifying meat species prove possession or slaughter by a particular person?); A35-16 (Does the 2017 multiple-wives speech establish a demographic mechanism?); A35-21 (Does public prayer establish unlawful land occupation?).** Continue canonical methodology queue skipping 103 revisits; complete residual C.35 vs C.1–33 locator screening before consolidation. 27 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.36 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json): 3 additional/106 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (8 synthetic, 4 source/arithmetic), 17/17 structural checks, three IIPS PDF pages visually checked. Dadri reported sample provenance, IIPS Tables1/3/4 and Gurugram dated arrangement rechecked; earlier IIPS table discrepancy open. C.35 residual screening completed against 428 records, no matches; C.36 C.1–34 pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.37 — A36-11 (Does an NGO coaching civil service candidates establish a security conspiracy?); A36-15 (Does registration of a Haridwar FIR establish guilt?); A36-19 (Does halal certification establish illicit financing?).** Continue canonical methodology queue skipping 106 revisits; complete residual C.36 vs C.1–34 locator screening before consolidation. 24 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

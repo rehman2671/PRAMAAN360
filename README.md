@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.35 (9 December 2026)
+## Start here — research checkpoint v9.9C.36 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json): 3 additional/106 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (8 synthetic, 4 source/arithmetic), 17/17 structural checks, three IIPS PDF pages visually checked. Dadri reported sample provenance, IIPS Tables1/3/4 and Gurugram dated arrangement rechecked; earlier IIPS table discrepancy open. C.35 residual screening completed against 428 records, no matches; C.36 C.1–34 pending. All 130 needs open, zero promotions. Next v9.9C.37; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json): 3 additional/103 of 130 cumulative strengthening revisits, 12 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 17/17 structural checks, one PDF screenshot failure. Agra same-event person/family linkage, RGI census growth, Pew causes chapter and campaign reports rechecked. C.34 residual screening completed against 420 records with one exact HRW overlap; C.35 residual C.1–33 pending. All 130 needs open, zero promotions. Next v9.9C.36; consolidation blocked.
 
