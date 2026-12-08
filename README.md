@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.22 (9 December 2026)
+## Start here — research checkpoint v9.9C.23 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json): 3 additional/67 of 130 cumulative strengthening revisits, 8 source/access records, 10/10 synthetic logical checks, 16/16 structural checks, five PDF pages inspected and two screenshot failures. ASI 1921–22 printed p20 extracted primary report and official Pakistan Assembly transcript/proceedings recovered. C.22 residual locator screening completed (7 vs 321, 0 matching current records). All 130 needs open, zero promotions. Next v9.9C.24; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json): 3 additional/64 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded numerical checks (11 synthetic, 1 reported split arithmetic), 15/15 structural checks, three PDF screenshot failures. Historical UP affidavit summary and Gujarat court's mixed action-category warning rechecked; original enforcement cohorts and overlap unavailable. All 130 needs open, zero promotions. Next v9.9C.23; consolidation blocked.
 

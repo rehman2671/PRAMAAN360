@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.22 | checkpoint CP-072.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.23 | checkpoint CP-073.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -424,6 +424,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json): 3 additional/64 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded numerical checks (11 synthetic, 1 reported split arithmetic), 15/15 structural checks, three PDF screenshot failures. Historical UP affidavit summary and Gujarat court's mixed action-category warning rechecked; original enforcement cohorts and overlap unavailable. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.23 — A18-05 (Does evidence of temple patronage cancel evidence of temple destruction?); A18-08 (Do archaeological fire traces establish the perpetrator, date or duration of a library fire?); A18-17 (Can a party resolution or a leader's speech establish collective responsibility for partition?).** Continue in canonical evidence_strengthening_queue order, skipping the 64 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. Complete C.22 residual prior-overlay locator screening before consolidation. 66 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.23 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json): 3 additional/67 of 130 cumulative strengthening revisits, 8 source/access records, 10/10 synthetic logical checks, 16/16 structural checks, five PDF pages inspected and two screenshot failures. ASI 1921–22 printed p20 extracted primary report and official Pakistan Assembly transcript/proceedings recovered. C.22 residual locator screening completed (7 vs 321, 0 matching current records). All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.24 — A19-05 (Does a commission appointment establish that SC eligibility has changed?); A19-16 (Can the 2016 paper establish worsening after 2014?); A20-06 (Can population shares alone measure minority persecution?).** Continue in canonical evidence_strengthening_queue order, skipping the 67 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. 63 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
