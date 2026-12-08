@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.11 (8 December 2026)
+## Start here — research checkpoint v9.9C.12 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json): 3 additional/35 of 130 cumulative strengthening revisits, 15 source/access records, 15/15 structural checks. Two earlier video locators, official 2017 results portal, contemporary candidate announcement and AFP corroboration; original footage and case records pending. All 130 needs open, zero promotions. Next v9.9C.13; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json): 3 additional/32 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 16/16 structural checks. Dadri test/publication dates and further lab status, three unreadable official police locators, and two Baghpat case identifiers recovered. All 130 needs open, zero promotions. Next v9.9C.12; consolidation blocked.
 

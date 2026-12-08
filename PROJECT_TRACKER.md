@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 8 December 2026 IST | research v9.9C.11 | checkpoint CP-061.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.12 | checkpoint CP-062.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -369,6 +369,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json): 3 additional/32 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 16/16 structural checks. Dadri test/publication dates and further lab status, three unreadable official police locators, and two Baghpat case identifiers recovered. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.12 — A35-20 (Did the December 2018 video establish a recent Rajasthan election celebration?); A36-01 (Did the Rampur video establish fraud in the 2019 Muzaffarnagar general election?); A36-02 (Did the second polling-booth video show India?). Read exact original answers and prior source histories; bounded source provenance and primary record acquisition; no raw or graphic media, preserve privacy and claim scope. 98 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.12 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json): 3 additional/35 of 130 cumulative strengthening revisits, 15 source/access records, 15/15 structural checks. Two earlier video locators, official 2017 results portal, contemporary candidate announcement and AFP corroboration; original footage and case records pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.13 — A36-03 (Did the Lucknow clip establish pro-Pakistan slogans?); A36-05 (Did Indore currency footage establish a deliberate religious conspiracy?); A36-06 (Was the Mumbai undertrial clip linked to Nizamuddin?). Reopen exact answer records and source lineage; seek primary provenance and official case records with bounded evidence and privacy safeguards. 95 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
