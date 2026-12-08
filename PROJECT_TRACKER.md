@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.38 | checkpoint CP-088.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.39 | checkpoint CP-089.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -504,6 +504,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json): 3 additional/112 of 130 cumulative strengthening revisits, 7 source/access records (one archived FAQ body inaccessible), 11/11 bounded checks (10 synthetic, 1 source-qualifier), 18/18 structural checks. Newslaundry three-theatre field report, Indian Express precautionary police report, Quint hashtag metrics, AAPOR disclosure, Eurostat counting rules and historical CrowdTangle codebook rechecked. C.37 residual screening completed against 449 records: one exact and one additional normalized match; C.38 C.1–36 residual pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.39 — A37-05 (Can religion or number of children prove illegal immigration?); A37-11 (Does a mosque removal demand establish unlawful occupation?); A38-03 (Can an attack establish the collective guilt of Indian Muslims or Kashmiris?).** Continue canonical methodology queue skipping 112 revisits; complete residual C.38 vs C.1–36 locator screening before consolidation. 18 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.39 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json): 3 additional/115 of 130 cumulative strengthening revisits, 10 source/access records, 11/11 bounded checks (10 synthetic, 1 source/date), 18/18 structural checks, three statutory PDF pages visually checked. Reuters 2024 speech attribution, Citizenship Act s2, 2025 immigration commencement and ss2–3, Tigra contemporary reports, Haryana approval service listing and HRW local assistance report rechecked. C.38 residual screening completed against 457 records, no URL matches; C.39 C.1–37 residual pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.40 — A38-04 (Does Chhaava's release prove it caused every instance of Nagpur violence?); A38-06 (Does an FIR direction concerning a minister's remarks establish criminal guilt?); A38-13 (Can Bengali language establish Bangladeshi nationality?).** Continue canonical methodology queue skipping 115 revisits; complete residual C.39 vs C.1–37 locator screening before consolidation. 15 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
