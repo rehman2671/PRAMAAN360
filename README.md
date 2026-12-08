@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.40 (9 December 2026)
+## Start here — research checkpoint v9.9C.41 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json): 3 additional/121 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (9 synthetic, 3 source arithmetic), 18/18 structural checks, one statutory PDF page visually checked and two screenshot failures. Assam forecast attribution and inconsistent government-hosted population totals, electoral-roll statutory distinctions, original Quint report and scoped WIDER rental audit rechecked. C.40 residual screening completed against 474 records, no URL matches; C.41 C.1–39 pending. All 130 needs open, zero promotions. Next v9.9C.42; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json): 3 additional/118 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (10 synthetic, 2 source/date/arithmetic), 18/18 structural checks, one SCI PDF page visually checked and two screenshot failures. Nagpur reporting date corrected as candidate, original MP HC FIR direction text recovered, Census Bengali mother-tongue row and SCI nationality verification rechecked. C.39 residual screening completed against 467 records, one exact HRW URL match; C.40 C.1–38 pending. All 130 needs open, zero promotions. Next v9.9C.41; consolidation blocked.
 
