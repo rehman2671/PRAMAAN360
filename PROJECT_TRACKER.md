@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.27 | checkpoint CP-077.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.28 | checkpoint CP-078.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -449,6 +449,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json): 3 additional/79 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded logical/arithmetic checks, 16/16 structural checks, two PDF pages visually checked and three screenshot failures. PIB full 2021 Hindu migrant family subset and 2023 Lok Sabha record rechecked; IHL target overlap and jurisdiction/speaker distinctions retained. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.28 — A26-08 (Did other investigations agree that all 346 listed families migrated for one reason?); A26-11 (Does the existence of certification prove illicit funding?); A26-14 (Do fact-checkers' AI item counts measure all AI propaganda online?).** Continue in canonical evidence_strengthening_queue order, skipping the 79 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. 51 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.28 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json): 3 additional/82 of 130 cumulative strengthening revisits, 11 source/access records, 12/12 bounded logical/arithmetic checks, 16/16 structural checks, four PDF pages visually checked and one screenshot failure. NHRC proceedings and syndicated NCM dissent, DGFT 2024/2026 export notifications, BOOM publisher newsletter and Alt News output counts rechecked. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.29 — A27-12 (Does population growth directly measure illegal migration?); A28-05 (Can the religion of meat company owners be determined from names?); A28-06 (Does registration count measure a company's share of exports?).** Continue in canonical evidence_strengthening_queue order, skipping the 82 revisited IDs. For methodological_review_only entries, separate abstract logic from empirical premises, test counterexamples and denominator/unit/causal assumptions, seek primary inputs when specified, and retain non-scoped status absent evidence and independent review. Never convert a methodology check into an observed incident. 48 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

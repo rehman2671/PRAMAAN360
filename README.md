@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.27 (9 December 2026)
+## Start here — research checkpoint v9.9C.28 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json): 3 additional/82 of 130 cumulative strengthening revisits, 11 source/access records, 12/12 bounded logical/arithmetic checks, 16/16 structural checks, four PDF pages visually checked and one screenshot failure. NHRC proceedings and syndicated NCM dissent, DGFT 2024/2026 export notifications, BOOM publisher newsletter and Alt News output counts rechecked. All 130 needs open, zero promotions. Next v9.9C.29; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json): 3 additional/79 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded logical/arithmetic checks, 16/16 structural checks, two PDF pages visually checked and three screenshot failures. PIB full 2021 Hindu migrant family subset and 2023 Lok Sabha record rechecked; IHL target overlap and jurisdiction/speaker distinctions retained. All 130 needs open, zero promotions. Next v9.9C.28; consolidation blocked.
 
