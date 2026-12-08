@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.14 (9 December 2026)
+## Start here — research checkpoint v9.9C.15 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json): 3 additional/44 of 130 cumulative strengthening revisits, 17 source/access records, three discrepancy/scope candidates, five PDF screenshot failures, 17/17 structural checks. Two Pataudi bail-order PDF texts, FIR/CNR locator, speaker-published Banswara Hindi passage and ECI press note recovered; original Haridwar judgment, trial dispositions and recording verification pending. All 130 needs open, zero promotions. Next v9.9C.16; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json): 3 additional/41 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 17/17 structural checks. Ayodhya police clarification locator, pre-pandemic upload locators, WHO guidance and contemporary Brazilian local/police-attributed reporting recovered; original footage, forensic and official case records pending. All 130 needs open, zero promotions. Next v9.9C.15; consolidation blocked.
 

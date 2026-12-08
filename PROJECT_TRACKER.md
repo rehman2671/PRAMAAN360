@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.14 | checkpoint CP-064.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.15 | checkpoint CP-065.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -384,6 +384,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json): 3 additional/41 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 17/17 structural checks. Ayodhya police clarification locator, pre-pandemic upload locators, WHO guidance and contemporary Brazilian local/police-attributed reporting recovered; original footage, forensic and official case records pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.15 — A36-16 (2025 acquittal and electronic evidence provenance), A36-17 (Pataudi conversion-related speech investigation), A37-01 (April2024 Banswara wealth/population allegations). Reopen original records and review histories; acquire trial order, FIR/disposition and complete speech, separate speech occurrence from allegation truth. 89 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.15 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json): 3 additional/44 of 130 cumulative strengthening revisits, 17 source/access records, three discrepancy/scope candidates, five PDF screenshot failures, 17/17 structural checks. Two Pataudi bail-order PDF texts, FIR/CNR locator, speaker-published Banswara Hindi passage and ECI press note recovered; original Haridwar judgment, trial dispositions and recording verification pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.16 — A37-10 (post-Nuh economic exclusion resolutions), A37-12 (2023 Karnataka fair boycott campaign legal outcome), A37-13 (2023 Mughal history textbook removal allegation). Reopen exact answers and prior histories; acquire original resolutions/withdrawals, FIR and case disposition, 2022 rationalisation lists and matched 2023 editions. Do not substitute 2026 books for 2023. 86 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
