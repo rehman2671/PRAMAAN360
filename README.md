@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.21 (9 December 2026)
+## Start here — research checkpoint v9.9C.22 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json): 3 additional/64 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded numerical checks (11 synthetic, 1 reported split arithmetic), 15/15 structural checks, three PDF screenshot failures. Historical UP affidavit summary and Gujarat court's mixed action-category warning rechecked; original enforcement cohorts and overlap unavailable. All 130 needs open, zero promotions. Next v9.9C.23; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json): 2 additional/61 of 130 cumulative strengthening revisits, 9 source/access records, two PDF screenshot failures, 15/15 structural checks. Subsequent SCI advance listing, indexed manifesto catalogue and editorial note recovered; original HC orders, final docket and original manifesto editions missing. All 59 partial-secondary-support records now revisited, not resolved. All 130 needs open, zero promotions. Next v9.9C.22; consolidation blocked.
 
