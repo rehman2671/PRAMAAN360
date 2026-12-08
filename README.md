@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.33 (9 December 2026)
+## Start here — research checkpoint v9.9C.34 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json): 3 additional/100 of 130 cumulative strengthening revisits, 9 source/access records, two open source discrepancies, 11/11 bounded checks (9 synthetic, 2 source/arithmetic), 17/17 structural checks, two PDF screenshot failures. Official Assam Accord and SCI Section6A text, HRW 2002 Appendix B translation and follow-up rechecked. C.34 residual C.1–32 URL screening pending. All 130 needs open, zero promotions. Next v9.9C.35; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json): 3 additional/97 of 130 cumulative strengthening revisits, 8 source/access records, 11/11 bounded checks (9 synthetic, 2 source/date checks), 18/18 structural checks, two PDF screenshot failures. Geniza translated records, Gandhi 1947 reproductions, 1982 Rajya Sabha and 1999 SCR extracted records rechecked; Meerut title unresolved. Two exact prior-overlay URL links to same Sciences Po work; C.33 screened against 420 earlier records. All 130 needs open, zero promotions. Next v9.9C.34; consolidation blocked.
 

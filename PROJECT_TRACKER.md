@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.33 | checkpoint CP-083.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.34 | checkpoint CP-084.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -479,6 +479,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json): 3 additional/97 of 130 cumulative strengthening revisits, 8 source/access records, 11/11 bounded checks (9 synthetic, 2 source/date checks), 18/18 structural checks, two PDF screenshot failures. Geniza translated records, Gandhi 1947 reproductions, 1982 Rajya Sabha and 1999 SCR extracted records rechecked; Meerut title unresolved. Two exact prior-overlay URL links to same Sciences Po work; C.33 screened against 420 earlier records. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.34 — A34-02 (Does Bengali language or Muslim identity establish foreign nationality?); A34-10 (Does a pamphlet's claim about business funding establish illicit funding?); A34-11 (Does the pamphlet establish an organized interfaith marriage conspiracy?).** Continue canonical methodology queue skipping 97 revisits; distinguish source-reported facts and synthetic checks. 33 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.34 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json): 3 additional/100 of 130 cumulative strengthening revisits, 9 source/access records, two open source discrepancies, 11/11 bounded checks (9 synthetic, 2 source/arithmetic), 17/17 structural checks, two PDF screenshot failures. Official Assam Accord and SCI Section6A text, HRW 2002 Appendix B translation and follow-up rechecked. C.34 residual C.1–32 URL screening pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.35 — A35-02 (Can 200 persons and 57 families be added as conversions?); A35-04 (Do religion-wise growth rates establish deliberate demographic conspiracy?); A35-08 (Does a countercampaign establish the truth of the conspiracy it claims to oppose?).** Continue canonical methodology queue skipping 100 revisits; complete residual C.34 vs C.1–32 locator screening before consolidation. 30 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
