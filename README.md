@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.19 (9 December 2026)
+## Start here — research checkpoint v9.9C.20 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json): 3 additional/59 of 130 cumulative strengthening revisits, 11 source/access records, one open headline-direction discrepancy, three PDF screenshot failures, 16/16 structural checks. HRW publisher PDF and bibliography, CPA report PDF and earlier commentary, Portuguese publication locators recovered. All 130 needs open, zero promotions. Next v9.9C.21; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json): 3 additional/56 of 130 cumulative strengthening revisits, 19 source/access records, two open archival discrepancies, 16/16 structural checks. Indonesian contemporary reporting and earlier upload locators, BOOM Hindi two-clip findings, and August8 tabling reporting recovered; original video, Assembly and commission records pending. All 130 needs open, zero promotions. Next v9.9C.20; consolidation blocked.
 

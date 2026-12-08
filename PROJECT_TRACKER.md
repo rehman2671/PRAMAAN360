@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.19 | checkpoint CP-069.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.20 | checkpoint CP-070.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -409,6 +409,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json): 3 additional/56 of 130 cumulative strengthening revisits, 19 source/access records, two open archival discrepancies, 16/16 structural checks. Indonesian contemporary reporting and earlier upload locators, BOOM Hindi two-clip findings, and August8 tabling reporting recovered; original video, Assembly and commission records pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.20 — A39-06 (1998–99 Gujarat allegations), A39-10 (September2013 altered newspaper headlines), A39-14 (2018 miscaptioned punishment clip). Reopen exact records and source histories; seek original contemporaneous publications, authenticated editions, non-graphic provenance and official investigation; avoid collective blame and unsupported motive. 74 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.20 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json): 3 additional/59 of 130 cumulative strengthening revisits, 11 source/access records, one open headline-direction discrepancy, three PDF screenshot failures, 16/16 structural checks. HRW publisher PDF and bibliography, CPA report PDF and earlier commentary, Portuguese publication locators recovered. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.21 — A39-17 (12 September 2024 Jharkhand HC infiltration order), A40-02 (1950s party material citizenship/appeasement arguments). Acquire exact HC and subsequent court records, authenticated original manifesto editions. These are the last two scheduled partial-secondary-support revisits; then select remaining non-scoped queue entries with explicit methodology. 71 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
