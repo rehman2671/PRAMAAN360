@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.30 | checkpoint CP-080.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.31 | checkpoint CP-081.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -464,6 +464,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json): 3 additional/88 of 130 cumulative strengthening revisits, 9 source/access records, 11/11 bounded checks (8 synthetic, 3 source/arithmetic), 16/16 structural checks, two BNS PDF pages visually checked and one NSS screenshot failure. Historical NSS552 Statement3.8 text, HCES Table1, World Bank headcount methodology and OHCHR guidance rechecked. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.31 — A29-09 (Can IHL and EFI counts be merged into one hate speech total?); A29-14 (Does a false religious conversion claim necessarily qualify as hateful?); A29-15 (Does refusal to quash an alleged anti-Hindu speech case establish guilt?).** Continue in canonical methodology queue skipping the 88 revisited IDs; separate empirical evidence and synthetic checks. Complete residual C.30 vs C.1–28 locator screening before consolidation. 42 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.31 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json): 3 additional/91 of 130 cumulative strengthening revisits, 11 source/access records, one open discrepancy, 13/13 bounded checks (8 synthetic, 5 source/arithmetic), 17/17 structural checks, two PDF pages visually checked and four screenshot failures. EFI original report aggregate tables recovered; vandalism table/narrative discrepancy preserved; conversion denial lineage and HC case identifier/date recovered. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.32 — A29-16 (Does an accusation of anti-Muslim speech always establish a prosecutable offence?); A32-07 (Does friendship composition alone establish religious hostility?); A32-11 (Do these Mughal-era records justify uniform attribution to all Muslims or Sikhs?).** Continue canonical methodology queue skipping 91 revisits. Complete residual C.30 and C.31 prior-overlay screening before consolidation. 39 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
