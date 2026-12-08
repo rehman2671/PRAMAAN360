@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.20 (9 December 2026)
+## Start here — research checkpoint v9.9C.21 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json): 2 additional/61 of 130 cumulative strengthening revisits, 9 source/access records, two PDF screenshot failures, 15/15 structural checks. Subsequent SCI advance listing, indexed manifesto catalogue and editorial note recovered; original HC orders, final docket and original manifesto editions missing. All 59 partial-secondary-support records now revisited, not resolved. All 130 needs open, zero promotions. Next v9.9C.22; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json): 3 additional/59 of 130 cumulative strengthening revisits, 11 source/access records, one open headline-direction discrepancy, three PDF screenshot failures, 16/16 structural checks. HRW publisher PDF and bibliography, CPA report PDF and earlier commentary, Portuguese publication locators recovered. All 130 needs open, zero promotions. Next v9.9C.21; consolidation blocked.
 
