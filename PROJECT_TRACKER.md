@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.15 | checkpoint CP-065.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.16 | checkpoint CP-066.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -389,6 +389,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json): 3 additional/44 of 130 cumulative strengthening revisits, 17 source/access records, three discrepancy/scope candidates, five PDF screenshot failures, 17/17 structural checks. Two Pataudi bail-order PDF texts, FIR/CNR locator, speaker-published Banswara Hindi passage and ECI press note recovered; original Haridwar judgment, trial dispositions and recording verification pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.16 — A37-10 (post-Nuh economic exclusion resolutions), A37-12 (2023 Karnataka fair boycott campaign legal outcome), A37-13 (2023 Mughal history textbook removal allegation). Reopen exact answers and prior histories; acquire original resolutions/withdrawals, FIR and case disposition, 2022 rationalisation lists and matched 2023 editions. Do not substitute 2026 books for 2023. 86 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.16 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c16_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c16_Evidence_Strengthening_Register.json): 3 additional/47 of 130 cumulative strengthening revisits, 20 source/access records, four open discrepancy/scope candidates, three PDF page images checked and two screenshot failures, 18/18 structural checks. Reported village withdrawals and interim stay, official May2022 Class VII list and dated 2023–24 textbook mirrors recovered; original resolutions, Mangaluru docket, official Class XII booklet and full edition comparison pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.17 — A37-14 (Texas video recirculated as Indian food conspiracy), A37-19 (2024 popcorn contamination allegation), A37-21 (May2024 election animation removal). Reopen exact answers and prior histories; obtain non-graphic provenance, laboratory/case records, original notice and platform disposition; no identity or intent inference, preserve privacy. 83 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
