@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.41 | checkpoint CP-091.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.42 | checkpoint CP-092.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -519,6 +519,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json): 3 additional/121 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (9 synthetic, 3 source arithmetic), 18/18 structural checks, one statutory PDF page visually checked and two screenshot failures. Assam forecast attribution and inconsistent government-hosted population totals, electoral-roll statutory distinctions, original Quint report and scoped WIDER rental audit rechecked. C.40 residual screening completed against 474 records, no URL matches; C.41 C.1–39 pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.42 — A38-24 (Does a reported temple-fair stall rejection establish nationwide street-vendor exclusion?); A39-04 (Do Gulf remittances establish illicit foreign funding?); A39-09 (Did reporting of competing foreign-linked Godhra theories establish a final judicial finding?).** Continue canonical methodology queue skipping 121 revisits; complete residual C.41 vs C.1–39 locator screening before consolidation. 9 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.42 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json): 3 additional/124 of 130 cumulative strengthening revisits, 10 source/access records, 12/12 bounded checks (10 synthetic, 2 source-date), 18/18 structural checks, three PDF screenshot failures. Madhi vendor/admin accounts and candidate case locator, Sciences Po Gulf-remittance context, RBI sixth survey, HRW historical allegations and SCI 2022/2025 dated records rechecked. C.41 residual screening completed against 484 records, one normalized WIDER match; C.42 C.1–40 pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.43 — A39-11 (Does interfaith allegation framing establish an organised conspiracy?); A39-12 (Does a recorded attack establish the alleged justification?); A39-16 (Do Himachal trader verification complaints establish nationality fraud?).** Continue canonical methodology queue skipping 124 revisits; complete residual C.42 vs C.1–40 locator screening before consolidation. 6 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
