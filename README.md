@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.13 (9 December 2026)
+## Start here — research checkpoint v9.9C.14 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json): 3 additional/41 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 17/17 structural checks. Ayodhya police clarification locator, pre-pandemic upload locators, WHO guidance and contemporary Brazilian local/police-attributed reporting recovered; original footage, forensic and official case records pending. All 130 needs open, zero promotions. Next v9.9C.15; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json): 3 additional/38 of 130 cumulative strengthening revisits, 15 source/access records, one open chronology discrepancy, 15/15 structural checks. Longer-clip locators, reported sedition charge removal, contemporary Indore inquiry and Thane police spokesperson account recovered; original recordings and official case records pending. All 130 needs open, zero promotions. Next v9.9C.14; consolidation blocked.
 

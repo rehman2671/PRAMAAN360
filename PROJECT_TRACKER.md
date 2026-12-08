@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.13 | checkpoint CP-063.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.14 | checkpoint CP-064.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -379,6 +379,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json): 3 additional/38 of 130 cumulative strengthening revisits, 15 source/access records, one open chronology discrepancy, 15/15 structural checks. Longer-clip locators, reported sedition charge removal, contemporary Indore inquiry and Thane police spokesperson account recovered; original recordings and official case records pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.14 — A36-07 (UP police intentional-infection arrest video), A36-08 (older utensil/preacher videos and COVID transmission), A36-13 (2020 old crime video and Indian interfaith allegation). Reopen original records and review histories; seek primary provenance, distinguish health evidence from video captions, protect privacy. 92 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.14 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json): 3 additional/41 of 130 cumulative strengthening revisits, 18 source/access records, two open discrepancy candidates, 17/17 structural checks. Ayodhya police clarification locator, pre-pandemic upload locators, WHO guidance and contemporary Brazilian local/police-attributed reporting recovered; original footage, forensic and official case records pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.15 — A36-16 (2025 acquittal and electronic evidence provenance), A36-17 (Pataudi conversion-related speech investigation), A37-01 (April2024 Banswara wealth/population allegations). Reopen original records and review histories; acquire trial order, FIR/disposition and complete speech, separate speech occurrence from allegation truth. 89 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
