@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.17 | checkpoint CP-067.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.18 | checkpoint CP-068.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -399,6 +399,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Register.json): 3 additional/50 of 130 cumulative strengthening revisits, 19 source/access records, two open scope/procedural candidates, one PDF page image checked and two screenshot failures, 18/18 structural checks. Contemporary US and Bengaluru reporting, ECI para15 and interim bail order text recovered; separate Malleshwaram case excluded. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.18 — A38-01 (HRW reporting after Pahalgam), A38-07 (Hapur interfaith allegation), A38-08 (Kerala concert interruption). Seek underlying reporting, redacted official records and non-graphic provenance; no collective blame or unsupported motive. Complete residual C.1–14 URL screening for CP-067 before any consolidation. 80 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
+
+## v9.9C.18 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json): 3 additional/53 of 130 cumulative strengthening revisits, 11 source/access records, two open discrepancies, one historical circular PDF page image checked, 17/17 structural checks. CP-067 residual URL screening complete (19 vs 215, no additional matches). Contemporary local reporting, police-attributed Hapur chronology and Kerala parent account rechecked. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.19 — A38-11 (Tripura infiltration video provenance), A38-21 (Delhi Eid clip provenance), A39-05 (Moradabad inquiry report tabling). Acquire original non-graphic provenance, Assembly proceedings and report; preserve case, date and geography distinctions. 77 scheduled revisits remain; all 130 canonical strengthening entries open.** All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

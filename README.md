@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.17 (9 December 2026)
+## Start here — research checkpoint v9.9C.18 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json): 3 additional/53 of 130 cumulative strengthening revisits, 11 source/access records, two open discrepancies, one historical circular PDF page image checked, 17/17 structural checks. CP-067 residual URL screening complete (19 vs 215, no additional matches). Contemporary local reporting, police-attributed Hapur chronology and Kerala parent account rechecked. All 130 needs open, zero promotions. Next v9.9C.19; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Register.json): 3 additional/50 of 130 cumulative strengthening revisits, 19 source/access records, two open scope/procedural candidates, one PDF page image checked and two screenshot failures, 18/18 structural checks. Contemporary US and Bengaluru reporting, ECI para15 and interim bail order text recovered; separate Malleshwaram case excluded. All 130 needs open, zero promotions. Next v9.9C.18; consolidation blocked.
 
