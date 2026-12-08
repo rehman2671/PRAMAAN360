@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.32 | checkpoint CP-082.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.33 | checkpoint CP-083.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -474,6 +474,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json): 3 additional/94 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 18/18 structural checks. Madras reported quash case identifiers, Pew original survey chapter/methodology and Jahangir translated memoir passage rechecked. C.30–31 residual screening completed; one exact IHL overlap; C.32 screened against 413 prior records. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.33 — A32-21 (Can a business partnership or persecution record alone characterize all Jewish–Muslim relations?); A33-02 (Can the conduct of one country establish guilt of a religious group in another?); A33-15 (Do the competing 1982 Meerut religious-site assertions establish ownership?).** Continue canonical methodology queue skipping 94 revisits; distinguish source-reported facts and synthetic checks. 36 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.33 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json): 3 additional/97 of 130 cumulative strengthening revisits, 8 source/access records, 11/11 bounded checks (9 synthetic, 2 source/date checks), 18/18 structural checks, two PDF screenshot failures. Geniza translated records, Gandhi 1947 reproductions, 1982 Rajya Sabha and 1999 SCR extracted records rechecked; Meerut title unresolved. Two exact prior-overlay URL links to same Sciences Po work; C.33 screened against 420 earlier records. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.34 — A34-02 (Does Bengali language or Muslim identity establish foreign nationality?); A34-10 (Does a pamphlet's claim about business funding establish illicit funding?); A34-11 (Does the pamphlet establish an organized interfaith marriage conspiracy?).** Continue canonical methodology queue skipping 97 revisits; distinguish source-reported facts and synthetic checks. 33 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
