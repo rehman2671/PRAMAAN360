@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.43 (9 December 2026)
+## Start here — research checkpoint v9.9C.44 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json): Final 3 additional/130 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source arithmetic), 18/18 structural checks, one PDF screenshot failure. Santhal reported share/absolute-count distinction and 8 August court copy, Uttarakhand April inquiry scope and indexed September follow-up, Alt News editorial and GIJN provenance methodology rechecked. C.43 residual screening completed against 502 records, no URL matches; C.44 C.1–42 pending. All 130 canonical needs open, zero promotions. Next CP-095 cross-overlay reconciliation (candidate only); no automatic canonical merge.
 
 - [Audit](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json): 3 additional/127 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source-date), 18/18 structural checks, three PDF screenshot failures. Frøystad search-hit table and limitations, Rajsamand contemporaneous and chargesheet reporting, Himachal complaints and Aadhaar statutory distinctions rechecked. C.42 residual screening completed against 494 records, four exact URL match pairs involving two target records; C.43 C.1–41 pending. All 130 needs open, zero promotions. Next v9.9C.44; consolidation blocked.
 

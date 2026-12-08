@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.43 | checkpoint CP-093.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.44 | checkpoint CP-094.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -529,6 +529,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json): 3 additional/127 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source-date), 18/18 structural checks, three PDF screenshot failures. Frøystad search-hit table and limitations, Rajsamand contemporaneous and chargesheet reporting, Himachal complaints and Aadhaar statutory distinctions rechecked. C.42 residual screening completed against 494 records, four exact URL match pairs involving two target records; C.43 C.1–41 pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.44 — A39-18 (Does declining tribal population share establish the number of foreign nationals?); A39-20 (Does the 2026 Uttarakhand verification drive establish wrongdoing by all madrasas?); A40-04 (Does an editorial fear-themed compilation establish a particular slogan utterance?).** Continue canonical methodology queue skipping 127 revisits; complete residual C.43 vs C.1–41 locator screening before consolidation. 3 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.44 evidence strengthening checkpoint — scheduled revisit pass complete
+
+- [Audit](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json): Final 3 additional/130 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source arithmetic), 18/18 structural checks, one PDF screenshot failure. Santhal reported share/absolute-count distinction and 8 August court copy, Uttarakhand April inquiry scope and indexed September follow-up, Alt News editorial and GIJN provenance methodology rechecked. C.43 residual screening completed against 502 records, no URL matches; C.44 C.1–42 pending. All 130 canonical needs open, zero promotions.
+- **Next mandatory task: CP-095 — cross-overlay reconciliation, candidate only.** Finish C.44 vs C.1–42 residual URL screening, then inventory all C.1–44 overlays pinned to verified HEAD; validate coverage, source IDs, work lineages, duplicate candidate groups, discrepancies, checks and open needs against unchanged canonical v9.0. Record candidate-only reconciliation and remaining blockers; do not automatically merge, promote or waive any gate. Bound work into documented batches if necessary.
+- Scheduled revisits remaining: 0. Canonical strengthening needs remaining: 130. Original social research and independent review gates not waived; production and publication blocked.
 
 ## Mandatory handoff workflow
 
