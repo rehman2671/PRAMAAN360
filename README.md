@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.26 (9 December 2026)
+## Start here — research checkpoint v9.9C.27 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json): 3 additional/79 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded logical/arithmetic checks, 16/16 structural checks, two PDF pages visually checked and three screenshot failures. PIB full 2021 Hindu migrant family subset and 2023 Lok Sabha record rechecked; IHL target overlap and jurisdiction/speaker distinctions retained. All 130 needs open, zero promotions. Next v9.9C.28; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json): 3 additional/76 of 130 cumulative strengthening revisits, 9 source/access records, 14/14 bounded logical/arithmetic checks, 16/16 structural checks, four PDF screenshot failures. October forest removal report, AFP provenance and UAPA Annex II annual case flows rechecked; original enforcement cohorts and media archives still unavailable. All 130 needs open, zero promotions. Next v9.9C.27; consolidation blocked.
 
