@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.31 (9 December 2026)
+## Start here — research checkpoint v9.9C.32 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json): 3 additional/94 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 18/18 structural checks. Madras reported quash case identifiers, Pew original survey chapter/methodology and Jahangir translated memoir passage rechecked. C.30–31 residual screening completed; one exact IHL overlap; C.32 screened against 413 prior records. All 130 needs open, zero promotions. Next v9.9C.33; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json): 3 additional/91 of 130 cumulative strengthening revisits, 11 source/access records, one open discrepancy, 13/13 bounded checks (8 synthetic, 5 source/arithmetic), 17/17 structural checks, two PDF pages visually checked and four screenshot failures. EFI original report aggregate tables recovered; vandalism table/narrative discrepancy preserved; conversion denial lineage and HC case identifier/date recovered. All 130 needs open, zero promotions. Next v9.9C.32; consolidation blocked.
 

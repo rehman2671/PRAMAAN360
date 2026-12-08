@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.31 | checkpoint CP-081.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.32 | checkpoint CP-082.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -469,6 +469,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json): 3 additional/91 of 130 cumulative strengthening revisits, 11 source/access records, one open discrepancy, 13/13 bounded checks (8 synthetic, 5 source/arithmetic), 17/17 structural checks, two PDF pages visually checked and four screenshot failures. EFI original report aggregate tables recovered; vandalism table/narrative discrepancy preserved; conversion denial lineage and HC case identifier/date recovered. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.32 — A29-16 (Does an accusation of anti-Muslim speech always establish a prosecutable offence?); A32-07 (Does friendship composition alone establish religious hostility?); A32-11 (Do these Mughal-era records justify uniform attribution to all Muslims or Sikhs?).** Continue canonical methodology queue skipping 91 revisits. Complete residual C.30 and C.31 prior-overlay screening before consolidation. 39 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.32 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json): 3 additional/94 of 130 cumulative strengthening revisits, 7 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 18/18 structural checks. Madras reported quash case identifiers, Pew original survey chapter/methodology and Jahangir translated memoir passage rechecked. C.30–31 residual screening completed; one exact IHL overlap; C.32 screened against 413 prior records. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.33 — A32-21 (Can a business partnership or persecution record alone characterize all Jewish–Muslim relations?); A33-02 (Can the conduct of one country establish guilt of a religious group in another?); A33-15 (Do the competing 1982 Meerut religious-site assertions establish ownership?).** Continue canonical methodology queue skipping 94 revisits; distinguish source-reported facts and synthetic checks. 36 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 
