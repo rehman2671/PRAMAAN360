@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.34 (9 December 2026)
+## Start here — research checkpoint v9.9C.35 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json): 3 additional/103 of 130 cumulative strengthening revisits, 12 source/access records, 12/12 bounded checks (10 synthetic, 2 source/arithmetic), 17/17 structural checks, one PDF screenshot failure. Agra same-event person/family linkage, RGI census growth, Pew causes chapter and campaign reports rechecked. C.34 residual screening completed against 420 records with one exact HRW overlap; C.35 residual C.1–33 pending. All 130 needs open, zero promotions. Next v9.9C.36; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json): 3 additional/100 of 130 cumulative strengthening revisits, 9 source/access records, two open source discrepancies, 11/11 bounded checks (9 synthetic, 2 source/arithmetic), 17/17 structural checks, two PDF screenshot failures. Official Assam Accord and SCI Section6A text, HRW 2002 Appendix B translation and follow-up rechecked. C.34 residual C.1–32 URL screening pending. All 130 needs open, zero promotions. Next v9.9C.35; consolidation blocked.
 
