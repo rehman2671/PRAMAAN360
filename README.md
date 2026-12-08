@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.18 (9 December 2026)
+## Start here — research checkpoint v9.9C.19 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json): 3 additional/56 of 130 cumulative strengthening revisits, 19 source/access records, two open archival discrepancies, 16/16 structural checks. Indonesian contemporary reporting and earlier upload locators, BOOM Hindi two-clip findings, and August8 tabling reporting recovered; original video, Assembly and commission records pending. All 130 needs open, zero promotions. Next v9.9C.20; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json): 3 additional/53 of 130 cumulative strengthening revisits, 11 source/access records, two open discrepancies, one historical circular PDF page image checked, 17/17 structural checks. CP-067 residual URL screening complete (19 vs 215, no additional matches). Contemporary local reporting, police-attributed Hapur chronology and Kerala parent account rechecked. All 130 needs open, zero promotions. Next v9.9C.19; consolidation blocked.
 
