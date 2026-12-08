@@ -1,6 +1,6 @@
 # PRAMAAN360 — Live project tracker and continuation checkpoint
 
-**Checkpoint: 9 December 2026 IST | research v9.9C.36 | checkpoint CP-086.**
+**Checkpoint: 9 December 2026 IST | research v9.9C.37 | checkpoint CP-087.**
 This tracker is the current navigation and work-status authority, not factual evidence or a replacement for the master requirements. It records work completed at bounded scope, not verified publication readiness. Do not depend on prior chat history.
 
 ## Purpose and authority
@@ -494,6 +494,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json): 3 additional/106 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (8 synthetic, 4 source/arithmetic), 17/17 structural checks, three IIPS PDF pages visually checked. Dadri reported sample provenance, IIPS Tables1/3/4 and Gurugram dated arrangement rechecked; earlier IIPS table discrepancy open. C.35 residual screening completed against 428 records, no matches; C.36 C.1–34 pending. All 130 needs open, zero promotions.
 - **Next mandatory task: v9.9C.37 — A36-11 (Does an NGO coaching civil service candidates establish a security conspiracy?); A36-15 (Does registration of a Haridwar FIR establish guilt?); A36-19 (Does halal certification establish illicit financing?).** Continue canonical methodology queue skipping 106 revisits; complete residual C.36 vs C.1–34 locator screening before consolidation. 24 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
+
+## v9.9C.37 evidence strengthening checkpoint
+
+- [Audit](docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json): 3 additional/109 of 130 cumulative strengthening revisits, 10 source/access records, 11/11 bounded checks (10 synthetic, 1 source/date), 18/18 structural checks, four PDF screenshot failures. SCI interim order and office report, Haridwar reported case-specific acquittal and QCI export conformity framework rechecked. C.36 residual screening completed against 437 records with two exact Dadri URL matches; C.37 C.1–35 residual pending. All 130 needs open, zero promotions.
+- **Next mandatory task: v9.9C.38 — A36-23 (Can three theatre visits establish nationwide audience attitudes?); A36-24 (Can a single criminal case establish a community-wide pattern?); A36-26 (Are posts, interactions, unique users and incidents interchangeable?).** Continue canonical methodology queue skipping 109 revisits; complete residual C.37 vs C.1–35 locator screening before consolidation. 21 scheduled revisits remain; all 130 canonical strengthening entries open. All prior gates retained; consolidation blocked.
 
 ## Mandatory handoff workflow
 

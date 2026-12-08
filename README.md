@@ -1,6 +1,8 @@
 # PRAMAAN360
 
-## Start here — research checkpoint v9.9C.36 (9 December 2026)
+## Start here — research checkpoint v9.9C.37 (9 December 2026)
+
+- [Audit](docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json): 3 additional/109 of 130 cumulative strengthening revisits, 10 source/access records, 11/11 bounded checks (10 synthetic, 1 source/date), 18/18 structural checks, four PDF screenshot failures. SCI interim order and office report, Haridwar reported case-specific acquittal and QCI export conformity framework rechecked. C.36 residual screening completed against 437 records with two exact Dadri URL matches; C.37 C.1–35 residual pending. All 130 needs open, zero promotions. Next v9.9C.38; consolidation blocked.
 
 - [Audit](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json): 3 additional/106 of 130 cumulative strengthening revisits, 8 source/access records, 12/12 bounded checks (8 synthetic, 4 source/arithmetic), 17/17 structural checks, three IIPS PDF pages visually checked. Dadri reported sample provenance, IIPS Tables1/3/4 and Gurugram dated arrangement rechecked; earlier IIPS table discrepancy open. C.35 residual screening completed against 428 records, no matches; C.36 C.1–34 pending. All 130 needs open, zero promotions. Next v9.9C.37; consolidation blocked.
 
