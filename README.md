@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095A candidate reconciliation — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095A_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095A_Reconciliation_Register.json): CP-095A: all 44 register blobs inventoried at pinned HEAD; 530 source/access records (not independent works). C.44 nine records compared against 512 C.1–42 records and nine C.43 records; one exact URL pair S99C44-01/S99C21-01, no additional normalized pairs. No canonical promotion. Next CP-095B schema and coverage validation.
+- All prior gates retained. Full reconciliation remains pending.
+
 ## Start here — research checkpoint v9.9C.44 (9 December 2026)
 
 - [Audit](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Audit.md) and [register](docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json): Final 3 additional/130 of 130 cumulative strengthening revisits, 9 source/access records, 12/12 bounded checks (10 synthetic, 2 source arithmetic), 18/18 structural checks, one PDF screenshot failure. Santhal reported share/absolute-count distinction and 8 August court copy, Uttarakhand April inquiry scope and indexed September follow-up, Alt News editorial and GIJN provenance methodology rechecked. C.43 residual screening completed against 502 records, no URL matches; C.44 C.1–42 pending. All 130 canonical needs open, zero promotions. Next CP-095 cross-overlay reconciliation (candidate only); no automatic canonical merge.
