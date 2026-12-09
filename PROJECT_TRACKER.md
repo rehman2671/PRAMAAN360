@@ -536,6 +536,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - **Next mandatory task: CP-095 — cross-overlay reconciliation, candidate only.** Finish C.44 vs C.1–42 residual URL screening, then inventory all C.1–44 overlays pinned to verified HEAD; validate coverage, source IDs, work lineages, duplicate candidate groups, discrepancies, checks and open needs against unchanged canonical v9.0. Record candidate-only reconciliation and remaining blockers; do not automatically merge, promote or waive any gate. Bound work into documented batches if necessary.
 - Scheduled revisits remaining: 0. Canonical strengthening needs remaining: 130. Original social research and independent review gates not waived; production and publication blocked.
 
+## CP-095A candidate reconciliation — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095A_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095A_Reconciliation_Register.json): CP-095A: all 44 register blobs inventoried at pinned HEAD; 530 source/access records (not independent works). C.44 nine records compared against 512 C.1–42 records and nine C.43 records; one exact URL pair S99C44-01/S99C21-01, no additional normalized pairs. No canonical promotion. Next CP-095B schema and coverage validation.
+- All prior gates retained. Full reconciliation remains pending.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
