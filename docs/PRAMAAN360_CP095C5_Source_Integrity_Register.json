@@ -605,8 +605,9 @@
   ],
   "limitations": [
     "Audit hashes inventoried from pinned HEAD, not compared to a preexisting audit hash manifest.",
-    "Direct source references checked; prior and related edges and remaining overlays pending.",
-    "URL equality is not content or work equivalence. No external factual review; missing content hashes remain unknown."
+    "Direct source references and C.1–20 cross-group screening checked; prior and related edges and remaining overlays pending.",
+    "URL equality is not content or work equivalence. No external factual review; missing content hashes remain unknown.",
+    "Cross-group screening executed in two bounded retrieval groups; pair records transcribed from their actual tool outputs. Source locator index added for future bounded screening; no application tests executed."
   ],
   "canonical_open_needs": 130,
   "canonical_promotions": 0,
@@ -614,5 +615,47 @@
   "independent_approvals": 0,
   "facebook_pages": 0,
   "facebook_threads": 0,
-  "next": "CP-095C.6: C.26–30 source integrity and audit inventory."
+  "next": "CP-095C.6: C.26–30 source integrity and audit inventory.",
+  "cross_group": {
+    "scope": "C.21–25 versus C.1–20",
+    "prior_records": 312,
+    "current_records": 45,
+    "comparison_pairs": 14040,
+    "groups": [
+      {
+        "scope": "C.1–10",
+        "prior_records": 149,
+        "comparison_pairs": 6705
+      },
+      {
+        "scope": "C.11–20",
+        "prior_records": 163,
+        "comparison_pairs": 7335
+      }
+    ],
+    "source_id_collisions": [],
+    "url_pairs": [
+      {
+        "source": "S99C25-04",
+        "other": "S99C2-10",
+        "type": "exact",
+        "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+        "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf"
+      },
+      {
+        "source": "S99C25-06",
+        "other": "S99C2-05",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+        "other_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/"
+      },
+      {
+        "source": "S99C25-10",
+        "other": "S99C3-01",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/"
+      }
+    ]
+  }
 }
