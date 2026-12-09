@@ -561,6 +561,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095C3_Source_Integrity_Audit.md) and [register](docs/PRAMAAN360_CP095C3_Source_Integrity_Register.json): CP-095C.3: C.11–15, 5/5 register hashes match, five audit hashes inventoried, 83 unique source IDs and 83 direct answer-source references; zero unresolved/reverse mismatches or canonical ID collisions. 22 exact canonical URL pairs and one canonical-normalized terminal-slash pair; 12,367 cross-group comparisons against C.1–10 yielded zero URL matches or ID collisions. All 83 content hashes unknown. Cumulative 232/530 overlay records and 15/44 audit hashes. Next CP-095C.4 C.16–20.
 - All 130 canonical needs and original gates retained.
 
+## CP-095C.4 source integrity — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095C4_Source_Integrity_Audit.md) and [register](docs/PRAMAAN360_CP095C4_Source_Integrity_Register.json): CP-095C.4: C.16–20, 5/5 register hashes match, five audit hashes inventoried, 80 unique source IDs and 80 direct answer-source references; zero unresolved/reverse mismatches or canonical ID collisions. 39 exact canonical URL pairs; 18,560 cross-group comparisons against C.1–15 yielded one exact ECI PDF URL pair and zero ID collisions. All 80 content hashes unknown. Cumulative 312/530 overlay records and 20/44 audit hashes. Next CP-095C.5 C.21–25.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
