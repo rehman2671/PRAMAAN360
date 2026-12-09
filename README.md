@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095B candidate reconciliation — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095B_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095B_Reconciliation_Register.json): CP-095B: 44 actual record arrays mapped across three schema families; 130/130 unique canonical queue IDs, zero missing/extra/duplicate IDs, 2 insufficient + 59 partial secondary + 69 methodology-only statuses retained. All record promotion/publication/independent flags false and overlay release false. All 130 needs open. Next CP-095C source/link/lineage reconciliation.
+- All prior gates retained; full reconciliation remains pending.
+
 ## CP-095A candidate reconciliation — 10 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095A_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095A_Reconciliation_Register.json): CP-095A: all 44 register blobs inventoried at pinned HEAD; 530 source/access records (not independent works). C.44 nine records compared against 512 C.1–42 records and nine C.43 records; one exact URL pair S99C44-01/S99C21-01, no additional normalized pairs. No canonical promotion. Next CP-095B schema and coverage validation.
