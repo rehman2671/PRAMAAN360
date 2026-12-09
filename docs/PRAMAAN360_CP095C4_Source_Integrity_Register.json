@@ -521,8 +521,9 @@
   ],
   "limitations": [
     "Audit hashes inventoried from pinned HEAD, not compared to a preexisting audit hash manifest.",
-    "Direct source references checked; prior and related edges and remaining overlays pending.",
-    "URL equality is not content or work equivalence. No external factual review; missing content hashes remain unknown."
+    "Direct source references and C.1–15 cross-group screening checked; prior and related edges and remaining overlays pending.",
+    "URL equality is not content or work equivalence. No external factual review; missing content hashes remain unknown.",
+    "Initial 20-register cross-group retrieval exceeded tool-call limit; two smaller successful retrieval groups covered all 232 prior records. No application tests executed."
   ],
   "canonical_open_needs": 130,
   "canonical_promotions": 0,
@@ -530,5 +531,33 @@
   "independent_approvals": 0,
   "facebook_pages": 0,
   "facebook_threads": 0,
-  "next": "CP-095C.5: C.21–25 source integrity and audit inventory."
+  "next": "CP-095C.5: C.21–25 source integrity and audit inventory.",
+  "cross_group": {
+    "scope": "C.16–20 versus C.1–15",
+    "prior_records": 232,
+    "current_records": 80,
+    "comparison_pairs": 18560,
+    "groups": [
+      {
+        "scope": "C.1–8",
+        "prior_records": 126,
+        "comparison_pairs": 10080
+      },
+      {
+        "scope": "C.9–15",
+        "prior_records": 106,
+        "comparison_pairs": 8480
+      }
+    ],
+    "source_id_collisions": [],
+    "url_pairs": [
+      {
+        "source": "S99C17-11",
+        "other": "S99C15-15",
+        "type": "exact",
+        "source_url": "https://elections24.eci.gov.in/docs/GogODDQbBn.pdf",
+        "other_url": "https://elections24.eci.gov.in/docs/GogODDQbBn.pdf"
+      }
+    ]
+  }
 }
