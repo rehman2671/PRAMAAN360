@@ -541,6 +541,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095A_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095A_Reconciliation_Register.json): CP-095A: all 44 register blobs inventoried at pinned HEAD; 530 source/access records (not independent works). C.44 nine records compared against 512 C.1–42 records and nine C.43 records; one exact URL pair S99C44-01/S99C21-01, no additional normalized pairs. No canonical promotion. Next CP-095B schema and coverage validation.
 - All prior gates retained. Full reconciliation remains pending.
 
+## CP-095B candidate reconciliation — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095B_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095B_Reconciliation_Register.json): CP-095B: 44 actual record arrays mapped across three schema families; 130/130 unique canonical queue IDs, zero missing/extra/duplicate IDs, 2 insufficient + 59 partial secondary + 69 methodology-only statuses retained. All record promotion/publication/independent flags false and overlay release false. All 130 needs open. Next CP-095C source/link/lineage reconciliation.
+- All prior gates retained; full reconciliation remains pending.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
