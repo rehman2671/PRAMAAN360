@@ -546,6 +546,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095B_Reconciliation_Audit.md) and [register](docs/PRAMAAN360_CP095B_Reconciliation_Register.json): CP-095B: 44 actual record arrays mapped across three schema families; 130/130 unique canonical queue IDs, zero missing/extra/duplicate IDs, 2 insufficient + 59 partial secondary + 69 methodology-only statuses retained. All record promotion/publication/independent flags false and overlay release false. All 130 needs open. Next CP-095C source/link/lineage reconciliation.
 - All prior gates retained; full reconciliation remains pending.
 
+## CP-095C.1 source integrity — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095C1_Source_Integrity_Audit.md) and [register](docs/PRAMAAN360_CP095C1_Source_Integrity_Register.json): CP-095C.1: C.1–5 source integrity: 5/5 register hashes match, five audit hashes inventoried, 86 unique overlay IDs and 96 direct answer-source references, zero unresolved or reverse mismatches, zero canonical ID collisions; 29 exact canonical URL pairs and one broader-only pair. All 86 content hashes unknown. No canonical promotion. Next CP-095C.2 C.6–10; cross-group and related-edge checks pending.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
