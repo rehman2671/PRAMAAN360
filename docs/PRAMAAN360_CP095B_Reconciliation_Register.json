@@ -1,0 +1,1117 @@
+{
+  "checkpoint": "CP-095B",
+  "date": "2026-12-10",
+  "base_commit": "10d0ba069868478cd273ad4c6b9e8d93d7f31530",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "status": "candidate_only",
+  "schema_mapping": [
+    {
+      "scope": "C.1–12",
+      "record_field": "findings",
+      "prior_status": "prior_status",
+      "promotion": "promote",
+      "original": "original_answer/original_blob",
+      "limitations": "prior_queue, finding, next; preserve original fields"
+    },
+    {
+      "scope": "C.13–20",
+      "record_field": "answers",
+      "prior_status": "previous_status",
+      "promotion": "promote_to_canonical",
+      "original": "original_answer_path/original_answer_blob",
+      "limitations": "finding, next; canonical limitation retained separately"
+    },
+    {
+      "scope": "C.21–44",
+      "record_field": "revisits",
+      "prior_status": "prior_status",
+      "promotion": "promote",
+      "original": "original_path/original_blob",
+      "limitations": "limitation and finding; preserve other original fields"
+    }
+  ],
+  "overlay_coverage": [
+    {
+      "version": "9.9C.1",
+      "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+      "blob_sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+      "source_records": 16,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A15-08",
+        "A18-09"
+      ],
+      "canonical_statuses": [
+        "insufficient_evidence",
+        "insufficient_evidence"
+      ],
+      "cumulative_count": 2,
+      "remaining": 128,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.2",
+      "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "blob_sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "source_records": 18,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A21-15",
+        "A21-17",
+        "A22-04"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 5,
+      "remaining": 125,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.3",
+      "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "blob_sha": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "source_records": 19,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A22-07",
+        "A22-08",
+        "A22-09"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 8,
+      "remaining": 122,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.4",
+      "path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "blob_sha": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "source_records": 17,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A22-12",
+        "A23-01",
+        "A23-06"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 11,
+      "remaining": 119,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.5",
+      "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "blob_sha": "cf615541c30af57a123486a9efe92f922e373239",
+      "source_records": 16,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A23-07",
+        "A23-09",
+        "A23-15"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 14,
+      "remaining": 116,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.6",
+      "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "blob_sha": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "source_records": 15,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A26-09",
+        "A26-12",
+        "A27-13"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 17,
+      "remaining": 113,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.7",
+      "path": "docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Register.json",
+      "blob_sha": "8f41efe4dafa17b164a5781269e37af60472bd34",
+      "source_records": 15,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A27-14",
+        "A29-11",
+        "A29-12"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 20,
+      "remaining": 110,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.8",
+      "path": "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json",
+      "blob_sha": "efff61e69b484d18883939171dbb2436db77adb9",
+      "source_records": 10,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A33-08",
+        "A33-09",
+        "A33-10"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 23,
+      "remaining": 107,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.9",
+      "path": "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json",
+      "blob_sha": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+      "source_records": 13,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A33-11",
+        "A33-12",
+        "A33-14"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 26,
+      "remaining": 104,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.10",
+      "path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+      "blob_sha": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "source_records": 10,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 29,
+      "remaining": 101,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "source_records": 18,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A35-09",
+        "A35-17",
+        "A35-19"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 32,
+      "remaining": 98,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.12",
+      "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "blob_sha": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "source_records": 15,
+      "record_field": "findings",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A35-20",
+        "A36-01",
+        "A36-02"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 35,
+      "remaining": 95,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.13",
+      "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "blob_sha": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "source_records": 15,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A36-03",
+        "A36-05",
+        "A36-06"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 38,
+      "remaining": 92,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "source_records": 18,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A36-07",
+        "A36-08",
+        "A36-13"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 41,
+      "remaining": 89,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "source_records": 17,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A36-16",
+        "A36-17",
+        "A37-01"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 44,
+      "remaining": 86,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.16",
+      "path": "docs/PRAMAAN360_v9.9c16_Evidence_Strengthening_Register.json",
+      "blob_sha": "ec15902ff95cf19c409aaaf462689b1240ea6b43",
+      "source_records": 20,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A37-10",
+        "A37-12",
+        "A37-13"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 47,
+      "remaining": 83,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.17",
+      "path": "docs/PRAMAAN360_v9.9c17_Evidence_Strengthening_Register.json",
+      "blob_sha": "d457fb4d855e2ec26cdf4f040e1ad1bd1f6712c3",
+      "source_records": 19,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A37-14",
+        "A37-19",
+        "A37-21"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 50,
+      "remaining": 80,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.18",
+      "path": "docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json",
+      "blob_sha": "750e14332d34cdbc4de8fbd94b71b8e84890c484",
+      "source_records": 11,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A38-01",
+        "A38-07",
+        "A38-08"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 53,
+      "remaining": 77,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.19",
+      "path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+      "blob_sha": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "source_records": 19,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A38-11",
+        "A38-21",
+        "A39-05"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 56,
+      "remaining": 74,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.20",
+      "path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "blob_sha": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "source_records": 11,
+      "record_field": "answers",
+      "promotion_field": "promote_to_canonical",
+      "actual_ids": [
+        "A39-06",
+        "A39-10",
+        "A39-14"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 59,
+      "remaining": 71,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.21",
+      "path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "blob_sha": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A39-17",
+        "A40-02"
+      ],
+      "canonical_statuses": [
+        "partial_secondary_support",
+        "partial_secondary_support"
+      ],
+      "cumulative_count": 61,
+      "remaining": 69,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.22",
+      "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+      "blob_sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+      "source_records": 7,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "KB016",
+        "A15-09",
+        "A16-04"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 64,
+      "remaining": 66,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.23",
+      "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+      "blob_sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+      "source_records": 8,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A18-05",
+        "A18-08",
+        "A18-17"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 67,
+      "remaining": 63,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.24",
+      "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+      "blob_sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+      "source_records": 10,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A19-05",
+        "A19-16",
+        "A20-06"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 70,
+      "remaining": 60,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.25",
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "blob_sha": "a62031e497400e0980d0e17a60222a76234fb570",
+      "source_records": 11,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A21-12",
+        "A21-16",
+        "A22-10"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 73,
+      "remaining": 57,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.26",
+      "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+      "blob_sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A23-04",
+        "A23-12",
+        "A24-11"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 76,
+      "remaining": 54,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.27",
+      "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+      "blob_sha": "228ab4625186a0053392cf94feced34d76d30d73",
+      "source_records": 7,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A25-03",
+        "A26-03",
+        "A26-05"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 79,
+      "remaining": 51,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.28",
+      "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+      "blob_sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+      "source_records": 11,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A26-08",
+        "A26-11",
+        "A26-14"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 82,
+      "remaining": 48,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.29",
+      "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+      "blob_sha": "e532fef645e86bc359232f6a49182888d039eda1",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A27-12",
+        "A28-05",
+        "A28-06"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 85,
+      "remaining": 45,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.30",
+      "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+      "blob_sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A28-10",
+        "A28-12",
+        "A29-08"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 88,
+      "remaining": 42,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.31",
+      "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+      "blob_sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+      "source_records": 11,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A29-09",
+        "A29-14",
+        "A29-15"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 91,
+      "remaining": 39,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.32",
+      "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+      "blob_sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+      "source_records": 7,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A29-16",
+        "A32-07",
+        "A32-11"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 94,
+      "remaining": 36,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.33",
+      "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+      "blob_sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+      "source_records": 8,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A32-21",
+        "A33-02",
+        "A33-15"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 97,
+      "remaining": 33,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.34",
+      "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "blob_sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A34-02",
+        "A34-10",
+        "A34-11"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 100,
+      "remaining": 30,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.35",
+      "path": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "blob_sha": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "source_records": 12,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A35-02",
+        "A35-04",
+        "A35-08"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 103,
+      "remaining": 27,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.36",
+      "path": "docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json",
+      "blob_sha": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "source_records": 8,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A35-10",
+        "A35-16",
+        "A35-21"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 106,
+      "remaining": 24,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.37",
+      "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "blob_sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "source_records": 10,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A36-11",
+        "A36-15",
+        "A36-19"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 109,
+      "remaining": 21,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.38",
+      "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+      "blob_sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "source_records": 7,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A36-23",
+        "A36-24",
+        "A36-26"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 112,
+      "remaining": 18,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.39",
+      "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+      "blob_sha": "7b7e74d777aa10532679fae1339771219a20287b",
+      "source_records": 10,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A37-05",
+        "A37-11",
+        "A38-03"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 115,
+      "remaining": 15,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.40",
+      "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+      "blob_sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+      "source_records": 10,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A38-04",
+        "A38-06",
+        "A38-13"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 118,
+      "remaining": 12,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.41",
+      "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+      "blob_sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+      "source_records": 8,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A38-17",
+        "A38-18",
+        "A38-23"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 121,
+      "remaining": 9,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.42",
+      "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+      "blob_sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+      "source_records": 10,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A38-24",
+        "A39-04",
+        "A39-09"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 124,
+      "remaining": 6,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.43",
+      "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+      "blob_sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A39-11",
+        "A39-12",
+        "A39-16"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 127,
+      "remaining": 3,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    },
+    {
+      "version": "9.9C.44",
+      "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+      "blob_sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "source_records": 9,
+      "record_field": "revisits",
+      "promotion_field": "promote",
+      "actual_ids": [
+        "A39-18",
+        "A39-20",
+        "A40-04"
+      ],
+      "canonical_statuses": [
+        "methodological_review_only",
+        "methodological_review_only",
+        "methodological_review_only"
+      ],
+      "cumulative_count": 130,
+      "remaining": 0,
+      "status_match": true,
+      "publication_denied": true,
+      "independent_approved": false,
+      "promotion": false
+    }
+  ],
+  "executed_checks": {
+    "records": 130,
+    "unique": 130,
+    "missing": [],
+    "extra": [],
+    "status_counts": {
+      "insufficient_evidence": 2,
+      "partial_secondary_support": 59,
+      "methodological_review_only": 69
+    },
+    "all_record_statuses_match": true,
+    "all_record_release_flags_false": true,
+    "all_record_promotion_flags_false": true,
+    "all_record_independent_flags_false": true,
+    "all_overlay_release_flags_false": true,
+    "cumulative_counts_match": true
+  },
+  "limitations": [
+    "Coverage uses actual extracted record IDs from separate bounded retrieval calls; cross-group set comparison used transcribed IDs, not a single end-to-end parser.",
+    "Only first ten register blob matches were explicitly compared to CP-095A in this batch; remaining hashes inherited from its inventory, not claimed newly verified.",
+    "Field mapping does not establish semantic equivalence of limitations or original text; source lineage, prior-event links, source ID uniqueness, audit Markdown inventory and test/discrepancy reconciliation pending.",
+    "No external factual re-verification or application tests executed."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "public_release_allowed": false,
+  "independent_approvals": 0,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095C: verify all pinned register and Markdown audit blobs, source IDs and reference integrity, compare normalization policies and candidate work lineages; then discrepancies and tests."
+}
