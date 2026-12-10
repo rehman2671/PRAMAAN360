@@ -626,6 +626,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D3a_Broader_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3a_Broader_Lineage_Register.json): All 18 D.1 broader-only pairs assessed against original metadata (12/12 register hashes matched); 15 canonical and 3 overlay pairs, 29 source IDs, 12 document-family candidates. All 18 differ only by page fragments with exact base URL/query retained. 14/14 checks passed. No content identity, independent corroboration, source merger or canonical promotion established. 324 other D.1 pairs and explicit related-source adjudication remain open. Next CP-095D.3b explicit related-source candidates.
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.3b.1 explicit related lineage — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D3b1_Related_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3b1_Related_Lineage_Register.json): 13/63 explicit related declarations assessed (13/48 distinct-locator), 13 unique undirected pairs, 20 source IDs, 4/4 original register hashes matched; 14/14 checks passed. Shared catalogue, alternate judgment hosts, attributed republication, same-author column, alternate article path, shared wire story and publisher report lineage candidates. D.1 pair overlaps 0. No content identity or independent corroboration established. Remaining 35 distinct-locator and 15 exact-locator declarations. Next CP-095D.3b.2 C.31–44 distinct-locator declarations.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
