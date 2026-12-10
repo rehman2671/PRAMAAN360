@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095F.15 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F15_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F15_Eligibility_Register.json): C.43–44, 2/2 original overlay hashes matched, six methodological revisits assessed, 18 source records covered; 24/24 aggregate and 72/72 per-answer checks passed. 24 historical methodology tests retained (20 synthetic, 4 source-derived), not rerun. One explicit measurement clarification preserved; C.43 empty discrepancy array distinguished. Zero promotions or independent approvals. Cumulative 130/130 revisits across 44/44 overlays; final original pass ID set matches canonical queue, but cross-register closure pending. Next CP-095F.16 — cross-register eligibility closure across all 15 eligibility registers and 44 original overlays; validate unique coverage, source/test/discrepancy links, historical validation failures, gate preservation and unresolved acquisition needs before any controlled consolidation. All 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## CP-095F.14 eligibility review — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F14_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F14_Eligibility_Register.json): C.40–42, 3/3 original overlay hashes matched, nine methodological revisits assessed, 28 source records covered; 23/23 aggregate and 108/108 per-answer checks passed. 36 historical methodology tests retained (29 synthetic, 7 source-derived), not rerun. Two explicit discrepancies preserved; C.42 empty array distinguished; no new resolutions. Zero promotions or independent approvals. Cumulative 124/130 revisits across 42/44 overlays; six revisits across two overlays remain. Next CP-095F.15 — C.43–44, complete remaining methodological-review-only eligibility, then cross-register eligibility closure. All 130 canonical needs remain open.

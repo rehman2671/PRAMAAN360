@@ -1,0 +1,1201 @@
+{
+  "checkpoint": "CP-095F.15",
+  "date": "2026-12-11",
+  "base_commit": "60d363acca9484e35447205ff15ee5c42890828c",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "862303587bb5c0b9156abe7e37f692d0a7b2fe08",
+  "scope": "Internal eligibility screening C.43–44; no external factual recheck or independent review",
+  "input_inventory": [
+    {
+      "version": "9.9C.43",
+      "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+      "blob_sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "audit_checkpoint": "CP-095E.9",
+      "audit_blob": "f0c1a1a02b3cdd7ec3aded35a439d8082609fef8",
+      "source_records": 9,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_entries": 0,
+      "original_reopen_group": "C.31–44",
+      "original_reopen_failed_checks": [],
+      "original_blob_verified": true,
+      "actual_source_count": 9,
+      "cp095a_source_count": 9
+    },
+    {
+      "version": "9.9C.44",
+      "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+      "blob_sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "audit_checkpoint": "CP-095E.9",
+      "audit_blob": "f0c1a1a02b3cdd7ec3aded35a439d8082609fef8",
+      "source_records": 9,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_entries": 1,
+      "original_reopen_group": "C.31–44",
+      "original_reopen_failed_checks": [],
+      "original_blob_verified": true,
+      "actual_source_count": 9,
+      "cp095a_source_count": 9
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A39-11",
+      "version": "9.9C.43",
+      "overlay_path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+      "overlay_blob": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No individual case investigation, organisational records or independent evidence of coordination reviewed. Scope limited to narrative analysis.",
+      "candidate_finding": "Scholarly narrative analysis and approximate historical Google News search-hit series measure circulation, not underlying criminal conduct. Preserve partial 2021 window and author cautions; search output is not a count of unique incidents, proponents or coordination. Individual coercion allegations and any organised conspiracy require independent case and coordination evidence; do not infer collective guilt or blanket absence of offences.",
+      "candidate_limitation": "No individual case investigation, organisational records or independent evidence of coordination reviewed. Scope limited to narrative analysis.",
+      "required_next": "Independent case and coordination evidence, with authenticated organizational records where relevant; preserve search-hit measurement and partial-year limits, no incident inference from narrative circulation.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S72-10",
+        "S39-12"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S72-10",
+        "S39-12"
+      ],
+      "prior_review_event_indices": [
+        423
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C43-01",
+          "url": "https://doi.org/10.3390/rel12121064",
+          "locator": "Search index; direct DOI open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Same work as publisher PDF; not independent evidence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-02",
+          "url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=6",
+          "locator": "Extracted pp6–7 lines113–144, Table 1; screenshot index6 failed",
+          "access": "research_pdf_text_image_failed",
+          "finding": "Author studies narrative circulation; Google News phrase-hit counts 2010:112, 2013:435, 2016:1450, 2019:7350, 2020:7620, 2021 through Sep10:14300. Author cautions growing online news coverage and international coverage influence results. Not verified offence counts, unique articles, prevalence or coordination evidence.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-12|S99C43-01",
+        "S72-10|S99C43-01"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C43-01",
+          "target": "S99C43-02",
+          "field": "related_current_source_ids",
+          "source_url": "https://doi.org/10.3390/rel12121064",
+          "target_url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=6",
+          "decision_id": "L095D3B2-030",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_work_doi_and_publisher_pdf",
+          "rationale": "Same Frøystad article DOI and publisher PDF; index-only DOI, prior PDF screenshot failed; not independent study.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C43-02",
+          "target": "S99C43-01",
+          "field": "related_current_source_ids",
+          "source_url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=6",
+          "target_url": "https://doi.org/10.3390/rel12121064",
+          "decision_id": "L095D3B2-031",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_work_doi_and_publisher_pdf",
+          "rationale": "Same Frøystad article DOI and publisher PDF; index-only DOI, prior PDF screenshot failed; not independent study.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M43-01",
+          "answer_id": "A39-11",
+          "description": "Narrative hits alone do not establish coordination",
+          "actual": "not_established",
+          "expected": "not_established",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-02",
+          "answer_id": "A39-11",
+          "description": "Individual allegation without coordination evidence",
+          "actual": "not_established",
+          "expected": "not_established",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-03",
+          "answer_id": "A39-11",
+          "description": "Identical synthetic hit count can represent distinct unique-story counts",
+          "actual": [
+            1,
+            2
+          ],
+          "expected": [
+            1,
+            2
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-04",
+          "answer_id": "A39-11",
+          "description": "2021 table cutoff is earlier than year end",
+          "actual": true,
+          "expected": true,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A39-12",
+      "version": "9.9C.43",
+      "overlay_path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+      "overlay_blob": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No original recording, police dossier or later judgment reviewed; no graphic content acquired.",
+      "candidate_finding": "Initial reporting attributes stated communal justification to accused; Jan2018 police chargesheet reporting advances possible alternative personal motive. Distinguish claimed justification, reported conduct, investigative hypothesis and legal adjudication. Two Indian Express reports share police chargesheet lineage; no original video, chargesheet or current complete court docket acquired. Neither asserted justification nor alternative motive promoted to judicial fact.",
+      "candidate_limitation": "No original recording, police dossier or later judgment reviewed; no graphic content acquired.",
+      "required_next": "Authenticated original case evidence, chargesheet and complete judicial docket; separate claimed justification, investigative hypothesis and adjudication; no graphic media collection.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S73-11",
+        "S39-13"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S73-11",
+        "S39-13"
+      ],
+      "prior_review_event_indices": [
+        432
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C43-03",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "locator": "HTML lines48–55,60,65–66,83,92–94; text only",
+          "access": "publisher_body_read",
+          "finding": "Contemporaneous report attributes communal justification and police arrest/investigation. Statement does not verify underlying allegation. No graphic media accessed or retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-04",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+          "locator": "HTML lines69–75,97–105",
+          "access": "publisher_body_read",
+          "finding": "Police officers report chargesheet filed on Friday 12 January 2018, with additional charges including promoting enmity. Police submissions not adjudicated findings; original chargesheet not acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-05",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+          "locator": "HTML lines15–24,45–46",
+          "access": "publisher_body_read",
+          "finding": "Report attributes alternative personal motive theory and possible pretext to police chargesheet. Preserve qualifier and distinguish allegation from judicial determination. Same chargesheet lineage as Jan13 report.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-13|S99C43-03",
+        "S73-11|S99C43-03"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C43-04",
+          "target": "S99C43-05",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+          "target_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+          "decision_id": "L095D3B2-032",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_shared_chargesheet",
+          "rationale": "Same publisher reports filing and attributed alternative motive theory from same chargesheet; original not acquired, no judicial determination.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C43-05",
+          "target": "S99C43-04",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+          "target_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+          "decision_id": "L095D3B2-033",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_shared_chargesheet",
+          "rationale": "Same publisher reports filing and attributed alternative motive theory from same chargesheet; original not acquired, no judicial determination.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M43-05",
+          "answer_id": "A39-12",
+          "description": "Attributed justification not a judgment",
+          "actual": "not_adjudicated_in_record",
+          "expected": "not_adjudicated_in_record",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-06",
+          "answer_id": "A39-12",
+          "description": "Police motive theory not a judgment",
+          "actual": "not_adjudicated_in_record",
+          "expected": "not_adjudicated_in_record",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-07",
+          "answer_id": "A39-12",
+          "description": "Two articles on same chargesheet not two primary investigations",
+          "actual": 1,
+          "expected": 1,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-08",
+          "answer_id": "A39-12",
+          "description": "Reported chargesheet filing postdates initial article",
+          "actual": true,
+          "expected": true,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A39-16",
+      "version": "9.9C.43",
+      "overlay_path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+      "overlay_blob": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No final inquiry, identity records or fraud adjudication; no collection of personal identification information.",
+      "candidate_finding": "TOI reports complaints and police inquiry, not authenticated fraud or nationality finding. Aadhaar Act s9 and Jan2024 forms distinguish identity, citizenship and birth-date evidence categories. Do not assert that January1 is a default or explains any card without record-level evidence; forms specify year-only display in certain circumstances. Interstate migration and religion are not nationality evidence. No personal identifiers, card images, biometric data or targeted profiling collected.",
+      "candidate_limitation": "No final inquiry, identity records or fraud adjudication; no collection of personal identification information.",
+      "required_next": "Competent final inquiry and authenticated lawful record-level evidence; distinguish identity, citizenship and birth-date evidence; no personal identifiers or targeted profiling.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S68-16",
+        "S39-19",
+        "S39-20"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S68-16",
+        "S39-19",
+        "S39-20"
+      ],
+      "prior_review_event_indices": [
+        377
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C43-06",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "locator": "HTML lines144–162",
+          "access": "publisher_body_read",
+          "finding": "Reports complaints about matching Jan1 birth dates for at least 46 traders and police inquiry. Neither independent document authentication nor final finding of fraud or foreign nationality.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-07",
+          "url": "https://scroll.in/article/1074061/",
+          "locator": "Search index only; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports local trade-related tensions and exclusion concerns; not a verified fraud count or representative prevalence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-08",
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf#page=9",
+          "locator": "Printed p9, extracted lines280–287; screenshot index8 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Aadhaar number or authentication alone does not prove citizenship or domicile; separate document authenticity, identity and citizenship. No individual data collected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C43-09",
+          "url": "https://uidai.gov.in/images/The_Aadhaar_Enrolment_and_Update_Amendment_Regulations_2024_published_on_16_1_2024.pdf#page=47",
+          "locator": "Extracted lines2833–2834,3089; screenshot index46 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Forms distinguish verified DOB supported by proof, declared DOB and approximate age; absent proof, only birth year printed under specified form instructions. Does not explain Jan1 entries for reported traders or establish how their cards were originally issued.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-20|S99C43-06",
+        "S68-16|S99C43-06",
+        "S39-19|S99C43-07"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M43-09",
+          "answer_id": "A39-16",
+          "description": "Shared birth date cannot establish fraud",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-10",
+          "answer_id": "A39-16",
+          "description": "Aadhaar authentication alone cannot establish nationality",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-11",
+          "answer_id": "A39-16",
+          "description": "Out-of-state origin alone not foreign citizenship evidence",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M43-12",
+          "answer_id": "A39-16",
+          "description": "Missing DOB provenance remains unknown",
+          "actual": null,
+          "expected": null,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A39-18",
+      "version": "9.9C.44",
+      "overlay_path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+      "overlay_blob": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No harmonized census boundary audit, migration balance, individual legal status data or full affidavits.",
+      "candidate_finding": "Reported share decline is 16.56 percentage points, not a decline of 16.56% in absolute ST population or a count of foreign nationals. If reported regional totals and rounded shares are comparable, illustrative multiplication implies approximately 1.037m and 1.959m ST persons respectively; not exact enumerated counts and boundary comparability unverified. The 8 August court copy explicitly attributes the chart and causal assertion to counsel. Preserve divergent government positions and later reported fact-finding direction. No original census table, harmonized boundaries, migration decomposition or legal-status denominator.",
+      "candidate_limitation": "No harmonized census boundary audit, migration balance, individual legal status data or full affidavits.",
+      "required_next": "Original census tables, harmonized boundaries and demographic components, separately validated migration/legal-status denominator, full affidavits and authenticated court records; distinguish shares from counts.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S71-12",
+        "S39-22"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S71-12",
+        "S39-22"
+      ],
+      "prior_review_event_indices": [
+        412
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C44-01",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Search indexed extracts; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports 12 September order and conflict between Centre and State; committee intended to ascertain facts. Original September order and affidavits not acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-02",
+          "url": "https://www.newindianexpress.com/india/2024/Sep/12/tribal-population-in-santhal-pargana-declined-by-16-per-cent-centre-tells-jharkhand-hc",
+          "locator": "HTML lines36–38,49–69",
+          "access": "publisher_body_read",
+          "finding": "Reports tribal shares 44.67% in 1951 and 28.11% in 2011, regional total population 2322092 and 6969097 respectively, differing positions and affidavit qualification about other demographic factors. Headline conflates share and population decrease. Figures are reported, not independent census verification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-03",
+          "url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf",
+          "locator": "PDF pp1,4–5; extracted lines21–30,127–145; screenshot index3 failed",
+          "access": "court_document_third_party_pdf_text_image_failed",
+          "finding": "Paras21–23 distinguish counsel's chart, submitted shares and asserted causal explanation from judicial adjudication. Earlier dated procedural order, not later September order or final current docket.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-22|S99C44-01",
+        "S71-12|S99C44-01",
+        "S78-05|S99C44-01",
+        "S78-01|S99C44-03",
+        "S99C21-01|S99C44-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.44/discrepancy_candidates/0"
+      ],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M44-01",
+          "answer_id": "A39-18",
+          "description": "Reported share difference, percentage points",
+          "actual": -16.56,
+          "expected": -16.56,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-02",
+          "answer_id": "A39-18",
+          "description": "Conditional rounded-share products imply increase, not exact census counts",
+          "actual": true,
+          "expected": true,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-03",
+          "answer_id": "A39-18",
+          "description": "Foreign national count cannot be obtained from ST share",
+          "actual": null,
+          "expected": null,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-04",
+          "answer_id": "A39-18",
+          "description": "Synthetic falling share can coexist with rising absolute count",
+          "actual": [
+            0.4,
+            0.25
+          ],
+          "expected": [
+            0.4,
+            0.25
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A39-20",
+      "version": "9.9C.44",
+      "overlay_path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+      "overlay_blob": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "Original government letter, verification results and subsequent legal developments not obtained.",
+      "candidate_finding": "April 2026 reporting establishes attributed government inspection instructions after a circulated video, not wrongdoing of all institutions. Four named districts, broader stated plans and historical closure report distinguished. September indexed recognition/closure report is not matched to April inspections. Require original directions, cohort, institution-wise inspection and reasoned findings; protect minors and do not infer nationality or wrongdoing from interstate origin.",
+      "candidate_limitation": "Original government letter, verification results and subsequent legal developments not obtained.",
+      "required_next": "Original directions, matched institution-level inspection cohort, reasoned findings and subsequent legal developments; protect minors and avoid identity proxies.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S71-13",
+        "S39-24"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S71-13",
+        "S39-24"
+      ],
+      "prior_review_event_indices": [
+        413
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C44-04",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "locator": "Indexed extracts; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Original canonical URL retained; alternate lite edition read separately.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-05",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/lite/",
+          "locator": "HTML lines26–49,94–96",
+          "access": "publisher_body_read",
+          "finding": "Reports April directions to four district magistrates following circulated video; statewide inspection plans, reported 452 registered institutions and earlier separate closure episode. Not completed April inquiry results. Same publisher article as prior URL.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-06",
+          "url": "https://www.thestatesman.com/india/uttarakhand-government-to-put-madrasas-under-scanner-launch-intensive-verification-drive-1503582937.html",
+          "locator": "HTML lines91–108",
+          "access": "publisher_body_read",
+          "finding": "Reports district instructions, origin/consent inquiries and conditional enforcement; no institution-specific finding.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-07",
+          "url": "https://www.newindianexpress.com/amp/story/india/2026/Sep/17/nearly-40-per-cent-of-uttarakhand-madrasas-in-old-records-shut-30-get-recognition",
+          "locator": "Search index only; AMP and normal article body open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Indexed later report refers to closures of institutions in old records and recognition under regulatory overhaul. Cannot establish matched cohort, reason for each closure or April probe outcome.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-24|S99C44-04",
+        "S71-13|S99C44-04"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C44-04",
+          "target": "S99C44-05",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "target_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/lite/",
+          "decision_id": "L095D3B2-034",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "alternate_article_edition_candidate",
+          "rationale": "Same Indian Express article standard/lite edition; original body failed, lite body read previously; no separate publication or inquiry completion.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C44-05",
+          "target": "S99C44-04",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/lite/",
+          "target_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "decision_id": "L095D3B2-035",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "alternate_article_edition_candidate",
+          "rationale": "Same Indian Express article standard/lite edition; original body failed, lite body read previously; no separate publication or inquiry completion.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M44-05",
+          "answer_id": "A39-20",
+          "description": "Inspection direction is not verified violation",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-06",
+          "answer_id": "A39-20",
+          "description": "Closure alone does not identify grounds",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-07",
+          "answer_id": "A39-20",
+          "description": "Unmatched cohorts cannot produce inspection violation rate",
+          "actual": null,
+          "expected": null,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-08",
+          "answer_id": "A39-20",
+          "description": "One institution's synthetic finding does not apply to others",
+          "actual": [
+            "violation_fixture",
+            "unresolved"
+          ],
+          "expected": [
+            "violation_fixture",
+            "unresolved"
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A40-04",
+      "version": "9.9C.44",
+      "overlay_path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+      "overlay_blob": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "Original posts and speech recordings not accessed; compilation does not establish prevalence.",
+      "candidate_finding": "Editorial headline and selected case summaries do not establish a speaker, precise utterance or incident frequency. GIJN methodology supports original material, source, date, location, triangulation and permissions. Require exact authenticated speech, context, transcript and translation with independent corroboration. No raw social corpus or original recording acquired; do not treat editorial text as direct quote.",
+      "candidate_limitation": "Original posts and speech recordings not accessed; compilation does not establish prevalence.",
+      "required_next": "Authenticated original utterance, speaker, date, place, context, transcript and translation with independent corroboration and permissions; editorial summary not direct quote.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S64-12",
+        "S40-05"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S64-12",
+        "S40-05"
+      ],
+      "prior_review_event_indices": [
+        323
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v4.0_Answer_Supplement.json",
+      "original_answer_blob": "0690dc6baec34fa7bccc8850f21b68ebefb11992",
+      "source_scopes": [
+        {
+          "id": "S99C44-08",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "locator": "HTML lines43–49,56–78,97–103",
+          "access": "publisher_body_read",
+          "finding": "Headline and examples are editorial framing and attributed fact-check accounts, not direct authentication of a specified speaker's slogan. Selected cases are not prevalence evidence; no underlying social posts, profiles or videos acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C44-09",
+          "url": "https://gijn.org/stories/a-guide-to-verifying-digital-content-in-emergencies/",
+          "locator": "HTML provenance, source, date, location, triangulation and permission sections, lines75–97,132–139,164–191",
+          "access": "methodology_body_read",
+          "finding": "Methods distinguish original material, attribution, context, independent corroboration and permission. Adopt only privacy-preserving relevant checks; no personal profiling or raw corpus collection. Methodology is not incident-specific evidence.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S40-05|S99C44-08",
+        "S64-12|S99C44-08"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M44-09",
+          "answer_id": "A40-04",
+          "description": "Editorial heading not authenticated utterance",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-10",
+          "answer_id": "A40-04",
+          "description": "Authentic recording with unknown speaker remains unresolved",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-11",
+          "answer_id": "A40-04",
+          "description": "Transcript without original remains unresolved",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-12",
+          "answer_id": "A40-04",
+          "description": "All fixture prerequisites still require substantive review",
+          "actual": "requires_substantive_review",
+          "expected": "requires_substantive_review",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.43",
+      "observations": {
+        "pdf_pages_visually_checked": 0,
+        "pdf_screenshot_failures": 3,
+        "narrative": {
+          "unit": "author-reported Google News phrase search hits",
+          "selected_year_counts": {
+            "2010": 112,
+            "2013": 435,
+            "2016": 1450,
+            "2019": 7350,
+            "2020": 7620,
+            "2021": 14300
+          },
+          "last_year_cutoff": "2021-09-10",
+          "verified_incident_count": null,
+          "coordination_evidence": null
+        },
+        "rajsamand": {
+          "initial_article_date": "2017-12-07",
+          "reported_chargesheet_filing": "2018-01-12",
+          "alternative_motive_report": "2018-01-15",
+          "final_judgment": null
+        },
+        "himachal": {
+          "report_date": "2024-09-20",
+          "complaint_reported_traders_min": 46,
+          "authenticated_fraud_count": null,
+          "nationality_determination": null,
+          "birth_date_provenance": null
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "59b157fbb8aa814019ed8adbc1b63bdba9d1b21f",
+        "normalization": "trim; strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c42": {
+          "targets": 10,
+          "compared": 494,
+          "scope": "C.1–41",
+          "group_counts": [
+            149,
+            163,
+            90,
+            92
+          ],
+          "matches": [
+            {
+              "id": "S99C42-05",
+              "prior_id": "S99C8-01",
+              "exact": true,
+              "normalized": true
+            },
+            {
+              "id": "S99C42-05",
+              "prior_id": "S99C9-01",
+              "exact": true,
+              "normalized": true
+            },
+            {
+              "id": "S99C42-06",
+              "prior_id": "S99C19-12",
+              "exact": true,
+              "normalized": true
+            },
+            {
+              "id": "S99C42-05",
+              "prior_id": "S99C33-06",
+              "exact": true,
+              "normalized": true
+            }
+          ]
+        },
+        "c43": {
+          "scope": "canonical and C.42 screened; C.1–41 pending"
+        },
+        "limitation": "URL candidate match only, not semantic/content equivalence or independent corroboration"
+      },
+      "limitations": [
+        "Bounded relevant canonical/original claim inspection; not complete fresh reread of inherited master text.",
+        "DOI and direct publisher HTML failed; publisher PDF extracted text accessible. Scroll direct body failed. Three PDF screenshot attempts failed; no page-image confirmation. No independent Google News corpus replication, individual relationship cases or coordination investigation.",
+        "No original Rajsamand recording, chargesheet, police dossier or later judgment/docket. No graphic media collected. Reported alternative motive remains police allegation.",
+        "No Himachal final inquiry, authenticated identity records, original enrolment records or fraud adjudication. The 2024 form instructions do not retrospectively explain any specific birth-date entry. No collection of personal identification information.",
+        "C.42 residual screening complete; C.43 C.1–41 pending. URL matches not content equivalence. No independent approval, canonical promotion or application tests. All 130 canonical needs remain open."
+      ],
+      "explicit_discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [],
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.43",
+          "answer_id": "A39-11",
+          "source_id": "S99C43-02",
+          "issue": "Search-hit series is approximate and last year partial; not an incident count.",
+          "disposition": "Preserve measurement scope and date cutoff.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.9"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.44",
+      "observations": {
+        "pdf_pages_visually_checked": 0,
+        "pdf_screenshot_failures": 1,
+        "santhal": {
+          "reported_shares": [
+            44.67,
+            28.11
+          ],
+          "reference_years": [
+            1951,
+            2011
+          ],
+          "share_change_pp": -16.56,
+          "reported_total_populations": [
+            2322092,
+            6969097
+          ],
+          "illustrative_rounded_share_products": [
+            1037278,
+            1959013
+          ],
+          "exact_st_counts": null,
+          "boundaries_harmonized": false,
+          "foreign_national_count": null
+        },
+        "uttarakhand": {
+          "reported_direction_date": "2026-04-16",
+          "report_date": "2026-04-17",
+          "named_districts": [
+            "Dehradun",
+            "Haridwar",
+            "Nainital",
+            "Udham Singh Nagar"
+          ],
+          "reported_registered_madrasas": 452,
+          "matched_inspection_cohort": null,
+          "verified_wrongdoing_count": null,
+          "followup_index_date": "2026-09-17"
+        },
+        "slogan": {
+          "compilation_date": "2018-07-08",
+          "authenticated_utterance": null,
+          "speaker": null,
+          "original_recording_acquired": false
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "c088c25a565b3a8b4770b7738b4a68f49b7ddece",
+        "normalization": "trim; strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c43": {
+          "targets": 9,
+          "compared": 502,
+          "scope": "C.1–41",
+          "group_counts": [
+            149,
+            163,
+            90,
+            92,
+            8
+          ],
+          "matches": []
+        },
+        "c44": {
+          "scope": "canonical and C.43 screened; C.1–42 pending"
+        },
+        "limitation": "URL candidate match only, not semantic/content equivalence or independent corroboration"
+      },
+      "limitations": [
+        "Bounded relevant canonical/original claim inspection, not complete fresh reread of inherited master text.",
+        "Two canonical Indian Express direct opens failed; one alternate lite edition accessible. Jharkhand 8 August order third-party hosted copy text accessible; screenshot failed; no independent court-hosted copy, original 12 September order, complete docket, affidavits or harmonized census tables. Rounded-share products are illustrative only. No nationality count inferred.",
+        "Uttarakhand original directions, inspection cohort and findings, and later recognition/closure records not obtained; September article full body inaccessible. No personal information on children collected.",
+        "Alt News compilation read; underlying original slogan recording, speaker, context and transcript unavailable; no original posts or graphic content collected. GIJN methodology not independent incident evidence.",
+        "C.43 residual URL screen complete; C.44 versus C.1–42 pending. No content hashes or semantic equivalence validation. No independent approval, canonical promotion or application tests. Revisit pass complete, all 130 canonical strengthening entries open; 0/30 pages and 0/1500 original threads remain."
+      ],
+      "explicit_discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [
+        {
+          "id": "D99C44-01",
+          "source_ids": [
+            "S99C44-02",
+            "S99C44-03"
+          ],
+          "field": "measurement interpretation",
+          "reported_headline": "population decline",
+          "reported_measure": "share decline",
+          "status": "candidate clarification; original census counts and harmonized boundaries required"
+        }
+      ],
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.44",
+          "answer_id": "A39-20",
+          "source_id": "S99C44-07",
+          "issue": "Later closure reporting is not matched to April inspection cohort.",
+          "disposition": "Retain separate time and cohort scope.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.9"
+        },
+        {
+          "version": "9.9C.44",
+          "answer_id": "A40-04",
+          "source_id": "S99C44-08",
+          "issue": "Editorial headline is not an authenticated utterance by a specified speaker.",
+          "disposition": "Preserve missing recording, speaker and context.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.9"
+        }
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "master_authority": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "prior_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "unique_six": true,
+    "cumulative_unique": true,
+    "prior_partition": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true,
+    "discrepancy_fields_preserved": true,
+    "discrepancy_entries_match": true,
+    "discrepancy_links_covered": true,
+    "source_count": true,
+    "source_inventory_match": true,
+    "historical_test_coverage": true,
+    "methodology_partition": true,
+    "observations_separate": true,
+    "original_final_pass_remaining": true
+  },
+  "counts": {
+    "overlays": 2,
+    "assessed": 6,
+    "cumulative_overlays": 44,
+    "cumulative_assessed": 130,
+    "remaining_revisits": 0,
+    "remaining_overlays": 0,
+    "historical_methodology_tests": 24,
+    "synthetic_tests": 20,
+    "source_derived_checks": 4,
+    "historical_tests_rerun": 0,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0,
+    "source_records": 18,
+    "explicit_discrepancies": 1
+  },
+  "limitations": [
+    "Historical methodology tests retained, not rerun; source-derived checks and source-reported observations do not establish independently verified incidents.",
+    "C.43 explicit discrepancy array empty; C.44 measurement clarification candidate preserved. Share decline in percentage points is not absolute population decline or a foreign-national count. Rounded products are illustrative, boundary comparability not established. No canonical edit or resolution.",
+    "C.43 historical residual screening recovery and C.44 pending-at-original-batch status preserved, not rerun. Original recordings, investigation records, final judgments, inspection findings, source permissions and census comparability remain missing; no personal identifiers, raw social corpus or graphic content collected.",
+    "No original answer-bank blobs separately reopened; canonical reference checked only. Context matching ID-based, not exhaustive semantic reconciliation. Canonical master authority section inspected; inherited full master not reread. Final original pass ID set matches canonical queue; this does not independently close all 15 eligibility registers. Original Facebook and all release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.16 — cross-register eligibility closure across all 15 eligibility registers and 44 original overlays; validate unique coverage, source/test/discrepancy links, historical validation failures, gate preservation and unresolved acquisition needs before any controlled consolidation. All 130 canonical needs remain open."
+}
