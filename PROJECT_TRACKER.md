@@ -771,6 +771,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F6_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F6_Eligibility_Register.json): C.16–18, 3/3 original overlay hashes matched, 9 answer revisits assessed (all partial secondary support); 15/15 aggregate and 81/81 per-answer checks passed; eight explicit discrepancy entries matched. Prior screenshot and partial/residual URL screening states retained, not rerun. Zero promotions or independent approvals. Cumulative 53/130 revisits across 18/44 overlays; 77 revisits across 26 overlays remain. Next CP-095F.7 — C.19–21, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
+## CP-095F.7 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F7_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F7_Eligibility_Register.json): C.19–21, 3/3 original overlay hashes matched, 8 answer revisits assessed (all partial secondary support); 17/17 aggregate and 72/72 per-answer checks passed; three explicit discrepancy entries matched. Zero promotions or independent approvals. Cumulative 61/130 revisits across 21/44 overlays, exact coverage of 59 partial-secondary and 2 insufficient-evidence queue entries; 69 methodological revisits across 23 overlays remain. Next CP-095F.8 — C.22–24, beginning methodological-review-only eligibility; separate abstract method tests from empirical verification, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

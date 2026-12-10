@@ -1,0 +1,935 @@
+{
+  "checkpoint": "CP-095F.7",
+  "date": "2026-12-11",
+  "base_commit": "d9bbf66ea5bf83b7eb66d62394bdb5e003735256",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "13203193036521fa2d24f709feaa05d4ad571a4c",
+  "scope": "Internal eligibility screening C.19–21; no external source recheck or factual adjudication",
+  "input_inventory": [
+    {
+      "version": "9.9C.19",
+      "path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+      "blob_sha": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "audit_checkpoint": "CP-095E.4",
+      "audit_blob": "c82d5609d7d79fc711d2f52705645f2af20913f3",
+      "source_records": 19,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 2,
+      "original_reopen_group": "C.16–30",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.20",
+      "path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "blob_sha": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "audit_checkpoint": "CP-095E.4",
+      "audit_blob": "c82d5609d7d79fc711d2f52705645f2af20913f3",
+      "source_records": 11,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 1,
+      "original_reopen_group": "C.16–30",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.21",
+      "path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "blob_sha": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "audit_checkpoint": "CP-095E.5",
+      "audit_blob": "b024b50441cdef5307ea8d9cfd6199218fa16a4a",
+      "source_records": 9,
+      "finding_records": 2,
+      "discrepancy_field": "open_discrepancies",
+      "explicit_entries": 0,
+      "original_reopen_group": "C.16–30",
+      "original_reopen_failed_checks": []
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A38-11",
+      "version": "9.9C.19",
+      "overlay_path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+      "overlay_blob": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Article body follow-up inaccessible; original footage and localization not independently replicated.",
+      "candidate_finding": "SouthCheck's reported reverse-image search identifies December2024 upload locator; contemporary Kumparan report corroborates candidate Intan Jaya election dispute and distinguishes separate Jayapura event. DKPP archive indexed party account, not verified judgment finding. No exact video match independently reproduced; no inference about actual Indian border incidents.",
+      "candidate_limitation": null,
+      "required_next": "Authenticate original non-graphic upload metadata, original official incident statement and full adjudication record, independent localization.",
+      "canonical_source_ids": [
+        "S70-13",
+        "S38-12"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S38-12",
+        "S70-13"
+      ],
+      "prior_event_index": 400,
+      "prior_review_event_indices": [
+        400
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+      "original_answer_blob": "b4d66780c49fdbe9d7992984da909bb1d669f08e",
+      "source_scopes": [
+        {
+          "id": "S99C19-01",
+          "url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+          "locator": "Direct retry failed",
+          "access": "prior_locator_retry_blocked",
+          "finding": "Prior canonical finding preserved; no current body access.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-02",
+          "url": "https://southcheck.in/english-factcheck/fact-check-tripura-tribes-attack-bangladeshi-intruders-with-bows-and-arrows-no-video-is-from-indonesia",
+          "locator": "HTML40–55",
+          "access": "body_read",
+          "finding": "Publisher describes reverse-image match to December12 2024 Tribun Papua upload and December9 earlier post, links December9 Indonesian reporting; no independent match reproduced.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-03",
+          "url": "https://www.youtube.com/watch?v=63KXHL6PXRc",
+          "locator": "SouthCheck link12; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Attributed December12 2024 upload; no playback or direct date authentication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-04",
+          "url": "https://kumparan.com/kumparannews/pilkada-jayapura-and-intan-jaya-pendukung-saling-serang-ada-yang-pakai-panah-244QblV3Ys4",
+          "locator": "HTML71–75,96–105,123–125",
+          "access": "body_read",
+          "finding": "Contemporary report distinguishes Jayapura December6 and Intan Jaya December7; police-attributed election dispute and reported recorded footage. No independent frame comparison or proof of alleged vote theft.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-05",
+          "url": "https://arsip-putusan.dkpp.go.id/detail.php?from_page=1&from_q=2025&no_perkara=81-PKE-DKPP%2FII%2F2025",
+          "locator": "Indexed excerpt citing T-9, T-22 and T-8; direct open failed",
+          "access": "official_archive_indexed_only",
+          "finding": "Indexed party-account excerpt describes conflict, December8 peace statement and vote-count relocation. Not an inspected final adjudicative finding or clip authentication.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S38-12|S99C19-01",
+        "S70-13|S99C19-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A38-21",
+      "version": "9.9C.19",
+      "overlay_path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+      "overlay_blob": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Direct full text inaccessible; original video geolocation not independently reproduced. Does not disprove actual local threats.",
+      "candidate_finding": "BOOM Hindi body recovered; two media artifacts separately identified. Raichur September2024 upload shared across BOOM and Alt News; Ghatol March2026 candidate upload and older news report linked. No independently replicated visual comparison; selected miscaptioned clips do not disprove actual Delhi threats.",
+      "candidate_limitation": null,
+      "required_next": "Acquire authorized non-graphic media provenance and independent landmark comparison; original upload dates and separate local records.",
+      "canonical_source_ids": [
+        "S73-07",
+        "S38-25"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S38-25",
+        "S73-07"
+      ],
+      "prior_event_index": 430,
+      "prior_review_event_indices": [
+        430
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+      "original_answer_blob": "b4d66780c49fdbe9d7992984da909bb1d669f08e",
+      "source_scopes": [
+        {
+          "id": "S99C19-06",
+          "url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+          "locator": "Indexed excerpt; direct retry failed",
+          "access": "indexed_recheck",
+          "finding": "Reports two separate geolocations; previous indexed review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-07",
+          "url": "https://hindi.boomlive.in/fact-check/raichur-karnataka-banswara-rajasthan-videos-viral-as-uttam-nagar-delhi-30905",
+          "locator": "HTML47–89",
+          "access": "body_read",
+          "finding": "Reports Raichur clip from September23 2024 upload and Ghatol clip or similar footage from March3 2026; publisher landmark comparison. Related BOOM work, not independent publisher. Delhi threats separately reported.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-08",
+          "url": "https://www.altnews.in/hindus-celebrating-holi-on-eid-in-uttam-nagar-old-video-from-karnataka-falsely-viral/",
+          "locator": "HTML69–99",
+          "access": "body_read",
+          "finding": "Raichur clip only; same September23 2024 upload and reported landmark comparison. Shared upload lineage, not second original artifact.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-09",
+          "url": "https://www.instagram.com/reel/DAQ81GSqY3u/",
+          "locator": "Alt News link26; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Attributed September23 2024; not played or authenticated.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-10",
+          "url": "https://www.instagram.com/reel/DVadAoBkwJ1/",
+          "locator": "BOOM Hindi link26; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Attributed March3 2026; exact versus similar visuals not independently determined.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-11",
+          "url": "https://www.bhaskar.com/local/rajasthan/banswara/news/celebrate-holi-by-doing-special-kind-of-raid-560-old-way-of-patidar-society-129527959.html",
+          "locator": "BOOM Hindi link29; direct access failed",
+          "access": "linked_locator_unreadable",
+          "finding": "BOOM describes older report with matching buildings and ritual context; original article not inspected.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S38-25|S99C19-06",
+        "S73-07|S99C19-06"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A39-05",
+      "version": "9.9C.19",
+      "overlay_path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+      "overlay_blob": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "PTI and earlier Indian Express are reporting the same tabling event; original commission report and Assembly proceedings not acquired. Findings attributed to the commission are not criminal convictions.",
+      "candidate_finding": "Contemporary August8 reports and earlier PTI/IE lineage corroborate August8 2023 tabling, distinct from May Cabinet decision. Submission date and report length differ across accounts. Official portal located, exact proceedings/report not retrieved. Commission findings not criminal convictions.",
+      "candidate_limitation": null,
+      "required_next": "Obtain certified August8 Assembly proceedings/table index, complete commission report with submission cover and pagination, official Cabinet record; preserve reported findings separately from judicial outcomes.",
+      "canonical_source_ids": [
+        "S79-05",
+        "S79-06",
+        "S39-05"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S39-05",
+        "S72-03",
+        "S79-05",
+        "S79-06"
+      ],
+      "prior_event_index": 447,
+      "prior_review_event_indices": [
+        417,
+        447
+      ],
+      "extra_historical_source_ids": [
+        "S72-03"
+      ],
+      "source_order_only_difference": false,
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C19-12",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "Indexed excerpt; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Reports August8 tabling and November29 1983 submission. Prior full-body review retained, no fresh direct body claim.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-13",
+          "url": "https://theprint.in/india/1980-moradabad-riots-judicial-commission-report-presented-in-up-assembly-gives-clean-chit-to-bjp-rss/1706440/",
+          "locator": "PTI August8 dateline; indexed excerpt; open failed",
+          "access": "indexed_recheck",
+          "finding": "Same tabling event, not original proceedings.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-14",
+          "url": "https://ummid.com/news/2023/august/08.08.2023/1980-moradabad-riots-report-gathering-dust-since-1983-tabled-in-up-assembly.html",
+          "locator": "HTML20–29,48",
+          "access": "body_read",
+          "finding": "Reports August8 tabling by parliamentary affairs minister and November20 1983 submission; date differs from IE and FPJ. No commission finding adopted from leaks.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-15",
+          "url": "https://www.freepressjournal.in/india/uttar-pradesh-moradabad-riots-probe-report-tabled-in-assembly-after-43-years",
+          "locator": "HTML31–44",
+          "access": "body_read",
+          "finding": "Reports August8 tabling, November29 1983 submission, 496-page report and May Cabinet approval. No original report inspected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-16",
+          "url": "https://www.hindustantimes.com/india-news/report-clears-rss-and-bjp-of-wrongdoing-in-moradabad-riots-blames-muslim-political-leaders-instead-101691520906005-amp.html",
+          "locator": "Indexed excerpt",
+          "access": "indexed_only",
+          "finding": "Reports August8 tabling and 458 pages; extent differs from FPJ. Exact report edition unknown.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-17",
+          "url": "https://indianexpress.com/article/cities/lucknow/1980-moradabad-riot-up-cabinet-to-table-panel-report-in-house-8606539/",
+          "locator": "Indexed dated excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports Cabinet decision to table report, distinct from actual August tabling.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-18",
+          "url": "https://www.upvidhansabhaproceedings.gov.in/search",
+          "locator": "HTML1–76",
+          "access": "official_portal_read",
+          "finding": "Date/session search interface inspected; exact proceeding not retrieved, no form submission claimed.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C19-19",
+          "url": "https://upvidhansabhaproceedings.gov.in/hi/web/guest/assembly-debates",
+          "locator": "Indexed interface description",
+          "access": "official_portal_locator",
+          "finding": "Date/assembly/year filters located; exact record and report not acquired.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-05|S99C19-12",
+        "S72-03|S99C19-12",
+        "S79-05|S99C19-13",
+        "S79-06|S99C19-18",
+        "S99C19-12|S99C42-06"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.19/discrepancies/0",
+        "9.9C.19/discrepancies/1"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A39-06",
+      "version": "9.9C.20",
+      "overlay_path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "overlay_blob": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original pamphlets and cited contemporaneous reporting not obtained. Two HRW reports have shared source lineage; allegation occurrence is not proof of alleged conduct.",
+      "candidate_finding": "Publisher PDF adds stable printed page and bibliography locators to known 1999 HRW report. 1998 allegations and Sep1999 circulation described by HRW; 2002 report shares lineage. Original fliers, cited newspaper and fact-finding works missing. No collective blame or inference of underlying allegation truth.",
+      "candidate_limitation": null,
+      "required_next": "Acquire CPDR/APCLC Oct1998 p7, National Alliance of Women 1999 report p45 and Times of India Ahmedabad Sep3 1999 issue; authenticate and compare original fliers.",
+      "canonical_source_ids": [
+        "S72-04",
+        "S72-05",
+        "S39-06",
+        "S39-07"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S39-06",
+        "S39-07",
+        "S72-04",
+        "S72-05"
+      ],
+      "prior_event_index": 418,
+      "prior_review_event_indices": [
+        418
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C20-01",
+          "url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+          "locator": "HTML167; notes78–80",
+          "access": "body_recheck",
+          "finding": "Reports 1998 flier allegations and interfaith marriage framing. Same work as S39-06/S72-04; does not establish truth of claims.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-02",
+          "url": "https://www.hrw.org/reports/india999.pdf",
+          "locator": "PDF index17–18, printed pp18–19, lines789–808,847–851; screenshots17,18 failed",
+          "access": "publisher_report_text_extracted",
+          "finding": "Publisher report format recovered; same work as Refworld reproduction, not a primary pamphlet. Notes78–79 cite CPDR/APCLC Oct1998 p7, Citizens Commission p45 and Times of India Ahmedabad Sep3 1999. No original cited documents.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-03",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML3,39,70–72; notes202–203",
+          "access": "body_recheck",
+          "finding": "Explicitly reuses 1999 report and same underlying references; no independent corroboration of particular pamphlets from repetition.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-04",
+          "url": "https://1997-2001.state.gov/global/human_rights/irf/irf_rpt/1999/irf_india99.html",
+          "locator": "Indexed excerpt; direct open technical difficulties",
+          "access": "indexed_context_only",
+          "finding": "Broad contemporary context of conversion rumors and violence against Christians, not exact interfaith/crime pamphlet proof. No full body read.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-06|S99C20-01",
+        "S72-04|S99C20-01",
+        "S018|S99C20-03",
+        "S23-18|S99C20-03",
+        "S34-08|S99C20-03",
+        "S39-07|S99C20-03",
+        "S64-04|S99C20-03",
+        "S72-05|S99C20-03",
+        "S99C20-03|S99C34-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A39-10",
+      "version": "9.9C.20",
+      "overlay_path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "overlay_blob": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original newspaper editions, altered copies and authorship not independently authenticated; multiple reproductions of one report are not independent corroboration.",
+      "candidate_finding": "CPA PDF reproduction gives exact printed pages and footnote to The Hindu Sep10 Delhi p9. Governance Now earlier commentary shares underlying source and reverses one headline pair's direction. Exact original and altered editions, authorship and circulation scope unverified.",
+      "candidate_limitation": null,
+      "required_next": "Obtain The Hindu Sep10 p9, Dainik Jagaran Muzaffarnagar Sep8–9 original issues and authenticated altered variants; record version direction and independent reviewer.",
+      "canonical_source_ids": [
+        "S72-09",
+        "S39-11"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S39-11",
+        "S72-09"
+      ],
+      "prior_event_index": 422,
+      "prior_review_event_indices": [
+        422
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C20-05",
+          "url": "https://kafila.online/2013/09/18/muzaffarnagar-2013-violence-by-political-design-centre-for-policy-analysis/",
+          "locator": "HTML12,124–129",
+          "access": "body_recheck",
+          "finding": "Reports two headline alterations on Sep8 and9, attributed to earlier reporting; suspected authorship not established.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-06",
+          "url": "https://ummid.com/news/2013/September/18.09.2013/Muzaffarnagar%202013%20-%20Revision%201.0.pdf#page=17",
+          "locator": "PDF printed16–17, lines148–161; screenshot index16 failed",
+          "access": "report_pdf_text_extracted",
+          "finding": "Same CPA work; footnote1 identifies The Hindu Delhi edition Sep10 2013 p9. Original newspaper pages and circulated altered copies not acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-07",
+          "url": "https://www.sacw.net/article5612.html",
+          "locator": "Indexed headline passage",
+          "access": "indexed_same_work",
+          "finding": "Same CPA report reproduced; no independent evidence count.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-08",
+          "url": "https://www.governancenow.com/news/blogs/muzaffarnagar-riots-state-passing-buck-blaming-social-media",
+          "locator": "HTML22,29–30",
+          "access": "commentary_body_read",
+          "finding": "Earlier commentary cites The Hindu on the two distortions. Reverses direction of first headline pair compared with CPA account; underlying newspaper unavailable; not independent authentication.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S72-09|S99C20-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.20/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A39-14",
+      "version": "9.9C.20",
+      "overlay_path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "overlay_blob": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original recording and authoritative investigation not obtained; exact location and motive not independently established.",
+      "candidate_finding": "Alt News text identifies earlier Portuguese candidate articles and attributed expert assessment inconsistent with religious caption. Both original article URLs failed direct access; no original video playback or authoritative investigation. No claim of confirmed alternative motive, location or identities; abuse never justified.",
+      "candidate_limitation": null,
+      "required_next": "Acquire lawful non-identifying recording metadata and independent translation, earlier archived texts and redacted official case record if available; preserve privacy.",
+      "canonical_source_ids": [
+        "S73-13",
+        "S39-15"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S39-15",
+        "S73-13"
+      ],
+      "prior_event_index": 434,
+      "prior_review_event_indices": [
+        434
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C20-09",
+          "url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+          "locator": "HTML73–80",
+          "access": "body_recheck",
+          "finding": "Reports Nov12 2016 and Apr2017 Portuguese articles, Jan18 2017 upload, and Portuguese teacher's assessment; alleges recirculated audio differs. No independent playback, translation, location or motive confirmation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-10",
+          "url": "https://www.diretaodaverdade.com.br/corno-cabeleireiro-homem-corta-cabelo-da-esposa-apos-ela-o-trair-com-o-sobrinho-video/",
+          "locator": "Alt News link20; direct open failed",
+          "access": "linked_locator_unreadable",
+          "finding": "Earlier date and context attributed to Alt News; not authenticated. No names or footage retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C20-11",
+          "url": "https://br.blastingnews.com/brasil/2017/04/marido-faz-video-cortando-cabelo-de-sua-esposa-por-traicao-001607021.html",
+          "locator": "Alt News link21; direct open failed",
+          "access": "linked_locator_unreadable",
+          "finding": "Earlier Portuguese article locator; date and alternative explanation attributed, not independently read.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-15|S99C20-09",
+        "S73-13|S99C20-09"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A39-17",
+      "version": "9.9C.21",
+      "overlay_path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "overlay_blob": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Target 12 Sep and subsequent 20 Sep HC orders not directly obtained. Cause list is not judgment; August and November orders are distinct documents. Subsequent SC docket and final findings not audited. No inference of individual citizenship or quantified infiltration.",
+      "candidate_finding": "Later official advance listing located; same-work 8 Nov proceedings rechecked via index. No exact 12/20 Sep HC orders, authoritative subsequent disposition or quantified infiltration established.",
+      "candidate_limitation": "Original HC orders and official complete subsequent docket unavailable; listing cannot establish merits.",
+      "required_next": "Obtain W.P.(PIL)6547/2022 orders 12/20 Sep and subsequent SCI orders/affidavits.",
+      "canonical_source_ids": [
+        "S78-01",
+        "S78-02",
+        "S78-03",
+        "S78-04",
+        "S78-05",
+        "S39-22"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S39-22",
+        "S71-12",
+        "S78-01",
+        "S78-02",
+        "S78-03",
+        "S78-04",
+        "S78-05"
+      ],
+      "prior_event_index": null,
+      "prior_review_event_indices": [
+        411,
+        440
+      ],
+      "extra_historical_source_ids": [
+        "S71-12"
+      ],
+      "source_order_only_difference": false,
+      "original_answer_path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+      "original_answer_blob": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de",
+      "source_scopes": [
+        {
+          "id": "S99C21-01",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior findings retained; no fresh body confirmation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-02",
+          "url": "https://www.casemine.com/judgement/in/6754e7485ab395614e16ac4d",
+          "locator": "Indexed text, p2 order; SLP(C) 25485/2024 with 25454/2024",
+          "access": "indexed_same_work",
+          "finding": "Reproduces notice and temporary nomination relief; same order as S78-04, not independent judicial evidence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-03",
+          "url": "https://api.sci.gov.in/jonew/cl/advance/2025-07-16/M_J.pdf#page=123",
+          "locator": "PDF extracted lines7205–7206, items493/493.1; screenshot index122 failed",
+          "access": "official_pdf_text_only",
+          "finding": "Lists both connected SLPs; advance listing only, not hearing, final order or final case status.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-04",
+          "url": "https://casestatus.in/case/supreme-court/SCIN010487492024",
+          "locator": "Indexed history, 29 July 2026 update label; direct open failed",
+          "access": "indexed_only",
+          "finding": "Index reports pending and scheduling dates through 2 April 2025; not official docket or verified current status.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S39-22|S99C21-01",
+        "S71-12|S99C21-01",
+        "S78-05|S99C21-01",
+        "S99C21-01|S99C44-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": null,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A40-02",
+      "version": "9.9C.21",
+      "overlay_path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "overlay_blob": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Third-party text only; original manifesto documents not authenticated.",
+      "candidate_finding": "Catalogue leads and editorial footnote obtained; different later editions excluded. Smith indexed passage remains attributed secondary evidence; neither original manifesto acquired.",
+      "candidate_limitation": "Original editions and exact citizenship clauses not authenticated; catalogue and editorial note are not original manifesto.",
+      "required_next": "Acquire authenticated 1951 and 1957 manifesto scans, exact pages and complete citizenship clauses.",
+      "canonical_source_ids": [
+        "S64-09",
+        "S40-02",
+        "S40-03"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S40-02",
+        "S40-03",
+        "S64-09"
+      ],
+      "prior_event_index": null,
+      "prior_review_event_indices": [
+        321
+      ],
+      "extra_historical_source_ids": [],
+      "source_order_only_difference": true,
+      "original_answer_path": "docs/PRAMAAN360_v4.0_Answer_Supplement.json",
+      "original_answer_blob": "0690dc6baec34fa7bccc8850f21b68ebefb11992",
+      "source_scopes": [
+        {
+          "id": "S99C21-05",
+          "url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+          "locator": "Indexed excerpt; direct find failed; prior pp461–462",
+          "access": "indexed_recheck",
+          "finding": "Reports 1951 accusations against Congress and 1957 equal citizenship with qualification. Preserve both clauses. Same work as S40-02/S64-09.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-06",
+          "url": "https://ci.nii.ac.jp/author/DA07448502?l=en",
+          "locator": "Indexed author catalogue; direct open failed",
+          "access": "indexed_catalogue",
+          "finding": "Lists 1951 working committee manifesto and 1957 election manifesto; not document text.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-07",
+          "url": "https://openlibrary.org/authors/OL12834734A/Akhil_Bharat_Hindu_Mahasabha",
+          "locator": "Indexed entry; direct open failed",
+          "access": "indexed_catalogue",
+          "finding": "Lists manifesto edition, not inspected copy or authenticated text.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-08",
+          "url": "https://nehruarchive.in/documents/an-all-out-war-on-communalism-30-september-1951-3nl4p6",
+          "locator": "HTML216–230, Selected Works second series vol16 part2 pp90–102, footnote2",
+          "access": "body_read",
+          "finding": "Editorial note dates manifesto to 13 Aug 1951 and describes Hindu Raj objective; note is not speech text or original manifesto and does not authenticate citizenship/appeasement passages.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C21-09",
+          "url": "https://pq-static-content.proquest.com/collateral/media2/documents/2804.pdf#page=54",
+          "locator": "Printed p42 items759–760, lines3257–3261; screenshot index53 failed",
+          "access": "catalogue_pdf_text_only",
+          "finding": "Different 1961 and 1966 manifesto editions; excluded as substitute for 1951/1957.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S40-02|S99C21-05",
+        "S64-09|S99C21-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "original_count_as_incident": null,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.19",
+      "original_answer_field": "answers",
+      "pdf_screenshot_attempts": null,
+      "current_url_screen": {
+        "prior_register_count": 18,
+        "prior_records": 282,
+        "screened": 19,
+        "additional_matches": 0
+      },
+      "limitations": [
+        "Bounded searches; original media not played or retained; direct video and Instagram locators inaccessible. Official Indonesian archive indexed excerpt only, not full decision or adjudicative conclusion. Original Assembly proceeding and commission report unavailable in this pass. English BOOM retries failed; Hindi counterpart body inspected. Exact/normalized URL comparisons against canonical v9.0 and C.1–18 (282 prior records; 19 current URLs compared separately, no additional prior-overlay matches); not exhaustive semantic reconciliation. Master authority section inspected, not full inherited master audit. No independent approval, publication, production or consolidation gate waiver."
+      ]
+    },
+    {
+      "version": "9.9C.20",
+      "original_answer_field": "answers",
+      "pdf_screenshot_attempts": {
+        "successful": 0,
+        "failed": 3
+      },
+      "current_url_screen": {
+        "prior_register_count": 19,
+        "prior_records": 301,
+        "screened": 11,
+        "additional_matches": 0
+      },
+      "limitations": [
+        "Bounded research. Original pamphlets, cited newspaper editions, altered copies, Portuguese publications and original video unavailable or not acquired; three PDF screenshot attempts failed, text extraction only. Same-work reproductions and shared underlying reporting not independent. Exact/normalized URL screening v9.0 and C.1–19 (301 earlier source records; 11 current URLs compared separately); not exhaustive semantic reconciliation. Master authority section inspected, not a complete inherited master re-audit. No independent approval, canonical merge or release gate waiver."
+      ]
+    },
+    {
+      "version": "9.9C.21",
+      "original_answer_field": "revisits",
+      "pdf_screenshot_attempts": null,
+      "current_url_screen": null,
+      "limitations": [
+        "Bounded acquisition only. Both exact HC orders, complete official later docket and both original manifesto editions unacquired. Two PDF screenshot failures (SCI and ProQuest); text only. Several direct opens failed; indexed findings marked. Same-work and different-edition distinctions preserved. Exact/normalized URL comparison against 718 canonical and 312 C.1–20 source records (149 + 163 separately screened; no prior overlay matches); not exhaustive semantic deduplication. Canonical master authority/counts and selected gate passages inspected, not a full inherited master reread. No independent approval, canonical merge, raw social import, app tests or release gate waiver."
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "prior_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "eight_unique": true,
+    "cumulative_unique": true,
+    "prior_partition": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true,
+    "explicit_discrepancy_coverage": true,
+    "partial_and_insufficient_coverage": true,
+    "source_count": true
+  },
+  "counts": {
+    "overlays": 3,
+    "assessed": 8,
+    "cumulative_overlays": 21,
+    "cumulative_assessed": 61,
+    "remaining_revisits": 69,
+    "remaining_overlays": 23,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "C.19–20 use answers, C.21 uses revisits with different status, original reference and promotion fields. Actual review-event indices checked; no invented missing original fields. Preserve historical source lists and ordering.",
+    "Canonical discrepancy context keys are ID-based context references, not exhaustive semantic linkage or identity. Empty C.21 open_discrepancies array does not establish absence of contradictions.",
+    "Source scopes and prior checks are historical records, not fresh source verification. Prior screenshot failures and indexed-only materials retained, not rerun.",
+    "Global original research and release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.8 — C.22–24, beginning methodological-review-only eligibility; separate abstract method tests from empirical verification, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open."
+}
