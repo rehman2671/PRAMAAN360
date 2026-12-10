@@ -39,3 +39,9 @@ Missing discrepancy links: none.
 ## Next
 
 CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure.
+
+## Schema compatibility follow-up
+
+Schema follow-up: three initial additional-lineage check failures retained in the register. F.2 stores abbreviated decision triples; all four references uniquely matched full lineage decisions on source, target and decision ID, with all four restriction flags false. Corrected all three checks; no unresolved structural exceptions in this batch. No evidence promotion.
+
+Only the failed additional-lineage checks were rechecked; the other initial results remain unchanged. Corrected aggregate result: 13/13; per-answer result: 90/90 after schema-aware follow-up. Original failures remain recorded. Pinned follow-up base `359cb84e120064811deecb865b2aa1b132dbb1e9`.

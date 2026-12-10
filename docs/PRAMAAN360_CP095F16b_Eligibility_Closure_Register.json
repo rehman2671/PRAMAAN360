@@ -11,7 +11,7 @@
     "path": "docs/PRAMAAN360_CP095F2_Eligibility_Register.json",
     "blob": "c136288819b8f3e250dcf392dba97e654a6c1732"
   },
-  "status": "bounded_structural_review_with_exceptions",
+  "status": "bounded_structural_review_passed_after_schema_followup",
   "counts": {
     "eligibility_registers": 1,
     "overlays": 3,
@@ -582,5 +582,94 @@
   "public_release_allowed": false,
   "facebook_pages": 0,
   "facebook_threads": 0,
-  "next": "CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure."
+  "next": "CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure.",
+  "schema_followup": {
+    "base_commit": "359cb84e120064811deecb865b2aa1b132dbb1e9",
+    "initial_closure_blob": "3b98a01c83b94037c537a824ba3642bdacc2e2db",
+    "initial_audit_blob": "e231ab6149854a13f8bd7b01641b806867d6ed77",
+    "reason": "F.2 stores source/target/decision_id reference triples rather than full decision objects. Initial whole-object equality comparison was inappropriate for this historical schema.",
+    "executed_checks": [
+      {
+        "answer_id": "A26-09",
+        "references": [
+          {
+            "reference": {
+              "source": "S99C6-05",
+              "target": "S78-09",
+              "decision_id": "L095D3B1-001"
+            },
+            "matched_count": 1,
+            "classification": "shared_catalogue_lineage",
+            "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "answer_id": "A26-12",
+        "references": [
+          {
+            "reference": {
+              "source": "S99C6-08",
+              "target": "S34-16",
+              "decision_id": "L095D3B1-002"
+            },
+            "matched_count": 1,
+            "classification": "same_judgment_alternate_host",
+            "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+            "passed": true
+          },
+          {
+            "reference": {
+              "source": "S99C6-09",
+              "target": "S34-16",
+              "decision_id": "L095D3B1-003"
+            },
+            "matched_count": 1,
+            "classification": "same_judgment_alternate_host",
+            "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "answer_id": "A27-13",
+        "references": [
+          {
+            "reference": {
+              "source": "S99C6-13",
+              "target": "S63-12",
+              "decision_id": "L095D3B1-004"
+            },
+            "matched_count": 1,
+            "classification": "attributed_republication",
+            "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "all_references_verified": true,
+    "unresolved_structural_exceptions": 0,
+    "initial_failures_preserved": true,
+    "scope": "Only the three failed additional-lineage checks were rechecked; other checks carried from initial audit.",
+    "corrected_aggregate_checks": {
+      "canonical_hash": true,
+      "register_identity": true,
+      "prior_chain": true,
+      "recorded_checks": true,
+      "counts": true,
+      "answer_partition": true,
+      "source_partition": true,
+      "cumulative_no_overlap": true,
+      "discrepancy_links": true,
+      "lineage_links": true,
+      "overlay_checks": true,
+      "answer_checks": true,
+      "gates": true
+    }
+  }
 }

@@ -823,6 +823,8 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 ## CP-095F.16b bounded cross-register eligibility audit — 11 December 2026
 
+- Schema follow-up: three initial additional-lineage check failures retained in the register. F.2 stores abbreviated decision triples; all four references uniquely matched full lineage decisions on source, target and decision ID, with all four restriction flags false. Corrected all three checks; no unresolved structural exceptions in this batch. No evidence promotion.
+
 - [Audit](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Register.json): F.2 and C.4–6 reopened; 9 answers, 48 source IDs, 7 explicit discrepancies inventoried. 12/13 aggregate checks passed; 3 per-overlay/answer exceptions retained. Cumulative 17/130 answers, 101/530 sources, 6/44 overlays. Full closure pending. Next CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
