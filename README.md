@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095F.16b bounded cross-register eligibility audit — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Register.json): F.2 and C.4–6 reopened; 9 answers, 48 source IDs, 7 explicit discrepancies inventoried. 12/13 aggregate checks passed; 3 per-overlay/answer exceptions retained. Cumulative 17/130 answers, 101/530 sources, 6/44 overlays. Full closure pending. Next CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## CP-095F.16a bounded cross-register eligibility audit — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F16a_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16a_Eligibility_Closure_Register.json): F.1 and C.1–3 reopened; 8/130 answer IDs, 53/530 source IDs, 5 explicit discrepancies inventoried. 11/11 aggregate checks passed; 0 per-overlay/answer exceptions retained. Full and 15-overlay attempts exceeded call limit; bounded closure pending. Next CP-095F.16b — C.4–6 and F.2 cross-register review, then continue in bounded groups; aggregate closure pending.

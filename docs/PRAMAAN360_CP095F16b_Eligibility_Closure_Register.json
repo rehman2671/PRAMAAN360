@@ -1,0 +1,586 @@
+{
+  "checkpoint": "CP-095F.16b",
+  "date": "2026-12-11",
+  "base_commit": "66eab73e96715640e2a9c69c2bb23e0bef4efbe9",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "prior_closure_blob": "37fad5450c52539c895eb1ce78e28276ad4eddb7",
+  "eligibility_register": {
+    "path": "docs/PRAMAAN360_CP095F2_Eligibility_Register.json",
+    "blob": "c136288819b8f3e250dcf392dba97e654a6c1732"
+  },
+  "status": "bounded_structural_review_with_exceptions",
+  "counts": {
+    "eligibility_registers": 1,
+    "overlays": 3,
+    "answers": 9,
+    "unique_answers": 9,
+    "sources": 48,
+    "unique_sources": 48,
+    "source_scope_references": 48,
+    "historical_tests": 0,
+    "discrepancies": 7,
+    "linked_discrepancies": 7,
+    "linked_lineage_pairs": 20,
+    "recorded_aggregate_checks": 14,
+    "recorded_row_checks": 63,
+    "new_overlay_checks": 24,
+    "new_answer_checks": 90
+  },
+  "cumulative": {
+    "eligibility_registers": 2,
+    "overlays": 6,
+    "unique_answers": 17,
+    "unique_sources": 101,
+    "discrepancies": 12
+  },
+  "overlay_checks": [
+    {
+      "version": "9.9C.4",
+      "path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03",
+        "S99C4-04",
+        "S99C4-05",
+        "S99C4-06",
+        "S99C4-07",
+        "S99C4-08",
+        "S99C4-09",
+        "S99C4-10",
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-13",
+        "S99C4-14",
+        "S99C4-15",
+        "S99C4-16",
+        "S99C4-17"
+      ],
+      "answer_ids": [
+        "A22-12",
+        "A23-01",
+        "A23-06"
+      ],
+      "test_ids": [],
+      "discrepancy_keys": [
+        "9.9C.4/discrepancies/0",
+        "9.9C.4/discrepancies/1",
+        "9.9C.4/discrepancies/2"
+      ],
+      "discrepancy_field": "discrepancies",
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A22-12",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A23-01",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A23-06",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ]
+    },
+    {
+      "version": "9.9C.5",
+      "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "blob": "cf615541c30af57a123486a9efe92f922e373239",
+      "source_ids": [
+        "S99C5-01",
+        "S99C5-02",
+        "S99C5-03",
+        "S99C5-04",
+        "S99C5-05",
+        "S99C5-06",
+        "S99C5-07",
+        "S99C5-08",
+        "S99C5-09",
+        "S99C5-10",
+        "S99C5-11",
+        "S99C5-12",
+        "S99C5-13",
+        "S99C5-14",
+        "S99C5-15",
+        "S99C5-16"
+      ],
+      "answer_ids": [
+        "A23-07",
+        "A23-09",
+        "A23-15"
+      ],
+      "test_ids": [],
+      "discrepancy_keys": [
+        "9.9C.5/discrepancies/0",
+        "9.9C.5/discrepancies/1"
+      ],
+      "discrepancy_field": "discrepancies",
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A23-07",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A23-09",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A23-15",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ]
+    },
+    {
+      "version": "9.9C.6",
+      "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "source_ids": [
+        "S99C6-01",
+        "S99C6-02",
+        "S99C6-03",
+        "S99C6-04",
+        "S99C6-05",
+        "S99C6-06",
+        "S99C6-07",
+        "S99C6-08",
+        "S99C6-09",
+        "S99C6-10",
+        "S99C6-11",
+        "S99C6-12",
+        "S99C6-13",
+        "S99C6-14",
+        "S99C6-15"
+      ],
+      "answer_ids": [
+        "A26-09",
+        "A26-12",
+        "A27-13"
+      ],
+      "test_ids": [],
+      "discrepancy_keys": [
+        "9.9C.6/discrepancies/0",
+        "9.9C.6/discrepancies/1"
+      ],
+      "discrepancy_field": "discrepancies",
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A26-09",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": false,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A26-12",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": false,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A27-13",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": false,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ]
+    }
+  ],
+  "executed_aggregate_checks": {
+    "canonical_hash": true,
+    "register_identity": true,
+    "prior_chain": true,
+    "recorded_checks": true,
+    "counts": true,
+    "answer_partition": true,
+    "source_partition": true,
+    "cumulative_no_overlap": true,
+    "discrepancy_links": true,
+    "lineage_links": true,
+    "overlay_checks": true,
+    "answer_checks": false,
+    "gates": true
+  },
+  "exceptions": [
+    {
+      "version": "9.9C.6",
+      "answer_id": "A26-09",
+      "check": "additional_lineage"
+    },
+    {
+      "version": "9.9C.6",
+      "answer_id": "A26-12",
+      "check": "additional_lineage"
+    },
+    {
+      "version": "9.9C.6",
+      "answer_id": "A27-13",
+      "check": "additional_lineage"
+    }
+  ],
+  "missing_discrepancy_answer_links": [],
+  "eligibility_index": [
+    {
+      "answer_id": "A22-12",
+      "version": "9.9C.4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Acquire 2022 stall allocations/cancellations, committee records, exact 2002 rules and applicable amendments; compare cases and lawful scope with independent legal review.",
+      "source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03",
+        "S99C4-04",
+        "S99C4-05",
+        "S99C4-06"
+      ],
+      "discrepancy_keys": [
+        "9.9C.4/discrepancies/0"
+      ],
+      "lineage_pair_keys": [
+        "S22-16|S99C4-01",
+        "S68-01|S99C4-01"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-01",
+      "version": "9.9C.4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Acquire original July6 briefing, investigation/charge/disposition records, engineering breach assessment and local hydrology; no community blame or causal attribution without evidence.",
+      "source_ids": [
+        "S99C4-07",
+        "S99C4-08",
+        "S99C4-09",
+        "S99C4-10"
+      ],
+      "discrepancy_keys": [],
+      "lineage_pair_keys": [
+        "S23-02|S99C4-07",
+        "S71-02|S99C4-07"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-06",
+      "version": "9.9C.4",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Acquire matched shop roster, closure and reopening dates, non-identifying economic data and original administrative orders; link next A23-07 trial only by same underlying event, keep judicial proceeding distinct.",
+      "source_ids": [
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-13",
+        "S99C4-14",
+        "S99C4-15",
+        "S99C4-16",
+        "S99C4-17"
+      ],
+      "discrepancy_keys": [
+        "9.9C.4/discrepancies/1",
+        "9.9C.4/discrepancies/2"
+      ],
+      "lineage_pair_keys": [
+        "S23-09|S99C4-11",
+        "S68-05|S99C4-11"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-07",
+      "version": "9.9C.5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Obtain redacted certified trial judgment, CNR and appeal docket through authorized court lookup; preserve minor privacy.",
+      "source_ids": [
+        "S99C5-01",
+        "S99C5-02",
+        "S99C5-03",
+        "S99C5-04",
+        "S99C5-05",
+        "S99C5-06"
+      ],
+      "discrepancy_keys": [],
+      "lineage_pair_keys": [
+        "S78-06|S99C5-01",
+        "S78-07|S99C5-02"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-09",
+      "version": "9.9C.5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Obtain redacted FIR, final report, college disciplinary record, original flag design and authenticated footage through authorized access.",
+      "source_ids": [
+        "S99C5-07",
+        "S99C5-08",
+        "S99C5-09",
+        "S99C5-10",
+        "S99C5-11"
+      ],
+      "discrepancy_keys": [
+        "9.9C.5/discrepancies/0",
+        "9.9C.5/discrepancies/1"
+      ],
+      "lineage_pair_keys": [
+        "S23-14|S99C5-07",
+        "S66-02|S99C5-07"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-15",
+      "version": "9.9C.5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Independently compare complete authenticated recording with transcript, establish version and timestamp, review separate factual allegations individually.",
+      "source_ids": [
+        "S99C5-12",
+        "S99C5-13",
+        "S99C5-14",
+        "S99C5-15",
+        "S99C5-16"
+      ],
+      "discrepancy_keys": [],
+      "lineage_pair_keys": [
+        "S23-21|S99C5-15",
+        "S69-03|S99C5-15"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-09",
+      "version": "9.9C.6",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Acquire original dated manifesto and authenticate full launch recording, then trace implementation separately.",
+      "source_ids": [
+        "S99C6-01",
+        "S99C6-02",
+        "S99C6-03",
+        "S99C6-04",
+        "S99C6-05"
+      ],
+      "discrepancy_keys": [
+        "9.9C.6/discrepancies/0"
+      ],
+      "lineage_pair_keys": [
+        "S26-06|S99C6-01",
+        "S68-10|S99C6-01",
+        "S78-10|S99C6-01"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-12",
+      "version": "9.9C.6",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Acquire certified FIR 888/13, SIT final report, court acceptance order and appeal/revision status; authenticate non-graphic provenance via authorized archival metadata.",
+      "source_ids": [
+        "S99C6-06",
+        "S99C6-07",
+        "S99C6-08",
+        "S99C6-09",
+        "S99C6-10",
+        "S99C6-11"
+      ],
+      "discrepancy_keys": [
+        "9.9C.6/discrepancies/1"
+      ],
+      "lineage_pair_keys": [
+        "S26-10|S99C6-06",
+        "S26-11|S99C6-07",
+        "S66-06|S99C6-07"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A27-13",
+      "version": "9.9C.6",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "required_next": "Seek publisher sampling frame/codebook, aggregate category counts and independent recoding under privacy/no-corpus policy; authenticated media provenance and case order/docket.",
+      "source_ids": [
+        "S99C6-12",
+        "S99C6-13",
+        "S99C6-14",
+        "S99C6-15"
+      ],
+      "discrepancy_keys": [],
+      "lineage_pair_keys": [
+        "S27-14|S99C6-12",
+        "S63-12|S99C6-12"
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    }
+  ],
+  "limitations": [
+    "Bounded C.4–6 only; C.1–3 results carried from pinned prior closure, not rerun. Remaining 38 overlays pending.",
+    "No external factual recheck, no historical checks rerun, original answer-bank blob references compared with canonical metadata, no exhaustive semantic linkage. Reused preventive PIL context and trial outcome remain distinct; no new discrepancy resolution.",
+    "All 130 canonical needs, 15 unresolved leads, 59 missing legacy publication flags and original Facebook/production gates retained."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure."
+}
