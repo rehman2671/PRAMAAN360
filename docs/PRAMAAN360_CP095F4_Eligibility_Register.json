@@ -1,0 +1,918 @@
+{
+  "checkpoint": "CP-095F.4",
+  "date": "2026-12-11",
+  "base_commit": "3fd31099743e765fc17be0df57b35b420f8b6b8f",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "43a52ba6247a5eba7ffc26d56813b606a5bded77",
+  "scope": "Internal eligibility screening C.10–12; no external source recheck or factual adjudication",
+  "input_inventory": [
+    {
+      "version": "9.9C.10",
+      "path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+      "blob_sha": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "audit_checkpoint": "CP-095E.2",
+      "audit_blob": "ee3894a097301211ecf53d9f24a391a4b1a39a15",
+      "source_records": 10,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 1,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "audit_checkpoint": "CP-095E.3",
+      "audit_blob": "75cb513b9a4c2af71ea697eec3ad706f64ec3364",
+      "source_records": 18,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 2,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.12",
+      "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "blob_sha": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "audit_checkpoint": "CP-095E.3",
+      "audit_blob": "75cb513b9a4c2af71ea697eec3ad706f64ec3364",
+      "source_records": 15,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 0,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A34-14",
+      "version": "9.9C.10",
+      "overlay_path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+      "overlay_blob": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original interim CID report and HC order not acquired.",
+      "candidate_finding": "Contemporaneous indexed reporting and later body rechecks distinguish the particular marriage interim finding from wider inquiry and time requested. The column attributes 24 teams to that interim stage; exact team records absent.",
+      "required_next": "Acquire certified October21 and November13 orders, original interim report, team mandate and coverage; preserve adult agency and avoid storing unnecessary identifiers.",
+      "canonical_source_ids": [
+        "S34-12",
+        "S34-13"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C10-01",
+          "url": "https://www.rediff.com/news/report/karnataka-cops-seek-time-to-probe-love-jihad/20091113.htm",
+          "locator": "Indexed title, date and opening; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Contemporaneous report of request for two additional months. Prior body review retained, not new primary evidence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-02",
+          "url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+          "locator": "HTML lines47–63, especially49,54,57,61–63",
+          "access": "secondary_body_recheck",
+          "finding": "Attributes individual-case interim finding, Dec31 wider report and Nov6 2013 closure; provides six marriage categories and 2624 untraced. Original reports/order not embedded or acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-03",
+          "url": "https://m.thewire.in/article/communalism/lies-insistence-and-disregard-for-evidence-the-journey-of-love-jihad-laws",
+          "locator": "HTML lines91–100",
+          "access": "secondary_commentary_body_recheck",
+          "finding": "Attributes 24 teams to interim report and 21890 missing-girl cases, 229 marriages and 63 conversions to Dec31 report. Reproduces part of 2013 order; shares judicial and CID lineage with IE.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-04",
+          "url": "https://www.livelaw.in/amp/columns/busting-the-myth-behind-love-jihad-laws-made-by-eleven-states-column-by-cu-singh-senior-advocate-218349",
+          "locator": "Indexed author and matching figures/order passage",
+          "access": "indexed_same_author_text",
+          "finding": "Same author and materially matching passage as The Wire; candidate republication, no separate independent study. Full content equivalence not tested.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-05",
+          "url": "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=68278",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports individual-case no evidence and two-month request for comprehensive inquiry. Underlying interim report shared, not independent police finding.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-06",
+          "url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm",
+          "locator": "Indexed text; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports court granting six further weeks for special-cell report and refers back to November interim report. Later than Dec31 purported final report; filing dates, additional report scope and procedural chronology unresolved.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-07",
+          "url": "https://indianexpress.com/article/news-archive/web/cid-to-probe-love-jehad-cases/lite/",
+          "locator": "Indexed article date and opening; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports state decision to ask CID to investigate pursuant to court directions and Nov13 deadline. Not actual order.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S34-12|S99C10-01",
+        "S34-13|S99C10-02",
+        "S34-14|S99C10-03"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C10-04",
+          "target": "S34-14",
+          "decision_id": "L095D3B1-005"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.10/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A34-15",
+      "version": "9.9C.10",
+      "overlay_path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+      "overlay_blob": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "No original CID report or closure order obtained; not a universal assertion.",
+      "candidate_finding": "Later secondary accounts quote Dec31 report as finding no organized attempt in investigated scope and report Nov6 2013 disposal; party pleading provides WPHC158/2009 locator and excerpt of government advocate submission. Jan19 2010 indexed extension complicates report-stage chronology. No original order/report, universal conclusion or verified current docket.",
+      "required_next": "Obtain certified case record WPHC158/2009, all interim orders, Dec31 report and subsequent reports, Nov6 2013 disposal order; reconcile filing vs report date and scope. Official route identified but inaccessible directly.",
+      "canonical_source_ids": [
+        "S34-13",
+        "S34-14"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C10-02",
+          "url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+          "locator": "HTML lines47–63, especially49,54,57,61–63",
+          "access": "secondary_body_recheck",
+          "finding": "Attributes individual-case interim finding, Dec31 wider report and Nov6 2013 closure; provides six marriage categories and 2624 untraced. Original reports/order not embedded or acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-03",
+          "url": "https://m.thewire.in/article/communalism/lies-insistence-and-disregard-for-evidence-the-journey-of-love-jihad-laws",
+          "locator": "HTML lines91–100",
+          "access": "secondary_commentary_body_recheck",
+          "finding": "Attributes 24 teams to interim report and 21890 missing-girl cases, 229 marriages and 63 conversions to Dec31 report. Reproduces part of 2013 order; shares judicial and CID lineage with IE.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-04",
+          "url": "https://www.livelaw.in/amp/columns/busting-the-myth-behind-love-jihad-laws-made-by-eleven-states-column-by-cu-singh-senior-advocate-218349",
+          "locator": "Indexed author and matching figures/order passage",
+          "access": "indexed_same_author_text",
+          "finding": "Same author and materially matching passage as The Wire; candidate republication, no separate independent study. Full content equivalence not tested.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-06",
+          "url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm",
+          "locator": "Indexed text; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports court granting six further weeks for special-cell report and refers back to November interim report. Later than Dec31 purported final report; filing dates, additional report scope and procedural chronology unresolved.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-08",
+          "url": "https://cjp.org.in/wp-content/uploads/2021/02/Application-for-Amendment-of-Writ-Petition-FINAL.pdf#page=16",
+          "locator": "Extracted lines162–168 and duplicate amended-petition lines1512–1517; filed date line228; screenshot index16 failed",
+          "access": "litigant_document_pdf_text_only",
+          "finding": "Paragraph AA supplies exact locator WPHC158/2009 and reproduces part of order recording government advocate submission and prospective police action. A party pleading, not certified original High Court order; two passages same lineage.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-09",
+          "url": "https://cjp.org.in/sc-issues-notice-to-5-states-in-cjps-renewed-challenge-to-anti-conversion-laws/",
+          "locator": "HTML lines62–65",
+          "access": "party_account_body_read",
+          "finding": "Same litigant narrative and case number. Not additional independent judicial evidence or current docket check.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-10",
+          "url": "https://hcservices.ecourts.gov.in/ecourtindiaHC/cases/s_kiosk_order.php?court_code=1&dist_cd=1&stateNm=Karnataka%2F1000&state_cd=3",
+          "locator": "Indexed court and search-by-case-number heading; direct open failed",
+          "access": "official_search_locator_index_only",
+          "finding": "Official search route identified. No case-specific search result or certified order retrieved; no access-control bypass.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S34-13|S99C10-02",
+        "S34-14|S99C10-03"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C10-04",
+          "target": "S34-14",
+          "decision_id": "L095D3B1-005"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.10/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A34-16",
+      "version": "9.9C.10",
+      "overlay_path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+      "overlay_blob": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original CID report absent; selected missing-person sample not all marriages or population prevalence; conversions not necessarily coerced.",
+      "candidate_finding": "Both inspected secondary bodies report 21890 missing-girl/women cases in 2005–09, 229 interfaith marriages and 63 conversions; IE additionally reports 2624 untraced and six categories summing to 229. No coercion numerator, representative sample frame, deduplicated persons or all-marriage denominator. Retain 229 and 63 as reported counts only.",
+      "required_next": "Acquire original CID tables and data dictionary; reconcile age/sex unit, missing-person case vs unique person, unresolved cases, ascertainment, conversion consent/coercion coding and selection. No population extrapolation.",
+      "canonical_source_ids": [
+        "S34-14"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C10-02",
+          "url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+          "locator": "HTML lines47–63, especially49,54,57,61–63",
+          "access": "secondary_body_recheck",
+          "finding": "Attributes individual-case interim finding, Dec31 wider report and Nov6 2013 closure; provides six marriage categories and 2624 untraced. Original reports/order not embedded or acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-03",
+          "url": "https://m.thewire.in/article/communalism/lies-insistence-and-disregard-for-evidence-the-journey-of-love-jihad-laws",
+          "locator": "HTML lines91–100",
+          "access": "secondary_commentary_body_recheck",
+          "finding": "Attributes 24 teams to interim report and 21890 missing-girl cases, 229 marriages and 63 conversions to Dec31 report. Reproduces part of 2013 order; shares judicial and CID lineage with IE.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C10-04",
+          "url": "https://www.livelaw.in/amp/columns/busting-the-myth-behind-love-jihad-laws-made-by-eleven-states-column-by-cu-singh-senior-advocate-218349",
+          "locator": "Indexed author and matching figures/order passage",
+          "access": "indexed_same_author_text",
+          "finding": "Same author and materially matching passage as The Wire; candidate republication, no separate independent study. Full content equivalence not tested.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S34-13|S99C10-02",
+        "S34-14|S99C10-03"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C10-04",
+          "target": "S34-14",
+          "decision_id": "L095D3B1-005"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.10/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A35-09",
+      "version": "9.9C.11",
+      "overlay_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "overlay_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original lab reports and sample identity/custody not acquired; preserve dates.",
+      "candidate_finding": "Separate preliminary assessment date, Mathura report date and public disclosure; preserve collection-site conflict. September 2018 police account reports further Lucknow result awaited. December 2025 reported withdrawal rejection concerns murder prosecution, not ownership or final laboratory classification. No forensic conclusion beyond attributed reports.",
+      "required_next": "Acquire original veterinary, Mathura and Lucknow reports, sample identifiers, seizure memo, seal and chain-of-custody/dispatch records; certified orders and distinct case chronology.",
+      "canonical_source_ids": [
+        "S35-09",
+        "S35-10"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C11-01",
+          "url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+          "locator": "HTML lines97–116",
+          "access": "body_recheck",
+          "finding": "Attributes provisional goat classification to 29 September 2015 veterinary report; Mathura report dated 3 October 2015 gives cow/progeny classification. Reports collection outside house; not original reports or authenticated custody.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-02",
+          "url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+          "locator": "Indexed text; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Reports 3 October 2015 Mathura report and earlier goat assessment; headline disputes in-house collection. Prior body review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-03",
+          "url": "https://www.indiatoday.in/india/delhi/story/dadri-lynching-beef-in-refrigerator-mohammad-akhlaq-326539-2016-05-31",
+          "locator": "Indexed title and excerpt only",
+          "access": "indexed_only",
+          "finding": "Attributes later classification to meat in refrigerator, differing from outside-house sample reports; exact custody unresolved.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-04",
+          "url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Contemporary report describes initial return of sample and later receipt; requires dispatch/receipt records to reconcile with reported 3 October date.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-05",
+          "url": "https://theprint.in/india/governance/three-years-after-akhlaq-was-lynched-in-dadri-case-is-stuck-in-fast-track-court/123930/",
+          "locator": "HTML lines143,148–166",
+          "access": "body_read",
+          "finding": "Reports prior assessments and further Lucknow lab report still awaited according to circle officer. Same journalist as 2016 IE article, not independent forensic testing; later stage as of article date.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-06",
+          "url": "https://indianexpress.com/article/legal-news/local-court-rejects-up-govt-plea-to-withdraw-charges-against-akhlaq-murder-accused-10434701/",
+          "locator": "HTML lines16–29,37–50",
+          "access": "body_read",
+          "finding": "Reports court rejected withdrawal application in murder prosecution. Not final guilt finding, laboratory conclusion or current docket certification.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-09|S99C11-01",
+        "S35-10|S99C11-02",
+        "S99C11-01|S99C36-01",
+        "S99C11-02|S99C36-02"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.11/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [
+        {
+          "from": "9.9C.36/discrepancy_candidates/1",
+          "target_id": "C99C11-01",
+          "target_namespace": "overlay",
+          "target_keys": [
+            "9.9C.11/discrepancies/0"
+          ],
+          "identity": false
+        }
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A35-17",
+      "version": "9.9C.11",
+      "overlay_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "overlay_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original police post and arrest records not independently obtained.",
+      "candidate_finding": "Commissioner interview and ANI reproduction of official clarification support rejection of specific circulated names as of 26 January. Exact official post locator not readable. The Quint explicitly republishes Alt News; not independent. Adult/juvenile count difference retained, no personal identities inferred or retained.",
+      "required_next": "Acquire authorized redacted official clarification, arrest/custody and FIR records, scope and timestamp for counts, and certified court disposition; no minor names.",
+      "canonical_source_ids": [
+        "S35-19"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C11-07",
+          "url": "https://www.altnews.in/saddam-nadim-firoz-aamir-ashraf-not-attack-school-bus-gurgaon/",
+          "locator": "HTML lines44–65",
+          "access": "body_read",
+          "finding": "Commissioner reportedly denies circulated arrest names match persons held. No names of juveniles retained in findings; URL retained solely as locator.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-08",
+          "url": "https://www.altnews.in/fake-news-round-january-2018-communally-divisive-rumours-dominate-fake-news/",
+          "locator": "HTML lines45–58",
+          "access": "body_recheck",
+          "finding": "Same original fact-check plus reproduction of dated police denial.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-09",
+          "url": "https://www.business-standard.com/article/current-affairs/no-muslim-men-involved-in-gurgaon-school-bus-stoning-clarifies-police-118012600344_1.html",
+          "locator": "HTML lines86–101, link70",
+          "access": "body_read",
+          "finding": "Reproduces police post dated 26 January; reports 18 held, 7 juvenile, 11 remanded. Combined bus incidents; not a final finding or complete roster.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-10",
+          "url": "https://twitter.com/gurgaonpolice/status/956772279953735682",
+          "locator": "Linked from ANI report, direct open one line, no substantive text",
+          "access": "official_locator_unreadable",
+          "finding": "Exact locator recovered, content accessible only in secondary reproduction.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-11",
+          "url": "https://www.thequint.com/news/webqoof/message-claiming-muslims-attacked-school-bus-in-gurugram-is-fake",
+          "locator": "HTML lines54–58,94,104",
+          "access": "republication_body_read",
+          "finding": "Explicitly credits Alt News original and permission; not a separate investigation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-12",
+          "url": "https://indianexpress.com/article/india/padmaavat-protests-gurgaon-school-bus-attack-5039567/",
+          "locator": "Indexed police PRO excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports 10 adults among 18 held for school bus incident, differs from ANI 11 adults in combined incidents; possible scope/time difference.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-19|S99C11-08"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.11/discrepancies/1"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A35-19",
+      "version": "9.9C.11",
+      "overlay_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "overlay_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original police statement and court file not independently authenticated; no final guilt finding.",
+      "candidate_finding": "Original fact-check reproduces two dated police statements with separate case identifiers and SP denial of institutional decree. Both official post URLs located but unreadable. Contemporary indexed local report describes panchayat allegation. No guilt finding or collective responsibility.",
+      "required_next": "Acquire official readable statements, redacted FIR 803/18 and 839/18, applicable court orders and case disposition; distinguish death allegation, threat and institutional attribution.",
+      "canonical_source_ids": [
+        "S35-21"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C11-13",
+          "url": "https://www.altnews.in/sudarshan-news-spreads-disinformation-about-decree-by-mosque-against-up-police/",
+          "locator": "HTML lines65–72, links41–42",
+          "access": "body_read",
+          "finding": "Reproduces two police posts dated 21 July 2018, case 803/18 death inquiry, case 839/18 alleged threat at panchayat, reports SP denial of institutional decree. Not verified original FIRs or adjudication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-14",
+          "url": "https://www.altnews.in/as-statue-of-unity-is-unveiled-divisive-misinformation-against-minorities-continues-unabated/",
+          "locator": "HTML lines157–162",
+          "access": "body_recheck",
+          "finding": "Same SP interview and incident as original fact-check, not new independent evidence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-15",
+          "url": "https://twitter.com/baghpatpolice/status/1020646049734512640",
+          "locator": "Original fact-check link41; direct open failed",
+          "access": "official_locator_unreadable",
+          "finding": "Secondary reproduction describes earlier death and case 803/18; not certified case record.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-16",
+          "url": "https://twitter.com/baghpatpolice/status/1020646090968743936",
+          "locator": "Original fact-check link42; direct open failed",
+          "access": "official_locator_unreadable",
+          "finding": "Secondary reproduction describes alleged individual threat and case 839/18; no court outcome.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-17",
+          "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/meerut/fir-registered-for-threatening-police-officer-in-baghpat/articleshow/65082301.cms",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_only",
+          "finding": "Contemporary local report places alleged threat at panchayat and reports FIR; no primary record or finding of institutional decree.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C11-18",
+          "url": "https://www.altnews.in/july-round-up-misinformation-weaponised-to-attack-minorities/",
+          "locator": "HTML lines152–157, link64",
+          "access": "body_read",
+          "finding": "Links original investigation; same work lineage, not separate independent confirmation.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-21|S99C11-14"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A35-20",
+      "version": "9.9C.12",
+      "overlay_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "overlay_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original upload not replayed, exact filming date unresolved, no independent flag identification.",
+      "candidate_finding": "Older upload locator and uploader interview support mismatch with claimed recent Rajasthan celebration. Separate Jodhpur clip excluded. Flag classification remains attributed, exact filming date unknown.",
+      "required_next": "Acquire original non-graphic media metadata, authenticated upload date, local procession records and independent flag comparison.",
+      "canonical_source_ids": [
+        "S35-22"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C12-01",
+          "url": "https://www.altnews.in/tarek-fatah-tweets-old-video-falsely-claiming-muslims-waved-pak-flags-to-celebrate-congress-victory/",
+          "locator": "HTML 47,64–70",
+          "access": "body_recheck",
+          "finding": "Traces video to older upload dated 6 Dec 2016 and cites The Quint; identifies flags as IUML, not independently verified by current reviewer.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-02",
+          "url": "https://www.thequint.com/news/webqoof/old-videos-muslim-rallies-after-congress-win-fake-news",
+          "locator": "HTML 83–98; separate Jodhpur clip at 103–117 excluded",
+          "access": "body_read",
+          "finding": "Reports Sambhal location, banners with IUML text, uploader interview stating filming nearly a year before upload. Exact filming date unknown; separate second clip not merged.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-03",
+          "url": "https://www.youtube.com/watch?v=QfY0wTo4Xi0",
+          "locator": "Alt News link22 at line66; direct open failed",
+          "access": "media_locator_unreadable",
+          "finding": "Uploader date attributed by publishers; no playback or metadata authentication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-04",
+          "url": "https://www.indiatoday.in/fact-check/story/fact-check-this-protest-march-by-muslim-organisations-has-nothing-to-do-with-congress-victory-1409096-2018-12-13",
+          "locator": "Search excerpt: earlier upload and annual procession interview; standard HTML opened, relevant body not inspected in displayed excerpt; AMP open failed",
+          "access": "indexed_passage_only",
+          "finding": "Additional publisher reports older upload, not independently reproduced. Article may cover multiple clips; do not merge.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-22|S99C12-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A36-01",
+      "version": "9.9C.12",
+      "overlay_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "overlay_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original video not replayed; no independent election case record; does not adjudicate unrelated fraud allegations.",
+      "candidate_finding": "Contemporary candidate announcement and earlier video locator support 2017 municipal context; official result portal found but no candidate-specific extract. No determination of the alleged original voting incident or unrelated fraud.",
+      "required_next": "Acquire certified 2017 nomination/result, dated incident complaint and official disposal; authenticate older clip and original metadata. Verify precise polling date and party name separately.",
+      "canonical_source_ids": [
+        "S36-01"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C12-05",
+          "url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+          "locator": "HTML 61–73",
+          "access": "body_recheck",
+          "finding": "Identifies earlier 2017 Rampur municipal video and BSP candidate; could not locate original reporting of alleged incident. Source uses incorrect party expansion and states April12 poll date; neither adopted.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-06",
+          "url": "https://www.youtube.com/embed/HLtskmgRKMs?autohide=2&fs=1&iv_load_policy=1&rel=1&showinfo=0&version=3&wmode=transparent",
+          "locator": "Alt News iframe link16 at line68; direct open failed",
+          "access": "media_locator_unreadable",
+          "finding": "Exact video ID acquired, no upload metadata or playback.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-07",
+          "url": "https://timesofindia.indiatimes.com/city/bareilly/bsp-fields-fashion-designer-shaila-khan-for-post-of-rampur-nagar-palika-chairperson/amp_articleshow/61473366.cms",
+          "locator": "Indexed dated report and district party president attribution; direct open failed",
+          "access": "indexed_only",
+          "finding": "Contemporary candidate announcement corroborates municipal candidature, not alleged voting incident or visual identity.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-08",
+          "url": "https://sec.up.nic.in/eleclive/NewWinnerList.aspx",
+          "locator": "HTML 68–72: result portal heading and selectors",
+          "access": "official_portal_locator",
+          "finding": "Portal accessible; target candidate-specific result not retrieved. No unrelated personal data copied.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-09",
+          "url": "https://www.vishvasnews.com/politics/fact-check-shaila-khan-november-2017-video-viral-with-link-to-up-election-2022/",
+          "locator": "Indexed title and reference to TOI 3 Nov 2017; direct open failed",
+          "access": "indexed_only",
+          "finding": "Later caption variant and same contemporary candidature source; no new incident count.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-01|S99C12-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A36-02",
+      "version": "9.9C.12",
+      "overlay_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "overlay_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "No independent original footage or police file.",
+      "candidate_finding": "AFP independently reports a video match and Aug30 2018 broadcaster article; multiple publishers trace same Neth News provenance. Earlier caption variants and Aug29 upload references do not create additional incidents.",
+      "required_next": "Acquire original broadcaster article and upload metadata, correction and redacted police record; independently verify video match only via authorized non-graphic material.",
+      "canonical_source_ids": [
+        "S66-13",
+        "S36-02"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C12-10",
+          "url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+          "locator": "HTML 66–70",
+          "access": "body_recheck",
+          "finding": "Reports Neth News clarification and August2018 Welikada context; prior claim variant not a second event.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-11",
+          "url": "https://factcheck.afp.com/no-video-does-not-show-police-catching-burqa-clad-man-who-tried-vote-indian-elections",
+          "locator": "HTML 75–91",
+          "access": "body_read",
+          "finding": "Separate publisher reports matching segment 13–54 seconds in extended broadcaster video and original article dated Aug30 2018; underlying broadcaster lineage shared, no current reviewer frame comparison.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-12",
+          "url": "https://nethnews.lk/article/57706",
+          "locator": "NewsMobile indexed article locator; direct open failed",
+          "access": "primary_locator_unreadable",
+          "finding": "Original broadcaster article not independently read; date and context attributed to AFP and other publishers.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-13",
+          "url": "https://www.altnews.in/buddhist-man-in-burqa-caught-for-terror-attack-in-sri-lanka-no-its-an-old-video/",
+          "locator": "Indexed passage describing Neth FM clarification and Aug29 2018 upload; direct open failed",
+          "access": "indexed_only",
+          "finding": "Earlier variant of same footage; do not count as another underlying event.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-14",
+          "url": "https://www.vishvasnews.com/politics/fact-check-man-in-burqa-arrested-during-voting/",
+          "locator": "Indexed Hindi excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports Neth FM YouTube upload Aug29 2018 and Colombo broadcaster; upload vs article publication date distinction.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C12-15",
+          "url": "https://factcheck.newsmobile.in/fact-check-this-video-of-a-man-in-burqa-arrested-by-sri-lankan-police-is-old/",
+          "locator": "Indexed broadcaster watermark and article URL",
+          "access": "indexed_only",
+          "finding": "Reports Aug29 video publication; shared Neth provenance, no independent police record.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-02|S99C12-10",
+        "S66-13|S99C12-10"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.10",
+      "reused_context": null,
+      "scope_notes": [
+        "One investigation lineage, three answer targets; no duplicate underlying incident or independent dataset count.",
+        "Party pleading and litigant article cite same proceeding; government advocate submission distinct from judicial fact-finding.",
+        "LiveLaw/The Wire same-author matching text candidate; not independent corroboration.",
+        "Untraced and identified interfaith marriages are not an exhaustive classification of missing cases. Conversions are nested within 229, not an additional group; no coercion count derived.",
+        "Different spellings of names in secondary reports not normalized as verified; only necessary public case identifier stored."
+      ],
+      "limitations": [
+        "One PDF screenshot failed (CJP pleading index16); text only. Direct opens of Rediff, Daijiworld, ummid, Indian Express 2009 archive and court search route failed; indexed material not treated as full text. No original CID reports, official case docket, certified court orders, raw data or independent approval.",
+        "Exact URL comparisons cover canonical register and C.1–9 only; not exhaustive semantic deduplication. Shared work and procedure boundaries recorded; analyst followed queue order and selected bounded source subset. No raw social corpus, production tests, or gate waiver."
+      ]
+    },
+    {
+      "version": "9.9C.11",
+      "reused_context": null,
+      "scope_notes": [
+        "Dadri laboratory classification does not establish possession, slaughter or any justification for violence. December 2025 withdrawal rejection is dated procedural context only.",
+        "Gurugram two incident counts may have different scopes; The Quint is explicit republication of Alt News. ANI reproduces same police clarification cited in roundup.",
+        "Baghpat case 803/18 and 839/18 are different reported case references, not two incidents of mosque decrees. Alt News roundups share original interview. Police allegations are not court findings."
+      ],
+      "limitations": [
+        "Bounded public text review; original lab reports, seizure/custody and dispatch records, official readable police posts, redacted FIRs and certified court orders not acquired. Direct opens failed for TOI, IE 2015 archive, IE Gurugram and NBT; three official social locators unreadable. No PDF inspected or screenshot attempted. No claim of current docket or final guilt.",
+        "Exact URL comparisons cover canonical register and C.1–10 only; same-work links noted, not exhaustive semantic deduplication. Analyst selected bounded sources and canonical queue order. No graphic media, raw social corpus, juvenile names in findings, independent approval or production tests."
+      ]
+    },
+    {
+      "version": "9.9C.12",
+      "reused_context": null,
+      "scope_notes": [
+        "Upload date, filming date and article publication date are different fields. Aug29 video and Aug30 article may both be correct; no formal contradiction assigned.",
+        "Alt News cites The Quint for Sambhal; shared uploader interview is not multiple independent confirmations. AFP reports separate analysis but relies on same Neth broadcaster origin.",
+        "2017 candidate announcement does not prove the alleged original incident. Alt News party expansion/poll date not adopted; official exact date and candidate record not acquired.",
+        "No identity inferred from faces or clothing. No broad election-integrity conclusions from individual clips."
+      ],
+      "limitations": [
+        "No original playback, visual comparison, authenticated metadata, candidate-specific official result, incident case records or original Neth article. Direct opens failed as recorded in source ledger. No PDFs analyzed, no screenshot attempts.",
+        "Exact URL comparison against canonical and C.1–11; not exhaustive semantic deduplication. Bounded source selection and canonical queue order chosen by analyst. No raw social corpus or independent approval, no production tests."
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "prior_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "nine_unique": true,
+    "cumulative_unique": true,
+    "prior_partition": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true,
+    "explicit_discrepancy_coverage": true
+  },
+  "counts": {
+    "overlays": 3,
+    "assessed": 9,
+    "cumulative_overlays": 12,
+    "cumulative_assessed": 35,
+    "remaining_revisits": 95,
+    "remaining_overlays": 32,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Canonical discrepancy context keys are exact ID endpoint or overlay-wide retained-ID matches, not exhaustive semantic discrepancy linkage or identity.",
+    "Source scopes and prior checks are historical records, not fresh source verification. No independent approval or original research performed.",
+    "C.12 has an empty discrepancy array; this does not establish absence of contradictions. Historical failed image check, inaccessible original orders, forensic reports, police statements and media metadata remain outstanding.",
+    "Global original research and release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.5 — C.13–15, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open."
+}
