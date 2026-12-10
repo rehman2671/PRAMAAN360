@@ -686,6 +686,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D3c9_Strict_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3c9_Strict_Lineage_Register.json): 39 exact-locator pairs originating C.41–44 assessed (34 canonical, five cross-overlay); 54 source IDs (20 overlay, 34 canonical), 9/9 original register hashes matched including C.8, C.9, C.19, C.21 and C.33; 21/21 checks passed. 15 locator groups; attributed projections, selection boundaries, procedural and historical scope, editorial framing and prior access states retained. Running inventory: 342/342 D.1 pairs, 0 remaining. No content identity or independent corroboration established. Next CP-095D.4 full coverage closure across prior decision registers, then discrepancies and eligibility.
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.4 lineage coverage closure — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D4_Lineage_Coverage_Audit.md) and [register](docs/PRAMAAN360_CP095D4_Lineage_Coverage_Register.json): all 342/342 D.1 pair keys matched one decision each across 13 D.3 registers (18 broader, 15 explicit overlap, 309 strict). Zero missing, extra, duplicate keys or endpoint/type/scope mismatches; all historical remaining partitions and strict prior-blob chain matched. Separate D.2/D.3b cross-check: 63/63 directed declarations, 46 undirected relationships, 15 D.1 overlaps, 48 additional directed declarations (31 undirected). 27/27 closure checks passed. Structural coverage closed for recorded candidates only; no content identity or independent corroboration established. Next CP-095E discrepancy reconciliation, then eligibility.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
