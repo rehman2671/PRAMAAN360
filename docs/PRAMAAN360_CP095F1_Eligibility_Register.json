@@ -1,0 +1,1011 @@
+{
+  "checkpoint": "CP-095F.1",
+  "date": "2026-12-11",
+  "base_commit": "2ccc3c41d1500fbd2efa3e2ca32f21dd6aec94d6",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "scope": "Internal eligibility screening C.1–3; no external source recheck or factual adjudication",
+  "input_inventory": [
+    {
+      "version": "9.9C.1",
+      "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+      "blob_sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+      "audit_checkpoint": "CP-095E.1",
+      "audit_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+      "source_records": 16,
+      "finding_records": 2,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 1,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.2",
+      "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "blob_sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "audit_checkpoint": "CP-095E.1",
+      "audit_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+      "source_records": 18,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 3,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.3",
+      "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "blob_sha": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "audit_checkpoint": "CP-095E.1",
+      "audit_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+      "source_records": 19,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 1,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A15-08",
+      "version": "9.9C.1",
+      "overlay_path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+      "overlay_blob": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+      "queue_status": "insufficient_evidence",
+      "candidate_status": "insufficient_evidence",
+      "canonical_limitation": "Original 2011/2013 affidavits and annexures, current district religion-wise register, matched enforcement denominators and original 2013 HC order/2014 SC stay not acquired. No current legal effect inferred solely from historical reproduction.",
+      "candidate_finding": "Official 2017 judgment version, 2025 procedural circular, earlier 2013 police-hosted proceedings and 2021 compliance-report leads recovered. Border identification subtotal 233 vs reported236. No matched statewide religion-wise demolition counts or denominators.",
+      "required_next": "Obtain original 2011/2013 affidavits and annexures, WRIC26941/2013 Oct25 and SLP CC4766/2014 Mar10 original orders, 2021 compliance returns and 2025 border administrative register with action and religion-specific denominators.",
+      "canonical_source_ids": [
+        "S75-01",
+        "S15-07",
+        "S15-08",
+        "S15-09",
+        "S15-10",
+        "S16-08",
+        "S16-01",
+        "S83-01",
+        "S83-02"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C1-01",
+          "url": "https://urbandevelopment.up.nic.in/data/Govt_Orders/NV-7-363%5B27-01-25%5D-GO.pdf#page=2",
+          "locator": "Lines7–18,25–85; attachment I/851091/2025; screenshots indices1,2 failed",
+          "access": "official_pdf_text_only",
+          "finding": "Prescribes notice, hearing, final order, digital portal, inspection and demolition reports; no actual count or compliance finding. Original SC WPC295/2022 underlying judgment not separately acquired; no blanket current legal applicability inferred.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-02",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/429-illegal-structures-razed-in-border-areas/articleshow/121196079.cms",
+          "locator": "HTML lines164–197, especially192–194",
+          "access": "body_read",
+          "finding": "Headline says 429 razed, body describes crackdown reaching 429; 236 further identified within 10km of Indo-Nepal border. Listed district categories sum to 233, not 236; not a statewide religion-wise demolition count. Official underlying register absent.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-03",
+          "url": "https://indianexpress.com/article/cities/lucknow/no-religious-structures-will-be-allowed-on-public-roads-roadside-uttar-pradesh-govt-7225250/",
+          "locator": "Indexed article date and reported cutoff",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports pre-1 Jan2011 relocation direction; original 2021 order and returns not acquired; different cohort from 2009 cutoff in 2013 court record.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-04",
+          "url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11",
+          "locator": "Indexed excerpt on reports due March14",
+          "access": "indexed_only",
+          "finding": "Acquisition target for compliance returns; does not prove submitted returns or demolition totals.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-05",
+          "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=9623#page=167",
+          "locator": "Printed pp164–167, paras51–54.4, lines1873–1918; screenshot indices164,165 failed",
+          "access": "official_pdf_text_only",
+          "finding": "Same judicial work as S83-02; reproduces 2013 HC directions and 2014 SC stay, 46,181 identified/88 removed/47 relocated, 381 district identified/19 demolished. WRIC26941/2013 Abdul Kayyum, SLP(C) CC4766/2014. Not original affidavits, orders or annexure; not independent case evidence.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-06",
+          "url": "https://www.casemine.com/judgement/in/5ab484ae4a93260dc098d7b2",
+          "locator": "HTML paras218–225 lines1450–1478",
+          "access": "body_recheck",
+          "finding": "Exact prior S83-02; cross-check official version without double counting. Explicit district religion category survey and annexure3 mentioned; no register.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-07",
+          "url": "https://uppolice.gov.in/writereaddata/uploaded-content/Web_Page/24_2_2014_17_36_34_37.pdf#page=5",
+          "locator": "PDF lines62–117; WRIC26941/2013; screenshot index4 failed",
+          "access": "official_host_pdf_text_only",
+          "finding": "Earlier case proceedings concerning noise and public-land directions; not exact October25 order or March10 stay. No loudspeaker count substituted.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S83-02|S99C1-06"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancy_candidates_since_v80/0",
+        "v9.0/correction_actions_since_v80/1"
+      ],
+      "overlay_discrepancy_keys": [
+        "9.9C.1/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A18-09",
+      "version": "9.9C.1",
+      "overlay_path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+      "overlay_blob": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+      "queue_status": "insufficient_evidence",
+      "candidate_status": "insufficient_evidence",
+      "canonical_limitation": "1959 Roerich translation remains inaccessible; Persian original not independently inspected; no comprehensive historical corpus or earliest origin of duration claim established. Do not deny documented historical violence or transfer culpability to modern communities.",
+      "candidate_finding": "New physical-library accession and Persian scan/catalogue locators found; translation and Persian target pages remain inaccessible. No months-long fire duration established; historical destruction not denied.",
+      "required_next": "Obtain 1959 Roerich pp90–94 via accession4260 or lawful digital copy and Persian 1864 pp147–148, independent translation and earliest duration attribution. Retry on new access.",
+      "canonical_source_ids": [
+        "S75-02",
+        "S75-03",
+        "S18-06",
+        "S18-07",
+        "S18-08",
+        "S82-01",
+        "S82-02",
+        "S82-03",
+        "S82-04",
+        "S51-04"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C1-08",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "HTML lines10–39,120–129; file MD5 12d0e76e4838d6f8526c76984abf557f (repository metadata, not locally verified)",
+          "access": "catalogue_read_file_open_failed",
+          "finding": "Same S75-02, link8 failed; no original pages90–94 acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-09",
+          "url": "https://www.thuvienphatgiao.com/buddhistbook/detail/book-1030/Biography-of-Dharmasvamin.html",
+          "locator": "HTML lines48–54,80–90; MCB12010000002833",
+          "access": "catalogue_and_preface_text_read",
+          "finding": "Reproduces 1959 preface describing Tibetan manuscript photostat and translation; not target pages or fire duration. Catalogue lists113 pages; no edition reconciliation inferred.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-10",
+          "url": "https://vidyamandira.ac.in/pdfs/libDB/religion.pdf#page=13",
+          "locator": "PDF extracted lines414–422; entry132 accession4260; screenshot index12 failed",
+          "access": "catalogue_pdf_text_only",
+          "finding": "Specific physical-library retrieval lead, same 1959 translation lineage; copy availability and content unverified.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-11",
+          "url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf",
+          "locator": "Indexed 1864 College Press, 474 scan pages; archive.org/download/dli.granth.107639/107639.pdf",
+          "access": "indexed_catalogue_both_open_failed",
+          "finding": "Persian edition scan locator only; no pages147–148 inspected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-12",
+          "url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.331%29.pdf",
+          "locator": "Indexed 1864 College Press, 474 scan pages; archive.org/download/dli.granth.331/331.pdf",
+          "access": "indexed_catalogue_direct_open_failed",
+          "finding": "Same edition candidate, distinct scan not independent underlying work; original text inaccessible.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-13",
+          "url": "https://ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/rarebooks_196174216674_10151613788306675",
+          "locator": "Indexed 1864 Persian catalogue, RBSI item",
+          "access": "indexed_catalogue_only",
+          "finding": "Related to S82-03 editorial item; not evidence of months-long fire.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-14",
+          "url": "https://www.granthsanjeevani.com/jspui/handle/123456789/331?backquery=%5Betal%3D0&filter_field_1=subject&filter_type_1=equals&filter_value_1=History+of+Asia&order=asc&query=&rpp=50&searchWord=&sort_by=dc.date.accessioned_dt&start=200%5D",
+          "locator": "Indexed 1864 item 331",
+          "access": "indexed_direct_open_failed",
+          "finding": "Alternate acquisition lead, no content inspected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-15",
+          "url": "https://www.rarebooksocietyofindia.org/postDetail.php?id=196174216674_10152537509241675",
+          "locator": "Indexed repeated editorial description",
+          "access": "indexed_only",
+          "finding": "Same editorial wording as S82-03; not independent confirmation or earliest origin. Preserve C82-01.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C1-16",
+          "url": "https://zenodo.org/record/1213643/files/Dharmasvamin%20OCR.pdf#page=25",
+          "locator": "Indexed printed xx introduction cites pp90,94",
+          "access": "indexed_direct_open_failed",
+          "finding": "Earlier introduction excerpt indicates continued teaching at time of visit; not target pages or duration; same translation work S18-08.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S46-01|S99C1-08",
+        "S75-02|S99C1-08",
+        "S18-08|S99C1-16"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancy_candidates_since_v80/0",
+        "v9.0/correction_actions_since_v80/1"
+      ],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A21-15",
+      "version": "9.9C.2",
+      "overlay_path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "overlay_blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Election-date secondary classification, not current membership or official religion-wise tally; no individual identity roster independently checked.",
+      "candidate_finding": "Official seat denominator 543 and Gazette schedule schema confirmed; 24 source-reported seat count, party vectors disagree. No independently reconstructed religion count; no current membership claim.",
+      "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "canonical_source_ids": [
+        "S63-04",
+        "S63-05",
+        "S21-13",
+        "S21-14"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C2-01",
+          "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page27.html",
+          "locator": "HTML lines36–73",
+          "access": "official HTML read",
+          "finding": "543 constituencies including uncontested Surat; official seat denominator, not religious classification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-02",
+          "url": "https://elections24.eci.gov.in/docs/50qq4HbUXP.pdf#page=23",
+          "locator": "Printed p23, PDF index22 image checked, extracted lines759–773",
+          "access": "official PDF selected image/text",
+          "finding": "Section73 notice and schedule fields constituency, elected member, party; no religion field. Not exhaustive row audit.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-03",
+          "url": "https://egazette.gov.in/WriteReadData/2024/254573.pdf#page=38",
+          "locator": "Printed p38 lines1534–1557; screenshot index37 failed",
+          "access": "official PDF text",
+          "finding": "Same notification as preceding record, last serial543. No second independent evidence or religious identity inference.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-04",
+          "url": "https://prsindia.org/files/parliament/vital_stats/Profile-18th_LS.pdf#page=1",
+          "locator": "p1 index0 visually checked; lines4,48–50,88–92",
+          "access": "PDF image/text",
+          "finding": "543 constituency results declared; one person elected in two constituencies, so denominator is seats not unique persons; correction dated June7 retained. No religious count.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-05",
+          "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+          "locator": "HTML lines13–24",
+          "access": "body read; repeat",
+          "finding": "24 reported, party vector INC9 TMC5 SP4 IUML2 NC1 AIMIM1 independent2; 82 candidates from 11 major parties, not all candidates.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-06",
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "HTML lines49–68, archive links14,15",
+          "access": "body read; repeat",
+          "finding": "Reports 110 claim and rejects using 24; cites own June5 article, Indian Express and ABP; 76 candidates reported, differs from own underlying report. Archive pointers visible, not opened; no raw posts copied.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-07",
+          "url": "https://www.thequint.com/elections/muslim-winners-lok-sabha-elections-2024-congress-samajwadi-party-trinamool",
+          "locator": "HTML lines48–65,67–127",
+          "access": "body read",
+          "finding": "24 listed, INC7 TMC5 SP4 IUML3 NC2 AIMIM1 independent2; 78 candidates reported. Source-attributed classifications only; no individual religion records stored.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-08",
+          "url": "https://news.abplive.com/elections/muslim-mps-lok-sabha-2024-yusuf-pathan-iqra-choudhary-asaduddin-owaisi-1693508",
+          "locator": "HTML lines95–105,111–153",
+          "access": "body read",
+          "finding": "24 in current headline/body and list; indexed headline had 22, not immutable version. Same party vector as Quint June5; lineage independence unknown.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-09",
+          "url": "https://newschecker.in/election-watch/false-claim-of-110-muslim-mps-elected-to-lok-sabha-goes-viral",
+          "locator": "HTML lines45–66; archive link19",
+          "access": "body read",
+          "finding": "110 claim documented, cites Indian Express, ABP, Mint, Print; derivative evidence; archive link not opened.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-10",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines25–39; screenshot index1 failed",
+          "access": "PDF text; repeat",
+          "finding": "Prose 24/545 and 94 nominated candidates; preserve denominator and scope difference, no replacement of ECI 543 or historical series.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S21-14|S99C2-05",
+        "S63-04|S99C2-05",
+        "S21-16|S99C2-06",
+        "S63-05|S99C2-06",
+        "S21-13|S99C2-10",
+        "S63-06|S99C2-10",
+        "S99C2-10|S99C25-04",
+        "S99C2-05|S99C25-06"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/14"
+      ],
+      "overlay_discrepancy_keys": [
+        "9.9C.2/discrepancies/0",
+        "9.9C.2/discrepancies/1",
+        "9.9C.2/discrepancies/2"
+      ],
+      "discrepancy_candidate_links": [
+        {
+          "from": "9.9C.2/discrepancies/0",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        },
+        {
+          "from": "9.9C.2/discrepancies/1",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        },
+        {
+          "from": "9.9C.2/discrepancies/2",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        }
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A21-17",
+      "version": "9.9C.2",
+      "overlay_path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "overlay_blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Raw post and comments not accessed. Count not independently reconstructed; these outlets may share sources.",
+      "candidate_finding": "Fact-checks reject 110 using 24 source-reported count; explicit derivative citations and archive pointers found but archives not opened. No raw post/comment evidence.",
+      "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "canonical_source_ids": [
+        "S63-04",
+        "S63-05",
+        "S21-14",
+        "S21-16"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C2-01",
+          "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page27.html",
+          "locator": "HTML lines36–73",
+          "access": "official HTML read",
+          "finding": "543 constituencies including uncontested Surat; official seat denominator, not religious classification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-02",
+          "url": "https://elections24.eci.gov.in/docs/50qq4HbUXP.pdf#page=23",
+          "locator": "Printed p23, PDF index22 image checked, extracted lines759–773",
+          "access": "official PDF selected image/text",
+          "finding": "Section73 notice and schedule fields constituency, elected member, party; no religion field. Not exhaustive row audit.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-03",
+          "url": "https://egazette.gov.in/WriteReadData/2024/254573.pdf#page=38",
+          "locator": "Printed p38 lines1534–1557; screenshot index37 failed",
+          "access": "official PDF text",
+          "finding": "Same notification as preceding record, last serial543. No second independent evidence or religious identity inference.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-04",
+          "url": "https://prsindia.org/files/parliament/vital_stats/Profile-18th_LS.pdf#page=1",
+          "locator": "p1 index0 visually checked; lines4,48–50,88–92",
+          "access": "PDF image/text",
+          "finding": "543 constituency results declared; one person elected in two constituencies, so denominator is seats not unique persons; correction dated June7 retained. No religious count.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-05",
+          "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+          "locator": "HTML lines13–24",
+          "access": "body read; repeat",
+          "finding": "24 reported, party vector INC9 TMC5 SP4 IUML2 NC1 AIMIM1 independent2; 82 candidates from 11 major parties, not all candidates.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-06",
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "HTML lines49–68, archive links14,15",
+          "access": "body read; repeat",
+          "finding": "Reports 110 claim and rejects using 24; cites own June5 article, Indian Express and ABP; 76 candidates reported, differs from own underlying report. Archive pointers visible, not opened; no raw posts copied.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-07",
+          "url": "https://www.thequint.com/elections/muslim-winners-lok-sabha-elections-2024-congress-samajwadi-party-trinamool",
+          "locator": "HTML lines48–65,67–127",
+          "access": "body read",
+          "finding": "24 listed, INC7 TMC5 SP4 IUML3 NC2 AIMIM1 independent2; 78 candidates reported. Source-attributed classifications only; no individual religion records stored.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-08",
+          "url": "https://news.abplive.com/elections/muslim-mps-lok-sabha-2024-yusuf-pathan-iqra-choudhary-asaduddin-owaisi-1693508",
+          "locator": "HTML lines95–105,111–153",
+          "access": "body read",
+          "finding": "24 in current headline/body and list; indexed headline had 22, not immutable version. Same party vector as Quint June5; lineage independence unknown.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-09",
+          "url": "https://newschecker.in/election-watch/false-claim-of-110-muslim-mps-elected-to-lok-sabha-goes-viral",
+          "locator": "HTML lines45–66; archive link19",
+          "access": "body read",
+          "finding": "110 claim documented, cites Indian Express, ABP, Mint, Print; derivative evidence; archive link not opened.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-10",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines25–39; screenshot index1 failed",
+          "access": "PDF text; repeat",
+          "finding": "Prose 24/545 and 94 nominated candidates; preserve denominator and scope difference, no replacement of ECI 543 or historical series.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S21-14|S99C2-05",
+        "S63-04|S99C2-05",
+        "S21-16|S99C2-06",
+        "S63-05|S99C2-06",
+        "S21-13|S99C2-10",
+        "S63-06|S99C2-10",
+        "S99C2-10|S99C25-04",
+        "S99C2-05|S99C25-06"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/14"
+      ],
+      "overlay_discrepancy_keys": [
+        "9.9C.2/discrepancies/0",
+        "9.9C.2/discrepancies/1",
+        "9.9C.2/discrepancies/2"
+      ],
+      "discrepancy_candidate_links": [
+        {
+          "from": "9.9C.2/discrepancies/0",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        },
+        {
+          "from": "9.9C.2/discrepancies/1",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        },
+        {
+          "from": "9.9C.2/discrepancies/2",
+          "target_id": "C63-01",
+          "target_namespace": "canonical",
+          "target_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "identity": false
+        }
+      ],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A22-04",
+      "version": "9.9C.2",
+      "overlay_path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "overlay_blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original agenda, signed resolution, and direct 24 Aug article not acquired.",
+      "candidate_finding": "First-day speech report body and indexed postmeeting reports distinguish literal term omission from discussion of related issue. Original agenda, signed resolution and minutes missing; disputed agenda status retained.",
+      "required_next": "Acquire original dated agenda, adopted resolution, meeting minutes or official full text; distinguish premeeting discussion, first-day speeches, final wording and reported issue framing.",
+      "canonical_source_ids": [
+        "S22-08",
+        "S61-05",
+        "S61-06",
+        "S22-07"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C2-11",
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-on-official-agenda-of-bjps-up-unit-meet-today/",
+          "locator": "Indexed article first published Aug23 updated Aug24",
+          "access": "indexed repeat",
+          "finding": "Premeeting report attributes planned discussion; prior S61-05 body review retained, not fresh body read.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-12",
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+          "locator": "Indexed report and attributed state party chief denial",
+          "access": "indexed; direct and lite opens failed",
+          "finding": "Reported final omission and denial of agenda status; original document not acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-13",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+          "locator": "Indexed headline and statement",
+          "access": "indexed; direct open failed",
+          "finding": "Same S22-08 prior reviewed report; phrase omission not proof issue absent.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-14",
+          "url": "https://www.business-standard.com/article/pti-stories/bjp-drops-mention-of-love-jihad-from-resolution-114082400595_1.html",
+          "locator": "Indexed wire report",
+          "access": "indexed; direct open failed",
+          "finding": "Same PTI lineage as ET, not independent corroboration.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-15",
+          "url": "https://www.ndtv.com/india-news/bjp-accuses-akhilesh-yadav-government-of-promoting-love-jihad-in-up-652754",
+          "locator": "HTML lines254–284",
+          "access": "body read",
+          "finding": "Reports first-day speeches and accusations; not evidence allegations true or adopted resolution wording.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-16",
+          "url": "https://www.ndtv.com/india-news/love-jihad-is-now-part-of-bjps-uttar-pradesh-agenda-653044",
+          "locator": "Indexed 23:02 report",
+          "access": "indexed; direct open failed",
+          "finding": "Reports issue addressed without exact phrase; distinguishes substantive topic from literal wording.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-17",
+          "url": "https://timesofindia.indiatimes.com/india/love-jihad-not-in-up-bjps-agenda-but-dominates-panel-meet/articleshow/40860161.cms",
+          "locator": "Indexed article excerpt",
+          "access": "indexed; direct open failed",
+          "finding": "Reports exact term omitted but related allegations addressed; original resolution not acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C2-18",
+          "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+          "locator": "Indexed syndicated report",
+          "access": "indexed; direct open failed",
+          "finding": "Likely same Indian Express report; not independent original text.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S61-05|S99C2-11",
+        "S61-06|S99C2-12",
+        "S22-08|S99C2-13"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A22-07",
+      "version": "9.9C.3",
+      "overlay_path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "overlay_blob": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Multiple reports partly share police/FIR evidence; original footage, lab results and final case disposition not independently reviewed.",
+      "candidate_finding": "Raisen date and FIR chronology reinforced by article rechecks and additional reports, including contrary editorial framing and broadcaster response. One indexed year discrepancy; SP and programme locators recovered but inaccessible. No original clip, confirmed infection, transmission, motive, lab results or final case outcome.",
+      "required_next": "Retry only with lawful original footage/recording, authenticated FIR or non-identifying authoritative clinical clarification, and final case outcome. Resolve 2019/2020 discrepancy using original record; preserve broadcaster response.",
+      "canonical_source_ids": [
+        "S22-09",
+        "S52-05",
+        "S52-06"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C3-01",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML lines55,64–78",
+          "access": "body_recheck",
+          "finding": "Reports Feb16 2020 filming, Apr3 FIR, IPC269/270, police statement, family account explicitly unverified. Embedded FIR image and police video not independently inspected. Reuse S22-09.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-02",
+          "url": "https://www.newslaundry.com/2020/04/04/tv9-bharatvarsh-broadcasts-old-video-of-fruit-seller-as-corona-criminal-spreading-virus",
+          "locator": "HTML lines55–77,98–119",
+          "access": "body_recheck",
+          "finding": "Reports Feb16 date and same FIR, cites Quint for SP statement; original TikTok upload not found by publisher. TV9 editor says segment sought to correct viral misinformation and included police clarification; disputes characterization and intent. Preserve response, no intent adjudication. Reuse S52-05.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-03",
+          "url": "https://www.thequint.com/news/india/man-spitting-on-fruits-held-in-madhya-pradesh-raisen-viral-video-as-old-as-16-february",
+          "locator": "Article landing page recovered via Newslaundry link50; indexed AMP excerpt",
+          "access": "alternate_html_opened; indexed excerpt reviewed",
+          "finding": "Same work S52-06. Reported police interview says medical examination ongoing, coronavirus test conditional on medical advice. No laboratory result or final disposition.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-04",
+          "url": "https://thelogicalindian.com/fruit-vendor-spitting-fact-check-20465-2/",
+          "locator": "HTML lines62–99",
+          "access": "body_read",
+          "finding": "Reports same FIR date and Feb16 2020 filming, medical testing proposed, family explanation unverified. Same upstream police/complainant evidence; not independent proof of transmission.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-05",
+          "url": "https://www.opindia.com/2020/04/madhya-pradesh-muslim-fruit-vendor-lick-fruits-fir-registered-daughter-defends/",
+          "locator": "HTML lines276–297",
+          "access": "body_read",
+          "finding": "Reports same Feb16 incident and Apr3 FIR, also alleges deliberate contamination and includes family counter-explanation. Editorial intent framing not established by reported FIR. Distinguish deliberate handling from infection or intent to transmit.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-06",
+          "url": "https://thelokniti.com/news/raisen-news-fact-check-of-fruitseller-who-sold-fruits-by-spitting-over-them/",
+          "locator": "Indexed excerpt says Feb16 2019 and one year old",
+          "access": "indexed_direct_open_failed",
+          "finding": "Date discrepancy with 2020 reports; source body unavailable, no correction assumed.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-07",
+          "url": "https://player.vimeo.com/video/403798628?app_id=122963&dnt=1",
+          "locator": "Alt News line76 link27",
+          "access": "direct_open_failed",
+          "finding": "Original-statement locator from secondary publisher, no playback or independent transcript.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-08",
+          "url": "https://www.youtube.com/watch?v=1i_F3qjIYeU",
+          "locator": "Newslaundry line62 link25",
+          "access": "direct_open_failed",
+          "finding": "Programme locator only; no full programme, timestamp or correction history inspected.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S22-09|S99C3-01",
+        "S52-05|S99C3-02",
+        "S99C25-10|S99C3-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.3/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A22-08",
+      "version": "9.9C.3",
+      "overlay_path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "overlay_blob": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "No independent original FIR or final adjudication; no hygiene clearance implied.",
+      "candidate_finding": "Bijnor police and FIR reported accounts distinguish handwashing water from urine allegation; earlier local headline and two direct police-post locators found but inaccessible. No laboratory evidence, original FIR authentication, current case outcome or blanket food safety finding.",
+      "required_next": "Acquire official dated police statements, redacted/authenticated FIR and final court disposition if publicly available; distinguish custody/quarantine from diagnosis or guilt.",
+      "canonical_source_ids": [
+        "S22-11"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C3-09",
+          "url": "https://www.altnews.in/video-shared-with-false-claim-that-muslim-fruit-seller-caught-contaminating-bananas-with-his-urine-in-bijnor-up/",
+          "locator": "HTML lines84–105,111–114",
+          "access": "body_recheck",
+          "finding": "Reports police response, FIR account and complainant contact distinguish handwashing water from urine allegation; custody, bail and quarantine reported at time, no final adjudication or hygiene clearance. Original FIR image not independently inspected. Reuse S22-11.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-10",
+          "url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653",
+          "locator": "Indexed title/date April21 22:03 IST",
+          "access": "indexed_direct_open_failed",
+          "finding": "Earlier local report describes dirty water; no underlying body or police record acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-11",
+          "url": "https://twitter.com/bijnorpolice/status/1252862805838979073",
+          "locator": "Alt News lines102–104 link29",
+          "access": "direct_open_failed",
+          "finding": "Embedded text reports investigation and quarantine; no direct police-post authentication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-12",
+          "url": "https://twitter.com/bijnorpolice/status/1252824855897989133",
+          "locator": "Alt News line100 link28",
+          "access": "direct_open_failed",
+          "finding": "Reported case registration/arrest; not court judgment or proof of alleged urine contamination.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-13",
+          "url": "https://hindi.newsclick.in/video-shared-with-false-claim-that-muslim-fruit-seller-caught-contaminating-bananas-with-his-urine-in-bijnor-up",
+          "locator": "Indexed same author/date and FIR account",
+          "access": "indexed_direct_open_failed",
+          "finding": "Derivative/republication candidate of Alt News; not independent corroboration.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-14",
+          "url": "https://news.abplive.com/tv-show/sachchai-ka-sensex/did-a-man-try-to-sell-bananas-after-sprinkling-urine-over-it-sacchai-ka-sensex-24042020-1205150",
+          "locator": "Indexed programme title and opening excerpt",
+          "access": "indexed_direct_open_failed",
+          "finding": "Related programme locator, verdict/full playback not recovered; not new corroboration.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S22-11|S99C3-09"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A22-09",
+      "version": "9.9C.3",
+      "overlay_path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "overlay_blob": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "No independent playback, frame match, exact upload timestamp or identification; do not claim original video acquisition.",
+      "candidate_finding": "Two earlier YouTube upload locators traced and Dailymotion metadata rechecked; reported May/June 2015 dates, actual upload timestamp and frame comparison not acquired. Original filming location, identities and staging unverified. No pandemic transmission established.",
+      "required_next": "Acquire accessible original upload metadata and lawful playback/frame-match with reported 2020 clip, verify date and context; no identity inference from appearance, names or captions.",
+      "canonical_source_ids": [
+        "S22-12",
+        "S52-07"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C3-15",
+          "url": "https://www.altnews.in/2015-video-where-barber-is-massaging-his-customers-face-with-his-own-saliva-shared-to-falsely-target-muslim-community/",
+          "locator": "HTML lines62–85",
+          "access": "body_recheck",
+          "finding": "Reports May30 and June6 2015 YouTube uploads; publisher could not establish original context; reports Feb6 2020 caption. No direct archived claim, original production context or identity verified. Reuse S22-12.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-16",
+          "url": "https://www.dailymotion.com/video/x2q97i7",
+          "locator": "HTML lines16–36",
+          "access": "landing_metadata_recheck",
+          "finding": "Title includes 2015, relative age 11 years, category Fun. Same S52-07. No exact timestamp or playback/frame match; title/genre not proof of staged act.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-17",
+          "url": "https://www.youtube.com/watch?v=bbZiJ-CCfMs",
+          "locator": "Alt News line80 link20; returned title and footer only",
+          "access": "title_only",
+          "finding": "Direct landing title recovered, no publish date, uploader or playback independently confirmed. June6 2015 source-attributed.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-18",
+          "url": "https://www.youtube.com/watch?v=f--FP-scVxY",
+          "locator": "Alt News line82 link21",
+          "access": "direct_open_failed",
+          "finding": "May30 2015 source-attributed, not authenticated.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C3-19",
+          "url": "https://api.dailymotion.com/video/x2q97i7?fields=id,title,created_time,publish_date",
+          "locator": "Requested public metadata for same x2q97i7",
+          "access": "direct_open_failed",
+          "finding": "No timestamp data acquired, no access bypass, no new media work.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S22-12|S99C3-15",
+        "S52-07|S99C3-16"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "eight_unique": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true
+  },
+  "counts": {
+    "overlays": 3,
+    "assessed": 8,
+    "remaining_revisits": 122,
+    "remaining_overlays": 41,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Canonical discrepancy context keys are exact ID endpoint or overlay-wide retained-ID matches, not exhaustive semantic discrepancy linkage or identity.",
+    "Source scopes and prior checks are historical records, not fresh source verification. No independent approval or original research performed.",
+    "Global original research and release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.2 — C.4–6, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open."
+}

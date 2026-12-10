@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095F.1 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F1_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F1_Eligibility_Register.json): C.1–3, 3/3 original overlay hashes matched, 8/130 answer revisits assessed; 11/11 aggregate and 56/56 per-answer checks passed. Zero promotions or independent approvals; candidate statuses retained. 122 revisits across 41 overlays remain. Next CP-095F.2 — C.4–6, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## CP-095E.10 cross-register discrepancy coverage closure — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095E10_Discrepancy_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095E10_Discrepancy_Closure_Register.json): 9/9 audit batches, 44/44 original overlays reopened and hash-matched, 530/530 source scope records, 130/130 distinct canonical queue answer revisits; 27 canonical inventory rows and 44 explicit overlay entries preserved separately. 352/352 per-overlay check results and 35/35 aggregate checks passed. 5 prior row links, 4 prior context links and one new structural link to canonical publication-date scope correction; no identity merges, factual resolutions or canonical edits. Structural coverage closed, not factual or eligibility closure. Next CP-095F eligibility review.
