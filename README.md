@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095D.2a declared source relationships — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D2a_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2a_Declared_Relationship_Register.json): original C.1–10, 10/10 register hashes matched, 149 source records, 80 field-specific declarations (59 canonical exact, one prior overlay exact, 20 related canonical), 65 unique directed source pairs; zero invalid targets, omitted exact declarations, duplicate same-field declarations or locator conflicts. 15/15 executed structural checks passed. Of 20 related declarations, 15 exact locator overlaps and five distinct-locator relationships pending semantic adjudication. 116 additional locator entries relative to D.1 pair endpoints; no external content recheck. Next CP-095D.2b C.11–20.
+- All 130 canonical needs and original gates retained.
+
 ## CP-095D.1 candidate lineage aggregation — 10 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095D1_Lineage_Aggregation_Audit.md) and [register](docs/PRAMAAN360_CP095D1_Lineage_Aggregation_Register.json): nine integrity registers aggregated; 44 overlays, 530 candidate sources, 567 direct references, 342 unique URL candidate pairs, 176 strict/186 broader-inclusive graph components; 171 canonical related-source edges checked for endpoints and exact duplicates. 15/15 structural checks passed. No semantic equivalence or canonical promotion. Only 295/530 overlay IDs have observed locators in aggregate inputs; original overlay records remain authoritative for missing locators. Next CP-095D.2: bounded original overlay related-source field and target validation.
