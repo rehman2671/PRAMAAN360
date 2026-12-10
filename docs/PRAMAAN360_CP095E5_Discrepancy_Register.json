@@ -1,0 +1,1532 @@
+{
+  "checkpoint": "CP-095E.5",
+  "date": "2026-12-11",
+  "base_commit": "56f4d2b3ee804d6754318d89a7e8eb87c913c2ab",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "c82d5609d7d79fc711d2f52705645f2af20913f3",
+  "earlier_register_blobs": [
+    "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+    "ee3894a097301211ecf53d9f24a391a4b1a39a15",
+    "75cb513b9a4c2af71ea697eec3ad706f64ec3364"
+  ],
+  "scope": "C.21–25 explicit discrepancy field presence and structured context; compare canonical and prior E.1–4 issues",
+  "input_inventory": [
+    {
+      "version": "9.9C.21",
+      "path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "blob_sha": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "expected_blob": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "source_count": 9,
+      "expected_source_count": 9,
+      "discrepancy_field": "open_discrepancies",
+      "explicit_discrepancies": 0,
+      "field_inventory": [
+        "limitations"
+      ],
+      "finding_field": "revisits"
+    },
+    {
+      "version": "9.9C.22",
+      "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+      "blob_sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+      "expected_blob": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+      "source_count": 7,
+      "expected_source_count": 7,
+      "discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "field_inventory": [
+        "methodology_tests",
+        "limitations"
+      ],
+      "finding_field": "revisits"
+    },
+    {
+      "version": "9.9C.23",
+      "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+      "blob_sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+      "expected_blob": "0c88234530b29e15b9f513661b496f9a097c7436",
+      "source_count": 8,
+      "expected_source_count": 8,
+      "discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "field_inventory": [
+        "methodology_tests",
+        "residual_url_screening",
+        "limitations"
+      ],
+      "finding_field": "revisits"
+    },
+    {
+      "version": "9.9C.24",
+      "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+      "blob_sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+      "expected_blob": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+      "source_count": 10,
+      "expected_source_count": 10,
+      "discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "field_inventory": [
+        "observations",
+        "methodology_tests",
+        "limitations"
+      ],
+      "finding_field": "revisits"
+    },
+    {
+      "version": "9.9C.25",
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "blob_sha": "a62031e497400e0980d0e17a60222a76234fb570",
+      "expected_blob": "a62031e497400e0980d0e17a60222a76234fb570",
+      "source_count": 11,
+      "expected_source_count": 11,
+      "discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "field_inventory": [
+        "observations",
+        "methodology_tests",
+        "residual_url_screening",
+        "limitations"
+      ],
+      "finding_field": "revisits"
+    }
+  ],
+  "counts": {
+    "overlay_registers": 5,
+    "overlay_sources": 45,
+    "overlay_revisits": 14,
+    "explicit_arrays_present": 1,
+    "explicit_arrays_absent": 4,
+    "overlay_discrepancies": 0,
+    "overlay_open": 0,
+    "overlay_scope_correction_candidates": 0,
+    "context_candidate_links": 3,
+    "new_resolutions": 0,
+    "historical_methodology_tests_retained": 46,
+    "cumulative_registers": 25,
+    "cumulative_sources": 357,
+    "cumulative_discrepancies": 34,
+    "cumulative_open": 33,
+    "cumulative_scope_correction_candidates": 1,
+    "remaining_overlays": 19
+  },
+  "overlay_rows": [],
+  "overlay_context": [
+    {
+      "version": "9.9C.21",
+      "path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+      "blob_sha": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "context_fields": {
+        "limitations": [
+          "Bounded acquisition only. Both exact HC orders, complete official later docket and both original manifesto editions unacquired. Two PDF screenshot failures (SCI and ProQuest); text only. Several direct opens failed; indexed findings marked. Same-work and different-edition distinctions preserved. Exact/normalized URL comparison against 718 canonical and 312 C.1–20 source records (149 + 163 separately screened; no prior overlay matches); not exhaustive semantic deduplication. Canonical master authority/counts and selected gate passages inspected, not a full inherited master reread. No independent approval, canonical merge, raw social import, app tests or release gate waiver."
+        ]
+      },
+      "discrepancy_field": "open_discrepancies",
+      "explicit_discrepancy_array": [],
+      "finding_field": "revisits",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A39-17",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C21-01",
+            "S99C21-02",
+            "S99C21-03",
+            "S99C21-04"
+          ],
+          "finding": "Later official advance listing located; same-work 8 Nov proceedings rechecked via index. No exact 12/20 Sep HC orders, authoritative subsequent disposition or quantified infiltration established.",
+          "limitation": "Original HC orders and official complete subsequent docket unavailable; listing cannot establish merits.",
+          "next": "Obtain W.P.(PIL)6547/2022 orders 12/20 Sep and subsequent SCI orders/affidavits.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A40-02",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C21-05",
+            "S99C21-06",
+            "S99C21-07",
+            "S99C21-08",
+            "S99C21-09"
+          ],
+          "finding": "Catalogue leads and editorial footnote obtained; different later editions excluded. Smith indexed passage remains attributed secondary evidence; neither original manifesto acquired.",
+          "limitation": "Original editions and exact citizenship clauses not authenticated; catalogue and editorial note are not original manifesto.",
+          "next": "Acquire authenticated 1951 and 1957 manifesto scans, exact pages and complete citizenship clauses.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C21-01",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior findings retained; no fresh body confirmation."
+        },
+        {
+          "id": "S99C21-02",
+          "url": "https://www.casemine.com/judgement/in/6754e7485ab395614e16ac4d",
+          "locator": "Indexed text, p2 order; SLP(C) 25485/2024 with 25454/2024",
+          "access": "indexed_same_work",
+          "finding": "Reproduces notice and temporary nomination relief; same order as S78-04, not independent judicial evidence."
+        },
+        {
+          "id": "S99C21-03",
+          "url": "https://api.sci.gov.in/jonew/cl/advance/2025-07-16/M_J.pdf#page=123",
+          "locator": "PDF extracted lines7205–7206, items493/493.1; screenshot index122 failed",
+          "access": "official_pdf_text_only",
+          "finding": "Lists both connected SLPs; advance listing only, not hearing, final order or final case status."
+        },
+        {
+          "id": "S99C21-04",
+          "url": "https://casestatus.in/case/supreme-court/SCIN010487492024",
+          "locator": "Indexed history, 29 July 2026 update label; direct open failed",
+          "access": "indexed_only",
+          "finding": "Index reports pending and scheduling dates through 2 April 2025; not official docket or verified current status."
+        },
+        {
+          "id": "S99C21-05",
+          "url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+          "locator": "Indexed excerpt; direct find failed; prior pp461–462",
+          "access": "indexed_recheck",
+          "finding": "Reports 1951 accusations against Congress and 1957 equal citizenship with qualification. Preserve both clauses. Same work as S40-02/S64-09."
+        },
+        {
+          "id": "S99C21-06",
+          "url": "https://ci.nii.ac.jp/author/DA07448502?l=en",
+          "locator": "Indexed author catalogue; direct open failed",
+          "access": "indexed_catalogue",
+          "finding": "Lists 1951 working committee manifesto and 1957 election manifesto; not document text."
+        },
+        {
+          "id": "S99C21-07",
+          "url": "https://openlibrary.org/authors/OL12834734A/Akhil_Bharat_Hindu_Mahasabha",
+          "locator": "Indexed entry; direct open failed",
+          "access": "indexed_catalogue",
+          "finding": "Lists manifesto edition, not inspected copy or authenticated text."
+        },
+        {
+          "id": "S99C21-08",
+          "url": "https://nehruarchive.in/documents/an-all-out-war-on-communalism-30-september-1951-3nl4p6",
+          "locator": "HTML216–230, Selected Works second series vol16 part2 pp90–102, footnote2",
+          "access": "body_read",
+          "finding": "Editorial note dates manifesto to 13 Aug 1951 and describes Hindu Raj objective; note is not speech text or original manifesto and does not authenticate citizenship/appeasement passages."
+        },
+        {
+          "id": "S99C21-09",
+          "url": "https://pq-static-content.proquest.com/collateral/media2/documents/2804.pdf#page=54",
+          "locator": "Printed p42 items759–760, lines3257–3261; screenshot index53 failed",
+          "access": "catalogue_pdf_text_only",
+          "finding": "Different 1961 and 1966 manifesto editions; excluded as substitute for 1951/1957."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.22",
+      "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+      "blob_sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+      "context_fields": {
+        "methodology_tests": [
+          {
+            "id": "M22-01",
+            "answer_id": "KB016",
+            "description": "Same counts, A lower rate",
+            "passed": true,
+            "inputs": [
+              80,
+              800,
+              300,
+              600
+            ],
+            "expected": "A=10%, B=50%",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-02",
+            "answer_id": "KB016",
+            "description": "Same counts, A higher rate",
+            "passed": true,
+            "inputs": [
+              80,
+              100,
+              300,
+              1500
+            ],
+            "expected": "A=80%, B=20%",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-03",
+            "answer_id": "KB016",
+            "description": "Same counts, equal rates",
+            "passed": true,
+            "inputs": [
+              80,
+              400,
+              300,
+              1500
+            ],
+            "expected": "20% each",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-04",
+            "answer_id": "KB016",
+            "description": "Zero/missing/undersized denominator rejected",
+            "passed": true,
+            "inputs": [
+              0,
+              null,
+              79
+            ],
+            "expected": "null",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-05",
+            "answer_id": "A15-09",
+            "description": "Equal inventory, different inspection rates",
+            "passed": true,
+            "inputs": [
+              100,
+              100,
+              80,
+              20,
+              40,
+              10
+            ],
+            "expected": "80% vs 20% inspection; 50% both conditional action",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-06",
+            "answer_id": "A15-09",
+            "description": "Equal overall rates mask differing stage rates",
+            "passed": true,
+            "inputs": [
+              100,
+              100,
+              40,
+              80,
+              20,
+              20
+            ],
+            "expected": "20% each overall; 50% vs 25% conditional",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-07",
+            "answer_id": "A15-09",
+            "description": "Aggregate direction reverses within each stratum",
+            "passed": true,
+            "inputs": [
+              81,
+              100,
+              19,
+              20,
+              1,
+              20,
+              9,
+              100
+            ],
+            "expected": "A lower each stratum; pooled A higher",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-08",
+            "answer_id": "A16-04",
+            "description": "No overlap synthetic",
+            "passed": true,
+            "inputs": [
+              604,
+              261,
+              0
+            ],
+            "expected": "865",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-09",
+            "answer_id": "A16-04",
+            "description": "Complete overlap synthetic",
+            "passed": true,
+            "inputs": [
+              604,
+              261,
+              261
+            ],
+            "expected": "604",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-10",
+            "answer_id": "A16-04",
+            "description": "Partial overlap synthetic",
+            "passed": true,
+            "inputs": [
+              604,
+              261,
+              100
+            ],
+            "expected": "765",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-11",
+            "answer_id": "A16-04",
+            "description": "Unknown/invalid overlap not imputed",
+            "passed": true,
+            "inputs": [
+              null,
+              262
+            ],
+            "expected": "null",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M22-12",
+            "answer_id": "A16-04",
+            "description": "Reported geographic split arithmetic",
+            "passed": true,
+            "inputs": [
+              318,
+              286
+            ],
+            "expected": "604; arithmetic only, not source authentication",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          }
+        ],
+        "limitations": [
+          "Canonical master authority/counts inspected, not full inherited master reread. Three PDF screenshots failed; extracted text only. Three LiveLaw full bodies paywalled; headline/lede and indexed excerpts only. No complete original affidavits or property-level registers; current legal effect not established. Canonical exact/normalized URL screening only, prior overlay cross-screen deferred; no new canonical source or independent approval. Numerical checks executed in isolated JS, not product implementation tests or empirical observations. No raw social media, deployment, publication or freeze."
+        ]
+      },
+      "discrepancy_field": null,
+      "explicit_discrepancy_array": null,
+      "finding_field": "revisits",
+      "finding_scope_refs": [
+        {
+          "answer_id": "KB016",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C22-01"
+          ],
+          "finding": "Original 80,300,80%,20% examples are hypothetical. Counterexamples show same counts permit lower/higher/equal rates; historical 2011 state submissions give no religious breakdown. Need unique property IDs, matched eligibility and exposure, inspection cohort, comparable authority/time and missingness.",
+          "limitation": "No source-backed empirical finding. Need matched property inventories, unique units, eligibility and enforcement cohort.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A15-09",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C22-02",
+            "S99C22-03"
+          ],
+          "finding": "Neutral public-road directions cannot establish equal practice. Stage-specific counterexamples and stratification reversal tested; selected Amnesty cases cannot establish statewide comparative rate. Record inventory, eligibility and inspection, notice, action, relocation, regularisation, appeal and remedy; assess confounding and differential identification. Neither disparity nor parity alone establishes motive.",
+          "limitation": "No matched enforcement denominators or causal estimate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A16-04",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C22-04",
+            "S99C22-05",
+            "S99C22-06",
+            "S99C22-07"
+          ],
+          "finding": "Reported 604 and 261 removals have unresolved period/record overlap; 458 notices and other outcomes cannot be added. Earlier HC order explicitly identifies mixed contemplated/completed categories. Conditional union arithmetic tested; no actual union estimate. Original dated affidavits, annexures, orders, unique identifiers and disposition histories required.",
+          "limitation": "Original affidavits and orders not obtained; later coverage overlap unknown.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C22-01",
+          "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf#page=5",
+          "locator": "Header lines4–24; printed p7 lines233–236; p8 lines240–242; screenshot index7 failed",
+          "access": "official_order_text_only",
+          "finding": "Court records state affidavit 5 May 2011: 45,152 identified, 47 removed, 26 relocated, 27,345 decisions to regularise. Original affidavit and religious breakdown not acquired; historical state submissions, not current counts."
+        },
+        {
+          "id": "S99C22-02",
+          "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=9675",
+          "locator": "Printed pp79–80, lines2469–2529; screenshot index79 failed",
+          "access": "official_order_text_recheck",
+          "finding": "Reproduces Lav Kush 3 June 2016 directions, distinguishes public road structures built from 1 Jan 2011 and before that date. Not implementation evidence; current legal effect not audited."
+        },
+        {
+          "id": "S99C22-03",
+          "url": "https://www.amnesty.org/en/latest/news/2024/02/india-authorities-must-immediately-stop-unjust-targeted-demolition-of-muslim-properties/",
+          "locator": "HTML94–103",
+          "access": "body_recheck",
+          "finding": "Selected April–June 2022 cases in five jurisdictions; 63 of 128 documented demolitions detailed investigation. Not statewide religious-structure risk cohort."
+        },
+        {
+          "id": "S99C22-04",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-604-unauthorized-religious-structures-removed-public-places-271777",
+          "locator": "HTML202–226; indexed extract quotes 1 Oct order",
+          "access": "headline_lede_and_index_only",
+          "finding": "604 removals reported 1 July–10 Sep 2024; indexed split 318 district and 286 municipal corporation. Full article paywalled; underlying order not obtained."
+        },
+        {
+          "id": "S99C22-05",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+          "locator": "HTML186–196; indexed extract",
+          "access": "headline_lede_and_index_only",
+          "finding": "458 notices; 11 Feb affidavit and 19 Apr 2024 guidelines referenced in index. Notices not removals. Full article paywalled."
+        },
+        {
+          "id": "S99C22-06",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+          "locator": "HTML186–196; indexed extract references affidavit 22 July 2025",
+          "access": "headline_lede_and_index_only",
+          "finding": "261 removals, 28 relocations, 98 regularisations; full article paywalled, precise coverage and overlap unresolved."
+        },
+        {
+          "id": "S99C22-07",
+          "url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+          "locator": "Printed pp2–3, lines40–50; screenshot index2 failed",
+          "access": "court_order_reproduction_text_only",
+          "finding": "Court notes affidavit dated 9 Jan 2023 annexure A mixes actions contemplated and taken in column 5; 23.33% not safe as completed removal percentage. Earlier period, not 2024–25 removal overlap proof."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.23",
+      "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+      "blob_sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+      "context_fields": {
+        "methodology_tests": [
+          {
+            "id": "M23-01",
+            "answer_id": "A18-05",
+            "description": "Coexistence of protection and destruction orders",
+            "passed": true,
+            "expected": "Both retained; no cancellation",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-02",
+            "answer_id": "A18-05",
+            "description": "Order cannot be substituted for implementation",
+            "passed": true,
+            "expected": "No completed event inferred",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-03",
+            "answer_id": "A18-05",
+            "description": "Different site or date cannot be matched",
+            "passed": true,
+            "expected": "Scope mismatch rejected",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-04",
+            "answer_id": "A18-08",
+            "description": "Ash does not uniquely identify actor",
+            "passed": true,
+            "expected": "Two compatible synthetic actors",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-05",
+            "answer_id": "A18-08",
+            "description": "Ash does not uniquely date event",
+            "passed": true,
+            "expected": "Two compatible synthetic dates",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-06",
+            "answer_id": "A18-08",
+            "description": "Ash does not uniquely determine duration",
+            "passed": true,
+            "expected": "Two compatible synthetic durations",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-07",
+            "answer_id": "A18-17",
+            "description": "Party resolution does not determine individual assent",
+            "passed": true,
+            "expected": "Assent and dissent compatible",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-08",
+            "answer_id": "A18-17",
+            "description": "Vote share not population share",
+            "passed": true,
+            "expected": "80% of votes vs 8% of population in synthetic model; other opinions unknown",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-09",
+            "answer_id": "A18-17",
+            "description": "Same seat share can accompany differing vote shares",
+            "passed": true,
+            "expected": "90% seats compatible with 55% or 80% votes in abstract model",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M23-10",
+            "answer_id": "A18-17",
+            "description": "Speech assurance does not entail practice",
+            "passed": true,
+            "expected": "Both implementation states compatible",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          }
+        ],
+        "residual_url_screening": {
+          "target": "9.9C.22",
+          "target_blob": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+          "prior_count": 321,
+          "coverage": "C.1–21 exact and normalized; C.1–20 no matches, C.21 matched as recorded",
+          "matches": [
+            {
+              "source_id": "S99C22-01",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-02",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-03",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-04",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-05",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-06",
+              "exact": [],
+              "normalized": []
+            },
+            {
+              "source_id": "S99C22-07",
+              "exact": [],
+              "normalized": []
+            }
+          ]
+        },
+        "limitations": [
+          "Bounded scope. Eaton cited original orders/chronicles not acquired; UCLA and Sankalia direct bodies unavailable, Sankalia indexed chapter locator only. ASI p20 extracted text, screenshot attempt index35 failed, exact PDF page index unconfirmed; photo2166 and full field records missing. Pakistan Assembly proceedings screenshot index8 failed, extracted text plus official HTML; same speech, not independent testimony. Lahore original signed record and exact adoption date unresolved; W01 official election/franchise and full causal reconstruction remain open. Canonical master authority/counts inspected, not full inherited reread. URL screening C.22 against 321 previous C.1–21 records and C.23 against 328 C.1–22 records, split C.1–10 (149), C.11–20 (163), and C.21/22 (9/7); exact/normalized only, no semantic deduplication or content hashing. Synthetic logical checks executed in isolated JS, not empirical observations or product tests. No new canonical facts, independent approval, raw social data, deployment, publication or freeze."
+        ]
+      },
+      "discrepancy_field": null,
+      "explicit_discrepancy_array": null,
+      "finding_field": "revisits",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A18-05",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C23-01",
+            "S99C23-02"
+          ],
+          "finding": "Independent action propositions coexist, including different dates and action types. Eaton pp71 and74 supply source-reported examples, not independently authenticated orders. Preserve restrictions alongside protection; no moral offset, universal rule, or motive inferred.",
+          "limitation": "No moral balancing or causal aggregation.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A18-08",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C23-03",
+            "S99C23-04"
+          ],
+          "finding": "Primary annual-report text now acquired at printed p20: eight occupation levels and multiple debris/ash layers at Monastery No.1. Author interprets fire/destruction and reoccupation. Material observation is not actor, date, duration, or library identification; page image, photo2166 and full stratigraphic records still missing. Do not substitute adjacent paving date for fire date.",
+          "limitation": "Underlying stratigraphic report not acquired.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A18-17",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C23-05",
+            "S99C23-06",
+            "S99C23-07",
+            "S99C23-08"
+          ],
+          "finding": "Resolution, negotiation statement, and later address have distinct actors, dates, genres and scopes. Official assembly speech transcript and proceedings located. Party claim does not establish all members' assent, eligible-voter preferences, whole-population preferences or individual culpability. Hansard para18 explicitly distinguishes adult franchise and provincial assembly mechanism. W01 original election/negotiation acquisition gaps retained.",
+          "limitation": "No comprehensive election/franchise, negotiation or individual action reconstruction.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C23-01",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "locator": "Printed pp70,71,74; PDF indexes0,1,4 visually inspected; p71 n9; p74 nn11–15",
+          "access": "secondary_publication_images_rechecked",
+          "finding": "Reports protection direction and restriction on new construction in Banaras 28 Feb 1659, and destruction orders at Banaras 1669 and Mathura 1670. Distinguish order from implementation, and Eaton's interpretation from established motive. n9 cites JASB 1911 pp689–690; n11–15 cite chronicles/translations and studies, not independently acquired."
+        },
+        {
+          "id": "S99C23-02",
+          "url": "https://southasia.ucla.edu/history-politics/mughals-and-medieval/aurangzeb/religious-policies/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "No fresh body verification; preserve prior indexed source S18-04."
+        },
+        {
+          "id": "S99C23-03",
+          "url": "https://indike.org/pramana/ins.science.sankalia-1934.c16",
+          "locator": "Direct open failed; search index identifies chapter X; prior c16.42–43",
+          "access": "indexed_locator_only",
+          "finding": "No fresh verification of exact passage. Earlier review cited ash/coal and ASI 1921–22 p20. Do not conflate transcription with primary field report."
+        },
+        {
+          "id": "S99C23-04",
+          "url": "https://ignca.gov.in/Asi_data/21747.pdf#page=8",
+          "locator": "Printed p19–20 extracted lines779–796; fragment is indexed entry, not target page; screenshot index35 failed",
+          "access": "primary_report_text_extracted",
+          "finding": "Page reports eight levels at Monastery No.1 and layers of ash, pottery and brick debris, interpreted as fire, destruction, abandonment and reoccupation. This is a conservation report with incidental excavation. Passage does not identify a library, specific perpetrator, disputed fire date or duration. Photo2166 cited but not obtained; do not date fire from tentative brick-paving date."
+        },
+        {
+          "id": "S99C23-05",
+          "url": "https://www.indiaofthepast.org/sites/indiaofthepast.org/files/pdf/1940s/lahore1940.pdf",
+          "locator": "PDF indexes0–1 visually inspected",
+          "access": "reproduction_images_rechecked",
+          "finding": "Party session resolution advocates independent states and constitutional minority safeguards; editorial date and original signed record not independently authenticated. Not evidence of universal personal assent."
+        },
+        {
+          "id": "S99C23-06",
+          "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+          "locator": "HTML16–24,49–70; paras2–6,15,18–19",
+          "access": "official_transcript_rechecked",
+          "finding": "Mission describes failed negotiations, proposes Union and provincial grouping, explicitly distinguishes adult franchise from use of provincial assemblies as electing bodies. Mission's assessment is attributed, not a survey or complete causal history."
+        },
+        {
+          "id": "S99C23-07",
+          "url": "https://na.gov.pk/en/content.php?id=74",
+          "locator": "HTML212–234, especially223–233",
+          "access": "official_transcript_body_read",
+          "finding": "Speaker defends division, acknowledges dissent on both sides and sets out equal citizenship and religious freedom. Statement not proof of implementation or collective assent. Same speech as S18-16."
+        },
+        {
+          "id": "S99C23-08",
+          "url": "https://www.na.gov.pk/uploads/documents/1434523779_849.pdf#page=8",
+          "locator": "Extracted lines156–183,259–265; screenshot index8 failed",
+          "access": "official_proceedings_text_only",
+          "finding": "Same speech as official HTML and S18-16; later flag debate distinguishes policy assurance from practice. Do not count as independent speech/event or implementation evidence."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.24",
+      "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+      "blob_sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+      "context_fields": {
+        "observations": {
+          "bbs_hindu_enumerated": [
+            {
+              "year": 1974,
+              "count": 9673048,
+              "total": 71479071,
+              "share_pct": 13.532699662534785,
+              "basis": "enumerated"
+            },
+            {
+              "year": 1981,
+              "count": 10570245,
+              "total": 87119965,
+              "share_pct": 12.1329766374447,
+              "basis": "enumerated"
+            },
+            {
+              "year": 1991,
+              "count": 11178866,
+              "total": 106314992,
+              "share_pct": 10.514853822309464,
+              "basis": "enumerated"
+            },
+            {
+              "year": 2001,
+              "count": 11608268,
+              "total": 124355263,
+              "share_pct": 9.33476213226295,
+              "basis": "enumerated"
+            },
+            {
+              "year": 2011,
+              "count": 12299940,
+              "total": 144043697,
+              "share_pct": 8.53903381832806,
+              "basis": "enumerated"
+            },
+            {
+              "year": 2022,
+              "count": 13144204,
+              "total": 165158616,
+              "share_pct": 7.95853363169379,
+              "basis": "enumerated"
+            }
+          ],
+          "housing": {
+            "fieldwork": "summer 2015 roughly two months",
+            "publication": "2016-05",
+            "listings": 171,
+            "queries": 681,
+            "uc_callback_rounded": 0.35,
+            "muslim_callback_rounded": 0.22,
+            "delta_pp": 13,
+            "source_id": "S99C24-06",
+            "trend": null
+          },
+          "commission": {
+            "notification": "S.O.1818(E)",
+            "date": "2026-04-09",
+            "deadline": "2026-06-10",
+            "report_submission": null,
+            "eligibility_change_from_extension": false,
+            "source_id": "S99C24-03"
+          }
+        },
+        "methodology_tests": [
+          {
+            "id": "M24-01",
+            "answer_id": "A19-05",
+            "description": "Appointment not sufficient to infer amendment",
+            "passed": true,
+            "expected": "two synthetic worlds",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-02",
+            "answer_id": "A19-05",
+            "description": "Extension deadline not submission",
+            "passed": true,
+            "expected": "submission undetermined",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-03",
+            "answer_id": "A19-16",
+            "description": "Publication and fieldwork year differ",
+            "passed": true,
+            "expected": "source-reported 2016 vs 2015",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-04",
+            "answer_id": "A19-16",
+            "description": "Query block arithmetic",
+            "passed": true,
+            "expected": "681, three fewer than 684",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-05",
+            "answer_id": "A19-16",
+            "description": "Callback gap",
+            "passed": true,
+            "expected": "13 pp; rounded published values",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-06",
+            "answer_id": "A19-16",
+            "description": "One post-period estimate compatible with opposing trends",
+            "passed": true,
+            "expected": "worsening, stable, improving",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-07",
+            "answer_id": "A20-06",
+            "description": "Growing absolute count falling share",
+            "passed": true,
+            "expected": "BBS enumerated endpoints",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-08",
+            "answer_id": "A20-06",
+            "description": "Distinct mechanisms same final population",
+            "passed": true,
+            "expected": "120 in both synthetic cases; migration motive unknown",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-09",
+            "answer_id": "A20-06",
+            "description": "Stable share compatible with population loss",
+            "passed": true,
+            "expected": "10% both; count falls 20%",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-10",
+            "answer_id": "A20-06",
+            "description": "Zero denominator rejected",
+            "passed": true,
+            "expected": "null",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-11",
+            "answer_id": "A20-06",
+            "description": "2022 religion count sum matches enumerated national total",
+            "passed": true,
+            "expected": "165158616",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M24-12",
+            "answer_id": "A20-06",
+            "description": "Adjusted and enumerated denominators differ",
+            "passed": true,
+            "expected": "no silent substitution",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          }
+        ],
+        "limitations": [
+          "Bounded scope. Final commission report, later operative legal instruments and complete docket not acquired; no assertion of current individual eligibility. Direct ministry listing and prior BBS copy failed; alternate copies text only. Seven screenshot attempts failed (ministry and gazette extension, order compilation, working paper, UN methods, BBS twice); Article341 image checked. Housing experiment not replicated, no matched pre-period. BBS national series not a complete causal decomposition, historical classification and coverage comparability open. Canonical master authority/counts inspected, not full inherited reread. Canonical URL exact/normalized and fragment-stripped candidate screening only; C.24 prior-overlay screening deferred to C.25. Same-work sources not independent; no content hashes. Tests isolated JS, not app tests or observed incidents. No canonical merge, independent approval, raw social data, deployment, publication or freeze."
+        ]
+      },
+      "discrepancy_field": null,
+      "explicit_discrepancy_array": null,
+      "finding_field": "revisits",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A19-05",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C24-01",
+            "S99C24-02",
+            "S99C24-03",
+            "S99C24-04",
+            "S99C24-05"
+          ],
+          "finding": "Gazette extension recovered, including notification numbers and dates. Article341 image inspected; amended order para3 text recovered. Appointment, tenure, report, recommendation, amendment, judicial ruling and implementation are distinct. Final report and subsequent operative legal action not acquired. No assertion of current individual eligibility.",
+          "limitation": "Actual commission report, extension and subsequent action not reviewed.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A19-16",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C24-06",
+            "S99C24-07"
+          ],
+          "finding": "2016 publication uses summer2015 convenience sample; methods give 171 listings, 681 queries, one incomplete block, and randomized order. Introduction 170 vs methods 171 is a scope clarification (170 complete/three categories, 171 total); no publisher correction claimed. Rounded callback gap 13pp. Single post-period estimate does not identify change or government effect; earlier audit differs in modality. Preserve observed sample evidence.",
+          "limitation": "No repeated matched experiments or causal government effect estimated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A20-06",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C24-08",
+            "S99C24-09",
+            "S99C24-10"
+          ],
+          "finding": "BBS alternate report gives counts and enumerated denominators; shares derived separately, never divide by adjusted total. Absolute count increases while share falls. UN balancing equation supports component separation; group switching, classification and coverage also require evidence. No causal decomposition, persecution rate or absence inference.",
+          "limitation": "No causal decomposition or migration/violence prevalence estimated; compare like-for-like categories.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C24-01",
+          "url": "https://socialjustice.gov.in/common/76750",
+          "locator": "Indexed entries S.O.4742(E), 1818(E); direct open failed",
+          "access": "indexed_only",
+          "finding": "Listing corroborates locator, not report or operative eligibility."
+        },
+        {
+          "id": "S99C24-02",
+          "url": "https://socialjustice.gov.in/public/ckeditor/upload/98131776232696.pdf#page=2",
+          "locator": "p2 lines50–59; screenshot index1 failed",
+          "access": "official_text_only",
+          "finding": "Extension 11 Apr–10 Jun 2026. Same instrument as gazette copy."
+        },
+        {
+          "id": "S99C24-03",
+          "url": "https://egazette.gov.in/WriteReadData/2026/271693.pdf#page=2",
+          "locator": "p2 lines50–78; screenshot index1 failed",
+          "access": "official_text_only",
+          "finding": "2022 constitution, original 10 Oct 2024 deadline, extensions to 10 Oct 2025, 10 Apr 2026, 10 Jun 2026. Notification extends inquiry only; actual submission unknown."
+        },
+        {
+          "id": "S99C24-04",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=457",
+          "locator": "Printed p200, PDF index456 image checked; clauses1–2",
+          "access": "official_image_checked",
+          "finding": "Article341 distinguishes original notification and Parliamentary law for subsequent inclusion/exclusion."
+        },
+        {
+          "id": "S99C24-05",
+          "url": "https://socialjustice.gov.in/writereaddata/UploadFile/scorder1950.pdf#page=1",
+          "locator": "Printed p149 para2–3 and notes4–5; screenshot index0 failed",
+          "access": "official_text_only",
+          "finding": "Compilation records Hindu/Sikh/Buddhist restriction and 1956/1990 amendments; not proof of current complete eligibility or subsequent docket."
+        },
+        {
+          "id": "S99C24-06",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Sections5.1–5.3 lines143–174, section7 lines265–273, table2 lines412–426; screenshot index11 failed",
+          "access": "publisher_pdf_text_only",
+          "finding": "Summer2015 roughly two months; 171 convenience listings; 681 queries, 170 UC/SC/M each and 171 OBC. Introduction says 170 properties; methods clarify 171 with one incomplete block. No matched earlier wave. Different earlier audit techniques acknowledged. Preserve source wording, no replication."
+        },
+        {
+          "id": "S99C24-07",
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "locator": "HTML lines8–9,22–30",
+          "access": "publisher_body_read",
+          "finding": "Rounded probability 0.35 vs 0.22; 13 percentage-point difference. Same work, not independent replication or trend."
+        },
+        {
+          "id": "S99C24-08",
+          "url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Preserve S53-01; alternate copy below."
+        },
+        {
+          "id": "S99C24-09",
+          "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs-sitakunda-chittagong/2024/12/a7b9587178dd47d484db00f951f17622.pdf#page=26",
+          "locator": "Key indicators item03 enumerated lines666–668; item05 adjusted 725–726; item10 pxxii lines748–753; screenshot index25 failed (first attempt using search ref also failed)",
+          "access": "official_report_text_only",
+          "finding": "Historical counts for 1974–2022; enumerated vs adjusted totals separate. Same report lineage S20-04/S53-01, not independent dataset. No attribution of causes."
+        },
+        {
+          "id": "S99C24-10",
+          "url": "https://desapublications.un.org/file/657/download#page=5",
+          "locator": "Section2.1 lines73–104; screenshot index4 failed",
+          "access": "methodology_text_only",
+          "finding": "Population balancing equation, births/deaths and migration; group classification, switching and coverage are additional analyst cautions, not a quoted UN model for religious groups."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.25",
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "blob_sha": "a62031e497400e0980d0e17a60222a76234fb570",
+      "context_fields": {
+        "observations": {
+          "prison": {
+            "date": "2024-12-31",
+            "total": 368883,
+            "classified": 337360,
+            "missing": 31523,
+            "missing_pct": 8.545527985838328,
+            "source_id": "S99C25-01",
+            "missingness_caution": "Maharashtra breakdown not supplied; no crime propensity inferred"
+          },
+          "representation": {
+            "india_forum": [
+              23,
+              26
+            ],
+            "news_minute": [
+              22,
+              27
+            ],
+            "indian_express_2014": 22,
+            "indian_express_2019_implied": 26,
+            "reconciled": null
+          }
+        },
+        "methodology_tests": [
+          {
+            "id": "M25-01",
+            "answer_id": "A21-12",
+            "description": "National category sum",
+            "passed": true,
+            "expected": "337360",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-02",
+            "answer_id": "A21-12",
+            "description": "Unclassified count",
+            "passed": true,
+            "expected": "31523",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-03",
+            "answer_id": "A21-12",
+            "description": "Conditional extreme bounds contain classified share",
+            "passed": true,
+            "expected": "Missingness bounds only, no imputation",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-04",
+            "answer_id": "A21-12",
+            "description": "Same entry counts different year-end stock",
+            "passed": true,
+            "expected": "10 vs 60; synthetic",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-05",
+            "answer_id": "A21-12",
+            "description": "Same stock different admissions",
+            "passed": true,
+            "expected": "10 each; synthetic",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-06",
+            "answer_id": "A21-12",
+            "description": "Missing or invalid denominator rejected",
+            "passed": true,
+            "expected": "null",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-07",
+            "answer_id": "A21-16",
+            "description": "Series disagreements preserved",
+            "passed": true,
+            "expected": "One-seat discrepancy each year",
+            "synthetic": false,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-08",
+            "answer_id": "A21-16",
+            "description": "Distinct possible denominators give distinct shares",
+            "passed": true,
+            "expected": "Synthetic scope example, not observed share",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-09",
+            "answer_id": "A21-16",
+            "description": "No averaging disputed counts",
+            "passed": true,
+            "expected": "22.5 and 26.5 are not valid headcounts",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-10",
+            "answer_id": "A22-10",
+            "description": "One individual observation does not entail another's conduct",
+            "passed": true,
+            "expected": "Countermodel to group inference",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-11",
+            "answer_id": "A22-10",
+            "description": "Arrest does not establish conviction",
+            "passed": true,
+            "expected": "Procedural stage not equivalent",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          },
+          {
+            "id": "M25-12",
+            "answer_id": "A22-10",
+            "description": "Different messages cannot be equated without linkage",
+            "passed": true,
+            "expected": "Distinct provisional artifact keys; no same-case assertion",
+            "synthetic": true,
+            "application_test": false,
+            "observed_incident": false
+          }
+        ],
+        "residual_url_screening": {
+          "target": "9.9C.24",
+          "target_blob": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+          "prior_count": 336,
+          "coverage": "C.1–20 no matches; C.21–23 matches as recorded",
+          "matches": [
+            {
+              "source_id": "S99C24-01",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-02",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-03",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-04",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-05",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-06",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-07",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-08",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-09",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            },
+            {
+              "source_id": "S99C24-10",
+              "exact": [],
+              "normalized": [],
+              "base": []
+            }
+          ]
+        },
+        "limitations": [
+          "Bounded scope. Four PDF screenshots failed (NCRB standalone, revised full report, UNODC metadata, India Forum); text/index only. Prior image review preserved as earlier work, not repeated. No individual detention outcomes, flow-by-religion or crime estimates; no reconciled MP roster, ECI report files or verified religion coding, no raw audio/video or underlying FIR/court records; reported arrests not convictions. No personal identities extracted. Canonical master authority/counts inspected, not complete inherited reread. Canonical and C.1–24 exact/normalized and fragment-stripped candidate screening (346 earlier overlay records), split C.1–10 149, C.11–20 163, C.21–23 24, C.24 10. Same work/linked reporting not independent; semantic deduplication and content hashes remain open. Tests are isolated JS/arithmetic, not app tests or observed incidents. No canonical merge, independent approval, raw social data, deployment, publication or freeze."
+        ]
+      },
+      "discrepancy_field": null,
+      "explicit_discrepancy_array": null,
+      "finding_field": "revisits",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A21-12",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C25-01",
+            "S99C25-02",
+            "S99C25-03"
+          ],
+          "finding": "Revised 2024 NCRB national row and missing Maharashtra breakup rechecked in extracted text. 337360 classified of 368883; 31523 missing. Stocks differ from admissions and offense incidence; undertrial status is not conviction. No actual group crime propensity, bail disparity or causal estimate. Keep earlier v5.1 missingness caveats.",
+          "limitation": "No flow, case duration, bail or causal estimates computed.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A21-16",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C25-04",
+            "S99C25-05",
+            "S99C25-06",
+            "S99C25-07",
+            "S99C25-08"
+          ],
+          "finding": "23/26 versus 22/27 remains unresolved; 2014 contemporaneous count 22 and 2024 Indian Express implies 26 in 2019. ECI index distinguishes Vellore coverage. No full roster, public self-identification evidence, or demonstrated cause of discrepancy. Do not average counts, infer religion from names, or treat retrospective coding as official religion count.",
+          "limitation": "No member-by-member historical roster, date or category reconciliation; do not infer faith solely from names.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        {
+          "answer_id": "A22-10",
+          "status": "methodological_review_only",
+          "source_ids": [
+            "S99C25-09",
+            "S99C25-10",
+            "S99C25-11"
+          ],
+          "finding": "Raisen and Surat published fact-checks rechecked, and contemporary Gujarat arrest report linked from Alt News read. Keep three artifact/event scopes distinct; arrests are not convictions, allegation not verified act or group intent. Apply individual evidence and neutral hygiene criteria; no group blame or boycott endorsement.",
+          "limitation": "No independent audio authentication, boycott implementation or harm measurement.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C25-01",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf#page=1",
+          "locator": "Lines69–77 national row and footnote; screenshot index0 failed; unfragmented direct open failed, indexed URL recovered",
+          "access": "official_text_only",
+          "finding": "All-India 368883; Hindu 238881, Muslim 68648, Sikh 17911, Christian 8862, other 3058. Maharashtra did not provide breakup. Same work as S42-01; prior image review not claimed anew."
+        },
+        {
+          "id": "S99C25-02",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+          "locator": "Table2.11C indexed national row; lines398–399 undertrial stock; screenshot index106 failed",
+          "access": "official_index_and_text",
+          "finding": "Indexed national row agrees with standalone table; full PDF text includes national undertrial stock. Same NCRB dataset; no independent dataset or current crime rate inferred."
+        },
+        {
+          "id": "S99C25-03",
+          "url": "https://dataunodc.un.org/sites/dataunodc.un.org/files/metadata_prisons_and_prisoners.pdf#page=3",
+          "locator": "Printed p3 lines90–100,143–144; screenshot index2 failed",
+          "access": "methodology_text_only",
+          "finding": "Persons held stock at cut-off date, new entrants flow over year; person unit, not offenses. No inference of group crime propensity."
+        },
+        {
+          "id": "S99C25-04",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28; screenshot index1 failed",
+          "access": "secondary_text_only",
+          "finding": "23 for 2014–19, 26 in 2019; separate 115 candidate subset. Author cites ECI reports but full religion coding/roster not available. Same work S21-13/S63-06."
+        },
+        {
+          "id": "S99C25-05",
+          "url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+          "locator": "HTML71–105",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 22. Not independent validation of individual faith; article percentage/denominator not adopted."
+        },
+        {
+          "id": "S99C25-06",
+          "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+          "locator": "HTML6–14",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 24 in 2024, two fewer than 2019, implying 26. Not a reconciled historical roster."
+        },
+        {
+          "id": "S99C25-07",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 22 in 2014 and 27 in 2019. Later article, not authoritative roster."
+        },
+        {
+          "id": "S99C25-08",
+          "url": "https://www.eci.gov.in/statistical-reports/",
+          "locator": "Indexed headings 2014, 2019 including/excluding Vellore; direct open returned one line",
+          "access": "official_index_only",
+          "finding": "Separate 2019 report scopes identified; underlying files not acquired; not evidence this explains faith count discrepancy."
+        },
+        {
+          "id": "S99C25-09",
+          "url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+          "locator": "HTML45–62",
+          "access": "secondary_body_recheck",
+          "finding": "Reports unsupported group allegation; police response attributed via reporting. No raw audio playback, authentication, or proof of boycott incidence."
+        },
+        {
+          "id": "S99C25-10",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML55–76",
+          "access": "secondary_body_recheck",
+          "finding": "Reports incident dated 16 Feb and FIR dated 3 Apr; police attributed older video. No original case record or media authentication; individual hygiene concern not evidence of group intent."
+        },
+        {
+          "id": "S99C25-11",
+          "url": "https://indianexpress.com/article/india/tablighi-jamaat-congregation-covid-19-hotspot-social-boycott-hate-messages-6346529/",
+          "locator": "HTML68–73,98–122",
+          "access": "secondary_body_read",
+          "finding": "Reports 7 arrests and 3 additional bookings over a message referring to a gathering; not established same audio as Surat. Alt News links this work; shared lineage, no conviction or implementation proof."
+        }
+      ]
+    }
+  ],
+  "context_candidate_links": [
+    {
+      "version": "9.9C.22",
+      "field": "sources",
+      "source_id": "S99C22-01",
+      "answer_id": "KB016",
+      "target": "C16-03",
+      "basis": "Same 2011 state submission, 27,345 decisions to regularise; distinction from completed regularisation retained.",
+      "relationship_is_identity": false,
+      "new_resolution": false
+    },
+    {
+      "version": "9.9C.25",
+      "field": "revisits",
+      "answer_id": "A21-12",
+      "source_id": "S99C25-01",
+      "target": "C42-01",
+      "basis": "Revised 2024 NCRB standalone table explicitly shares S42-01 work; missingness and revised totals retained, no new explanation of revision.",
+      "relationship_is_identity": false,
+      "new_resolution": false
+    },
+    {
+      "version": "9.9C.25",
+      "field": "revisits",
+      "answer_id": "A21-16",
+      "source_id": "S99C25-04",
+      "target": "C63-01",
+      "basis": "Same unresolved 2014/2019 representation-series disagreements; roster and denominator reconciliation remain open. Link is to finding context, not a new discrepancy ID.",
+      "relationship_is_identity": false,
+      "new_resolution": false
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "inventory_hash": true,
+    "closure_hash": true,
+    "prior_chain": true,
+    "original_hashes": true,
+    "source_counts": true,
+    "target_versions": true,
+    "inventory_path_matches": true,
+    "canonical_originals": true,
+    "keys_unique": true,
+    "ids_unique": true,
+    "no_explicit_records": true,
+    "missing_vs_empty": true,
+    "all_finding_endpoints": true,
+    "context_coverage": true,
+    "source_ids_unique": true,
+    "prior_counts_consistent": true,
+    "overlay_gates": true,
+    "canonical_gate": true,
+    "partition": true,
+    "version_coverage": true,
+    "schema_variants": true,
+    "cumulative_status_partition": true,
+    "screening_metadata_preserved": true,
+    "historical_test_flags": true,
+    "context_link_targets": true,
+    "no_new_resolutions": true
+  },
+  "limitations": [
+    "Metadata inventory only; no external source, PDF, original media or legal record reopened. Prior access limits retained.",
+    "C.21 explicitly empty open_discrepancies; C.22–25 have no explicit discrepancy field. Null denotes absent field, not zero observed contradictions. No new discrepancy IDs generated. Unresolved issues in findings/observations preserved, including C.24 170/171 scope and C.25 representation disagreement.",
+    "Three conservative context links to existing canonical issues recorded separately from explicit discrepancy counts; these are analyst candidate relationships, not identity, new resolutions or corroboration. C.22 and C.24 deferred screening and C.23/C.25 residual records retained separately. Historical methodology tests preserved but not rerun or counted as current checks.",
+    "No exhaustive prose contradiction discovery, independent factual determination, canonical promotion, application test or approval. All gates retained."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095E.6 C.26–30; then remaining overlays and cross-register closure before eligibility."
+}
