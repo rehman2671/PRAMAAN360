@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095F.8 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F8_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F8_Eligibility_Register.json): C.22–24, 3/3 original overlay hashes matched, 9 methodological revisits assessed, 25 source records covered; 19/19 aggregate and 99/99 per-answer checks passed. 34 historical methodology tests retained (27 synthetic, seven source-derived), not rerun or treated as empirical incidents. Three absent discrepancy fields preserved. Zero promotions or independent approvals. Cumulative 70/130 revisits across 24/44 overlays; 60 revisits across 20 overlays remain. Next CP-095F.9 — C.25–27, continue methodological-review-only eligibility, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## CP-095F.7 eligibility review — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F7_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F7_Eligibility_Register.json): C.19–21, 3/3 original overlay hashes matched, 8 answer revisits assessed (all partial secondary support); 17/17 aggregate and 72/72 per-answer checks passed; three explicit discrepancy entries matched. Zero promotions or independent approvals. Cumulative 61/130 revisits across 21/44 overlays, exact coverage of 59 partial-secondary and 2 insufficient-evidence queue entries; 69 methodological revisits across 23 overlays remain. Next CP-095F.8 — C.22–24, beginning methodological-review-only eligibility; separate abstract method tests from empirical verification, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
