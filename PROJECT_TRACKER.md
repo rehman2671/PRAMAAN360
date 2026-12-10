@@ -696,6 +696,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095E1_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E1_Discrepancy_Register.json): canonical 19 documented discrepancies and 8 additional candidate/correction/scope/caution entries preserved; 5/44 overlay registers inspected, 86 source scope records, 10 explicit discrepancies (all open), three candidate links to C63-01. 18/18 structural checks passed. No new resolution or independent factual verification. Next CP-095E.2 C.6–10; 39 overlays remaining.
 - All 130 canonical needs and original gates retained.
 
+## CP-095E.2 discrepancy inventory — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095E2_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E2_Discrepancy_Register.json): C.6–10, 5/5 original register hashes matched, 63 source scope records and 5 explicit discrepancies (all open); 0 new resolutions, no new direct same-issue links established. 21/21 structural checks passed. Cumulative 10/44 overlays, 149 source scope records, 15 open explicit overlay discrepancies; 34 overlays remaining. C.9 zero explicit entries does not establish absence of contradictions. Next CP-095E.3 C.11–15, then remaining overlays and cross-register closure before eligibility.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
