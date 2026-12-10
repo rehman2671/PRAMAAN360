@@ -616,6 +616,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D2d_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2d_Declared_Relationship_Register.json): Original C.31–40, 10/10 hashes matched, 92 source records, 197 field-specific declarations, 109 unique directed pairs. 0 invalid declarations, 0 omissions in present fields under historical broader matching rule, 0 same-field duplicates, 0 D.1 endpoint conflicts; 16/16 structural checks passed. 6 normalized declarations broader than canonical policy; 15 explicit related-source declarations (15 distinct-locator), 77 historical screening-status entries retained. 35 additional locators relative to D.1 pair endpoints. Cumulative 494/530 sources, 40/44 overlays, 591 field declarations, 319 directed pairs. Next CP-095D.2e C.41–44; retain all recorded issues.
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.2e declared source relationships — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D2e_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2e_Declared_Relationship_Register.json): C.41–44, 4/4 original hashes matched, 36 source records, 89 field-specific declarations, 55 unique directed pairs; 0 invalid declarations, 0 omissions in present fields under historical broader matching, 0 same-field duplicates, 0 locator conflicts. 1 broader normalized and 20 explicit related declarations (20 distinct locator). 22/22 structural checks passed. Cumulative 530/530 sources, 44/44 overlays, 680 field declarations, 374 directed pairs, 63 explicit related declarations (48 distinct locator), 10 broader normalized declarations. Global endpoint conflicts 0; D.1 pair endpoint conflicts 0. CP-095D.3: semantic lineage adjudication, beginning with broader normalization and explicit related-source candidates; preserve original IDs, no automatic merge. Then discrepancies and eligibility.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
