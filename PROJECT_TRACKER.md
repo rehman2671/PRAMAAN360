@@ -676,6 +676,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D3c7_Strict_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3c7_Strict_Lineage_Register.json): 53 exact-locator pairs originating C.31–35 assessed (49 canonical, four cross-overlay); 82 source IDs (33 overlay, 49 canonical), 9/9 original register hashes matched including C.8, C.9, C.20 and C.27; 20/20 checks passed. 29 locator groups; overlapping monitoring counts, survey rounding, historical dating and text discrepancies, prior access states and shared report lineages retained. Cumulative 262/342 D.1 pairs, 80 remaining (all exact). No content identity or independent corroboration established. Next CP-095D.3c.8 C.36–40 (41 pairs).
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.3c.8 strict locator lineage — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D3c8_Strict_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3c8_Strict_Lineage_Register.json): 41 exact-locator pairs originating C.36–40 assessed (37 canonical, four cross-overlay); 65 source IDs (28 overlay, 37 canonical), 8/8 original register hashes matched including C.11, C.15 and C.18; 20/20 checks passed. 24 locator groups; sample provenance, publication dates, procedural/legal scope, query limitations and prior access states retained. Cumulative 303/342 D.1 pairs, 39 remaining (all exact). No content identity or independent corroboration established. Next CP-095D.3c.9 C.41–44 (39 pairs).
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
