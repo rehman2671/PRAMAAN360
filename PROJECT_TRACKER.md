@@ -621,6 +621,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D2e_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2e_Declared_Relationship_Register.json): C.41–44, 4/4 original hashes matched, 36 source records, 89 field-specific declarations, 55 unique directed pairs; 0 invalid declarations, 0 omissions in present fields under historical broader matching, 0 same-field duplicates, 0 locator conflicts. 1 broader normalized and 20 explicit related declarations (20 distinct locator). 22/22 structural checks passed. Cumulative 530/530 sources, 44/44 overlays, 680 field declarations, 374 directed pairs, 63 explicit related declarations (48 distinct locator), 10 broader normalized declarations. Global endpoint conflicts 0; D.1 pair endpoint conflicts 0. CP-095D.3: semantic lineage adjudication, beginning with broader normalization and explicit related-source candidates; preserve original IDs, no automatic merge. Then discrepancies and eligibility.
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.3a broader document lineage — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D3a_Broader_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3a_Broader_Lineage_Register.json): All 18 D.1 broader-only pairs assessed against original metadata (12/12 register hashes matched); 15 canonical and 3 overlay pairs, 29 source IDs, 12 document-family candidates. All 18 differ only by page fragments with exact base URL/query retained. 14/14 checks passed. No content identity, independent corroboration, source merger or canonical promotion established. 324 other D.1 pairs and explicit related-source adjudication remain open. Next CP-095D.3b explicit related-source candidates.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
