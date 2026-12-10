@@ -731,6 +731,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095E8_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E8_Discrepancy_Register.json): C.36–40, 5/5 original hashes matched, 45 source scope records, 15 revisits; three explicit candidates (two open-status variants, one metadata correction candidate), C.37 absent field, C.38/39 empty arrays. Five selected prose scope notes and one provisional related link D99C36-02 to C99C11-01; canonical metadata unchanged. 57 prior methodology tests retained, not rerun. 32/32 structural checks passed. Cumulative 40/44 overlays, 494 source scope records, 42 explicit entries (40 open-status variants, one scope correction candidate, one metadata correction candidate); 4 remaining. Next CP-095E.9 C.41–44, then cross-register closure before eligibility.
 - All 130 canonical needs and original gates retained.
 
+## CP-095E.9 discrepancy inventory — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095E9_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E9_Discrepancy_Register.json): C.41–44, 4/4 original hashes matched, 36 source scope records, 12 revisits; two explicit candidates (one unresolved original-table status, one measurement clarification), C.42/43 empty arrays. Five selected prose scope notes; no new resolutions or canonical edits. 48 prior methodology tests retained, not rerun. 33/33 structural checks passed. Cumulative 44/44 overlays, 530 source scope records, 44 explicit entries (40 open-status variants, one other unresolved status, one scope correction, one metadata correction, one measurement clarification); 0 overlays remaining. Preliminary inventory hash/count coverage matches CP-095A; full cross-register closure not yet completed. Next CP-095E.10 cross-register closure, then eligibility.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
