@@ -1,0 +1,3097 @@
+{
+  "checkpoint": "CP-095D.3c.3",
+  "date": "2026-12-10",
+  "base_commit": "491399797534848f31c1d1ab35c1a02641985f9d",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "d1_blob": "06371204c20c4df2208ac7a2026145d605b5057f",
+  "prior_remaining_blob": "b1d594904cff57dfb9427e7ea4e1a9768200edbe",
+  "scope": "Remaining D.1 strict locator pairs with origin C.11–15",
+  "input_inventory": [
+    {
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "expected_blob": "afa837552ebbeb741e675d294b5d16b97070d93a"
+    },
+    {
+      "version": "9.9C.12",
+      "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "blob_sha": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "expected_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35"
+    },
+    {
+      "version": "9.9C.13",
+      "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "blob_sha": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "expected_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d"
+    },
+    {
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "expected_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318"
+    },
+    {
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "expected_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a"
+    }
+  ],
+  "counts": {
+    "current_pairs": 23,
+    "unique_source_ids": 43,
+    "overlay_source_ids": 20,
+    "canonical_source_ids": 23,
+    "original_registers": 5,
+    "by_classification": {
+      "same_news_article_locator": 6,
+      "same_factcheck_roundup_locator": 2,
+      "same_factcheck_article_locator": 13,
+      "same_factcheck_article_normalized_locator": 1,
+      "same_republication_locator": 1
+    },
+    "locator_groups": 20,
+    "cumulative_d1_assessed": 101,
+    "remaining_pairs": 241,
+    "remaining_by_type": {
+      "exact": 241
+    }
+  },
+  "rows": [
+    {
+      "id": "L095D3C3-001",
+      "source": "S99C11-01",
+      "target": "S35-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "target_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "source_title": "Indian Express, Dadri laboratory reporting, updated 2 June 2016",
+      "target_title": "Indian Express, Dadri lab reporting, 31 May 2016",
+      "source_locator": "HTML lines97–116",
+      "target_locator": "Indexed conflicting preliminary and later test reporting",
+      "source_access": "body_recheck",
+      "target_access": null,
+      "source_finding": "Attributes provisional goat classification to 29 September 2015 veterinary report; Mathura report dated 3 October 2015 gives cow/progeny classification. Reports collection outside house; not original reports or authenticated custody.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "source_register_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "target_register_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "classification": "same_news_article_locator",
+      "rationale": "Same dated laboratory reporting; provisional versus later classification and sample provenance remain distinct; original reports and custody unavailable.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-002",
+      "source": "S99C11-02",
+      "target": "S35-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "target_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "source_title": "Times of India, 1 June 2016",
+      "target_title": "Times of India, Dadri sample provenance, 1 Jun 2016",
+      "source_locator": "Indexed text; direct open failed",
+      "target_locator": "HTML police officer attribution concerning collection location; chain of custody not acquired",
+      "source_access": "indexed_recheck",
+      "target_access": null,
+      "source_finding": "Reports 3 October 2015 Mathura report and earlier goat assessment; headline disputes in-house collection. Prior body review retained.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "source_register_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "target_register_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "classification": "same_news_article_locator",
+      "rationale": "Same dated article; current indexed-only access does not replace prior body review; collection location and custody unresolved.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-003",
+      "source": "S99C11-08",
+      "target": "S35-19",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/fake-news-round-january-2018-communally-divisive-rumours-dominate-fake-news/",
+      "target_url": "https://www.altnews.in/fake-news-round-january-2018-communally-divisive-rumours-dominate-fake-news/",
+      "source_title": "Alt News, 5 February 2018 roundup",
+      "target_title": "Alt News, January 2018 roundup, 5 Feb 2018",
+      "source_locator": "HTML lines45–58",
+      "target_locator": "HTML item 1, reproduces dated police denial; no independent original post/FIR audit",
+      "source_access": "body_recheck",
+      "target_access": null,
+      "source_finding": "Same original fact-check plus reproduction of dated police denial.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "source_register_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "target_register_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "classification": "same_factcheck_roundup_locator",
+      "rationale": "Same roundup and reproduced police denial; no new original post or FIR review.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-004",
+      "source": "S99C11-14",
+      "target": "S35-21",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/as-statue-of-unity-is-unveiled-divisive-misinformation-against-minorities-continues-unabated/",
+      "target_url": "https://www.altnews.in/as-statue-of-unity-is-unveiled-divisive-misinformation-against-minorities-continues-unabated/",
+      "source_title": "Alt News, 1 November 2018 roundup",
+      "target_title": "Alt News, 2018 misinformation roundup",
+      "source_locator": "HTML lines157–162",
+      "target_locator": "HTML item on alleged mosque decree and police response; original court file and footage pending",
+      "source_access": "body_recheck",
+      "target_access": null,
+      "source_finding": "Same SP interview and incident as original fact-check, not new independent evidence.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "source_register_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "target_register_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "classification": "same_factcheck_roundup_locator",
+      "rationale": "Same roundup and reported SP interview; original footage and court file unavailable.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-005",
+      "source": "S99C12-01",
+      "target": "S35-22",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/tarek-fatah-tweets-old-video-falsely-claiming-muslims-waved-pak-flags-to-celebrate-congress-victory/",
+      "target_url": "https://www.altnews.in/tarek-fatah-tweets-old-video-falsely-claiming-muslims-waved-pak-flags-to-celebrate-congress-victory/",
+      "source_title": "Alt News 14 Dec 2018",
+      "target_title": "Alt News, old procession video, 14 Dec 2018",
+      "source_locator": "HTML 47,64–70",
+      "target_locator": "HTML references The Quint and earlier upload dated 6 Dec 2016; actual filming date uncertain; not independent video replication",
+      "source_access": "body_recheck",
+      "target_access": null,
+      "source_finding": "Traces video to older upload dated 6 Dec 2016 and cites The Quint; identifies flags as IUML, not independently verified by current reviewer.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "source_register_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "target_register_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same older-upload account and cited reporting; actual filming date and flags not independently verified.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-006",
+      "source": "S99C12-05",
+      "target": "S36-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "target_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "source_title": "Alt News 12 Apr 2019",
+      "target_title": "Alt News, 12 Apr 2019, old voting video",
+      "source_locator": "HTML 61–73",
+      "target_locator": "HTML 2017 video section; original upload not replayed",
+      "source_access": "body_recheck",
+      "target_access": "reviewed",
+      "source_finding": "Identifies earlier 2017 Rampur municipal video and BSP candidate; could not locate original reporting of alleged incident. Source uses incorrect party expansion and states April12 poll date; neither adopted.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same 2017 video account; original playback and incident report missing; source party expansion and poll-date errors not adopted.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-007",
+      "source": "S99C12-10",
+      "target": "S36-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "target_url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "source_title": "Alt News 29 Apr 2019",
+      "target_title": "Alt News, 29 Apr 2019, Sri Lanka polling video",
+      "source_locator": "HTML 66–70",
+      "target_locator": "Indexed summary; no independent video playback",
+      "source_access": "body_recheck",
+      "target_access": "indexed",
+      "source_finding": "Reports Neth News clarification and August2018 Welikada context; prior claim variant not a second event.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same publisher report and Neth News clarification; prior indexed and body reviews are not independent observations or new events.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-008",
+      "source": "S99C12-10",
+      "target": "S66-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "target_url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "source_title": "Alt News 29 Apr 2019",
+      "target_title": "Alt News, 29 Apr 2019, Sri Lanka polling video",
+      "source_locator": "HTML 66–70",
+      "target_locator": "29 Apr 2019; Neth News clarification and August 2018 context",
+      "source_access": "body_recheck",
+      "target_access": "report_text_reviewed_not_original_media",
+      "source_finding": "Reports Neth News clarification and August2018 Welikada context; prior claim variant not a second event.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v6.6_Media_Provenance_Evidence_Audit.json",
+      "source_register_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "target_register_blob": "3a116bd3468572303409210a376e8f7bcece079d",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same publisher report and Neth News clarification; prior indexed and body reviews are not independent observations or new events.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-009",
+      "source": "S99C13-01",
+      "target": "S36-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://factcheck.afp.com/video-shows-protesters-chanting-pro-india-slogans-rally-northern-india",
+      "target_url": "https://factcheck.afp.com/video-shows-protesters-chanting-pro-india-slogans-rally-northern-india",
+      "source_title": "AFP longer-video comparison",
+      "target_title": "AFP, Lucknow protest slogans, Jan 2020",
+      "source_locator": "HTML 77–105",
+      "target_locator": "HTML comparison of 13 Dec 2019 footage and longer version; organizer response",
+      "source_access": "body_recheck",
+      "target_access": "reviewed",
+      "source_finding": "Publisher reports matching portion of longer clip and organizer denial; original audio not independently heard.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same publisher longer-clip comparison and organizer account; no independent audio review.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-010",
+      "source": "S99C13-02",
+      "target": "S36-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/no-anti-caa-protesters-did-not-chant-pakistan-zindabad-in-lucknow-rally/",
+      "target_url": "https://www.altnews.in/no-anti-caa-protesters-did-not-chant-pakistan-zindabad-in-lucknow-rally/",
+      "source_title": "Alt News 29 Dec 2019",
+      "target_title": "Alt News, 29 Dec 2019, Lucknow protest",
+      "source_locator": "HTML 92–99",
+      "target_locator": "Indexed correction; includes rival allegations; same underlying clip as AFP",
+      "source_access": "body_read",
+      "target_access": "indexed",
+      "source_finding": "Reports alternative slogan interpretation and two FIRs; organizer interview and same protest media are not independent original recordings.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same article; alternative slogan interpretation, reported FIRs and shared underlying clip do not establish independent recordings.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-011",
+      "source": "S99C13-07",
+      "target": "S59-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/unclaimed-currency-notes-create-panic-in-indore-6365792/",
+      "target_url": "https://indianexpress.com/article/india/unclaimed-currency-notes-create-panic-in-indore-6365792/",
+      "source_title": "Indian Express 16 Apr 2020",
+      "target_title": "Indian Express, unclaimed currency notes in Indore, 16 April 2020",
+      "source_locator": "HTML 97–105",
+      "target_locator": "Search excerpt on ongoing police investigation; article not fully opened",
+      "source_access": "body_read",
+      "target_access": "indexed_only",
+      "source_finding": "Initial police inquiry: ownership unknown, CCTV then inconclusive; officer rejected four-wheeler claim; possible accidental loss.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "10d406d202bb3988acc12d7f316b2bde50276f96",
+      "classification": "same_news_article_locator",
+      "rationale": "Same initial inquiry article; earlier indexed versus later body access; initial uncertainty distinct from later attributed explanation.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-012",
+      "source": "S99C13-08",
+      "target": "S36-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-of-currency-notes-found-on-indore-road-shared-with-false-claim-that-it-was-muslims-conspiracy-to-spread-coronavirus/",
+      "target_url": "https://www.altnews.in/video-of-currency-notes-found-on-indore-road-shared-with-false-claim-that-it-was-muslims-conspiracy-to-spread-coronavirus/",
+      "source_title": "Alt News 20 Apr 2020",
+      "target_title": "Alt News, 20 Apr 2020, Indore notes",
+      "source_locator": "HTML 71–74",
+      "target_locator": "HTML fact-check cites Apr 17 report; CCTV did not identify suspect; not positive proof of who dropped notes",
+      "source_access": "body_recheck",
+      "target_access": "reviewed",
+      "source_finding": "Later station officer attributed notes to accidental delivery-worker loss; initial Jagran reporting and later explanation kept distinct.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same fact-check; initial reporting and later officer explanation distinct; no positive independent identification of note owner.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-013",
+      "source": "S99C13-09",
+      "target": "S59-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "target_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "source_title": "The Quint 20 Apr 2020, updated 21 Apr",
+      "target_title": "The Quint, Indore currency notes, published 20 April 2020",
+      "source_locator": "Search excerpt; AMP and standard open failed",
+      "target_locator": "What We Found section, reported station officer interview",
+      "source_access": "indexed_only",
+      "target_access": "secondary_text_reviewed",
+      "source_finding": "Same station officer reportedly said matter clarified on 17 April and notes returned; shared police lineage, not independent CCTV.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "10d406d202bb3988acc12d7f316b2bde50276f96",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same AMP fact-check; current access indexed-only and shared station officer lineage, not independent CCTV.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-014",
+      "source": "S99C13-11",
+      "target": "S36-08",
+      "scope": "canonical",
+      "type": "canonical_normalized",
+      "source_url": "https://www.altnews.in/coronavirus-video-of-an-undertrial-in-mumbai-falsely-viral-as-nizamuddin-markaz-attendee-spitting-at-cop/",
+      "target_url": "https://www.altnews.in/coronavirus-video-of-an-undertrial-in-mumbai-falsely-viral-as-nizamuddin-markaz-attendee-spitting-at-cop",
+      "source_title": "Alt News 2 Apr 2020",
+      "target_title": "Alt News, 2 Apr 2020, Mumbai undertrial",
+      "source_locator": "HTML 78–83",
+      "target_locator": "Indexed correction; no independent footage replay",
+      "source_access": "body_recheck",
+      "target_access": "indexed",
+      "source_finding": "Publisher attributes clip to earlier Mumbai-area undertrial incident; trailing slash variant of canonical S36-08.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_normalized_locator",
+      "rationale": "URLs differ solely by one terminal slash; same dated article candidate, no original footage playback or redirect/content verification.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-015",
+      "source": "S99C14-01",
+      "target": "S36-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-of-ayodhya-police-mockdrill-falsely-shared-as-corona-jihadis-caught-by-up-police/",
+      "target_url": "https://www.altnews.in/video-of-ayodhya-police-mockdrill-falsely-shared-as-corona-jihadis-caught-by-up-police/",
+      "source_title": "Alt News 13 Apr 2020",
+      "target_title": "Alt News, 2020, police drill",
+      "source_locator": "HTML 50,75–84",
+      "target_locator": "Indexed identification as mock drill",
+      "source_access": "body_recheck",
+      "target_access": "indexed",
+      "source_finding": "Reports VK News upload April4 and City SP confirmation of drill rather than actual arrests.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same mock-drill report and attributed police confirmation; no separate original recording verified.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-016",
+      "source": "S99C14-05",
+      "target": "S36-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/old-unrelated-video-shared-as-muslims-licking-utensils-to-spread-coronavirus-infection/",
+      "target_url": "https://www.altnews.in/old-unrelated-video-shared-as-muslims-licking-utensils-to-spread-coronavirus-infection/",
+      "source_title": "Alt News 30 Mar 2020",
+      "target_title": "Alt News, 30 Mar 2020, old utensils footage",
+      "source_locator": "HTML 79–89",
+      "target_locator": "Indexed correction; no independent original footage review",
+      "source_access": "body_recheck",
+      "target_access": "indexed",
+      "source_finding": "Reports July31 2018 Vimeo upload and earlier July30 post; food-waste context attributed; no independent frame match.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same older footage report; attributed context, no independent frame match.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-017",
+      "source": "S99C14-08",
+      "target": "S36-11",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+      "target_url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+      "source_title": "Alt News 16 Apr 2020 preacher fact-check",
+      "target_title": "Alt News, 16 Apr 2020, old preacher footage",
+      "source_locator": "HTML 47,51–70",
+      "target_locator": "Indexed report of 2017 footage used in Apr 11 broadcast",
+      "source_access": "body_read",
+      "target_access": "indexed",
+      "source_finding": "Reports October25 2017 upload and April11 2020 broadcast, original speech religious-practice context and separate April10 video. No full broadcast or original speech playback.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same publisher fact-check; distinguish old speech and later broadcast; neither original full media replayed.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-018",
+      "source": "S99C14-10",
+      "target": "S59-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://m.thewire.in/article/media/india-tv-tablighi-jamaat-spit-fake-news",
+      "target_url": "https://m.thewire.in/article/media/india-tv-tablighi-jamaat-spit-fake-news",
+      "source_title": "The Wire republication",
+      "target_title": "The Wire, republication of Alt News preacher video fact-check, 17 April 2020",
+      "source_locator": "Direct access failed; prior S59-05 record",
+      "target_locator": "Fact-check section; source credits original Alt News article",
+      "source_access": "prior_lineage_recheck_blocked",
+      "target_access": "secondary_text_reviewed",
+      "source_finding": "Prior register identifies republication of Alt News; no current body inspection and not independent.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v5.9_Digital_Misinformation_Evidence_Audit.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "10d406d202bb3988acc12d7f316b2bde50276f96",
+      "classification": "same_republication_locator",
+      "rationale": "Same Wire republication; prior record credits Alt News, current direct access blocked; not independent corroboration.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-019",
+      "source": "S99C14-12",
+      "target": "S36-34",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "target_url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "source_title": "Alt News 8 Sep 2020",
+      "target_title": "Alt News, old foreign crime footage, 2020",
+      "source_locator": "HTML 76–89; text only",
+      "target_locator": "Indexed correction; no graphic media accessed or retained",
+      "source_access": "body_recheck",
+      "target_access": "indexed",
+      "source_finding": "Publisher traces Portuguese social reports to Fortaleza; body has conflicting Aug29 embedded date/Aug30 prose, retained as uncertainty. No raw graphic media.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same text-only fact-check and prior records; conflicting embedded and prose dates retained; original graphic media not accessed.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-020",
+      "source": "S99C14-12",
+      "target": "S66-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "target_url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "source_title": "Alt News 8 Sep 2020",
+      "target_title": "Alt News, old foreign crime footage, 2020",
+      "source_locator": "HTML 76–89; text only",
+      "target_locator": "8 Sep 2020; Portuguese-language search and late August 2020 posts",
+      "source_access": "body_recheck",
+      "target_access": "report_text_reviewed_not_original_media",
+      "source_finding": "Publisher traces Portuguese social reports to Fortaleza; body has conflicting Aug29 embedded date/Aug30 prose, retained as uncertainty. No raw graphic media.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v6.6_Media_Provenance_Evidence_Audit.json",
+      "source_register_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "target_register_blob": "3a116bd3468572303409210a376e8f7bcece079d",
+      "classification": "same_factcheck_article_locator",
+      "rationale": "Same text-only fact-check and prior records; conflicting embedded and prose dates retained; original graphic media not accessed.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-021",
+      "source": "S99C15-01",
+      "target": "S36-22",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "target_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "source_title": "Indian Express 21 April 2025",
+      "target_title": "Indian Express, 21 Apr 2025, Haridwar acquittal",
+      "source_locator": "HTML 97–106",
+      "target_locator": "HTML account of 16 Apr order, IPC 153A/298, electronic provenance and missing eyewitnesses; original order and appeal pending",
+      "source_access": "body_recheck",
+      "target_access": "reviewed",
+      "source_finding": "Quotes April16 CJM order about untraced original recording, possible tampering (not a finding of actual tampering), absence of eyewitness testimony; reports January2 FIR and May2022 charges. Case-specific.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "source_register_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "target_register_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "classification": "same_news_article_locator",
+      "rationale": "Same article quoting case-specific trial order; possible tampering not actual tampering finding; original order and appeal status unavailable.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-022",
+      "source": "S99C15-01",
+      "target": "S71-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "target_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "source_title": "Indian Express 21 April 2025",
+      "target_title": "Indian Express, 21 Apr 2025, Haridwar acquittal",
+      "source_locator": "HTML 97–106",
+      "target_locator": "21 April 2025, paragraphs reporting 16 April trial order",
+      "source_access": "body_recheck",
+      "target_access": "article_text_reviewed",
+      "source_finding": "Quotes April16 CJM order about untraced original recording, possible tampering (not a finding of actual tampering), absence of eyewitness testimony; reports January2 FIR and May2022 charges. Case-specific.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+      "source_register_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "target_register_blob": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4",
+      "classification": "same_news_article_locator",
+      "rationale": "Same article quoting case-specific trial order; possible tampering not actual tampering finding; original order and appeal status unavailable.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    },
+    {
+      "id": "L095D3C3-023",
+      "source": "S99C15-02",
+      "target": "S78-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://maktoobmedia.com/post?id=101343&slug=haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case",
+      "target_url": "https://maktoobmedia.com/post?id=101343&slug=haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case",
+      "source_title": "Maktoob April 2025",
+      "target_title": "Maktoob, Haridwar acquittal, 24 April 2025",
+      "source_locator": "Search excerpt; direct open failed",
+      "target_locator": "HTML lines70–76, quotes attributed to 16 April order",
+      "source_access": "indexed_recheck",
+      "target_access": "article_text_reviewed",
+      "source_finding": "Same order reported; prior S78-08 body review preserved, not independently re-read in full.",
+      "target_finding": null,
+      "source_register_path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "target_register_path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+      "source_register_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "target_register_blob": "aca78dc09536b9800eb94e0a63f4a97be85039b4",
+      "classification": "same_news_article_locator",
+      "rationale": "Same report of trial order; current indexed-only access does not replace prior body review; distinct publisher does not independently authenticate order.",
+      "endpoint_match": true,
+      "content_identity_verified": false,
+      "independent_corroboration_established": false,
+      "merge_allowed": false,
+      "publication_allowed": false
+    }
+  ],
+  "locator_groups": [
+    {
+      "url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "source_ids": [
+        "S99C11-01",
+        "S35-09"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "source_ids": [
+        "S99C11-02",
+        "S35-10"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/fake-news-round-january-2018-communally-divisive-rumours-dominate-fake-news/",
+      "source_ids": [
+        "S99C11-08",
+        "S35-19"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/as-statue-of-unity-is-unveiled-divisive-misinformation-against-minorities-continues-unabated/",
+      "source_ids": [
+        "S99C11-14",
+        "S35-21"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/tarek-fatah-tweets-old-video-falsely-claiming-muslims-waved-pak-flags-to-celebrate-congress-victory/",
+      "source_ids": [
+        "S99C12-01",
+        "S35-22"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "source_ids": [
+        "S99C12-05",
+        "S36-01"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+      "source_ids": [
+        "S99C12-10",
+        "S36-02",
+        "S66-13"
+      ],
+      "pair_count": 2,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://factcheck.afp.com/video-shows-protesters-chanting-pro-india-slogans-rally-northern-india",
+      "source_ids": [
+        "S99C13-01",
+        "S36-04"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/no-anti-caa-protesters-did-not-chant-pakistan-zindabad-in-lucknow-rally/",
+      "source_ids": [
+        "S99C13-02",
+        "S36-05"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://indianexpress.com/article/india/unclaimed-currency-notes-create-panic-in-indore-6365792/",
+      "source_ids": [
+        "S99C13-07",
+        "S59-04"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-currency-notes-found-on-indore-road-shared-with-false-claim-that-it-was-muslims-conspiracy-to-spread-coronavirus/",
+      "source_ids": [
+        "S99C13-08",
+        "S36-07"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "source_ids": [
+        "S99C13-09",
+        "S59-03"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/coronavirus-video-of-an-undertrial-in-mumbai-falsely-viral-as-nizamuddin-markaz-attendee-spitting-at-cop/",
+      "source_ids": [
+        "S99C13-11",
+        "S36-08"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-ayodhya-police-mockdrill-falsely-shared-as-corona-jihadis-caught-by-up-police/",
+      "source_ids": [
+        "S99C14-01",
+        "S36-09"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/old-unrelated-video-shared-as-muslims-licking-utensils-to-spread-coronavirus-infection/",
+      "source_ids": [
+        "S99C14-05",
+        "S36-10"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+      "source_ids": [
+        "S99C14-08",
+        "S36-11"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://m.thewire.in/article/media/india-tv-tablighi-jamaat-spit-fake-news",
+      "source_ids": [
+        "S99C14-10",
+        "S59-05"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+      "source_ids": [
+        "S99C14-12",
+        "S36-34",
+        "S66-14"
+      ],
+      "pair_count": 2,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "source_ids": [
+        "S99C15-01",
+        "S36-22",
+        "S71-03"
+      ],
+      "pair_count": 2,
+      "independent_work_count_established": false
+    },
+    {
+      "url": "https://maktoobmedia.com/post?id=101343&slug=haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case",
+      "source_ids": [
+        "S99C15-02",
+        "S78-08"
+      ],
+      "pair_count": 1,
+      "independent_work_count_established": false
+    }
+  ],
+  "d1_remaining_pairs": [
+    {
+      "source": "S99C16-02",
+      "other": "S37-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/haryana-village-chief-who-issued-boycott-call-after-nuh-violence-retracts-statement-8884956/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/haryana-village-chief-who-issued-boycott-call-after-nuh-violence-retracts-statement-8884956/",
+      "batch": 4
+    },
+    {
+      "source": "S99C16-02",
+      "other": "S68-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/haryana-village-chief-who-issued-boycott-call-after-nuh-violence-retracts-statement-8884956/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/haryana-village-chief-who-issued-boycott-call-after-nuh-violence-retracts-statement-8884956/",
+      "batch": 4
+    },
+    {
+      "source": "S99C16-07",
+      "other": "S37-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/bangalore/karnataka-vhp-leader-campaign-boycott-muslim-traders-at-hindu-temple-fairs-8990026/",
+      "other_url": "https://indianexpress.com/article/cities/bangalore/karnataka-vhp-leader-campaign-boycott-muslim-traders-at-hindu-temple-fairs-8990026/",
+      "batch": 4
+    },
+    {
+      "source": "S99C16-20",
+      "other": "S37-17",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/education/in-ncert-textbook-prune-mughal-era-delhi-sultanate-emergency-impact-and-2002-riots-8538769/lite/",
+      "other_url": "https://indianexpress.com/article/education/in-ncert-textbook-prune-mughal-era-delhi-sultanate-emergency-impact-and-2002-riots-8538769/lite/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-01",
+      "other": "S37-18",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/old-video-of-texas-teen-spitting-in-tea-bottle-falsey-viral-as-spreading-coronavirus-infection/",
+      "other_url": "https://www.altnews.in/old-video-of-texas-teen-spitting-in-tea-bottle-falsey-viral-as-spreading-coronavirus-infection/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-01",
+      "other": "S66-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/old-video-of-texas-teen-spitting-in-tea-bottle-falsey-viral-as-spreading-coronavirus-infection/",
+      "other_url": "https://www.altnews.in/old-video-of-texas-teen-spitting-in-tea-bottle-falsey-viral-as-spreading-coronavirus-infection/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-05",
+      "other": "S37-24",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/old-video-of-bengaluru-vendor-shared-with-the-false-claim-that-he-added-urine-to-popcorn/",
+      "other_url": "https://www.altnews.in/old-video-of-bengaluru-vendor-shared-with-the-false-claim-that-he-added-urine-to-popcorn/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-05",
+      "other": "S66-17",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/old-video-of-bengaluru-vendor-shared-with-the-false-claim-that-he-added-urine-to-popcorn/",
+      "other_url": "https://www.altnews.in/old-video-of-bengaluru-vendor-shared-with-the-false-claim-that-he-added-urine-to-popcorn/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-10",
+      "other": "S41-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/news/webqoof/bengaluru-incident-of-popcorn-vendor-allegedly-spitting-viral-fact-check",
+      "other_url": "https://www.thequint.com/news/webqoof/bengaluru-incident-of-popcorn-vendor-allegedly-spitting-viral-fact-check",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-13",
+      "other": "S37-26",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/bangalore/remove-bjp-tweet-targeting-muslims-karnataka-police-notice-x-9314195/lite/",
+      "other_url": "https://indianexpress.com/article/cities/bangalore/remove-bjp-tweet-targeting-muslims-karnataka-police-notice-x-9314195/lite/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-13",
+      "other": "S69-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/bangalore/remove-bjp-tweet-targeting-muslims-karnataka-police-notice-x-9314195/lite/",
+      "other_url": "https://indianexpress.com/article/cities/bangalore/remove-bjp-tweet-targeting-muslims-karnataka-police-notice-x-9314195/lite/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-15",
+      "other": "S37-27",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.newindianexpress.com/states/karnataka/2024/May/08/x-takes-down-karnataka-bjps-animated-clip-on-muslim-quota-row-after-ec-direction",
+      "other_url": "https://www.newindianexpress.com/states/karnataka/2024/May/08/x-takes-down-karnataka-bjps-animated-clip-on-muslim-quota-row-after-ec-direction",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-15",
+      "other": "S69-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.newindianexpress.com/states/karnataka/2024/May/08/x-takes-down-karnataka-bjps-animated-clip-on-muslim-quota-row-after-ec-direction",
+      "other_url": "https://www.newindianexpress.com/states/karnataka/2024/May/08/x-takes-down-karnataka-bjps-animated-clip-on-muslim-quota-row-after-ec-direction",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-01",
+      "other": "S38-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-01",
+      "other": "S70-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-05",
+      "other": "S38-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/viral-video-man-beating-woman-hindu-muslim-communal-claim-fact-check-28907",
+      "other_url": "https://www.boomlive.in/fact-check/viral-video-man-beating-woman-hindu-muslim-communal-claim-fact-check-28907",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-06",
+      "other": "S70-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/news/webqoof/communal-claim-muslim-man-beating-hindu-girl-hapur-video-fact-check",
+      "other_url": "https://www.thequint.com/news/webqoof/communal-claim-muslim-man-beating-hindu-girl-hapur-video-fact-check",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-07",
+      "other": "S38-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/video-kerala-violinist-show-halted-communal-spin-police-action-factcheck-28960",
+      "other_url": "https://www.boomlive.in/fact-check/video-kerala-violinist-show-halted-communal-spin-police-action-factcheck-28960",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-07",
+      "other": "S70-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/video-kerala-violinist-show-halted-communal-spin-police-action-factcheck-28960",
+      "other_url": "https://www.boomlive.in/fact-check/video-kerala-violinist-show-halted-communal-spin-police-action-factcheck-28960",
+      "batch": 4
+    },
+    {
+      "source": "S99C18-08",
+      "other": "S70-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://english.factcrescendo.com/2025/07/03/video-of-police-stopping-a-violin-concert-in-kerala-goes-viral-with-a-false-communal-angle/",
+      "other_url": "https://english.factcrescendo.com/2025/07/03/video-of-police-stopping-a-violin-concert-in-kerala-goes-viral-with-a-false-communal-angle/",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-01",
+      "other": "S38-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+      "other_url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-01",
+      "other": "S70-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+      "other_url": "https://www.boomlive.in/fact-check/viral-video-tripura-tribals-attack-bows-arrows-bangladeshi-infiltrators-claim-fact-check-28675",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-06",
+      "other": "S38-25",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+      "other_url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-06",
+      "other": "S73-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+      "other_url": "https://www.boomlive.in/fact-check/uttam-nagar-viral-videos-misleading-claims-fact-check-raichur-banswara-30907",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-12",
+      "other": "S39-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-12",
+      "other": "S72-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-13",
+      "other": "S79-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://theprint.in/india/1980-moradabad-riots-judicial-commission-report-presented-in-up-assembly-gives-clean-chit-to-bjp-rss/1706440/",
+      "other_url": "https://theprint.in/india/1980-moradabad-riots-judicial-commission-report-presented-in-up-assembly-gives-clean-chit-to-bjp-rss/1706440/",
+      "batch": 4
+    },
+    {
+      "source": "S99C19-18",
+      "other": "S79-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.upvidhansabhaproceedings.gov.in/search",
+      "other_url": "https://www.upvidhansabhaproceedings.gov.in/search",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-01",
+      "other": "S39-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+      "other_url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-01",
+      "other": "S72-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+      "other_url": "https://www.refworld.org/reference/countryrep/hrw/1999/22306",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S018",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S23-18",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S34-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S39-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S64-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-03",
+      "other": "S72-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-05",
+      "other": "S72-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://kafila.online/2013/09/18/muzaffarnagar-2013-violence-by-political-design-centre-for-policy-analysis/",
+      "other_url": "https://kafila.online/2013/09/18/muzaffarnagar-2013-violence-by-political-design-centre-for-policy-analysis/",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-09",
+      "other": "S39-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+      "other_url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+      "batch": 4
+    },
+    {
+      "source": "S99C20-09",
+      "other": "S73-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+      "other_url": "https://www.altnews.in/false-claim-womans-hair-chopped-off-for-not-wearing-burkha/",
+      "batch": 4
+    },
+    {
+      "source": "S99C17-11",
+      "other": "S99C15-15",
+      "type": "exact",
+      "source_url": "https://elections24.eci.gov.in/docs/GogODDQbBn.pdf",
+      "other_url": "https://elections24.eci.gov.in/docs/GogODDQbBn.pdf",
+      "scope": "cross_group",
+      "batch": 4
+    },
+    {
+      "source": "S99C21-01",
+      "other": "S39-22",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 5
+    },
+    {
+      "source": "S99C21-01",
+      "other": "S71-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 5
+    },
+    {
+      "source": "S99C21-01",
+      "other": "S78-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 5
+    },
+    {
+      "source": "S99C21-05",
+      "other": "S40-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+      "other_url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+      "batch": 5
+    },
+    {
+      "source": "S99C21-05",
+      "other": "S64-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+      "other_url": "https://dokumen.pub/india-as-a-secular-state-9781400877782-u-5625694.html",
+      "batch": 5
+    },
+    {
+      "source": "S99C22-02",
+      "other": "S15-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=9675",
+      "other_url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadOriginalHCJudgmentDocument.do?translatedJudgmentID=9675",
+      "batch": 5
+    },
+    {
+      "source": "S99C22-03",
+      "other": "S15-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.amnesty.org/en/latest/news/2024/02/india-authorities-must-immediately-stop-unjust-targeted-demolition-of-muslim-properties/",
+      "other_url": "https://www.amnesty.org/en/latest/news/2024/02/india-authorities-must-immediately-stop-unjust-targeted-demolition-of-muslim-properties/",
+      "batch": 5
+    },
+    {
+      "source": "S99C22-04",
+      "other": "S16-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-604-unauthorized-religious-structures-removed-public-places-271777",
+      "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-604-unauthorized-religious-structures-removed-public-places-271777",
+      "batch": 5
+    },
+    {
+      "source": "S99C22-05",
+      "other": "S16-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+      "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+      "batch": 5
+    },
+    {
+      "source": "S99C22-06",
+      "other": "S16-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+      "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-01",
+      "other": "S17-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "other_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-01",
+      "other": "S18-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "other_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-02",
+      "other": "S18-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://southasia.ucla.edu/history-politics/mughals-and-medieval/aurangzeb/religious-policies/",
+      "other_url": "https://southasia.ucla.edu/history-politics/mughals-and-medieval/aurangzeb/religious-policies/",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-03",
+      "other": "S18-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indike.org/pramana/ins.science.sankalia-1934.c16",
+      "other_url": "https://indike.org/pramana/ins.science.sankalia-1934.c16",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-05",
+      "other": "S18-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.indiaofthepast.org/sites/indiaofthepast.org/files/pdf/1940s/lahore1940.pdf",
+      "other_url": "https://www.indiaofthepast.org/sites/indiaofthepast.org/files/pdf/1940s/lahore1940.pdf",
+      "batch": 5
+    },
+    {
+      "source": "S99C23-06",
+      "other": "S18-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+      "other_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+      "batch": 5
+    },
+    {
+      "source": "S99C24-01",
+      "other": "S19-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://socialjustice.gov.in/common/76750",
+      "other_url": "https://socialjustice.gov.in/common/76750",
+      "batch": 5
+    },
+    {
+      "source": "S99C24-08",
+      "other": "S53-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+      "other_url": "https://file.portal.gov.bd/media/a843c98f-964e-4de5-a7a4-f0732be76fa2/uploaded-files/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf#page=26",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-02",
+      "other": "S42-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+      "other_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-04",
+      "other": "S21-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-04",
+      "other": "S63-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-05",
+      "other": "S63-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+      "other_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-06",
+      "other": "S21-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "other_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-06",
+      "other": "S63-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "other_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-07",
+      "other": "S21-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+      "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-09",
+      "other": "S22-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+      "other_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-10",
+      "other": "S22-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+      "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-04",
+      "other": "S99C2-10",
+      "type": "exact",
+      "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+      "scope": "cross_group",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-06",
+      "other": "S99C2-05",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "other_url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/lite/",
+      "scope": "cross_group",
+      "batch": 5
+    },
+    {
+      "source": "S99C25-10",
+      "other": "S99C3-01",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+      "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+      "scope": "cross_group",
+      "batch": 5
+    },
+    {
+      "source": "S99C26-01",
+      "other": "S23-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-01",
+      "other": "S68-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-02",
+      "other": "S23-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-02",
+      "other": "S68-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-04",
+      "other": "S23-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+      "other_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-04",
+      "other": "S68-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+      "other_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-05",
+      "other": "S23-17",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+      "other_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+      "batch": 6
+    },
+    {
+      "source": "S99C26-05",
+      "other": "S66-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+      "other_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-01",
+      "other": "S25-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+      "other_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-02",
+      "other": "S25-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+      "other_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-04",
+      "other": "S63-11",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+      "other_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-05",
+      "other": "S26-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-05",
+      "other": "S67-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-06",
+      "other": "S39-23",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+      "other_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-06",
+      "other": "S67-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+      "other_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C27-07",
+      "other": "S67-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-01",
+      "other": "S26-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+      "other_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-01",
+      "other": "S68-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+      "other_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-02",
+      "other": "S26-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-02",
+      "other": "S68-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-03",
+      "other": "S26-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-03",
+      "other": "S68-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-05",
+      "other": "S26-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+      "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-06",
+      "other": "S26-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+      "other_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-09",
+      "other": "S26-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+      "other_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-09",
+      "other": "S67-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+      "other_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-11",
+      "other": "S26-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+      "other_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+      "batch": 6
+    },
+    {
+      "source": "S99C28-11",
+      "other": "S67-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+      "other_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+      "batch": 6
+    },
+    {
+      "source": "S99C29-01",
+      "other": "S27-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+      "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C29-02",
+      "other": "S27-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+      "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C29-05",
+      "other": "S28-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://apeda.gov.in/List-Abattoirs-meat",
+      "other_url": "https://apeda.gov.in/List-Abattoirs-meat",
+      "batch": 6
+    },
+    {
+      "source": "S99C29-06",
+      "other": "S28-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+      "other_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+      "batch": 6
+    },
+    {
+      "source": "S99C29-09",
+      "other": "S28-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://apeda.gov.in/BuffaloMeat",
+      "other_url": "https://apeda.gov.in/BuffaloMeat",
+      "batch": 6
+    },
+    {
+      "source": "S99C30-03",
+      "other": "S62-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+      "other_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+      "batch": 6
+    },
+    {
+      "source": "S99C30-05",
+      "other": "S28-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116750",
+      "other_url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=116750",
+      "batch": 6
+    },
+    {
+      "source": "S99C30-08",
+      "other": "S51-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "other_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "batch": 6
+    },
+    {
+      "source": "S99C30-08",
+      "other": "S65-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "other_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "batch": 6
+    },
+    {
+      "source": "S99C30-09",
+      "other": "S29-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.un.org/en/hate-speech/united-nations-and-hate-speech/further-un-initiatives-to-combat-hate-speech",
+      "other_url": "https://www.un.org/en/hate-speech/united-nations-and-hate-speech/further-un-initiatives-to-combat-hate-speech",
+      "batch": 6
+    },
+    {
+      "source": "S99C31-01",
+      "other": "S26-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-01",
+      "other": "S67-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-02",
+      "other": "S29-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+      "other_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-02",
+      "other": "S67-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+      "other_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-04",
+      "other": "S29-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+      "other_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-06",
+      "other": "S24-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-06",
+      "other": "S29-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-07",
+      "other": "S29-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+      "other_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-11",
+      "other": "S65-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+      "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-01",
+      "other": "S29-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+      "other_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-04",
+      "other": "S006",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "other_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-04",
+      "other": "S32-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "other_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-05",
+      "other": "S32-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+      "other_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-06",
+      "other": "S32-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+      "other_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C32-07",
+      "other": "S32-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+      "other_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-01",
+      "other": "S32-16",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://geniza.princeton.edu/en/documents/35703/",
+      "other_url": "https://geniza.princeton.edu/en/documents/35703/",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-03",
+      "other": "S32-17",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://geniza.princeton.edu/en/documents/5449/",
+      "other_url": "https://geniza.princeton.edu/en/documents/5449/",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-04",
+      "other": "S33-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-04",
+      "other": "S39-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-04",
+      "other": "S75-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-05",
+      "other": "S33-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+      "other_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S017",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S24-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S33-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S39-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S64-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S72-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S77-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-01",
+      "other": "S34-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+      "other_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-02",
+      "other": "S27-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2024",
+      "other_url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2024",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S018",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S23-18",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S34-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S39-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S64-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S72-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-07",
+      "other": "S34-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-07",
+      "other": "S64-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-07",
+      "other": "S77-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-08",
+      "other": "S54-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+      "other_url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-03",
+      "other": "S35-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+      "other_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-04",
+      "other": "S35-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-05",
+      "other": "S35-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "other_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-05",
+      "other": "S41-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "other_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-06",
+      "other": "S001",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+      "other_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-07",
+      "other": "S87-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "other_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-09",
+      "other": "S35-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+      "other_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-10",
+      "other": "S87-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+      "other_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+      "batch": 7
+    },
+    {
+      "source": "S99C35-11",
+      "other": "S35-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+      "other_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S99C8-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C33-06",
+      "other": "S99C9-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 7
+    },
+    {
+      "source": "S99C34-05",
+      "other": "S99C20-03",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "batch": 7
+    },
+    {
+      "source": "S99C31-01",
+      "other": "S99C27-05",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+      "batch": 7
+    },
+    {
+      "source": "S99C36-01",
+      "other": "S35-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-02",
+      "other": "S35-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-04",
+      "other": "S35-18",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.indiatoday.in/india/story/sakshi-maharaj-uttar-pradesh-muslims-953668-2017-01-07",
+      "other_url": "https://www.indiatoday.in/india/story/sakshi-maharaj-uttar-pradesh-muslims-953668-2017-01-07",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-06",
+      "other": "S35-23",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+      "other_url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-06",
+      "other": "S64-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+      "other_url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-07",
+      "other": "S64-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/gurgaon-13-spaces-identified-for-namaz-5172108/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/gurgaon-13-spaces-identified-for-namaz-5172108/",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-08",
+      "other": "S35-24",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.ndtv.com/gurgaon-news/issue-beyond-namaz-right-wing-body-on-row-over-prayers-in-open-spaces-in-gurugram-1850928",
+      "other_url": "https://www.ndtv.com/gurgaon-news/issue-beyond-namaz-right-wing-body-on-row-over-prayers-in-open-spaces-in-gurugram-1850928",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-01",
+      "other": "S22-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+      "other_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-01",
+      "other": "S36-16",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+      "other_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-04",
+      "other": "S36-21",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+      "other_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-05",
+      "other": "S36-22",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-05",
+      "other": "S71-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-07",
+      "other": "S36-25",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+      "other_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-07",
+      "other": "S71-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+      "other_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-08",
+      "other": "S36-26",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+      "other_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-08",
+      "other": "S71-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+      "other_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+      "batch": 8
+    },
+    {
+      "source": "S99C38-01",
+      "other": "S36-30",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+      "other_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+      "batch": 8
+    },
+    {
+      "source": "S99C38-01",
+      "other": "S73-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+      "other_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+      "batch": 8
+    },
+    {
+      "source": "S99C38-02",
+      "other": "S36-31",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+      "batch": 8
+    },
+    {
+      "source": "S99C38-04",
+      "other": "S36-32",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+      "other_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-01",
+      "other": "S37-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+      "other_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-01",
+      "other": "S69-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+      "other_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-02",
+      "other": "S37-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+      "other_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-02",
+      "other": "S69-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+      "other_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-04",
+      "other": "S27-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+      "other_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-05",
+      "other": "S37-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-05",
+      "other": "S68-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-09",
+      "other": "S38-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-09",
+      "other": "S70-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-01",
+      "other": "S38-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+      "other_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-01",
+      "other": "S73-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+      "other_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-02",
+      "other": "S38-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+      "other_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-03",
+      "other": "S38-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+      "other_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-07",
+      "other": "S38-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+      "other_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-07",
+      "other": "S71-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+      "other_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-09",
+      "other": "S38-16",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+      "other_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+      "batch": 8
+    },
+    {
+      "source": "S99C40-09",
+      "other": "S71-09",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+      "other_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-01",
+      "other": "S99C11-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "other_url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+      "batch": 8
+    },
+    {
+      "source": "S99C36-02",
+      "other": "S99C11-02",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+      "batch": 8
+    },
+    {
+      "source": "S99C37-05",
+      "other": "S99C15-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+      "batch": 8
+    },
+    {
+      "source": "S99C39-09",
+      "other": "S99C18-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+      "batch": 8
+    },
+    {
+      "source": "S99C41-01",
+      "other": "S38-20",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "other_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C41-01",
+      "other": "S71-11",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "other_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C41-04",
+      "other": "S38-21",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "other_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "batch": 9
+    },
+    {
+      "source": "S99C41-04",
+      "other": "S69-11",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "other_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "batch": 9
+    },
+    {
+      "source": "S99C41-06",
+      "other": "S38-29",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "other_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "batch": 9
+    },
+    {
+      "source": "S99C41-06",
+      "other": "S68-14",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "other_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-01",
+      "other": "S38-30",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-01",
+      "other": "S68-15",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+      "other_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S017",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S24-06",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S33-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S39-04",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S64-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S72-02",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S77-07",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-06",
+      "other": "S39-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-06",
+      "other": "S72-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-08",
+      "other": "S39-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+      "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-08",
+      "other": "S72-08",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+      "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-01",
+      "other": "S39-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://doi.org/10.3390/rel12121064",
+      "other_url": "https://doi.org/10.3390/rel12121064",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-01",
+      "other": "S72-10",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://doi.org/10.3390/rel12121064",
+      "other_url": "https://doi.org/10.3390/rel12121064",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-03",
+      "other": "S39-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+      "other_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-03",
+      "other": "S73-11",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+      "other_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-06",
+      "other": "S39-20",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-06",
+      "other": "S68-16",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+      "batch": 9
+    },
+    {
+      "source": "S99C43-07",
+      "other": "S39-19",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://scroll.in/article/1074061/",
+      "other_url": "https://scroll.in/article/1074061/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-01",
+      "other": "S39-22",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-01",
+      "other": "S71-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-01",
+      "other": "S78-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-03",
+      "other": "S78-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf",
+      "other_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-04",
+      "other": "S39-24",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+      "other_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-04",
+      "other": "S71-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+      "other_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-08",
+      "other": "S40-05",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+      "other_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-08",
+      "other": "S64-12",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+      "other_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S99C8-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S99C9-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-06",
+      "other": "S99C19-12",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+      "batch": 9
+    },
+    {
+      "source": "S99C42-05",
+      "other": "S99C33-06",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+      "batch": 9
+    },
+    {
+      "source": "S99C44-01",
+      "other": "S99C21-01",
+      "scope": "cross_group",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+      "batch": 9
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "prior_hash": true,
+    "all_original_hashes": true,
+    "all_endpoints_present": true,
+    "all_endpoint_match": true,
+    "exact_pair_count": true,
+    "normalized_pair": true,
+    "all_d1_matches": true,
+    "unique_pairs": true,
+    "classification_coverage": true,
+    "batch_count": true,
+    "remaining_partition": true,
+    "group_coverage": true,
+    "all_overlay_flags": true,
+    "no_mergers": true,
+    "queue_open": true,
+    "release_disabled": true,
+    "normalized_remaining": true
+  },
+  "limitations": [
+    "Original repository metadata only; no external source content reopened and no new factual or byte-level verification.",
+    "Repeated source IDs/locators are candidate lineage links, not independent works or corroboration. All IDs and original access restrictions preserved.",
+    "Trailing-slash equivalence is a locator normalization only; redirects and content identity unknown.",
+    "Source-reported chronology, attributed statements, original-media gaps, judicial order/appeal gaps and discrepancies remain open."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095D.3c.4: remaining strict-locator candidates originating C.16–20 (40 pairs per remaining inventory); then C.21 onward, discrepancies and eligibility. No automatic promotion."
+}

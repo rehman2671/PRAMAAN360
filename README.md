@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095D.3c.3 strict locator lineage — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D3c3_Strict_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3c3_Strict_Lineage_Register.json): 23 strict-locator pairs originating C.11–15 assessed (22 exact, one terminal-slash normalized); 43 source IDs (20 overlay, 23 canonical), 5/5 original register hashes matched; 18/18 checks passed. 20 locator groups; prior indexed/blocked access and shared police, media and trial-order lineages retained. Cumulative 101/342 D.1 pairs, 241 remaining (all exact). No content identity or independent corroboration established. Next CP-095D.3c.4 C.16–20 (40 pairs).
+- All 130 canonical needs and original gates retained.
+
 ## CP-095D.3c.2 strict locator lineage — 10 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095D3c2_Strict_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3c2_Strict_Lineage_Register.json): 16 exact-locator pairs originating C.6–10 assessed; 11 source IDs (3 overlay, 8 canonical), 3/3 relevant original register hashes matched; 16/16 checks passed. One article and 15 scholarly synthesis pair records, two locator groups; C.7 and C.10 had no remaining pairs. Cumulative 78/342 D.1 pairs, 264 remaining (263 exact, 1 normalized). No content identity or independent corroboration established. Next CP-095D.3c.3 C.11–15.
