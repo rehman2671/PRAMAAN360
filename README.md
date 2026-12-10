@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095D.3b.2 explicit related lineage — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D3b2_Related_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json): 35 remaining distinct-locator declarations assessed, 18 undirected review pairs (17 reciprocal, one one-way), 25 source IDs, 8/8 original register hashes matched; 15/15 checks passed. Cumulative 48/48 distinct-locator declarations, 31 undirected pairs, 48/63 total explicit declarations. D.1 overlap 0. No content identity or independent corroboration established. Next CP-095D.3b.3: 15 exact-locator declarations.
+- All 130 canonical needs and original gates retained.
+
 ## CP-095D.3b.1 explicit related lineage — 10 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095D3b1_Related_Lineage_Audit.md) and [register](docs/PRAMAAN360_CP095D3b1_Related_Lineage_Register.json): 13/63 explicit related declarations assessed (13/48 distinct-locator), 13 unique undirected pairs, 20 source IDs, 4/4 original register hashes matched; 14/14 checks passed. Shared catalogue, alternate judgment hosts, attributed republication, same-author column, alternate article path, shared wire story and publisher report lineage candidates. D.1 pair overlaps 0. No content identity or independent corroboration established. Remaining 35 distinct-locator and 15 exact-locator declarations. Next CP-095D.3b.2 C.31–44 distinct-locator declarations.
