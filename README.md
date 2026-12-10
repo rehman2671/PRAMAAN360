@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095E.7 discrepancy inventory — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095E7_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E7_Discrepancy_Register.json): C.31–35, 5/5 original hashes matched, 47 source scope records, 15 revisits; five explicit discrepancy candidates (all open-status variants), C.32/C.35 absent discrepancy fields. Five selected prose scope notes and one provisional related candidate to C55-01 retained; no new resolutions. 59 prior methodology tests retained, not rerun. 31/31 structural checks passed. Cumulative 35/44 overlays, 449 source scope records, 39 explicit overlay entries (38 open-status variants, 1 correction candidate); 9 overlays remaining. Next CP-095E.8 C.36–40, then C.41–44 and cross-register closure before eligibility.
+- All 130 canonical needs and original gates retained.
+
 ## CP-095E.6 discrepancy inventory — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095E6_Discrepancy_Audit.md) and [register](docs/PRAMAAN360_CP095E6_Discrepancy_Register.json): C.26–30, 5/5 original hashes matched, 45 source scope records, 15 revisits; all five explicit discrepancy fields absent (not evidence of no contradictions). Five selected prose scope notes and one provisional context link to C51-01 retained separately; no explicit entries added or new resolutions. 61 prior methodology tests retained, not rerun. 27/27 structural checks passed. Cumulative 30/44 overlays, 402 source scope records, 34 explicit overlay entries (33 open-status variants, 1 correction candidate); 14 overlays remaining. Next CP-095E.7 C.31–35, then remaining overlays and cross-register closure before eligibility.
