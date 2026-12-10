@@ -801,6 +801,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F12_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F12_Eligibility_Register.json): C.34–36, 3/3 original overlay hashes matched, nine methodological revisits assessed, 29 source records covered; 23/23 aggregate and 108/108 per-answer checks passed. 35 historical methodology tests retained (27 synthetic, 8 source-derived), not rerun. Four explicit discrepancy entries matched, one absent field and original access/screening caveats preserved. Zero promotions or independent approvals. Cumulative 106/130 revisits across 36/44 overlays; 24 revisits across eight overlays remain. Next CP-095F.13 — C.37–39, continue methodological-review-only eligibility, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
+## CP-095F.13 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F13_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F13_Eligibility_Register.json): C.37–39, 3/3 original overlay hashes matched, nine methodological revisits assessed, 27 source records covered; 23/23 aggregate and 108/108 per-answer checks passed on final run. Initial expected source count corrected using both inventories. 33 historical methodology tests retained (30 synthetic, 3 source-derived), not rerun. C.37 absent discrepancy field and C.38–39 empty arrays distinguished; no new resolutions. Zero promotions or independent approvals. Cumulative 115/130 revisits across 39/44 overlays; 15 revisits across five overlays remain. Next CP-095F.14 — C.40–42, continue methodological-review-only eligibility, then remaining overlays C.43–44 and cross-register eligibility closure. All 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

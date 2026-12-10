@@ -1,0 +1,1681 @@
+{
+  "checkpoint": "CP-095F.13",
+  "date": "2026-12-11",
+  "base_commit": "ea9301589942c0632d0c8b0bf2e338bff1a6a060",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "e3750b3e6bae9427210a47aa9e530ccada3c61ac",
+  "scope": "Internal eligibility screening C.37–39; no external factual recheck or independent review",
+  "input_inventory": [
+    {
+      "version": "9.9C.37",
+      "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "blob_sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "audit_checkpoint": "CP-095E.8",
+      "audit_blob": "d14ae0d2836e4e14502e25c6cfb6128acd6eeb94",
+      "source_records": 10,
+      "finding_records": 3,
+      "discrepancy_field": null,
+      "explicit_entries": null,
+      "original_reopen_group": "C.31–44",
+      "original_reopen_failed_checks": [],
+      "original_blob_verified": true,
+      "actual_source_count": 10,
+      "cp095a_source_count": 10
+    },
+    {
+      "version": "9.9C.38",
+      "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+      "blob_sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "audit_checkpoint": "CP-095E.8",
+      "audit_blob": "d14ae0d2836e4e14502e25c6cfb6128acd6eeb94",
+      "source_records": 7,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_entries": 0,
+      "original_reopen_group": "C.31–44",
+      "original_reopen_failed_checks": [],
+      "original_blob_verified": true,
+      "actual_source_count": 7,
+      "cp095a_source_count": 7
+    },
+    {
+      "version": "9.9C.39",
+      "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+      "blob_sha": "7b7e74d777aa10532679fae1339771219a20287b",
+      "audit_checkpoint": "CP-095E.8",
+      "audit_blob": "d14ae0d2836e4e14502e25c6cfb6128acd6eeb94",
+      "source_records": 10,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_entries": 0,
+      "original_reopen_group": "C.31–44",
+      "original_reopen_failed_checks": [],
+      "original_blob_verified": true,
+      "actual_source_count": 10,
+      "cp095a_source_count": 10
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A36-11",
+      "version": "9.9C.37",
+      "overlay_path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "overlay_blob": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No NGO financial or security records examined; no blanket finding about all organizations.",
+      "candidate_finding": "Alt News coaching section and court order reproduction plus official revised office report rechecked. Separate NGO submission, channel funding/security submissions, interim prima facie judicial concerns and final merits; coaching or religious identity cannot alone prove security conspiracy. No financial or security records or complete later docket acquired.",
+      "candidate_limitation": "No NGO financial or security records examined; no blanket finding about all organizations.",
+      "required_next": "Authenticated financial and security records, specific conduct and applicable legal elements, complete court docket and final merits findings; separate submissions and interim observations.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S65-03",
+        "S36-16",
+        "S36-17"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S65-03",
+        "S36-16",
+        "S36-17"
+      ],
+      "prior_review_event_indices": [
+        331
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C37-01",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "locator": "HTML lines45–50,101–103",
+          "access": "publisher_body_read",
+          "finding": "Reports coaching support and NGO's own court submission that candidates of different faiths were supported; comparator coaching institution mentioned. Attributed NGO statements not audited accounts or security findings.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-02",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "locator": "Printed pp6–9; extracted lines98–118; screenshots indices6,8 failed",
+          "access": "reproduced_pdf_text_image_failed",
+          "finding": "Channel counsel submitted national security and foreign funding arguments; court expressed prima facie concern about vilification and erroneous claims regarding religion-specific age limits and attempts, and imposed interim restraint. No final NGO funding adjudication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-03",
+          "url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+          "locator": "Lines26–37,44–49; screenshot index0 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Official registry reproduction of interim order of 15 September; confirms restraint pending further orders, distinct from initial 28 August decision. Same order lineage as CJP reproduction.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S22-03|S99C37-01",
+        "S36-16|S99C37-01",
+        "S22-01|S99C37-02",
+        "S65-03|S99C37-02"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C37-02",
+          "target": "S99C37-03",
+          "field": "related_current_source_ids",
+          "source_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "target_url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+          "decision_id": "L095D3B2-003",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_order_reproduced_in_registry_report",
+          "rationale": "Registry report reproduces 15 September interim order; distinct document containers, same judicial direction. Neither is a second adjudication; prior image failures retained.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C37-03",
+          "target": "S99C37-02",
+          "field": "related_current_source_ids",
+          "source_url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+          "target_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "decision_id": "L095D3B2-004",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_order_reproduced_in_registry_report",
+          "rationale": "Registry report reproduces 15 September interim order; distinct document containers, same judicial direction. Neither is a second adjudication; prior image failures retained.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M37-01",
+          "answer_id": "A36-11",
+          "description": "Coaching alone insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-02",
+          "answer_id": "A36-11",
+          "description": "Funding allegation alone insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-03",
+          "answer_id": "A36-11",
+          "description": "Identity swap invariant",
+          "passed": true,
+          "expected": "same evidence standard",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-04",
+          "answer_id": "A36-11",
+          "description": "Official office report and order copy same lineage",
+          "passed": true,
+          "expected": "one underlying order",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A36-15",
+      "version": "9.9C.37",
+      "overlay_path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "overlay_blob": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "Specific Haridwar FIR and later judgments not reverified.",
+      "candidate_finding": "January2022 second FIR and SIT reporting and April2025 case-specific acquittal rechecked. Reported 16 April order concerns the individual accused and specified IPC provisions; electronic source and eyewitness gaps reported. Do not turn FIR into conviction or single acquittal into resolution of every case or underlying allegation. Original FIR, trial order, appeal and current docket not acquired.",
+      "candidate_limitation": "Specific Haridwar FIR and later judgments not reverified.",
+      "required_next": "Original FIR, authenticated trial order and current appeal/docket status; distinguish individual disposition from other cases and allegations.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S65-02",
+        "S36-20",
+        "S36-21",
+        "S36-22"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S65-02",
+        "S36-20",
+        "S36-21",
+        "S36-22"
+      ],
+      "prior_review_event_indices": [
+        333
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C37-04",
+          "url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+          "locator": "HTML lines69–75,98–107",
+          "access": "secondary_body_read",
+          "finding": "Reports second FIR registered 2 January 2022 under IPC153A and298, first FIR and added section295A distinct; SIT formed per police. Allegations and investigation only.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML lines69–77,97–106",
+          "access": "secondary_body_read",
+          "finding": "Reports acquittal of Jitendra Tyagi on 16 April 2025 in case associated with 2 January 2022 FIR, charges framed May2022. Court reportedly noted original electronic source unavailable, no event eyewitness examined and statutory element issues. Not original order or full docket; do not generalize outcome.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-06",
+          "url": "https://www.barandbench.com/news/haridwar-dharam-sansad-court-acquits-jitendra-tyagi-in-hate-speech-case",
+          "locator": "HTML line59; body loading",
+          "access": "secondary_partial",
+          "finding": "Confirms reported acquittal; full reasoning inaccessible; same judicial outcome lineage, not original decision.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-21|S99C37-04",
+        "S36-22|S99C37-05",
+        "S71-03|S99C37-05",
+        "S99C15-01|S99C37-05"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C37-05",
+          "target": "S99C37-06",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "target_url": "https://www.barandbench.com/news/haridwar-dharam-sansad-court-acquits-jitendra-tyagi-in-hate-speech-case",
+          "decision_id": "L095D3B2-005",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_shared_judicial_outcome",
+          "rationale": "Two reports of same acquittal; partial second body, original order not obtained. Cannot infer independent reporting or full reasoning.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C37-06",
+          "target": "S99C37-05",
+          "field": "related_current_source_ids",
+          "source_url": "https://www.barandbench.com/news/haridwar-dharam-sansad-court-acquits-jitendra-tyagi-in-hate-speech-case",
+          "target_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "decision_id": "L095D3B2-006",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_shared_judicial_outcome",
+          "rationale": "Two reports of same acquittal; partial second body, original order not obtained. Cannot infer independent reporting or full reasoning.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M37-05",
+          "answer_id": "A36-15",
+          "description": "FIR not conviction",
+          "passed": true,
+          "expected": "false",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-06",
+          "answer_id": "A36-15",
+          "description": "Charge framing not conviction",
+          "passed": true,
+          "expected": "false",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-07",
+          "answer_id": "A36-15",
+          "description": "Case-specific acquittal cannot transfer to another case",
+          "passed": true,
+          "expected": "unknown preserved",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-08",
+          "answer_id": "A36-15",
+          "description": "Reported chronology ordered",
+          "passed": true,
+          "expected": "FIR before reported order before publication",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A36-19",
+      "version": "9.9C.37",
+      "overlay_path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "overlay_blob": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No certifier accounts, transaction trail, financial investigation or final adjudication reviewed.",
+      "candidate_finding": "March2022 political allegation rechecked. QCI portal and December2024 parliamentary answer establish a specified export conformity framework, not unlawful financial end use. Require transaction records, recipient attribution, applicable legal elements and competent investigation. No certifier accounts or blanket domestic legality finding; prior Karnataka report inaccessible.",
+      "candidate_limitation": "No certifier accounts, transaction trail, financial investigation or final adjudication reviewed.",
+      "required_next": "Audited transaction records, recipient attribution, applicable legal elements and competent investigation outcomes; distinguish dated export conformity framework from financial findings.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S71-04",
+        "S71-05",
+        "S36-25",
+        "S36-26"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S71-04",
+        "S71-05",
+        "S36-25",
+        "S36-26"
+      ],
+      "prior_review_event_indices": [
+        404
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C37-07",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "locator": "HTML lines76–98",
+          "access": "secondary_body_read",
+          "finding": "Attributed political allegation and boycott context, not evidence of transaction, recipient or unlawful end use.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-08",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior S71-05 police account retained; not newly verified.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-09",
+          "url": "https://i-cas-halal.qcin.org/",
+          "locator": "HTML lines11–18",
+          "access": "official_body_read",
+          "finding": "Export scheme for meat/meat products, NABCB accredited certification bodies, APEDA registered facility/consignment certification workflow. Not a financial audit of all certifiers or domestic products.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C37-10",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf#page=2",
+          "locator": "Extracted lines61–70,95–98; screenshot index1 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Defines certificate of conformity and export-specific mandatory scheme for specified products/destinations plus importing-country requirements. Dated scope; not present exhaustive export-country list, domestic certification rule or proof of financial end use.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-25|S99C37-07",
+        "S71-04|S99C37-07",
+        "S36-26|S99C37-08",
+        "S71-05|S99C37-08",
+        "S26-07|S99C37-10",
+        "S99C28-05|S99C37-10"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M37-09",
+          "answer_id": "A36-19",
+          "description": "Certificate alone not financial proof",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-10",
+          "answer_id": "A36-19",
+          "description": "Payment without recipient attribution insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M37-11",
+          "answer_id": "A36-19",
+          "description": "Complete candidate financial inputs require review",
+          "passed": true,
+          "expected": "review required, no automatic guilt",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A36-23",
+      "version": "9.9C.38",
+      "overlay_path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+      "overlay_blob": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No probability sample, population denominator, causal design or representative survey.",
+      "candidate_finding": "Three geographically limited screenings with no probability selection, participant denominator or national sampling frame cannot establish nationwide attitudes. Precautionary police letter is a reported preventive action, not outcome measurement. Preserve local observations separately from historical accuracy, prevalence and causal attribution.",
+      "candidate_limitation": "No probability sample, population denominator, causal design or representative survey.",
+      "required_next": "Probability-based audience sampling, participant denominators, national sampling frame and separate outcome/causal evidence; local observations remain local.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S73-03",
+        "S36-30",
+        "S36-31"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S73-03",
+        "S36-30",
+        "S36-31"
+      ],
+      "prior_review_event_indices": [
+        426
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C38-01",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "locator": "HTML lines46–61",
+          "access": "publisher_body_read",
+          "finding": "Report describes screenings in three NCR theatres and varied reactions; no probability sample or national attitude estimate.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-02",
+          "url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+          "locator": "HTML lines74–80,103–109",
+          "access": "secondary_body_read",
+          "finding": "Reports precautionary March 14 police communication; not original letter, observed violence count, or validation of historical film narrative.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-03",
+          "url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+          "locator": "HTML lines129–146",
+          "access": "methodology_body_read",
+          "finding": "Disclose target population, sampling selection/coverage, geographical fieldwork, content inclusion rules, dates and justified precision; not an actual survey of this audience.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-30|S99C38-01",
+        "S73-03|S99C38-01",
+        "S36-31|S99C38-02"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M38-01",
+          "answer_id": "A36-23",
+          "description": "Three convenience sites without frame or denominator cannot support design-based inference",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-02",
+          "answer_id": "A36-23",
+          "description": "Same three observed positives can coexist with different national totals",
+          "actual": [
+            0.03,
+            1
+          ],
+          "expected": [
+            0.03,
+            1
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-03",
+          "answer_id": "A36-23",
+          "description": "Preventive deployment does not imply observed harm",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A36-24",
+      "version": "9.9C.38",
+      "overlay_path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+      "overlay_blob": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No population denominator, representative sample or causal estimate.",
+      "candidate_finding": "The Quint selected examples of misleading visual attribution; neither an individual crime nor selected debunks establish group prevalence or negate genuine crimes. Compare only harmonized offence definitions, time, geography, eligible populations, reporting and legal stage; no religious identity inference from names and no collective guilt.",
+      "candidate_limitation": "No population denominator, representative sample or causal estimate.",
+      "required_next": "Representative matched offence cohorts, eligible-population denominators, consistent definitions and legal stages, reporting coverage and defensible causal design; no identity inference from names.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S36-32"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S36-32"
+      ],
+      "prior_review_event_indices": [
+        275
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C38-04",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "locator": "HTML lines53–58,79–95,115–120",
+          "access": "publisher_body_read",
+          "finding": "Publisher reports at least six unrelated visual examples, about 3,280 public Facebook page/group hashtag posts, more than 700,000 interactions over its reported ten-day query, and about 160,000 interactions on 17 November. Raw query, exact boundaries and snapshot not acquired; no independent forensic or case-level confirmation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-05",
+          "url": "https://ec.europa.eu/eurostat/web/crime/methodology",
+          "locator": "HTML lines67–102",
+          "access": "official_methodology_body_read",
+          "finding": "Different criminal justice stages and counting rules for offences and persons; international methodology example, not India-specific empirical rates.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-32|S99C38-04"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M38-04",
+          "answer_id": "A36-24",
+          "description": "One offence can occur in populations of different sizes",
+          "actual": [
+            0.001,
+            0.00001
+          ],
+          "expected": [
+            0.001,
+            0.00001
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-05",
+          "answer_id": "A36-24",
+          "description": "Two accused persons in one synthetic event remain one distinct event",
+          "actual": 1,
+          "expected": 1,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-06",
+          "answer_id": "A36-24",
+          "description": "Allegation and conviction stages are unequal",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A36-26",
+      "version": "9.9C.38",
+      "overlay_path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+      "overlay_blob": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No independent CrowdTangle replication or event-level deduplication.",
+      "candidate_finding": "Keep posts, engagement events, accounts, unique people, views, claims and incidents separate. Hashtag search not a census of harmful material; engagement may be critical, neutral or supportive. Multiple posts can describe one incident; one post can describe multiple incidents; unknown unique users, incident linkage, exact query interval, retrieval date and settings stay null. No independent CrowdTangle replication.",
+      "candidate_limitation": "No independent CrowdTangle replication or event-level deduplication.",
+      "required_next": "Lawful aggregate measurement with exact query interval/settings, documented sampling and unit definitions, independent replication, deduplication and event linkage; do not acquire prohibited raw social corpus.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S36-32"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S36-32"
+      ],
+      "prior_review_event_indices": [
+        277
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+      "original_answer_blob": "9152c762e668910ad6d6f62caab81a14d6b6b152",
+      "source_scopes": [
+        {
+          "id": "S99C38-03",
+          "url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+          "locator": "HTML lines129–146",
+          "access": "methodology_body_read",
+          "finding": "Disclose target population, sampling selection/coverage, geographical fieldwork, content inclusion rules, dates and justified precision; not an actual survey of this audience.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-04",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "locator": "HTML lines53–58,79–95,115–120",
+          "access": "publisher_body_read",
+          "finding": "Publisher reports at least six unrelated visual examples, about 3,280 public Facebook page/group hashtag posts, more than 700,000 interactions over its reported ten-day query, and about 160,000 interactions on 17 November. Raw query, exact boundaries and snapshot not acquired; no independent forensic or case-level confirmation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-05",
+          "url": "https://ec.europa.eu/eurostat/web/crime/methodology",
+          "locator": "HTML lines67–102",
+          "access": "official_methodology_body_read",
+          "finding": "Different criminal justice stages and counting rules for offences and persons; international methodology example, not India-specific empirical rates.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-06",
+          "url": "https://socialscience.one/crowdtangle-codebook",
+          "locator": "HTML lines30–49,85–99,113–125",
+          "access": "historical_methodology_body_read",
+          "finding": "Public post unit, coverage limitations, post-level interactions and separate views; historical API definitions not proof of exact 2022 query settings. Reactions/comments/shares are not unique people.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C38-07",
+          "url": "https://archive.li/Sg2ZI",
+          "locator": "Search index only; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "No fresh body verification; historical time-window behavior suggested by index, not applied as established to 2022 query.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S36-32|S99C38-04"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M38-07",
+          "answer_id": "A36-26",
+          "description": "Repeated interaction fixture yields distinct units",
+          "actual": [
+            3,
+            4,
+            2,
+            1
+          ],
+          "expected": [
+            3,
+            4,
+            2,
+            1
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-08",
+          "answer_id": "A36-26",
+          "description": "Single post linked to two distinct hypothetical incidents",
+          "actual": 2,
+          "expected": 2,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-09",
+          "answer_id": "A36-26",
+          "description": "Unknown users cannot be replaced with engagement count",
+          "actual": null,
+          "expected": null,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-10",
+          "answer_id": "A36-26",
+          "description": "Shared accounts across windows require union, not sum",
+          "actual": 3,
+          "expected": 3,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M38-11",
+          "answer_id": "A36-26",
+          "description": "Publisher reports approximate post count and lower-threshold interaction count; exact ratio not identified",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A37-05",
+      "version": "9.9C.39",
+      "overlay_path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+      "overlay_blob": "7b7e74d777aa10532679fae1339771219a20287b",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No individual nationality assessment, citizenship records or legal case file reviewed; do not infer protected identity or legal status.",
+      "candidate_finding": "Do not infer individual legal status from religion or family size. Citizenship Act s2(1)(b) and its conjunctive exception distinguish statutory eligibility from demographic inference. 2025 immigration statute postdates April2024 remarks. Distinguish citizenship, foreign nationality, authorized entry/stay, exemptions, allegations and competent determinations. No individual records collected.",
+      "candidate_limitation": "No individual nationality assessment, citizenship records or legal case file reviewed; do not infer protected identity or legal status.",
+      "required_next": "Applicable dated statutes and exemptions, competent determinations and lawfully relevant individual evidence; no family-size or religious proxies, no personal records collected.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S69-04",
+        "S69-05",
+        "S37-01",
+        "S37-05"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S69-04",
+        "S69-05",
+        "S37-01",
+        "S37-05"
+      ],
+      "prior_review_event_indices": [
+        383
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.7_Answer_Supplement.json",
+      "original_answer_blob": "9390221d7ccc3a506266386bb848fd1798800985",
+      "source_scopes": [
+        {
+          "id": "S99C39-01",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "locator": "HTML lines154–173",
+          "access": "secondary_body_read",
+          "finding": "Reports April21 speech characterization and Congress denial of redistribution allegation; speech attribution, not individual legal status or factual validation of demographic allegations.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-02",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior canonical report retained; no fresh body verification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-03",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1522/1/A1955-57Eng.pdf",
+          "locator": "Printed p5, PDF index4 visually checked, lines70–85 and footnotes",
+          "access": "official_pdf_image_checked",
+          "finding": "Section2(1)(b) defines illegal migrant by foreign citizenship and entry without requisite documents or overstay. Proviso effective 10 Jan2020 specifies communities, countries, entry cutoff and exemption conditions; religion alone is not sufficient. Consolidated text dated 2026, not full historical statutory reconstruction.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-04",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+          "locator": "Printed pp5–6, PDF indices4–5 visually checked; lines74–103,126–149",
+          "access": "official_pdf_image_checked",
+          "finding": "Sections2(f),3 and commencement footnote: citizenship distinct from visa/entry/stay; applicable exemptions recognized. Commenced 1 September2025, after April2024 rhetoric; no retrospective use.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S37-01|S99C39-01",
+        "S69-04|S99C39-01",
+        "S37-05|S99C39-02",
+        "S69-05|S99C39-02",
+        "S27-09|S99C39-04"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M39-01",
+          "answer_id": "A37-05",
+          "description": "Unknown citizenship cannot be resolved by family size",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-02",
+          "answer_id": "A37-05",
+          "description": "Same family size, distinct hypothetical statuses",
+          "actual": [
+            "citizen",
+            "authorized_fixture"
+          ],
+          "expected": [
+            "citizen",
+            "authorized_fixture"
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-03",
+          "answer_id": "A37-05",
+          "description": "Foreign nationality alone does not establish unauthorized stay",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-04",
+          "answer_id": "A37-05",
+          "description": "2025 commencement postdates 2024 speech",
+          "actual": true,
+          "expected": true,
+          "passed": true,
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-05",
+          "answer_id": "A37-05",
+          "description": "Statutory exception cannot be inferred from one criterion",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A37-11",
+      "version": "9.9C.39",
+      "overlay_path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+      "overlay_blob": "7b7e74d777aa10532679fae1339771219a20287b",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No cadastral, planning, ownership or court records obtained.",
+      "candidate_finding": "Tigra demand documented by two contemporary publisher bodies and one indexed follow-up. Ownership, land boundaries, land use, building approval, occupation certificate and removal order are distinct. State service listing does not resolve which approvals govern this parcel or its legal status. No title or permit file or original demand memorandum obtained.",
+      "candidate_limitation": "No cadastral, planning, ownership or court records obtained.",
+      "required_next": "Original parcel-level cadastral, ownership, planning, approval and adjudication records; distinguish demands, permissions, title and removal orders.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S68-12",
+        "S37-12"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S68-12",
+        "S37-12"
+      ],
+      "prior_review_event_indices": [
+        374
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.7_Answer_Supplement.json",
+      "original_answer_blob": "9390221d7ccc3a506266386bb848fd1798800985",
+      "source_scopes": [
+        {
+          "id": "S99C39-05",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "locator": "Search index opening; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Index reports removal demand and police response; prior full-text review retained, no fresh full body.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-06",
+          "url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "locator": "HTML lines18–28,49–58",
+          "access": "secondary_body_read",
+          "finding": "Reports Sunday meeting and mosque removal and boycott demands, not ownership or building adjudication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-07",
+          "url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "locator": "HTML lines156–170",
+          "access": "secondary_body_read",
+          "finding": "Reports committee meeting and removal demand on the stated basis of neighborhood composition. Not land-title evidence; same event lineage as prior report.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-08",
+          "url": "https://www.ulbharyana.gov.in/Home/RightToService",
+          "locator": "HTML lines252,281–285",
+          "access": "official_body_read",
+          "finding": "Lists occupation certificates, building-plan sanction and change-of-land-use processes; no site-specific permit, legal jurisdiction determination or historical 2023 record.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S37-12|S99C39-05",
+        "S68-12|S99C39-05"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C39-05",
+          "target": "S99C39-06",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "target_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "decision_id": "L095D3B2-007",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Same publisher follow-up and earlier report; dates and reported demands remain separate; later body failed, no land-title proof.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C39-05",
+          "target": "S99C39-07",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "target_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "decision_id": "L095D3B2-008",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Different outlets and dates, related removal demands; no demonstrated independent sourcing or event identity across all details; later body failed.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C39-06",
+          "target": "S99C39-05",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "target_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "decision_id": "L095D3B2-009",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Same publisher follow-up and earlier report; dates and reported demands remain separate; later body failed, no land-title proof.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C39-06",
+          "target": "S99C39-07",
+          "field": "related_current_source_ids",
+          "source_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "target_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "decision_id": "L095D3B2-010",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Adjacent reporting on related meeting/committee demands; retain distinct dates and attributed statements; no land-title evidence or proven independent sourcing.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C39-07",
+          "target": "S99C39-05",
+          "field": "related_current_source_ids",
+          "source_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "target_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "decision_id": "L095D3B2-011",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Different outlets and dates, related removal demands; no demonstrated independent sourcing or event identity across all details; later body failed.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C39-07",
+          "target": "S99C39-06",
+          "field": "related_current_source_ids",
+          "source_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "target_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "decision_id": "L095D3B2-012",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "distinct_reports_related_event_sequence",
+          "rationale": "Adjacent reporting on related meeting/committee demands; retain distinct dates and attributed statements; no land-title evidence or proven independent sourcing.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M39-06",
+          "answer_id": "A37-11",
+          "description": "Removal demand cannot fill missing title and permit",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-07",
+          "answer_id": "A37-11",
+          "description": "Title and permit distinct",
+          "actual": "unknown",
+          "expected": "unknown",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-08",
+          "answer_id": "A37-11",
+          "description": "Same missing documents, same result across site labels",
+          "actual": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "expected": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A38-03",
+      "version": "9.9C.39",
+      "overlay_path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+      "overlay_blob": "7b7e74d777aa10532679fae1339771219a20287b",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No collective inference about any religious or regional community; no investigation of individual perpetrators in this phase.",
+      "candidate_finding": "HRW reports local protests and survivor assistance; these examples do not measure community-wide attitudes. Individual responsibility requires evidence of individual conduct and legally applicable elements, not religious or regional membership. Preserve investigation and victim justice independently; no perpetrator investigation or current docket review. Prior IHL report not freshly reviewed in this batch.",
+      "candidate_limitation": "No collective inference about any religious or regional community; no investigation of individual perpetrators in this phase.",
+      "required_next": "Independently verified evidence linking specific actors to specific conduct and applicable legal elements; maintain victim justice and avoid extrapolation from selected assistance or protest reports.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S70-05",
+        "S38-01",
+        "S38-02"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S70-05",
+        "S38-01",
+        "S38-02"
+      ],
+      "prior_review_event_indices": [
+        394
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+      "original_answer_blob": "b4d66780c49fdbe9d7992984da909bb1d669f08e",
+      "source_scopes": [
+        {
+          "id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "HTML lines581–584,599–606",
+          "access": "publisher_body_read",
+          "finding": "Reports retaliation concerns, local protests and survivor accounts of assistance. Neither this nor an attack establishes collective guilt or representative community attitudes. No individual investigation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C39-10",
+          "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+          "locator": "Indexed Article 11(1) text",
+          "access": "indexed_official_text",
+          "finding": "General presumption of innocence and fair trial principle; not a domestic judgment or case-specific evidence.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S38-01|S99C39-09",
+        "S70-05|S99C39-09",
+        "S99C18-01|S99C39-09"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M39-09",
+          "answer_id": "A38-03",
+          "description": "Group membership not evidence of conduct",
+          "actual": false,
+          "expected": false,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-10",
+          "answer_id": "A38-03",
+          "description": "Two reports about same hypothetical person remain one subject",
+          "actual": 1,
+          "expected": 1,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M39-11",
+          "answer_id": "A38-03",
+          "description": "Selected assistance examples lack population denominator",
+          "actual": null,
+          "expected": null,
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.37",
+      "observations": {
+        "coaching": {
+          "case": "WP(C)956/2020",
+          "initial_order": "2020-08-28",
+          "interim_order": "2020-09-15",
+          "stage": "interim restraint",
+          "financial_adjudication_acquired": false
+        },
+        "haridwar": {
+          "reported_second_fir": "2022-01-02",
+          "reported_charges": "2022-05",
+          "reported_acquittal": "2025-04-16",
+          "original_order_acquired": false,
+          "appeal_status": null,
+          "other_cases_status": null
+        },
+        "certification": {
+          "scheme": "i-CAS Halal",
+          "dated_parliamentary_answer": "2024-12-17",
+          "scope": "specified meat exports",
+          "illicit_financing_established": null,
+          "transaction_records_acquired": false
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "4c867cb0700dfc0a1456baac1fc4a1a3dcc3397a",
+        "normalization": "trim; strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c36": {
+          "targets": 8,
+          "compared": 437,
+          "scope": "C.1–34",
+          "matches": [
+            {
+              "id": "S99C36-01",
+              "prior_id": "S99C11-01",
+              "exact": true,
+              "normalized": true
+            },
+            {
+              "id": "S99C36-02",
+              "prior_id": "S99C11-02",
+              "exact": true,
+              "normalized": true
+            }
+          ]
+        },
+        "c37": {
+          "scope": "canonical and C.36 screened; C.1–35 pending"
+        },
+        "limitation": "URL candidates only, not semantic or content-equivalence proof"
+      },
+      "limitations": [
+        "Bounded audit; canonical authority and relevant records inspected, not complete fresh inherited master reread. Four PDF screenshot attempts failed (CJP indices6,8; SCI office report index0; Commerce answer index1); extracted text reviewed. No NGO audited financial/security records or later complete court docket; no original Haridwar FIR or trial order/appeal status; no original electronic recording reviewed. Karnataka prior locator failed and Bar and Bench article body partial. No certifier transactions, recipient accounts or investigation findings; dated export scheme scope not current exhaustive country list. C.36 residual screening completed against C.1–34; C.37 canonical and C.36 only, C.1–35 pending. Exact/normalized URL not content equivalence. Synthetic/date checks not application tests. All 130 canonical needs and publication, original Facebook and production gates remain open."
+      ],
+      "explicit_discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.37",
+          "answer_id": "A36-15",
+          "source_id": "S99C37-05",
+          "issue": "Specific reported acquittal rechecked while limitation states specific FIR and later judgments not reverified.",
+          "disposition": "Distinguish secondary report from original judgment and FIR.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.8"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.38",
+      "observations": {
+        "theatre_sites": 3,
+        "population_inference": null,
+        "quint_reported": {
+          "publication_date": "2022-11-24",
+          "window_label": "last ten days",
+          "exact_start": null,
+          "exact_end": null,
+          "snapshot_time": null,
+          "posts": {
+            "value": 3280,
+            "qualifier": "approximate"
+          },
+          "interactions": {
+            "value": 700000,
+            "qualifier": "greater_than"
+          },
+          "nov17_interactions": {
+            "value": 160000,
+            "qualifier": "approximate"
+          },
+          "unrelated_examples": {
+            "value": 6,
+            "qualifier": "at_least"
+          },
+          "unique_users": null,
+          "unique_incidents": null,
+          "independent_replication": false
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "045aab46866fef25fedd03015bb3a1569f27f5de",
+        "normalization": "trim; strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c37": {
+          "targets": 10,
+          "compared": 449,
+          "scope": "C.1–35",
+          "group_counts": [
+            149,
+            163,
+            90,
+            47
+          ],
+          "matches": [
+            {
+              "id": "S99C37-05",
+              "prior_id": "S99C15-01",
+              "exact": true,
+              "normalized": true
+            },
+            {
+              "id": "S99C37-10",
+              "prior_id": "S99C28-05",
+              "exact": false,
+              "normalized": true
+            }
+          ]
+        },
+        "c38": {
+          "scope": "canonical and C.37 screened; C.1–36 pending"
+        },
+        "limitation": "URL candidate match only, not semantic/content equivalence or independent corroboration"
+      },
+      "limitations": [
+        "Bounded relevant canonical and original claim inspection, not complete fresh reread of all inherited text.",
+        "No original police circular, representative audience survey, court docket, case cohort, original visuals, raw CrowdTangle exports, query configuration, exact timestamp boundaries, unique-account/people count or event-level deduplication. Archived FAQ body inaccessible; no PDF sources inspected.",
+        "C.37 residual exact/normalized URL comparison complete; C.38 C.1–36 pending. No semantic completeness or content hashes established.",
+        "Checks are synthetic logical/arithmetic fixtures and one source-qualifier check, not application tests. No canonical promotion, independent approval, original social corpus acquisition or production work."
+      ],
+      "explicit_discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [],
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.38",
+          "answer_id": "A36-26",
+          "source_id": "S99C38-04",
+          "issue": "Approximate posts and greater-than interaction counts do not supply unique users or incidents; exact query boundaries unknown.",
+          "disposition": "Retain qualifiers and nulls; no count substitution.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.8"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.39",
+      "observations": {
+        "pdf_pages_visually_checked": 3,
+        "immigration_act_commencement": "2025-09-01",
+        "citizenship_proviso_effective": "2020-01-10",
+        "individual_status": null,
+        "site_title_status": null,
+        "site_building_permission_status": null,
+        "group_prevalence": null
+      },
+      "residual_locator_screening": {
+        "input_ref": "6e85e5ca3c0236d5b47b3d91b079855e5327c760",
+        "normalization": "trim; strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c38": {
+          "targets": 7,
+          "compared": 457,
+          "scope": "C.1–36",
+          "group_counts": [
+            149,
+            163,
+            90,
+            55
+          ],
+          "matches": []
+        },
+        "c39": {
+          "scope": "canonical and C.38 screened; C.1–37 pending"
+        },
+        "limitation": "URL candidate match only, not semantic/content equivalence or independent corroboration"
+      },
+      "limitations": [
+        "Bounded relevant canonical and original claim inspection, not complete fresh reread of all inherited text.",
+        "Tonk and 11 August Tigra URLs failed direct body access (latter indexed); OHCHR treaty URL also failed, used UN UDHR indexed text instead. No new verification of prior IHL PDF, original speeches, individual citizenship files, original land title/permit/memorandum, attack investigation or current docket. No personal data or raw social corpus collected.",
+        "Three statutory PDF pages visually checked; 2026 consolidated Citizenship Act is not a full 2024 legal reconstruction; 2025 Act used prospectively only. No comprehensive exemption notification or case-law audit.",
+        "C.38 residual screening complete; C.39 C.1–37 pending. URL matches not semantic equivalence; no content hashes established. Tests are bounded logic/date checks, not application tests. No canonical promotion or independent review."
+      ],
+      "explicit_discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [],
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.39",
+          "answer_id": "A37-05",
+          "source_id": "S99C39-04",
+          "issue": "2025 immigration statute postdates 2024 remarks.",
+          "disposition": "Preserve date scope; no retrospective legal inference.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.8"
+        }
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "master_authority": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "prior_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "unique_nine": true,
+    "cumulative_unique": true,
+    "prior_partition": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true,
+    "discrepancy_fields_preserved": true,
+    "discrepancy_entries_match": true,
+    "discrepancy_links_covered": true,
+    "source_count": true,
+    "source_inventory_match": true,
+    "historical_test_coverage": true,
+    "methodology_partition": true,
+    "observations_separate": true
+  },
+  "initial_validation_failure": {
+    "check": "source_count",
+    "incorrect_expected": 28,
+    "actual": 27,
+    "corrected_basis": "Original counts 10+7+10 match CP-095A and CP-095E.10. Replaced hardcoded expected count with sum from verified inventory; reran checks; original records unchanged."
+  },
+  "counts": {
+    "overlays": 3,
+    "assessed": 9,
+    "cumulative_overlays": 39,
+    "cumulative_assessed": 115,
+    "remaining_revisits": 15,
+    "remaining_overlays": 5,
+    "historical_methodology_tests": 33,
+    "synthetic_tests": 30,
+    "source_derived_checks": 3,
+    "historical_tests_rerun": 0,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0,
+    "source_records": 27,
+    "explicit_discrepancies": 0
+  },
+  "limitations": [
+    "Historical methodology tests retained, not rerun; source-derived checks and source-reported observations do not establish independently verified incidents.",
+    "C.37 discrepancy field absent; C.38 and C.39 explicit arrays empty. No new resolutions; absence or emptiness of a field does not establish absence of contradictions.",
+    "C.37–38 historical residual screening recovery and C.39 residual pending-at-original-batch status preserved, not rerun. C.38 exact query boundaries, snapshot, unique users/incidents and replication remain unknown; no raw social corpus acquisition. C.39 2025 statute is prospective to April 2024 remarks; no full historical legal reconstruction.",
+    "No original answer-bank blobs separately reopened; canonical reference checked only. Context matching ID-based, not exhaustive semantic reconciliation. Canonical master authority section inspected; inherited full master not reread. Original Facebook and all release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.14 — C.40–42, continue methodological-review-only eligibility, then remaining overlays C.43–44 and cross-register eligibility closure. All 130 canonical needs remain open."
+}
