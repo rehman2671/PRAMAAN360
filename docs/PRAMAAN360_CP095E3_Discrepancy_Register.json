@@ -1,0 +1,1395 @@
+{
+  "checkpoint": "CP-095E.3",
+  "date": "2026-12-11",
+  "base_commit": "1797daaf30127855e39f03d43cd51594632b2a7f",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "ee3894a097301211ecf53d9f24a391a4b1a39a15",
+  "earlier_register_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+  "scope": "C.11–15 explicit discrepancies and structured context; compare canonical and prior E.1–2 issues",
+  "input_inventory": [
+    {
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "expected_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "source_count": 18,
+      "expected_source_count": 18,
+      "explicit_discrepancies": 2,
+      "field_inventory": [
+        "scope_notes",
+        "limits"
+      ],
+      "finding_field": "findings"
+    },
+    {
+      "version": "9.9C.12",
+      "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "blob_sha": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "expected_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "source_count": 15,
+      "expected_source_count": 15,
+      "explicit_discrepancies": 0,
+      "field_inventory": [
+        "scope_notes",
+        "limits"
+      ],
+      "finding_field": "findings"
+    },
+    {
+      "version": "9.9C.13",
+      "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "blob_sha": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "expected_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "source_count": 15,
+      "expected_source_count": 15,
+      "explicit_discrepancies": 1,
+      "field_inventory": [
+        "limitations"
+      ],
+      "finding_field": "answers"
+    },
+    {
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "expected_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "source_count": 18,
+      "expected_source_count": 18,
+      "explicit_discrepancies": 2,
+      "field_inventory": [
+        "limitations"
+      ],
+      "finding_field": "answers"
+    },
+    {
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "expected_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "source_count": 17,
+      "expected_source_count": 17,
+      "explicit_discrepancies": 3,
+      "field_inventory": [
+        "pdf_screenshot_attempts",
+        "limitations"
+      ],
+      "finding_field": "answers"
+    }
+  ],
+  "counts": {
+    "overlay_registers": 5,
+    "overlay_sources": 83,
+    "overlay_discrepancies": 8,
+    "overlay_open": 7,
+    "overlay_scope_correction_candidates": 1,
+    "new_resolutions": 0,
+    "related_candidate_links": 0,
+    "cumulative_registers": 15,
+    "cumulative_sources": 232,
+    "cumulative_discrepancies": 23,
+    "cumulative_open": 22,
+    "cumulative_scope_correction_candidates": 1,
+    "remaining_overlays": 29
+  },
+  "overlay_rows": [
+    {
+      "key": "9.9C.11/discrepancies/0",
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "original": {
+        "id": "C99C11-01",
+        "answer_id": "A35-09",
+        "source_ids": [
+          "S99C11-01",
+          "S99C11-02",
+          "S99C11-03",
+          "S99C11-04"
+        ],
+        "issue": "Outside-house sample versus refrigerator attribution; reported lab receipt/return chronology also needs reconciliation. Preliminary versus confirmatory classification is a stage difference, not by itself evidence of tampering.",
+        "status": "open",
+        "resolution": "Certified seizure, sample identity, custody, dispatch/receipt and lab records."
+      },
+      "category": "sample_provenance_and_procedural_chronology",
+      "disposition": "Retain collection-site and custody chronology alternatives; lab stages alone do not establish tampering.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C11-01",
+          "url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+          "locator": "HTML lines97–116",
+          "access": "body_recheck"
+        },
+        {
+          "id": "S99C11-02",
+          "url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+          "locator": "Indexed text; direct open failed",
+          "access": "indexed_recheck"
+        },
+        {
+          "id": "S99C11-03",
+          "url": "https://www.indiatoday.in/india/delhi/story/dadri-lynching-beef-in-refrigerator-mohammad-akhlaq-326539-2016-05-31",
+          "locator": "Indexed title and excerpt only",
+          "access": "indexed_only"
+        },
+        {
+          "id": "S99C11-04",
+          "url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_direct_open_failed"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.11/discrepancies/1",
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "original": {
+        "id": "C99C11-02",
+        "answer_id": "A35-17",
+        "source_ids": [
+          "S99C11-09",
+          "S99C11-12"
+        ],
+        "issue": "ANI reports 11 adults and 7 juveniles in combined bus incidents; indexed IE police attribution reports 10 adults among 18 for school-bus incident. Different scope or timestamp possible.",
+        "status": "open",
+        "resolution": "Redacted dated official arrest/custody records for each FIR; do not infer identities or add counts."
+      },
+      "category": "procedural_count_and_scope",
+      "disposition": "Preserve separate incident, time and age-category scopes; no addition or identity inference.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C11-09",
+          "url": "https://www.business-standard.com/article/current-affairs/no-muslim-men-involved-in-gurgaon-school-bus-stoning-clarifies-police-118012600344_1.html",
+          "locator": "HTML lines86–101, link70",
+          "access": "body_read"
+        },
+        {
+          "id": "S99C11-12",
+          "url": "https://indianexpress.com/article/india/padmaavat-protests-gurgaon-school-bus-attack-5039567/",
+          "locator": "Indexed police PRO excerpt; direct open failed",
+          "access": "indexed_only"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.13/discrepancies/0",
+      "version": "9.9C.13",
+      "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "blob_sha": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "original": {
+        "id": "C99C13-01",
+        "answer_id": "A36-06",
+        "status": "open",
+        "source_ids": [
+          "S99C13-12",
+          "S99C13-14"
+        ],
+        "issue": "PTI Feb29 account describes Friday court/escort chronology; Mar3 TOI listing says Saturday. Publication and event date not interchangeable; exact event date remains open."
+      },
+      "category": "event_date_chronology",
+      "disposition": "Preserve weekday alternatives and distinguish publication from event date.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C13-12",
+          "url": "https://www.ndtv.com/mumbai-news/denied-home-cooked-food-undertrial-allegedly-attacks-mumbai-cops-in-naupada-area-of-thane-2187579",
+          "locator": "HTML 254–264, 281–289",
+          "access": "body_read"
+        },
+        {
+          "id": "S99C13-14",
+          "url": "https://timesofindia.indiatimes.com/videos/city/mumbai/watch-scuffle-breaks-out-inside-police-van-after-undertrial-attack-and-spits-on-cops/videoshow/74443760.cms",
+          "locator": "HTML 73–81; no playback",
+          "access": "media_page_text_read"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.14/discrepancies/0",
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "original": {
+        "id": "C99C14-01",
+        "answer_id": "A36-13",
+        "status": "open_material",
+        "source_ids": [
+          "S99C14-14",
+          "S99C14-15",
+          "S99C14-16"
+        ],
+        "issue": "CN7 September1 account and October1 police-attributed forensic reporting differ on injury description. Same candidate case identity does not establish same clip or cause of death. No forensic report or judgment acquired; no resolution asserted."
+      },
+      "category": "forensic_description_and_artifact_identity",
+      "disposition": "Retain inconsistent attributed descriptions; require original forensic and case evidence; no clip identity or cause determination.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C14-14",
+          "url": "https://cn7.com.br/agosto-termina-com-mais-17-mulheres-assassinadas-no-ceara-e-226-em-oito-meses/",
+          "locator": "HTML 15–19,53; text only",
+          "access": "body_read"
+        },
+        {
+          "id": "S99C14-15",
+          "url": "https://diariodonordeste.verdesmares.com.br/seguranca/um-dos-cinco-suspeitos-por-morte-de-jovem-de-23-anos-em-fortaleza-e-preso-na-granja-portugal-1.2995218?page=6",
+          "locator": "HTML 122–134,142; text only",
+          "access": "body_read"
+        },
+        {
+          "id": "S99C14-16",
+          "url": "https://policiamentointeligente.com/noticias/seguranca-publica/policia-civil/pc-ce/dhpp-captura-suspeito-de-envolvimento-em-homicidio-na-capital/",
+          "locator": "HTML 268–277; text only",
+          "access": "body_read"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.14/discrepancies/1",
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "original": {
+        "id": "C99C14-02",
+        "answer_id": "A36-13",
+        "status": "open",
+        "source_ids": [
+          "S99C14-12"
+        ],
+        "issue": "Alt News prose dates an earlier social post August30, embedded attribution August29. Original timestamp unavailable; preserve both, possible timezone/date-display issue not established."
+      },
+      "category": "timestamp_discrepancy",
+      "disposition": "Retain August29 and August30; timezone explanation not established.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C14-12",
+          "url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+          "locator": "HTML 76–89; text only",
+          "access": "body_recheck"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.15/discrepancies/0",
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "original": {
+        "id": "C99C15-01",
+        "answer_id": "A36-16",
+        "status": "open",
+        "source_ids": [
+          "S99C15-01",
+          "S99C15-03",
+          "S99C15-04"
+        ],
+        "issue": "January1 vs January2 FIR dates in secondary reports; multiple FIRs exist, exact mapping unresolved. HT indexed description of IPC298 also differs from IE reported court wording; do not use indexed description as statutory authority."
+      },
+      "category": "procedural_date_and_legal_wording",
+      "disposition": "Preserve FIR date variants and statutory wording issue separately within original entry; no statutory authority inferred from index.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C15-01",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML 97–106",
+          "access": "body_recheck"
+        },
+        {
+          "id": "S99C15-03",
+          "url": "https://www.hindustantimes.com/cities/dehradun-news/haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case-101745134451383-amp.html",
+          "locator": "Indexed excerpt; direct open failed",
+          "access": "indexed_only"
+        },
+        {
+          "id": "S99C15-04",
+          "url": "https://indianexpress.com/article/india/haridwar-dharam-sansad-first-arrest-hate-speech-fir-7722204/lite/",
+          "locator": "Indexed excerpt",
+          "access": "indexed_only"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.15/discrepancies/1",
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "original": {
+        "id": "C99C15-02",
+        "answer_id": "A36-17",
+        "status": "open_procedural",
+        "source_ids": [
+          "S99C15-07",
+          "S99C15-08"
+        ],
+        "issue": "July15 magistrate order dismisses bail; August2 sessions order para1 refers to first application withdrawn July19. May be distinct applications; no docket proof. Preserve both."
+      },
+      "category": "bail_application_chronology",
+      "disposition": "Retain dismissal and withdrawal records; distinct applications possible but not proved.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C15-07",
+          "url": "https://www.livelaw.in/pdf_upload/rambhagat-gopal-396769.pdf",
+          "locator": "PDF index0 lines0–19; index7 para8; index10 lines282–299; screenshots index0 and10 failed",
+          "access": "primary_document_text_extracted"
+        },
+        {
+          "id": "S99C15-08",
+          "url": "https://www.livelaw.in/pdf_upload/rambhagat-gopal-haryana-397873.pdf",
+          "locator": "PDF index0 header, paras1–2; index1 para3; index2 para7; index3 para8; screenshots index0 and3 failed",
+          "access": "primary_document_text_extracted"
+        }
+      ]
+    },
+    {
+      "key": "9.9C.15/discrepancies/2",
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "original": {
+        "id": "C99C15-03",
+        "answer_id": "A36-17",
+        "status": "source_scope_correction_candidate",
+        "source_ids": [
+          "S99C15-07",
+          "S99C15-09",
+          "S99C15-10"
+        ],
+        "issue": "SCC summary conclusion calls court High Court; TOI dates prior refusal July16. Court copy identifies Judicial Magistrate First Class and July15. Prefer order's identifiers for this candidate, no silent source changes."
+      },
+      "category": "source_scope_correction_candidate",
+      "disposition": "Preserve summary versus order identifiers and date; retain prior provisional preference for order, no new correction or independent approval.",
+      "related_canonical_candidates": [],
+      "related_prior_overlay_candidates": [],
+      "relationship_is_identity": false,
+      "new_resolution": false,
+      "publication_allowed": false,
+      "source_refs": [
+        {
+          "id": "S99C15-07",
+          "url": "https://www.livelaw.in/pdf_upload/rambhagat-gopal-396769.pdf",
+          "locator": "PDF index0 lines0–19; index7 para8; index10 lines282–299; screenshots index0 and10 failed",
+          "access": "primary_document_text_extracted"
+        },
+        {
+          "id": "S99C15-09",
+          "url": "https://www.scconline.com/blog/post/2021/07/19/hate-speech/",
+          "locator": "HTML 162–169,204–218; link136 failed",
+          "access": "body_read"
+        },
+        {
+          "id": "S99C15-10",
+          "url": "https://timesofindia.indiatimes.com/city/gurgaon/jamia-gunman-held-for-hate-speech-last-month-gets-bail/articleshow/84989746.cms",
+          "locator": "HTML 132–160",
+          "access": "body_read"
+        }
+      ]
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.11",
+      "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+      "blob_sha": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "context_fields": {
+        "scope_notes": [
+          "Dadri laboratory classification does not establish possession, slaughter or any justification for violence. December 2025 withdrawal rejection is dated procedural context only.",
+          "Gurugram two incident counts may have different scopes; The Quint is explicit republication of Alt News. ANI reproduces same police clarification cited in roundup.",
+          "Baghpat case 803/18 and 839/18 are different reported case references, not two incidents of mosque decrees. Alt News roundups share original interview. Police allegations are not court findings."
+        ],
+        "limits": [
+          "Bounded public text review; original lab reports, seizure/custody and dispatch records, official readable police posts, redacted FIRs and certified court orders not acquired. Direct opens failed for TOI, IE 2015 archive, IE Gurugram and NBT; three official social locators unreadable. No PDF inspected or screenshot attempted. No claim of current docket or final guilt.",
+          "Exact URL comparisons cover canonical register and C.1–10 only; same-work links noted, not exhaustive semantic deduplication. Analyst selected bounded sources and canonical queue order. No graphic media, raw social corpus, juvenile names in findings, independent approval or production tests."
+        ]
+      },
+      "finding_field": "findings",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A35-09",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-01",
+            "S99C11-02",
+            "S99C11-03",
+            "S99C11-04",
+            "S99C11-05",
+            "S99C11-06"
+          ],
+          "finding": "Separate preliminary assessment date, Mathura report date and public disclosure; preserve collection-site conflict. September 2018 police account reports further Lucknow result awaited. December 2025 reported withdrawal rejection concerns murder prosecution, not ownership or final laboratory classification. No forensic conclusion beyond attributed reports.",
+          "next": "Acquire original veterinary, Mathura and Lucknow reports, sample identifiers, seizure memo, seal and chain-of-custody/dispatch records; certified orders and distinct case chronology.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        {
+          "answer_id": "A35-17",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-07",
+            "S99C11-08",
+            "S99C11-09",
+            "S99C11-10",
+            "S99C11-11",
+            "S99C11-12"
+          ],
+          "finding": "Commissioner interview and ANI reproduction of official clarification support rejection of specific circulated names as of 26 January. Exact official post locator not readable. The Quint explicitly republishes Alt News; not independent. Adult/juvenile count difference retained, no personal identities inferred or retained.",
+          "next": "Acquire authorized redacted official clarification, arrest/custody and FIR records, scope and timestamp for counts, and certified court disposition; no minor names.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        {
+          "answer_id": "A35-19",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-13",
+            "S99C11-14",
+            "S99C11-15",
+            "S99C11-16",
+            "S99C11-17",
+            "S99C11-18"
+          ],
+          "finding": "Original fact-check reproduces two dated police statements with separate case identifiers and SP denial of institutional decree. Both official post URLs located but unreadable. Contemporary indexed local report describes panchayat allegation. No guilt finding or collective responsibility.",
+          "next": "Acquire official readable statements, redacted FIR 803/18 and 839/18, applicable court orders and case disposition; distinguish death allegation, threat and institutional attribution.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C11-01",
+          "url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+          "locator": "HTML lines97–116",
+          "access": "body_recheck",
+          "finding": "Attributes provisional goat classification to 29 September 2015 veterinary report; Mathura report dated 3 October 2015 gives cow/progeny classification. Reports collection outside house; not original reports or authenticated custody."
+        },
+        {
+          "id": "S99C11-02",
+          "url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+          "locator": "Indexed text; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Reports 3 October 2015 Mathura report and earlier goat assessment; headline disputes in-house collection. Prior body review retained."
+        },
+        {
+          "id": "S99C11-03",
+          "url": "https://www.indiatoday.in/india/delhi/story/dadri-lynching-beef-in-refrigerator-mohammad-akhlaq-326539-2016-05-31",
+          "locator": "Indexed title and excerpt only",
+          "access": "indexed_only",
+          "finding": "Attributes later classification to meat in refrigerator, differing from outside-house sample reports; exact custody unresolved."
+        },
+        {
+          "id": "S99C11-04",
+          "url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Contemporary report describes initial return of sample and later receipt; requires dispatch/receipt records to reconcile with reported 3 October date."
+        },
+        {
+          "id": "S99C11-05",
+          "url": "https://theprint.in/india/governance/three-years-after-akhlaq-was-lynched-in-dadri-case-is-stuck-in-fast-track-court/123930/",
+          "locator": "HTML lines143,148–166",
+          "access": "body_read",
+          "finding": "Reports prior assessments and further Lucknow lab report still awaited according to circle officer. Same journalist as 2016 IE article, not independent forensic testing; later stage as of article date."
+        },
+        {
+          "id": "S99C11-06",
+          "url": "https://indianexpress.com/article/legal-news/local-court-rejects-up-govt-plea-to-withdraw-charges-against-akhlaq-murder-accused-10434701/",
+          "locator": "HTML lines16–29,37–50",
+          "access": "body_read",
+          "finding": "Reports court rejected withdrawal application in murder prosecution. Not final guilt finding, laboratory conclusion or current docket certification."
+        },
+        {
+          "id": "S99C11-07",
+          "url": "https://www.altnews.in/saddam-nadim-firoz-aamir-ashraf-not-attack-school-bus-gurgaon/",
+          "locator": "HTML lines44–65",
+          "access": "body_read",
+          "finding": "Commissioner reportedly denies circulated arrest names match persons held. No names of juveniles retained in findings; URL retained solely as locator."
+        },
+        {
+          "id": "S99C11-08",
+          "url": "https://www.altnews.in/fake-news-round-january-2018-communally-divisive-rumours-dominate-fake-news/",
+          "locator": "HTML lines45–58",
+          "access": "body_recheck",
+          "finding": "Same original fact-check plus reproduction of dated police denial."
+        },
+        {
+          "id": "S99C11-09",
+          "url": "https://www.business-standard.com/article/current-affairs/no-muslim-men-involved-in-gurgaon-school-bus-stoning-clarifies-police-118012600344_1.html",
+          "locator": "HTML lines86–101, link70",
+          "access": "body_read",
+          "finding": "Reproduces police post dated 26 January; reports 18 held, 7 juvenile, 11 remanded. Combined bus incidents; not a final finding or complete roster."
+        },
+        {
+          "id": "S99C11-10",
+          "url": "https://twitter.com/gurgaonpolice/status/956772279953735682",
+          "locator": "Linked from ANI report, direct open one line, no substantive text",
+          "access": "official_locator_unreadable",
+          "finding": "Exact locator recovered, content accessible only in secondary reproduction."
+        },
+        {
+          "id": "S99C11-11",
+          "url": "https://www.thequint.com/news/webqoof/message-claiming-muslims-attacked-school-bus-in-gurugram-is-fake",
+          "locator": "HTML lines54–58,94,104",
+          "access": "republication_body_read",
+          "finding": "Explicitly credits Alt News original and permission; not a separate investigation."
+        },
+        {
+          "id": "S99C11-12",
+          "url": "https://indianexpress.com/article/india/padmaavat-protests-gurgaon-school-bus-attack-5039567/",
+          "locator": "Indexed police PRO excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports 10 adults among 18 held for school bus incident, differs from ANI 11 adults in combined incidents; possible scope/time difference."
+        },
+        {
+          "id": "S99C11-13",
+          "url": "https://www.altnews.in/sudarshan-news-spreads-disinformation-about-decree-by-mosque-against-up-police/",
+          "locator": "HTML lines65–72, links41–42",
+          "access": "body_read",
+          "finding": "Reproduces two police posts dated 21 July 2018, case 803/18 death inquiry, case 839/18 alleged threat at panchayat, reports SP denial of institutional decree. Not verified original FIRs or adjudication."
+        },
+        {
+          "id": "S99C11-14",
+          "url": "https://www.altnews.in/as-statue-of-unity-is-unveiled-divisive-misinformation-against-minorities-continues-unabated/",
+          "locator": "HTML lines157–162",
+          "access": "body_recheck",
+          "finding": "Same SP interview and incident as original fact-check, not new independent evidence."
+        },
+        {
+          "id": "S99C11-15",
+          "url": "https://twitter.com/baghpatpolice/status/1020646049734512640",
+          "locator": "Original fact-check link41; direct open failed",
+          "access": "official_locator_unreadable",
+          "finding": "Secondary reproduction describes earlier death and case 803/18; not certified case record."
+        },
+        {
+          "id": "S99C11-16",
+          "url": "https://twitter.com/baghpatpolice/status/1020646090968743936",
+          "locator": "Original fact-check link42; direct open failed",
+          "access": "official_locator_unreadable",
+          "finding": "Secondary reproduction describes alleged individual threat and case 839/18; no court outcome."
+        },
+        {
+          "id": "S99C11-17",
+          "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/meerut/fir-registered-for-threatening-police-officer-in-baghpat/articleshow/65082301.cms",
+          "locator": "Indexed title and opening; direct open failed",
+          "access": "indexed_only",
+          "finding": "Contemporary local report places alleged threat at panchayat and reports FIR; no primary record or finding of institutional decree."
+        },
+        {
+          "id": "S99C11-18",
+          "url": "https://www.altnews.in/july-round-up-misinformation-weaponised-to-attack-minorities/",
+          "locator": "HTML lines152–157, link64",
+          "access": "body_read",
+          "finding": "Links original investigation; same work lineage, not separate independent confirmation."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.12",
+      "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+      "blob_sha": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "context_fields": {
+        "scope_notes": [
+          "Upload date, filming date and article publication date are different fields. Aug29 video and Aug30 article may both be correct; no formal contradiction assigned.",
+          "Alt News cites The Quint for Sambhal; shared uploader interview is not multiple independent confirmations. AFP reports separate analysis but relies on same Neth broadcaster origin.",
+          "2017 candidate announcement does not prove the alleged original incident. Alt News party expansion/poll date not adopted; official exact date and candidate record not acquired.",
+          "No identity inferred from faces or clothing. No broad election-integrity conclusions from individual clips."
+        ],
+        "limits": [
+          "No original playback, visual comparison, authenticated metadata, candidate-specific official result, incident case records or original Neth article. Direct opens failed as recorded in source ledger. No PDFs analyzed, no screenshot attempts.",
+          "Exact URL comparison against canonical and C.1–11; not exhaustive semantic deduplication. Bounded source selection and canonical queue order chosen by analyst. No raw social corpus or independent approval, no production tests."
+        ]
+      },
+      "finding_field": "findings",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A35-20",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-01",
+            "S99C12-02",
+            "S99C12-03",
+            "S99C12-04"
+          ],
+          "finding": "Older upload locator and uploader interview support mismatch with claimed recent Rajasthan celebration. Separate Jodhpur clip excluded. Flag classification remains attributed, exact filming date unknown.",
+          "next": "Acquire original non-graphic media metadata, authenticated upload date, local procession records and independent flag comparison.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        {
+          "answer_id": "A36-01",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-05",
+            "S99C12-06",
+            "S99C12-07",
+            "S99C12-08",
+            "S99C12-09"
+          ],
+          "finding": "Contemporary candidate announcement and earlier video locator support 2017 municipal context; official result portal found but no candidate-specific extract. No determination of the alleged original voting incident or unrelated fraud.",
+          "next": "Acquire certified 2017 nomination/result, dated incident complaint and official disposal; authenticate older clip and original metadata. Verify precise polling date and party name separately.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        {
+          "answer_id": "A36-02",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-10",
+            "S99C12-11",
+            "S99C12-12",
+            "S99C12-13",
+            "S99C12-14",
+            "S99C12-15"
+          ],
+          "finding": "AFP independently reports a video match and Aug30 2018 broadcaster article; multiple publishers trace same Neth News provenance. Earlier caption variants and Aug29 upload references do not create additional incidents.",
+          "next": "Acquire original broadcaster article and upload metadata, correction and redacted police record; independently verify video match only via authorized non-graphic material.",
+          "promote": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C12-01",
+          "url": "https://www.altnews.in/tarek-fatah-tweets-old-video-falsely-claiming-muslims-waved-pak-flags-to-celebrate-congress-victory/",
+          "locator": "HTML 47,64–70",
+          "access": "body_recheck",
+          "finding": "Traces video to older upload dated 6 Dec 2016 and cites The Quint; identifies flags as IUML, not independently verified by current reviewer."
+        },
+        {
+          "id": "S99C12-02",
+          "url": "https://www.thequint.com/news/webqoof/old-videos-muslim-rallies-after-congress-win-fake-news",
+          "locator": "HTML 83–98; separate Jodhpur clip at 103–117 excluded",
+          "access": "body_read",
+          "finding": "Reports Sambhal location, banners with IUML text, uploader interview stating filming nearly a year before upload. Exact filming date unknown; separate second clip not merged."
+        },
+        {
+          "id": "S99C12-03",
+          "url": "https://www.youtube.com/watch?v=QfY0wTo4Xi0",
+          "locator": "Alt News link22 at line66; direct open failed",
+          "access": "media_locator_unreadable",
+          "finding": "Uploader date attributed by publishers; no playback or metadata authentication."
+        },
+        {
+          "id": "S99C12-04",
+          "url": "https://www.indiatoday.in/fact-check/story/fact-check-this-protest-march-by-muslim-organisations-has-nothing-to-do-with-congress-victory-1409096-2018-12-13",
+          "locator": "Search excerpt: earlier upload and annual procession interview; standard HTML opened, relevant body not inspected in displayed excerpt; AMP open failed",
+          "access": "indexed_passage_only",
+          "finding": "Additional publisher reports older upload, not independently reproduced. Article may cover multiple clips; do not merge."
+        },
+        {
+          "id": "S99C12-05",
+          "url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+          "locator": "HTML 61–73",
+          "access": "body_recheck",
+          "finding": "Identifies earlier 2017 Rampur municipal video and BSP candidate; could not locate original reporting of alleged incident. Source uses incorrect party expansion and states April12 poll date; neither adopted."
+        },
+        {
+          "id": "S99C12-06",
+          "url": "https://www.youtube.com/embed/HLtskmgRKMs?autohide=2&fs=1&iv_load_policy=1&rel=1&showinfo=0&version=3&wmode=transparent",
+          "locator": "Alt News iframe link16 at line68; direct open failed",
+          "access": "media_locator_unreadable",
+          "finding": "Exact video ID acquired, no upload metadata or playback."
+        },
+        {
+          "id": "S99C12-07",
+          "url": "https://timesofindia.indiatimes.com/city/bareilly/bsp-fields-fashion-designer-shaila-khan-for-post-of-rampur-nagar-palika-chairperson/amp_articleshow/61473366.cms",
+          "locator": "Indexed dated report and district party president attribution; direct open failed",
+          "access": "indexed_only",
+          "finding": "Contemporary candidate announcement corroborates municipal candidature, not alleged voting incident or visual identity."
+        },
+        {
+          "id": "S99C12-08",
+          "url": "https://sec.up.nic.in/eleclive/NewWinnerList.aspx",
+          "locator": "HTML 68–72: result portal heading and selectors",
+          "access": "official_portal_locator",
+          "finding": "Portal accessible; target candidate-specific result not retrieved. No unrelated personal data copied."
+        },
+        {
+          "id": "S99C12-09",
+          "url": "https://www.vishvasnews.com/politics/fact-check-shaila-khan-november-2017-video-viral-with-link-to-up-election-2022/",
+          "locator": "Indexed title and reference to TOI 3 Nov 2017; direct open failed",
+          "access": "indexed_only",
+          "finding": "Later caption variant and same contemporary candidature source; no new incident count."
+        },
+        {
+          "id": "S99C12-10",
+          "url": "https://www.altnews.in/video-from-sri-lanka-viral-as-burqa-clad-man-caught-in-polling-booth-in-india/",
+          "locator": "HTML 66–70",
+          "access": "body_recheck",
+          "finding": "Reports Neth News clarification and August2018 Welikada context; prior claim variant not a second event."
+        },
+        {
+          "id": "S99C12-11",
+          "url": "https://factcheck.afp.com/no-video-does-not-show-police-catching-burqa-clad-man-who-tried-vote-indian-elections",
+          "locator": "HTML 75–91",
+          "access": "body_read",
+          "finding": "Separate publisher reports matching segment 13–54 seconds in extended broadcaster video and original article dated Aug30 2018; underlying broadcaster lineage shared, no current reviewer frame comparison."
+        },
+        {
+          "id": "S99C12-12",
+          "url": "https://nethnews.lk/article/57706",
+          "locator": "NewsMobile indexed article locator; direct open failed",
+          "access": "primary_locator_unreadable",
+          "finding": "Original broadcaster article not independently read; date and context attributed to AFP and other publishers."
+        },
+        {
+          "id": "S99C12-13",
+          "url": "https://www.altnews.in/buddhist-man-in-burqa-caught-for-terror-attack-in-sri-lanka-no-its-an-old-video/",
+          "locator": "Indexed passage describing Neth FM clarification and Aug29 2018 upload; direct open failed",
+          "access": "indexed_only",
+          "finding": "Earlier variant of same footage; do not count as another underlying event."
+        },
+        {
+          "id": "S99C12-14",
+          "url": "https://www.vishvasnews.com/politics/fact-check-man-in-burqa-arrested-during-voting/",
+          "locator": "Indexed Hindi excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports Neth FM YouTube upload Aug29 2018 and Colombo broadcaster; upload vs article publication date distinction."
+        },
+        {
+          "id": "S99C12-15",
+          "url": "https://factcheck.newsmobile.in/fact-check-this-video-of-a-man-in-burqa-arrested-by-sri-lankan-police-is-old/",
+          "locator": "Indexed broadcaster watermark and article URL",
+          "access": "indexed_only",
+          "finding": "Reports Aug29 video publication; shared Neth provenance, no independent police record."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.13",
+      "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+      "blob_sha": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "context_fields": {
+        "limitations": [
+          "Bounded searches; no authenticated audio/video playback, FIR, final adjudication, CCTV or clinical results acquired. No raw social media retained. Source exact URL screening against v9.0 and C.1–12 only, not exhaustive semantic deduplication. No independent approval, canonical merge, production or release gate waiver."
+        ]
+      },
+      "finding_field": "answers",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A36-03",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-01",
+            "S99C13-02",
+            "S99C13-03",
+            "S99C13-04",
+            "S99C13-05",
+            "S99C13-06"
+          ],
+          "finding": "AFP and Alt News report alternate audio interpretation; two FIRs reported; later report says sedition section removed. Allegation, procedural status and audio interpretation remain separate.",
+          "next": "Authenticated audio/full recording, FIR and amended case record, final disposition; distinguish organizer denial from independent audio verification.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A36-05",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-07",
+            "S99C13-08",
+            "S99C13-09",
+            "S99C13-10"
+          ],
+          "finding": "Initial April 16 unknown origin and later officer-reported accidental loss are successive stages, not mutually exclusive findings. No evidence of religious intent or transmission from this clip.",
+          "next": "Acquire redacted station log, receipt/return record and authenticated CCTV; no identity inference or clinical claim.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A36-06",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-11",
+            "S99C13-12",
+            "S99C13-13",
+            "S99C13-14",
+            "S99C13-15"
+          ],
+          "finding": "Feb 29 contemporary PTI report and Mar 3 video listing predate April caption. Friday/Saturday wording differs; exact event date and visual matching not independently established.",
+          "next": "Redacted Naupada FIR and disposal, authenticated earlier video metadata, reconcile event date and independently verify provenance without retaining raw video.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C13-01",
+          "url": "https://factcheck.afp.com/video-shows-protesters-chanting-pro-india-slogans-rally-northern-india",
+          "locator": "HTML 77–105",
+          "access": "body_recheck",
+          "finding": "Publisher reports matching portion of longer clip and organizer denial; original audio not independently heard."
+        },
+        {
+          "id": "S99C13-02",
+          "url": "https://www.altnews.in/no-anti-caa-protesters-did-not-chant-pakistan-zindabad-in-lucknow-rally/",
+          "locator": "HTML 92–99",
+          "access": "body_read",
+          "finding": "Reports alternative slogan interpretation and two FIRs; organizer interview and same protest media are not independent original recordings."
+        },
+        {
+          "id": "S99C13-03",
+          "url": "https://perma.cc/DZP7-W7ZA",
+          "locator": "AFP link29 at 79; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Archive locator only; no playback or metadata verification."
+        },
+        {
+          "id": "S99C13-04",
+          "url": "https://www.youtube.com/watch?v=CiWDdCk_wDA",
+          "locator": "AFP link41 at 100; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Date and content attributed to AFP only."
+        },
+        {
+          "id": "S99C13-05",
+          "url": "https://indianexpress.com/article/cities/lucknow/citizenship-law-sedition-case-in-lucknow-over-anti-national-slogans-6167499/",
+          "locator": "Search excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports initial police allegations and charges; not proof of exact slogan."
+        },
+        {
+          "id": "S99C13-06",
+          "url": "https://indianexpress.com/article/india/lucknow-sedition-charges-dropped-over-anti-national-slogans-6172333/",
+          "locator": "Search excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports removal of section 124-A; attributed police explanation was misprinting. No final disposal established."
+        },
+        {
+          "id": "S99C13-07",
+          "url": "https://indianexpress.com/article/india/unclaimed-currency-notes-create-panic-in-indore-6365792/",
+          "locator": "HTML 97–105",
+          "access": "body_read",
+          "finding": "Initial police inquiry: ownership unknown, CCTV then inconclusive; officer rejected four-wheeler claim; possible accidental loss."
+        },
+        {
+          "id": "S99C13-08",
+          "url": "https://www.altnews.in/video-of-currency-notes-found-on-indore-road-shared-with-false-claim-that-it-was-muslims-conspiracy-to-spread-coronavirus/",
+          "locator": "HTML 71–74",
+          "access": "body_recheck",
+          "finding": "Later station officer attributed notes to accidental delivery-worker loss; initial Jagran reporting and later explanation kept distinct."
+        },
+        {
+          "id": "S99C13-09",
+          "url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+          "locator": "Search excerpt; AMP and standard open failed",
+          "access": "indexed_only",
+          "finding": "Same station officer reportedly said matter clarified on 17 April and notes returned; shared police lineage, not independent CCTV."
+        },
+        {
+          "id": "S99C13-10",
+          "url": "https://www.jagran.com/news/national-currency-notes-thrown-on-indore-road-find-no-takers-fearing-coronavirus-infection-20197092.html",
+          "locator": "Alt News link26; page opened but relevant body not displayed",
+          "access": "locator_only",
+          "finding": "Underlying cited contemporary report located; no independent body verification."
+        },
+        {
+          "id": "S99C13-11",
+          "url": "https://www.altnews.in/coronavirus-video-of-an-undertrial-in-mumbai-falsely-viral-as-nizamuddin-markaz-attendee-spitting-at-cop/",
+          "locator": "HTML 78–83",
+          "access": "body_recheck",
+          "finding": "Publisher attributes clip to earlier Mumbai-area undertrial incident; trailing slash variant of canonical S36-08."
+        },
+        {
+          "id": "S99C13-12",
+          "url": "https://www.ndtv.com/mumbai-news/denied-home-cooked-food-undertrial-allegedly-attacks-mumbai-cops-in-naupada-area-of-thane-2187579",
+          "locator": "HTML 254–264, 281–289",
+          "access": "body_read",
+          "finding": "Contemporary attributed Thane police spokesperson account locates incident in Naupada following court appearance; reports case registered. Event described as Friday; report Saturday. No case number or adjudication."
+        },
+        {
+          "id": "S99C13-13",
+          "url": "https://indianexpress.com/article/cities/mumbai/denied-home-cooked-food-undertrial-attacks-policemen-6292349/",
+          "locator": "Search excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Similar contemporary account; possible shared wire lineage, not independent case record."
+        },
+        {
+          "id": "S99C13-14",
+          "url": "https://timesofindia.indiatimes.com/videos/city/mumbai/watch-scuffle-breaks-out-inside-police-van-after-undertrial-attack-and-spits-on-cops/videoshow/74443760.cms",
+          "locator": "HTML 73–81; no playback",
+          "access": "media_page_text_read",
+          "finding": "Dated video page predates April caption; describes incident as Saturday, unlike Friday chronology in PTI. Preserve discrepancy."
+        },
+        {
+          "id": "S99C13-15",
+          "url": "https://mumbaimirror.indiatimes.com/videos/mumbai/thane-police-beat-accused-who-spat-on-them/videoshow/74417583.cms",
+          "locator": "Alt News link20 at 82; direct open failed",
+          "access": "media_locator_unreadable",
+          "finding": "Earlier report date attributed to Alt News; no playback."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.14",
+      "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+      "blob_sha": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "context_fields": {
+        "limitations": [
+          "Bounded searches; original police post, video locators and Wire republication inaccessible; no authenticated audio/video playback, case file, forensic report, final adjudication or case-specific clinical data acquired. Text only for Brazilian crime; no graphic media or raw social media retained. Source URL matching against v9.0 and C.1–13 only, not exhaustive semantic deduplication. Master v9.0 authority section inspected, not a full inherited master re-audit. No independent approval, canonical merge, production or release gate waiver."
+        ]
+      },
+      "finding_field": "answers",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A36-07",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-01",
+            "S99C14-02",
+            "S99C14-03",
+            "S99C14-04"
+          ],
+          "finding": "April2 drill, April4 circulation/upload and April8 clarification are distinct chronology points, according to AFP's police attribution; Alt News reports City SP corroboration. Original police post and earlier upload inaccessible, so status unchanged.",
+          "next": "Acquire original police statement/drill log and authorized non-graphic recording metadata; scope to selected clip.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A36-08",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-05",
+            "S99C14-06",
+            "S99C14-07",
+            "S99C14-08",
+            "S99C14-09",
+            "S99C14-10",
+            "S99C14-11"
+          ],
+          "finding": "Separate utensil and preacher artifacts. Multiple reports identify pre-pandemic upload locators, shared across publishers; AFP adds community interviews. WHO guidance describes mechanisms, not proof of any actual infection or intent in the videos. Religious context, infection status, actual transmission and intent remain separate.",
+          "next": "Authenticate 2018 and 2017 uploads, full April11 broadcast and translation/context; no medical inference without epidemiological evidence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A36-13",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-12",
+            "S99C14-13",
+            "S99C14-14",
+            "S99C14-15",
+            "S99C14-16",
+            "S99C14-17",
+            "S99C14-18"
+          ],
+          "finding": "Contemporary CN7 and later police-attributed reports corroborate existence of a candidate Fortaleza case, but differ on injury account. Fact-checks describe matching clip, not reproduced here. Later caption variants targeting different communities do not establish additional incidents. No definitive video-to-case match, victim identity, injury mechanism, motive or adjudication asserted.",
+          "next": "Acquire original DHPP press release, redacted forensic and judicial records, reconcile case identifiers, dates and non-graphic provenance via authorized independent reviewer; do not obtain/retain graphic video.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C14-01",
+          "url": "https://www.altnews.in/video-of-ayodhya-police-mockdrill-falsely-shared-as-corona-jihadis-caught-by-up-police/",
+          "locator": "HTML 50,75–84",
+          "access": "body_recheck",
+          "finding": "Reports VK News upload April4 and City SP confirmation of drill rather than actual arrests."
+        },
+        {
+          "id": "S99C14-02",
+          "url": "https://factcheck.afp.com/video-shows-indian-police-conducting-anti-terror-drill-police-say",
+          "locator": "HTML 77–89",
+          "access": "body_read",
+          "finding": "Reports April8 police denial and April16 interview confirming April2 exercise; April4 is circulation date, not exercise date. Police account remains attributed."
+        },
+        {
+          "id": "S99C14-03",
+          "url": "https://twitter.com/ayodhya_police/status/1247765614367662082",
+          "locator": "AFP link27; direct access failed",
+          "access": "primary_locator_unreadable",
+          "finding": "Official post ID located; quoted statement and translation accessible via AFP only. Distinguish original wording from reporter explanation."
+        },
+        {
+          "id": "S99C14-04",
+          "url": "https://www.youtube.com/watch?v=uNFhF02ntjs",
+          "locator": "Alt News link18; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "April4 upload attributed by Alt News, not independently played."
+        },
+        {
+          "id": "S99C14-05",
+          "url": "https://www.altnews.in/old-unrelated-video-shared-as-muslims-licking-utensils-to-spread-coronavirus-infection/",
+          "locator": "HTML 79–89",
+          "access": "body_recheck",
+          "finding": "Reports July31 2018 Vimeo upload and earlier July30 post; food-waste context attributed; no independent frame match."
+        },
+        {
+          "id": "S99C14-06",
+          "url": "https://vimeo.com/282586776",
+          "locator": "Alt News link20; AFP link16; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Shared earlier upload locator; uploader date not authenticated here."
+        },
+        {
+          "id": "S99C14-07",
+          "url": "https://factcheck.afp.com/2018-video-shows-bohra-muslims-practicing-dining-etiquette-mumbai",
+          "locator": "HTML 41–57",
+          "access": "body_read",
+          "finding": "Same Vimeo lineage; additional attributed interviews identify Marol community centre and 2018 food-waste awareness context. No infection evidence."
+        },
+        {
+          "id": "S99C14-08",
+          "url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+          "locator": "HTML 47,51–70",
+          "access": "body_read",
+          "finding": "Reports October25 2017 upload and April11 2020 broadcast, original speech religious-practice context and separate April10 video. No full broadcast or original speech playback."
+        },
+        {
+          "id": "S99C14-09",
+          "url": "https://www.youtube.com/embed/y6xN4Fabj1w?autohide=2&fs=1&iv_load_policy=1&rel=1&showinfo=1&showsearch=0&version=3&wmode=transparent",
+          "locator": "Alt News link13; direct access failed",
+          "access": "media_locator_unreadable",
+          "finding": "Original video ID located; date and interpretation attributed, not independently authenticated."
+        },
+        {
+          "id": "S99C14-10",
+          "url": "https://m.thewire.in/article/media/india-tv-tablighi-jamaat-spit-fake-news",
+          "locator": "Direct access failed; prior S59-05 record",
+          "access": "prior_lineage_recheck_blocked",
+          "finding": "Prior register identifies republication of Alt News; no current body inspection and not independent."
+        },
+        {
+          "id": "S99C14-11",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-how-is-it-transmitted",
+          "locator": "HTML 77–98",
+          "access": "primary_guidance_read",
+          "finding": "General transmission mechanisms and infection context; does not establish transmission by any depicted person. Not contemporaneous 2020 policy and does not rule out surface-mediated transmission."
+        },
+        {
+          "id": "S99C14-12",
+          "url": "https://www.altnews.in/video-of-woman-brutally-hacked-to-death-in-brazil-viral-as-india/",
+          "locator": "HTML 76–89; text only",
+          "access": "body_recheck",
+          "finding": "Publisher traces Portuguese social reports to Fortaleza; body has conflicting Aug29 embedded date/Aug30 prose, retained as uncertainty. No raw graphic media."
+        },
+        {
+          "id": "S99C14-13",
+          "url": "https://www.thequint.com/news/webqoof/video-of-brutal-murder-of-woman-in-brazil-falsely-shared-as-india-fact-check",
+          "locator": "HTML 96–106; text only",
+          "access": "body_read",
+          "finding": "Publisher describes keyframe and Portuguese search, same Sep1 and late-August social lineage and CNews article. No independent frame analysis."
+        },
+        {
+          "id": "S99C14-14",
+          "url": "https://cn7.com.br/agosto-termina-com-mais-17-mulheres-assassinadas-no-ceara-e-226-em-oito-meses/",
+          "locator": "HTML 15–19,53; text only",
+          "access": "body_read",
+          "finding": "Contemporary local report identifies candidate case in Fortaleza on Aug26 and investigation by DHPP; account of injuries differs materially from later police-attributed report. No extra cases imported."
+        },
+        {
+          "id": "S99C14-15",
+          "url": "https://diariodonordeste.verdesmares.com.br/seguranca/um-dos-cinco-suspeitos-por-morte-de-jovem-de-23-anos-em-fortaleza-e-preso-na-granja-portugal-1.2995218?page=6",
+          "locator": "HTML 122–134,142; text only",
+          "access": "body_read",
+          "finding": "Reports Sept30 arrest, Aug26 case and forensic findings attributed to Ceará Civil Police; injury description differs from CN7. No inference of conviction or exact clip identity."
+        },
+        {
+          "id": "S99C14-16",
+          "url": "https://policiamentointeligente.com/noticias/seguranca-publica/policia-civil/pc-ce/dhpp-captura-suspeito-de-envolvimento-em-homicidio-na-capital/",
+          "locator": "HTML 268–277; text only",
+          "access": "body_read",
+          "finding": "Reports DHPP press conference and same police-attributed forensic account; shared official lineage, not separately independent case evidence. Original government release not recovered by bounded searches."
+        },
+        {
+          "id": "S99C14-17",
+          "url": "https://www.boomlive.in/fast-check/woman-hacked-to-death-brazil-manipur-kuki-fact-check-22626",
+          "locator": "Indexed excerpt; direct access failed",
+          "access": "indexed_only",
+          "finding": "Reports same clip under different communal caption; explicitly notes inability to independently verify incident; references CN7. No new incident count."
+        },
+        {
+          "id": "S99C14-18",
+          "url": "https://www.boomlive.in/amp/fact-check/politics/fake-news-brazil-viral-video-of-woman-hacked-to-death-false-bhagwa-love-trap-madhya-pradesh-factcheck-22380",
+          "locator": "Indexed excerpt only",
+          "access": "indexed_only",
+          "finding": "Reports another caption variant and cites same CN7 case; not a new incident or independently reproduced visual match."
+        }
+      ]
+    },
+    {
+      "version": "9.9C.15",
+      "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+      "blob_sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "context_fields": {
+        "pdf_screenshot_attempts": {
+          "successful": 0,
+          "failed": 5
+        },
+        "limitations": [
+          "Bounded acquisition; original Haridwar judgment/appeal, Pataudi FIR, July19 order and final disposition, Banswara full recording playback and signed ECI letters unavailable or not acquired. Two publisher-hosted court PDF texts and official ECI press-note text inspected; five page-image attempts failed, no page images verified. Speaker transcript read, not independently aligned to recording. URL matching v9.0 and C.1–14 only, not exhaustive semantic reconciliation. Master authority section inspected, not full inherited master re-audit. No independent approval, canonical merge, production or release gate waiver."
+        ]
+      },
+      "finding_field": "answers",
+      "finding_scope_refs": [
+        {
+          "answer_id": "A36-16",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-01",
+            "S99C15-02",
+            "S99C15-03",
+            "S99C15-04",
+            "S99C15-05",
+            "S99C15-06"
+          ],
+          "finding": "Reports support case-specific April16 2025 acquittal and recording provenance issue; possible alteration not proven actual alteration. Multiple FIRs and pre-acquittal proceedings distinguished. Original judgment, exact docket and appeal outcome missing.",
+          "next": "Acquire certified April16 order, linked FIR/CNR and current appeal docket; distinguish evidence admissibility, evidentiary weight and offence ingredients.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A36-17",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-07",
+            "S99C15-08",
+            "S99C15-09",
+            "S99C15-10"
+          ],
+          "finding": "Two publisher-hosted judicial PDF copies provide primary documentary text for investigation and bail stages. FIR265 July11; July15 denial; August2 conditional grant, no merits decision. July19 withdrawal reference remains a separate unresolved procedural record. No full speech, original FIR or trial disposition.",
+          "next": "Acquire official court copies, FIR265 and full docket (BA2038/2021 CNR HRGR01-008625-2021), July19 order and final trial/appeal outcome. Do not reuse earlier juvenile case details.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        },
+        {
+          "answer_id": "A37-01",
+          "status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-11",
+            "S99C15-12",
+            "S99C15-13",
+            "S99C15-14",
+            "S99C15-15",
+            "S99C15-16",
+            "S99C15-17"
+          ],
+          "finding": "Speaker-published Hindi text confirms occurrence of specific allegations on April21; summary and video locator are same speaker lineage. Complaint and ECI process recorded separately; underlying allegations require independent policy/demographic evidence, not determined here.",
+          "next": "Authenticate complete recording and transcript alignment, retrieve April25 and May22 official letters and complaint dispositions; cross-reference existing manifesto and population claim records before any new canonical answer.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote_to_canonical": false,
+          "count_as_incident": false
+        }
+      ],
+      "source_scope_refs": [
+        {
+          "id": "S99C15-01",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML 97–106",
+          "access": "body_recheck",
+          "finding": "Quotes April16 CJM order about untraced original recording, possible tampering (not a finding of actual tampering), absence of eyewitness testimony; reports January2 FIR and May2022 charges. Case-specific."
+        },
+        {
+          "id": "S99C15-02",
+          "url": "https://maktoobmedia.com/post?id=101343&slug=haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case",
+          "locator": "Search excerpt; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Same order reported; prior S78-08 body review preserved, not independently re-read in full."
+        },
+        {
+          "id": "S99C15-03",
+          "url": "https://www.hindustantimes.com/cities/dehradun-news/haridwar-court-acquits-jitendra-tyagi-in-2021-hate-speech-case-101745134451383-amp.html",
+          "locator": "Indexed excerpt; direct open failed",
+          "access": "indexed_only",
+          "finding": "Reports January1 FIR date rather than January2; section 298 description appears inconsistent with IE account. Do not use as authoritative statutory text; actual FIR/order required."
+        },
+        {
+          "id": "S99C15-04",
+          "url": "https://indianexpress.com/article/india/haridwar-dharam-sansad-first-arrest-hate-speech-fir-7722204/lite/",
+          "locator": "Indexed excerpt",
+          "access": "indexed_only",
+          "finding": "Reports another FIR on January2; multiple cases exist. No definitive match to trial docket number."
+        },
+        {
+          "id": "S99C15-05",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-stay-criminal-proceedings-against-jitendra-tyagi-agrees-to-consider-plea-to-club-hate-speech-cases-287857",
+          "locator": "Indexed excerpt",
+          "access": "indexed_only",
+          "finding": "Reports separate pre-acquittal Supreme Court proceedings concerning multiple cases; not appeal against April16 acquittal."
+        },
+        {
+          "id": "S99C15-06",
+          "url": "https://haridwar.dcourts.gov.in/",
+          "locator": "Indexed portal listing case and FIR search",
+          "access": "official_portal_locator",
+          "finding": "Target judgment, CNR and appeal status not obtained; no claim that none exists."
+        },
+        {
+          "id": "S99C15-07",
+          "url": "https://www.livelaw.in/pdf_upload/rambhagat-gopal-396769.pdf",
+          "locator": "PDF index0 lines0–19; index7 para8; index10 lines282–299; screenshots index0 and10 failed",
+          "access": "primary_document_text_extracted",
+          "finding": "FIR265 dated July11, Pataudi, IPC153A/295A; judicial observations in bail context; application dismissed July15. Not final finding on guilt. No certified original or image verification."
+        },
+        {
+          "id": "S99C15-08",
+          "url": "https://www.livelaw.in/pdf_upload/rambhagat-gopal-haryana-397873.pdf",
+          "locator": "PDF index0 header, paras1–2; index1 para3; index2 para7; index3 para8; screenshots index0 and3 failed",
+          "access": "primary_document_text_extracted",
+          "finding": "CNR HRGR01-008625-2021; BA2038/2021; same FIR265; custody since July12; bail granted without merits decision, with bond, cooperation, non-interference and gathering/felicitation restrictions. Para1 refers to earlier application withdrawn July19; preserve alongside July15 dismissal."
+        },
+        {
+          "id": "S99C15-09",
+          "url": "https://www.scconline.com/blog/post/2021/07/19/hate-speech/",
+          "locator": "HTML 162–169,204–218; link136 failed",
+          "access": "body_read",
+          "finding": "Same July15 order summary. Heading identifies magistrate but conclusion says High Court; do not adopt latter label. Court copy identifies magistrate."
+        },
+        {
+          "id": "S99C15-10",
+          "url": "https://timesofindia.indiatimes.com/city/gurgaon/jamia-gunman-held-for-hate-speech-last-month-gets-bail/articleshow/84989746.cms",
+          "locator": "HTML 132–160",
+          "access": "body_read",
+          "finding": "Reports August2 bail and July12 arrest; calls earlier denial July16, whereas order dated July15. Reporting date vs actual order date distinction."
+        },
+        {
+          "id": "S99C15-11",
+          "url": "https://www.narendramodi.in/hi/text-of-prime-minister-narendra-modi-s-speech-at-public-meeting-in-banswara-rajasthan-581787",
+          "locator": "HTML 151–153,212–214",
+          "access": "primary_speaker_text_read",
+          "finding": "April21 date and specific wealth/children/infiltration allegations confirmed in speaker-published text. Does not establish underlying policy, demography or criminal liability; no independent audio comparison or version history."
+        },
+        {
+          "id": "S99C15-12",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-attends-a-public-meeting-in-jalore-and-banswara-rajasthan-21st-april-twenty-twenty-four-581677",
+          "locator": "HTML 153–155,197–206",
+          "access": "primary_speaker_summary_read",
+          "finding": "Summary covers Jalore and Banswara and links full texts; not equivalent to complete Hindi transcript. Do not infer intent from abridgment."
+        },
+        {
+          "id": "S99C15-13",
+          "url": "https://www.youtube.com/watch?v=E8s9LkUoFzA",
+          "locator": "Indexed publication date April21; linked by PUCL HTML40,46",
+          "access": "media_locator_not_played",
+          "finding": "Video locator only, no playback. PUCL identifies relevant passage but independent alignment pending."
+        },
+        {
+          "id": "S99C15-14",
+          "url": "https://pucl.org/manage-writings/complaint-filed-with-sho-bajaj-nagar-jaipur-against-narendra-modi-for-hate-speech/",
+          "locator": "HTML40–53,58–66",
+          "access": "primary_complainant_text_read",
+          "finding": "Complaint identifies speaker video and alleged violations; complaint occurrence distinct from FIR registration or adjudicated violation. No outcome established."
+        },
+        {
+          "id": "S99C15-15",
+          "url": "https://elections24.eci.gov.in/docs/GogODDQbBn.pdf",
+          "locator": "PDF lines0–18,76–104 para9; screenshot index1 failed",
+          "access": "official_pdf_text_extracted",
+          "finding": "Describes pending reciprocal complaints, notices to presidents of both parties and replies received; no individual merits finding in inspected passage. Snapshot May14 only."
+        },
+        {
+          "id": "S99C15-16",
+          "url": "https://indianexpress.com/article/india/election-commission-notice-bjp-congress-pm-modi-rahul-gandhi-9290009/",
+          "locator": "HTML46–70",
+          "access": "body_read",
+          "finding": "Reports notice to BJP president with Banswara complaint and separate notice to Congress president regarding other speeches; no criminal adjudication."
+        },
+        {
+          "id": "S99C15-17",
+          "url": "https://indianexpress.com/article/india/ec-issues-notice-bjp-congress-star-campaigners-follow-model-code-9344768/",
+          "locator": "HTML61–69",
+          "access": "body_read",
+          "finding": "Reports May22 directions to both party presidents, including communal-line restrictions for BJP and different specified restrictions for Congress. Underlying signed letters not inspected; no finding of criminal guilt."
+        }
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "inventory_hash": true,
+    "closure_hash": true,
+    "prior_chain": true,
+    "original_hashes": true,
+    "source_counts": true,
+    "target_versions": true,
+    "inventory_path_matches": true,
+    "canonical_originals": true,
+    "keys_unique": true,
+    "ids_unique": true,
+    "all_originals": true,
+    "all_endpoints": true,
+    "context_coverage": true,
+    "source_ids_unique": true,
+    "status_partition": true,
+    "prior_counts_consistent": true,
+    "overlay_gates": true,
+    "canonical_gate": true,
+    "no_new_resolutions": true,
+    "partition": true,
+    "version_coverage": true,
+    "schema_variants": true,
+    "cumulative_status_partition": true
+  },
+  "limitations": [
+    "Metadata inventory only; no external source, PDF, original media or legal record reopened. Prior access limits preserved.",
+    "Canonical and E.1–2 issue descriptions compared; no direct same-issue relationship established for these entries. Generic procedural-date or legal-summary similarity is not issue identity. Cross-register closure and exhaustive prose contradiction discovery remain pending.",
+    "C.12 has zero explicit discrepancy entries; this does not establish absence of contradictions. C.13–15 use answers/promote_to_canonical rather than findings/promote; preserve field provenance and original status values. C.15 scope correction is a candidate, not an open-status label or new resolution. Prior screenshot attempt record preserved, no new screenshots.",
+    "Analyst categories and related-candidate screening are provisional; no factual determination, canonical promotion, independent approval or application test. All original gates remain."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095E.4 C.16–20; then remaining overlays and cross-register closure before eligibility."
+}
