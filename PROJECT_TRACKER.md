@@ -611,6 +611,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095D2c_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2c_Declared_Relationship_Register.json): original C.21–30, 10/10 hashes matched, 90 source records, 197 field-specific declarations, 82 unique directed pairs. Zero invalid targets, omissions in present locator fields, duplicate same-field declarations or D.1 pair endpoint conflicts; 16/16 structural checks passed. Three normalized declarations broader than canonical policy, eight explicit distinct-locator related-source declarations, 26 historical screening-status entries preserved. 36 additional locators relative to D.1 pair endpoints. Cumulative 402/530 sources, 30/44 overlays, 394 field declarations, 210 directed pairs. Next CP-095D.2d C.31–40.
 - All 130 canonical needs and original gates retained.
 
+## CP-095D.2d declared source relationships — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D2d_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2d_Declared_Relationship_Register.json): Original C.31–40, 10/10 hashes matched, 92 source records, 197 field-specific declarations, 109 unique directed pairs. 0 invalid declarations, 0 omissions in present fields under historical broader matching rule, 0 same-field duplicates, 0 D.1 endpoint conflicts; 16/16 structural checks passed. 6 normalized declarations broader than canonical policy; 15 explicit related-source declarations (15 distinct-locator), 77 historical screening-status entries retained. 35 additional locators relative to D.1 pair endpoints. Cumulative 494/530 sources, 40/44 overlays, 591 field declarations, 319 directed pairs. Next CP-095D.2e C.41–44; retain all recorded issues.
+- All 130 canonical needs and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
