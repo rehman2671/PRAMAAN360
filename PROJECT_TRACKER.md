@@ -746,6 +746,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F1_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F1_Eligibility_Register.json): C.1–3, 3/3 original overlay hashes matched, 8/130 answer revisits assessed; 11/11 aggregate and 56/56 per-answer checks passed. Zero promotions or independent approvals; candidate statuses retained. 122 revisits across 41 overlays remain. Next CP-095F.2 — C.4–6, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
+## CP-095F.2 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F2_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F2_Eligibility_Register.json): C.4–6, 3/3 original overlay hashes matched, 9 answer revisits assessed (all partial secondary support); 14/14 aggregate and 63/63 per-answer checks passed. Zero promotions or independent approvals; candidate statuses retained. Cumulative 17/130 revisits across 6/44 overlays; 113 revisits across 38 overlays remain. Next CP-095F.3 — C.7–9, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

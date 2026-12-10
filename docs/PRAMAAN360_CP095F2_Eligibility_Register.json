@@ -1,0 +1,906 @@
+{
+  "checkpoint": "CP-095F.2",
+  "date": "2026-12-11",
+  "base_commit": "495593880fa1daf4ba1a8a0ec22fda81b7aa089b",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "prior_register_blob": "ef6a246c281c6d6f2e1351fd03bd0fc7b340088e",
+  "scope": "Internal eligibility screening C.4–6; no external source recheck or factual adjudication",
+  "input_inventory": [
+    {
+      "version": "9.9C.4",
+      "path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "blob_sha": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "audit_checkpoint": "CP-095E.1",
+      "audit_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+      "source_records": 17,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 3,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.5",
+      "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "blob_sha": "cf615541c30af57a123486a9efe92f922e373239",
+      "audit_checkpoint": "CP-095E.1",
+      "audit_blob": "62b4eb9d663835ddd0bab7c5b0421f6d926d3609",
+      "source_records": 16,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 2,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    },
+    {
+      "version": "9.9C.6",
+      "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "blob_sha": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "audit_checkpoint": "CP-095E.2",
+      "audit_blob": "ee3894a097301211ecf53d9f24a391a4b1a39a15",
+      "source_records": 15,
+      "finding_records": 3,
+      "discrepancy_field": "discrepancies",
+      "explicit_entries": 2,
+      "original_reopen_group": "C.1–15",
+      "original_reopen_failed_checks": []
+    }
+  ],
+  "rows": [
+    {
+      "answer_id": "A22-12",
+      "version": "9.9C.4",
+      "overlay_path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "overlay_blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "No complete statewide fair census, primary stall decisions or legal review.",
+      "candidate_finding": "Bappanadu management and trader accounts conflict, other local exclusions reported, 2023 different year; official rules directory found without operative text. No statewide identical exclusion established.",
+      "required_next": "Acquire 2022 stall allocations/cancellations, committee records, exact 2002 rules and applicable amendments; compare cases and lawful scope with independent legal review.",
+      "canonical_source_ids": [
+        "S68-01",
+        "S22-15",
+        "S22-16"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C4-01",
+          "url": "https://indianexpress.com/article/cities/bangalore/muslim-ban-unease-grows-temple-committees-traders-admit-pressure-7842947/",
+          "locator": "HTML lines46–84, especially55,68–73",
+          "access": "body_recheck",
+          "finding": "Bappanadu management head reports refusing demand, applicants withdrew/stayed away; traders report pressure. Actual access not established, formal decision disputed. S22-16/S68-01 repeat.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-02",
+          "url": "https://www.thenewsminute.com/article/we-even-went-kumbh-mela-muslim-trader-evicted-karnataka-temple-fair-162293",
+          "locator": "Indexed trader account on revoked stalls, banner and March23 assembly response",
+          "access": "indexed_direct_open_failed",
+          "finding": "Trader alleges previously allotted stalls revoked by committee; conflicts with management account; not independently verified.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-03",
+          "url": "https://www.news9live.com/state/karnataka/hindu-temples-in-coastal-karnataka-and-malnad-region-ban-muslim-traders-at-annual-fairs-hijab-row-160476/amp",
+          "locator": "Indexed article date and Bappanadu statement",
+          "access": "indexed_only",
+          "finding": "Reports committee restriction; related to disputed same-year fair, not distinct incident.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-04",
+          "url": "https://www.thenewsminute.com/article/karnataka-muslim-traders-barred-bappanadu-temple-fair-second-year-row-175598",
+          "locator": "Indexed excerpt on committee decision and Rule31(12) interpretation",
+          "access": "indexed_direct_open_failed",
+          "finding": "Subsequent year reports exclusion; rule applicability interpretation is attributed and unverified. Do not retroject 2023 decision into 2022.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-05",
+          "url": "https://itms.kar.nic.in/hrcehome/hrce_actrules.php?action=1",
+          "locator": "HTML lines55–70, entries8,14",
+          "access": "official_directory_read",
+          "finding": "2002 rules listed as buttons; exact operative rule text and amendments not retrieved. No legal interpretation inferred from directory.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-06",
+          "url": "https://indianexpress.com/article/cities/bangalore/congress-made-rule-not-lease-temple-premises-non-hindus-karnataka-minister-7833392/lite/",
+          "locator": "Indexed minister and committee account",
+          "access": "indexed_only",
+          "finding": "Reported government reliance on lease rule and objections; neither signed local decision nor operative legal text.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S22-16|S99C4-01",
+        "S68-01|S99C4-01"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.4/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A23-01",
+      "version": "9.9C.4",
+      "overlay_path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "overlay_blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Police statement at that date, not a final adjudication or independent hydrological study. No original investigation file.",
+      "candidate_finding": "Police briefing reported rejecting communal angle as of July6; new official flood memorandum and satellite assessment describe rain and flood conditions, not motive or causal contribution of breach. No adjudication.",
+      "required_next": "Acquire original July6 briefing, investigation/charge/disposition records, engineering breach assessment and local hydrology; no community blame or causal attribution without evidence.",
+      "canonical_source_ids": [
+        "S71-01",
+        "S71-02",
+        "S23-01",
+        "S23-02"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C4-07",
+          "url": "https://theprint.in/india/a-breach-was-made-no-communal-angle-what-assam-probe-into-cachar-floods-has-revealed-so-far/1034354/",
+          "locator": "Indexed July6 SP briefing excerpt",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports no communal angle at that date, investigation distinct from judicial outcome; prior S23-02/S71-02 full review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-08",
+          "url": "https://scroll.in/article/1028061/how-communal-rumours-hid-the-truth-about-the-deluge-in-assams-silchar/",
+          "locator": "Indexed July6 briefing and June23 attributed statement",
+          "access": "indexed_direct_open_failed",
+          "finding": "Same police briefing, not independent primary evidence. Chronology of allegation versus rebuttal retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-09",
+          "url": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/menu/document/assam_flood_memorandum_2022.pdf#page=14",
+          "locator": "Section2.5 printed p14 lines547–579, June12–18 table; screenshot index13 failed",
+          "access": "official_pdf_text_only",
+          "finding": "State-level rainfall actual/normal and reported departures; source RMC-IMD Borjhar. No local causal share or criminal motive. Bethukandi exact-text search no match, not absence proof.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-10",
+          "url": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/assam_04jul2022_floodreport.pdf#page=2",
+          "locator": "PDF p2 lines45–57, p4 lines102–107; screenshot index1 failed",
+          "access": "official_host_pdf_text_only",
+          "finding": "Background cites heavy rains and severe Barak flooding; satellite imagery July3 used to map inundation. No independent review of imagery, no apportionment to breach or criminal motive.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S23-02|S99C4-07",
+        "S71-02|S99C4-07"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A23-06",
+      "version": "9.9C.4",
+      "overlay_path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+      "overlay_blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Visible article opening only; no comprehensive shop roster, loss calculation or proof all traders left.",
+      "candidate_finding": "Contemporary closure/reopening accounts and original preventive PIL order text recovered. Date/count differences retained; no comprehensive economic or displacement tally. PIL distinct from criminal trial A23-07.",
+      "required_next": "Acquire matched shop roster, closure and reopening dates, non-identifying economic data and original administrative orders; link next A23-07 trial only by same underlying event, keep judicial proceeding distinct.",
+      "canonical_source_ids": [
+        "S68-05",
+        "S23-09"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C4-11",
+          "url": "https://indianexpress.com/article/india/purola-limps-back-to-normalcy-as-some-muslim-traders-reopen-shops-8669796/lite/",
+          "locator": "HTML lines50–52,97,103–106",
+          "access": "selected_body_recheck",
+          "finding": "May28 closures, June17 partial reopening; one trader describes 21 days, 6–7 other traders reopening. No exhaustive roster, no individual minor details retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-12",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/as-situation-improves-in-purola-few-muslims-reopen-shops/articleshow/101074022.cms",
+          "locator": "HTML lines149–155",
+          "access": "body_read",
+          "finding": "Reports May27 closure and June17 reopening of eight shops owned by six families, neighbour support; not all shops or families.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-13",
+          "url": "https://www.devdiscourse.com/article/law-order/2492711-uttarakhands-purola-gradually-returning-to-normal",
+          "locator": "Indexed SHO statement: four barber shops/two garment stores; trade union denial",
+          "access": "indexed_direct_open_failed",
+          "finding": "Six shops reopened Saturday, trade body president denied asking traders to close; overlapping subset candidate, not added to TOI eight.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-14",
+          "url": "https://indianexpress.com/article/india/section-144-in-place-no-mahapanchayat-held-in-uttarakhands-purola-shops-stay-shut-8664155/",
+          "locator": "HTML lines47–74",
+          "access": "body_read",
+          "finding": "All shops shut that Thursday under prohibitory orders; minority-owned shops reported closed for nineteenth day. Distinguish temporary general shutdown from earlier targeted disruption.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-15",
+          "url": "https://app.ecourts.gov.in/ecourt_mobile_HC/",
+          "locator": "Official court PDF text paras3–6,13–20, lines67–122; screenshot index1 failed; stable locator WPPIL90/2023 dated15 June2023 (temporary PDF access token omitted)",
+          "access": "official_pdf_text_only",
+          "finding": "Court records submissions on alleged posters/FIR; declines requested direction to register separate case, leaves cognizable offence assessment to authorities; directs state to maintain order, assess risk before gatherings, calls for counter-affidavits. Not trial order or finding of quantified losses.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-16",
+          "url": "https://www.scconline.com/blog/post/2023/06/15/uttarakhand-communal-tensions-uttaranchalhc-directs-state-to-maintain-law-and-order-legal-news/",
+          "locator": "Indexed case number and order date",
+          "access": "indexed_only",
+          "finding": "Same WPPIL90/2023 order, secondary locator for original court text; not independent judicial finding.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C4-17",
+          "url": "https://www.hindustantimes.com/india-news/communal-tensions-ease-as-muslim-families-return-to-homes-in-dehradun-s-purola-town-after-weeks-of-turmoil-101687805610749-amp.html",
+          "locator": "Indexed June27 article opening",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports over20 families returned, not shop count or total displaced; not exhaustive.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S23-09|S99C4-11",
+        "S68-05|S99C4-11"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.4/discrepancies/1",
+        "9.9C.4/discrepancies/2"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A23-07",
+      "version": "9.9C.5",
+      "overlay_path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf615541c30af57a123486a9efe92f922e373239",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Underlying trial order not acquired; reports share the same judicial source. No appellate status confirmed; no personal details of minor recorded.",
+      "candidate_finding": "Secondary accounts corroborate reported acquittal on 10 May 2024; no original judgment, case number or appeal status. Reuse CP-054 S99C4-15 only as preventive PIL context, never as trial disposition.",
+      "required_next": "Obtain redacted certified trial judgment, CNR and appeal docket through authorized court lookup; preserve minor privacy.",
+      "canonical_source_ids": [
+        "S78-06",
+        "S78-07",
+        "S23-10",
+        "S23-11"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C5-01",
+          "url": "https://amp.scroll.in/article/1070672/scroll_in",
+          "locator": "Indexed article; direct open failed this turn",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports 10 May 2024 acquittal and changed testimony; prior S78-06 body review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-02",
+          "url": "https://indianexpress.com/article/india/purola-love-jihad-families-grapple-new-normal-9467770/",
+          "locator": "HTML lines15–26; prior S78-07 lines44–57",
+          "access": "header_read_prior_body_review_retained",
+          "finding": "Same trial outcome and separate aftermath reporting; not a new independent court record.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-03",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/court-acquits-2-in-love-jihad-case-in-uttarkashi/articleshow/111821452.cms",
+          "locator": "Indexed full article, paragraphs on testimony and prosecution",
+          "access": "indexed_article_text",
+          "finding": "Reports acquittal and prosecution failing to substantiate case. Alternate TOI article locator to S23-11, same reported trial; exact content identity not confirmed.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-04",
+          "url": "https://uttarkashi.dcourts.gov.in/",
+          "locator": "Indexed court services directory; direct open failed",
+          "access": "official_index_only",
+          "finding": "Case-number route available, no trial judgment or CNR recovered.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-05",
+          "url": "https://services.ecourts.gov.in/",
+          "locator": "Indexed court-order search instructions from eCourts India Services; stable service root, session token omitted",
+          "access": "official_search_instructions_indexed",
+          "finding": "Court-order search requires party/case details and CAPTCHA; no case-specific result or bypass attempted.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-06",
+          "url": "https://www.hindutvawatch.org/purola-abduction-case-verdict-fails-to-bring-closure-to-muslims-hit-by-communal-tension-the-hindu/",
+          "locator": "Indexed reproduced report, lawyer's attributed explanation",
+          "access": "indexed_republication",
+          "finding": "Reports May acquittal and defence counsel account of testimony. Not independent judgment; no minor identifiers retained.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S78-06|S99C5-01",
+        "S78-07|S99C5-02"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A23-09",
+      "version": "9.9C.5",
+      "overlay_path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf615541c30af57a123486a9efe92f922e373239",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original flag and investigation file not obtained; preserve correction.",
+      "candidate_finding": "Attributed police clarification rejects Pakistani national flag identification but also distinguishes object from standard MSF flag; fact-check calls it imperfect MSF flag. Reported booking counts differ; no verified FIR or final order.",
+      "required_next": "Obtain redacted FIR, final report, college disciplinary record, original flag design and authenticated footage through authorized access.",
+      "canonical_source_ids": [
+        "S66-02",
+        "S23-14"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C5-07",
+          "url": "https://www.altnews.in/no-kerala-college-did-not-raise-pak-flag-media-publishes-misleading-reports/",
+          "locator": "HTML lines79–103",
+          "access": "selected_body_recheck",
+          "finding": "Reports orientation and proportions consistent with imperfect MSF design; organizer explanation; correction removes two wrongly attributed outlets. Original media not played.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-08",
+          "url": "https://www.hindustantimes.com/india-news/students-did-not-waive-pakistani-flags-kerala-police-clarify/story-g2EcyVyVhKKzg7Xl8QgCtI.html",
+          "locator": "HTML lines129–152",
+          "access": "body_read",
+          "finding": "Attributed SHO says neither Pakistani nor standard MSF flag; missing MSF marking; report says at least 10 booked and two arrested. Not original police file.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-09",
+          "url": "https://www.newindianexpress.com/states/kerala/2019/Sep/02/hoisting-pakistan-flag-six-msf-students-suspended-college-closed-for-two-days-2027609.html",
+          "locator": "HTML lines55–63",
+          "access": "body_read",
+          "finding": "Reports six suspensions pending inquiry, 30 booked and police investigating intent. Not final disciplinary or criminal outcome.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-10",
+          "url": "https://www.thenewsminute.com/amp/story/kerala/kerala-students-wave-msf-flag-college-reports-wrongly-call-it-pakistani-flag-108204",
+          "locator": "Indexed opening; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Reports nearly 20 students in FIR and relies in part on Alt News. Counts not reconciled; no extra incident.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-11",
+          "url": "https://www.newindianexpress.com/states/kerala/2019/Sep/01/students-booked-in-kerala-for-waving-flag-resembling-pakistans-2027496.html",
+          "locator": "Indexed article lead and MSF response",
+          "access": "indexed_only",
+          "finding": "Reports resemblance and MSF assertion of official flag, not authenticated physical object.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S23-14|S99C5-07",
+        "S66-02|S99C5-07"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.5/discrepancies/0",
+        "9.9C.5/discrepancies/1"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A23-15",
+      "version": "9.9C.5",
+      "overlay_path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf615541c30af57a123486a9efe92f922e373239",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Attributed report, not complete original recording; no finding that an organized scheme existed.",
+      "candidate_finding": "Speaker-published Hindi text directly supports phrase attribution; no proof of underlying claim, coordinated scheme or religious voting intent. English route same speech, recording not played. Candidate evidence strengthening, canonical status unchanged.",
+      "required_next": "Independently compare complete authenticated recording with transcript, establish version and timestamp, review separate factual allegations individually.",
+      "canonical_source_ids": [
+        "S69-03",
+        "S23-21"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C5-12",
+          "url": "https://www.narendramodi.in/hi/text-of-prime-minister-narendra-modi-s-speech-at-public-meeting-in-khargone-madhya-pradesh-582159",
+          "locator": "HTML lines148–153, 165–166, 183–188",
+          "access": "primary_speaker_published_transcript_selected_passage",
+          "finding": "Phrase appears directly in Hindi body, framing political contest; separately attributes an allegation against Congress. This proves publication of wording, not factual truth of allegations or actual voter conduct.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-13",
+          "url": "https://www.narendramodi.in/text-of-prime-minister-narendra-modi-s-speech-at-public-meeting-in-khargone-madhya-pradesh-582159",
+          "locator": "HTML lines148–166,194–198; English string search no match; Hindi body present",
+          "access": "same_work_language_route_selected_body",
+          "finding": "Same dated speech page, English heading and Hindi body; not independent corroboration or proof phrase absent.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-14",
+          "url": "https://www.youtube.com/watch?v=F-MJLfV3dCI",
+          "locator": "Indexed title and description; direct open failed",
+          "access": "video_locator_not_played",
+          "finding": "Potential recording, no playback, timestamps, completeness or audio comparison established.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-15",
+          "url": "https://www.newindianexpress.com/india/2024/May/07/people-have-to-decide-if-vote-jihad-will-work-or-ram-rajya-pm-modi",
+          "locator": "Indexed article headline and attributed quotation",
+          "access": "indexed_recheck",
+          "finding": "Prior S23-21/S69-03 reporting corroborates wording, not existence of scheme.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C5-16",
+          "url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/",
+          "locator": "Indexed report event and date; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Corroborates rally date and location only at inspected scope.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S23-21|S99C5-15",
+        "S69-03|S99C5-15"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A26-09",
+      "version": "9.9C.6",
+      "overlay_path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "overlay_blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Original manifesto clauses not read; distinguish attributed speech promise from reported written pledge. No evidence of subsequent implementation or proof of alleged migration cause.",
+      "candidate_finding": "Migration issue was reported at the 2017 launch. Preserve distinct reported written pledge and oral white-paper promise; original draft conflates them. No original text or proof of cause/implementation.",
+      "required_next": "Acquire original dated manifesto and authenticate full launch recording, then trace implementation separately.",
+      "canonical_source_ids": [
+        "S78-09",
+        "S78-10",
+        "S26-06"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C6-01",
+          "url": "https://indianexpress.com/elections/uttar-pradesh-assembly-elections-2017/in-its-manifesto-of-promises-bjp-raises-exodus-from-west-uttar-pradesh-4496619/",
+          "locator": "HTML lines48–49,57",
+          "access": "body_recheck",
+          "finding": "Reports launch statement on white paper separately from written law-and-order pledge: district department led by deputy collector and collector accountability. Neither original clause nor underlying migration cause independently established.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-02",
+          "url": "https://www.rediff.com/news/report/bjp-releases-up-poll-manifesto/20170128.htm",
+          "locator": "HTML lines11,15,19–25",
+          "access": "body_read",
+          "finding": "Attributes special district team and district magistrate accountability to launch speaker; shared event, not original manifesto.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-03",
+          "url": "https://timesofindia.indiatimes.com/elections/assembly-elections/uttar-pradesh/news/up-elections-mandir-triple-talaq-exodus-in-bjps-manifesto/articleshow/56843543.cms",
+          "locator": "Indexed white-paper and manifesto passage",
+          "access": "indexed_only",
+          "finding": "Reports speech promise, distinguishes written pledge not directly naming Kairana; exact original wording not inspected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-04",
+          "url": "https://www.youtube.com/watch?v=PnsemJBcxeE",
+          "locator": "Indexed video title and event date",
+          "access": "video_locator_not_played",
+          "finding": "Candidate launch recording, publisher identity, completeness and precise time references not authenticated.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-05",
+          "url": "https://auditindia.org/hi/manifesto-library/",
+          "locator": "Indexed 2017 BJP Uttar Pradesh assembly catalogue entry",
+          "access": "indexed_catalogue_only",
+          "finding": "Same catalogue lineage as S78-09; original document not obtained. Prior Wayback wrapper failure retained.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S26-06|S99C6-01",
+        "S68-10|S99C6-01",
+        "S78-10|S99C6-01"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C6-05",
+          "target": "S78-09",
+          "decision_id": "L095D3B1-001"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.6/discrepancies/0"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A26-12",
+      "version": "9.9C.6",
+      "overlay_path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "overlay_blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "NDTV article inaccessible in this phase; no original footage, FIR or causal estimate. Do not infer that video alone caused violence.",
+      "candidate_finding": "NDTV body recovered, same 2014 judgment as existing S34-16 with specific para70 anchor. State allegations are not convictions; reported 2017 SIT closure and 2021 court acceptance must remain distinct from historical misinformation evidence. Related A34-18 is separate question.",
+      "required_next": "Acquire certified FIR 888/13, SIT final report, court acceptance order and appeal/revision status; authenticate non-graphic provenance via authorized archival metadata.",
+      "canonical_source_ids": [
+        "S66-06",
+        "S26-10",
+        "S26-11"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C6-06",
+          "url": "https://www.ndtv.com/muzaffarnagar-news/muzaffarnagar-an-online-video-triggered-violence-say-officials-533987",
+          "locator": "HTML lines261–270,287–290",
+          "access": "body_read",
+          "finding": "Previously inaccessible body recovered. Home secretary reported old footage not apparently from UP; senior officer reported blocking and investigation. Causal claim attributed, exact location and original clip not verified.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-07",
+          "url": "https://indianexpress.com/article/cities/pune/cops-ask-fb-to-block-violence-video/",
+          "locator": "Indexed publication and police request",
+          "access": "indexed_recheck",
+          "finding": "Contemporaneous police account of misleading attribution and request to remove; prior body review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-08",
+          "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/scgujaratijudgments/eng/SC_WP_CRL_155_of_2013.pdf#page=69",
+          "locator": "[2014] 4 SCR 907; printed p975, para70, extracted lines1050–1053; PDF index68 screenshot failed",
+          "access": "official_host_pdf_text_only",
+          "finding": "Court records state submissions concerning Crime No.888/13 and alleged false video upload. Not final guilt finding. Same judgment as S34-16, distinct page anchor.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-09",
+          "url": "https://cjp.org.in/wp-content/uploads/2017/06/140326-SC-Final-Order-Muzaffarnagar-92-pages-DONE.pdf#page=72",
+          "locator": "PDF p72 para70, extracted lines802–817; screenshot index71 failed",
+          "access": "third_party_pdf_text_only",
+          "finding": "Same judicial text and proceeding as preceding source; corroborates transcription, not independent judgment.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-10",
+          "url": "https://indianexpress.com/article/india/muzaffarnagar-riots-court-accepts-sit-closure-report-in-case-against-bjp-mla-sangeet-som-7221527/",
+          "locator": "HTML lines70–75,100–108,117–123",
+          "access": "body_read",
+          "finding": "Reports court acceptance of SIT closure report on preceding Monday, insufficient basis for summons, missing platform evidence. Reports case registration 29 August 2013; primary closure order and FIR unavailable. Not trial acquittal or proof every allegation false.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-11",
+          "url": "https://timesofindia.indiatimes.com/india/iinflammatory-video-case-bjp-mla-sangeet-som-gets-clean-chit/articleshow/58183124.cms",
+          "locator": "Indexed article body; April 2017 reported final report",
+          "access": "indexed_only",
+          "finding": "Reports SIT found insufficient evidence and case registration 2 September 2013. Date conflicts with 2021 account; original FIR required.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S26-10|S99C6-06",
+        "S26-11|S99C6-07",
+        "S66-06|S99C6-07"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C6-08",
+          "target": "S34-16",
+          "decision_id": "L095D3B1-002"
+        },
+        {
+          "source": "S99C6-09",
+          "target": "S34-16",
+          "decision_id": "L095D3B1-003"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.6/discrepancies/1"
+      ],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    },
+    {
+      "answer_id": "A27-13",
+      "version": "9.9C.6",
+      "overlay_path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "overlay_blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "queue_status": "partial_secondary_support",
+      "candidate_status": "partial_secondary_support",
+      "canonical_limitation": "Single account, bounded sample, no independent recoding, raw corpus or synthetic-media forensic verification; Sept 15 is outside the sample.",
+      "candidate_finding": "Published study describes one account, 100 posts, nearly 40% publisher-coded communal; no exact AI count, independent recoding or representative population estimate. September15 example outside sample; party response and reported notice preserved; republication not independent.",
+      "required_next": "Seek publisher sampling frame/codebook, aggregate category counts and independent recoding under privacy/no-corpus policy; authenticated media provenance and case order/docket.",
+      "canonical_source_ids": [
+        "S63-12",
+        "S27-14"
+      ],
+      "source_scopes": [
+        {
+          "id": "S99C6-12",
+          "url": "https://www.altnews.in/scrolling-through-assam-bjps-x-handle-an-exhibition-of-hate-xenophobia-anti-muslim-propaganda/",
+          "locator": "HTML lines43–55,62,68–75,118–125",
+          "access": "original_analysis_selected_body",
+          "finding": "Publisher examined 100 posts on one account, 1–12 September, three reported coding groups; nearly 40% classified communal. Exact numerator, selection completeness, coding reliability and AI forensics not established. September15 video outside sample; party response preserved.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-13",
+          "url": "https://m.thewire.in/article/communalism/assam-bjps-x-handle-an-exhibition-of-hate-xenophobia-and-anti-muslim-propaganda",
+          "locator": "HTML lines73–77,131–138,162–164",
+          "access": "republication_body_read",
+          "finding": "Explicitly credits Alt News. Same analysis, same denominator, not second sample or independent replication.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-14",
+          "url": "https://indianexpress.com/article/legal-news/sc-notice-on-plea-to-remove-assam-bjp-post-against-muslims-on-x-10294015/",
+          "locator": "HTML lines74,96–104",
+          "access": "body_read",
+          "finding": "Reports October7 Supreme Court notice and scheduled October28 hearing on September15 video. Petition allegations attributed, no original court order or final disposition obtained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C6-15",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110",
+          "locator": "HTML lines186–196",
+          "access": "opening_read_paywalled",
+          "finding": "Reports same notice, remainder paywalled; no bypass. Not independent judicial decision.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S27-14|S99C6-12",
+        "S63-12|S99C6-12"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C6-13",
+          "target": "S63-12",
+          "decision_id": "L095D3B1-004"
+        }
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "discrepancy_candidate_links": [],
+      "disposition": "retain_internal_candidate_no_canonical_promotion",
+      "rationale": "Recorded unresolved exact-proposition evidence requirements remain; lineage candidate decisions do not establish independent corroboration; independent approval absent.",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "checks": {
+        "queue_match": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true
+      }
+    }
+  ],
+  "overlay_context": [
+    {
+      "version": "9.9C.4",
+      "reused_context": null,
+      "scope_notes": null,
+      "limitations": "Bounded public searches, selected HTML, government directory and three PDF text reads; three screenshot failures (ASDMA satellite p2, flood memorandum p14, eCourts index1). Six direct article opens failed (The News Minute 2022 and 2023, ThePrint, Scroll, Devdiscourse, Hindustan Times). Temporary eCourts URL token omitted deliberately; stable case locator retained. No exact rules text, stall register, original police investigation or briefing, causal hydrological model, complete shop roster, quantified losses or final adjudication acquired. Original 2023 preventive order extracted text only, not visually authenticated. No external requests, independent approval, raw social corpus or production tests. Analyst follows queue order. Structural/arithmetic checks only."
+    },
+    {
+      "version": "9.9C.5",
+      "reused_context": [
+        "CP-054 S99C4-15 (preventive PIL, not trial)",
+        "CP-054 S99C4-11 through S99C4-17 (commercial disruption; not added to incident count)"
+      ],
+      "scope_notes": null,
+      "limitations": [
+        "Selected source passages and indexed material only; no court judgment, FIR, physical flag, original media playback, complete transcript-to-audio alignment or independent approval.",
+        "Direct access failed on Scroll AMP, district court site, HT AMP (normal HTML succeeded), The News Minute, Kerala Kaumudi, Akashvani and video locator. eCourts search instructions indexed; no CAPTCHA bypass. No PDF acquired or screenshots attempted.",
+        "Exact URL matches checked against v9.0 and v9.9C.1–4 only, not comprehensive semantic deduplication. Same-work routes identified, no canonical source additions. No minor identifying information added, no raw social data stored, no production test.",
+        "Analyst chose bounded sources and next three partial-secondary records in canonical queue order; all existing gates remain."
+      ]
+    },
+    {
+      "version": "9.9C.6",
+      "reused_context": null,
+      "scope_notes": [
+        "A26-07 Kairana NHRC findings is related context, not reviewed afresh or proof of campaign claims.",
+        "A34-18 shares S34-16 judgment, not a duplicate question.",
+        "2014 case allegations and reported 2021 closure are separate procedural stages, not a contradiction.",
+        "100 posts is denominator of publisher's selected sample; nearly 40% is approximate and does not establish number of AI-generated posts. September15 outside window."
+      ],
+      "limitations": [
+        "Bounded public source searches, selected HTML, indexed passages and two PDF text reads; both relevant page screenshots failed (CJP index71, Gujarat High Court index68). No original manifesto PDF, complete launch video playback, raw footage, FIR, SIT report, certified closure order, complete sampling frame, forensic analysis or original Assam court order obtained.",
+        "Economic Times and Indian Express manifesto highlights direct opens failed; LiveLaw body paywalled. No circumvention, no graphic media accessed or retained, no raw social corpus copied, no independent approvals or production tests.",
+        "Exact URL comparisons cover v9.0 and v9.9C.1–5; same-work relationships explicitly recorded, no comprehensive semantic deduplication or factual closure. Analyst followed queue order, selected bounded sources; all existing gates retained."
+      ]
+    }
+  ],
+  "executed_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "lineage_hash": true,
+    "prior_hash": true,
+    "original_hashes": true,
+    "canonical_gate": true,
+    "nine_unique": true,
+    "cumulative_unique": true,
+    "prior_partition": true,
+    "expected_overlay_order": true,
+    "all_row_checks": true,
+    "no_promotions": true,
+    "all_canonical_needs_retained": true,
+    "prior_gate_counts": true
+  },
+  "counts": {
+    "overlays": 3,
+    "assessed": 9,
+    "cumulative_overlays": 6,
+    "cumulative_assessed": 17,
+    "remaining_revisits": 113,
+    "remaining_overlays": 38,
+    "canonical_open_needs": 130,
+    "canonical_promotions": 0,
+    "independent_approvals": 0
+  },
+  "limitations": [
+    "Canonical discrepancy context keys are exact ID endpoint or overlay-wide retained-ID matches, not exhaustive semantic discrepancy linkage or identity.",
+    "Source scopes and prior checks are historical records, not fresh source verification. No independent approval or original research performed.",
+    "Reused context and scope notes retained separately; preventive PIL context is not trial disposition.",
+    "Global original research and release gates unchanged."
+  ],
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.3 — C.7–9, then remaining overlays and cross-register eligibility closure; all 130 canonical needs remain open."
+}
