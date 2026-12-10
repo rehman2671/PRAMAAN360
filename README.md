@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095D.2c declared source relationships — 10 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095D2c_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2c_Declared_Relationship_Register.json): original C.21–30, 10/10 hashes matched, 90 source records, 197 field-specific declarations, 82 unique directed pairs. Zero invalid targets, omissions in present locator fields, duplicate same-field declarations or D.1 pair endpoint conflicts; 16/16 structural checks passed. Three normalized declarations broader than canonical policy, eight explicit distinct-locator related-source declarations, 26 historical screening-status entries preserved. 36 additional locators relative to D.1 pair endpoints. Cumulative 402/530 sources, 30/44 overlays, 394 field declarations, 210 directed pairs. Next CP-095D.2d C.31–40.
+- All 130 canonical needs and original gates retained.
+
 ## CP-095D.2b declared source relationships — 10 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095D2b_Declared_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095D2b_Declared_Relationship_Register.json): original C.11–20, 10/10 hashes matched, 163 source records, 117 field-specific declarations (61 canonical exact, 54 canonical normalized, one prior exact, one prior normalized), 63 unique directed pairs. Zero invalid targets, omissions in present locator fields, duplicate same-field declarations or D.1 pair endpoint conflicts; 16/16 structural checks passed. One canonical-normalized non-exact declaration, no broader-only or explicit related-source fields. 119 additional locators relative to D.1 pair endpoints. Cumulative 312/530 sources, 20/44 overlays, 197 field declarations. Next CP-095D.2c C.21–30.
