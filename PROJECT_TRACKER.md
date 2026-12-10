@@ -781,6 +781,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F8_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F8_Eligibility_Register.json): C.22–24, 3/3 original overlay hashes matched, 9 methodological revisits assessed, 25 source records covered; 19/19 aggregate and 99/99 per-answer checks passed. 34 historical methodology tests retained (27 synthetic, seven source-derived), not rerun or treated as empirical incidents. Three absent discrepancy fields preserved. Zero promotions or independent approvals. Cumulative 70/130 revisits across 24/44 overlays; 60 revisits across 20 overlays remain. Next CP-095F.9 — C.25–27, continue methodological-review-only eligibility, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
+## CP-095F.9 eligibility review — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F9_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F9_Eligibility_Register.json): C.25–27, 3/3 original overlay hashes matched, nine methodological revisits assessed, 27 source records covered; 20/20 aggregate and 108/108 per-answer checks passed. 38 historical methodology tests retained (24 synthetic, 14 source-derived), not rerun. Three absent discrepancy fields and C.27 PIB access wording conflict preserved. Zero promotions or independent approvals. Cumulative 79/130 revisits across 27/44 overlays; 51 revisits across 17 overlays remain. Next CP-095F.10 — C.28–30, continue methodological-review-only eligibility, then remaining overlays and cross-register eligibility closure. All 130 canonical needs remain open.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
