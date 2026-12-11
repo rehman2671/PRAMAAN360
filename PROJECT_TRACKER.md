@@ -828,6 +828,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Register.json): F.2 and C.4–6 reopened; 9 answers, 48 source IDs, 7 explicit discrepancies inventoried. 12/13 aggregate checks passed; 3 per-overlay/answer exceptions retained. Cumulative 17/130 answers, 101/530 sources, 6/44 overlays. Full closure pending. Next CP-095F.16c — C.7–9 and F.3 cross-register review; retain exceptions and continue bounded closure.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained.
 
+## CP-095F.16c bounded cross-register eligibility audit — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F16c_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16c_Eligibility_Closure_Register.json): F.3 and C.7–9 reopened; 3/3 overlay hashes matched, 9 answers, 38 unique source IDs (42 source-scope references), 24 unique lineage pair keys, 2 explicit discrepancies. 12/12 aggregate, 30/30 overlay and 90/90 answer checks passed; zero exceptions. Prior 15 aggregate and 63 row checks inspected, not rerun. Cumulative 26/130 answers, 139/530 sources, 9/44 overlays, 14 explicit discrepancies. Next CP-095F.16d — C.10–12 and F.4 bounded cross-register review; full closure pending.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
