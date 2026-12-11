@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095F.16d bounded cross-register eligibility audit — 11 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F16d_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16d_Eligibility_Closure_Register.json): F.4 and C.10–12 reopened; 3/3 overlay hashes matched, 9 answers, 43 unique source IDs (50 source-scope references), 13 unique lineage pair keys, one additional lineage decision (3 references), 3 explicit discrepancies and one non-identity discrepancy candidate link retained. 12/12 aggregate, 30/30 overlay and 90/90 answer checks passed; zero exceptions. Prior 15 aggregate and 63 row checks inspected, not rerun. Cumulative 35/130 answers, 182/530 sources, 12/44 overlays, 17 explicit discrepancies. Next CP-095F.16e — C.13–15 and F.5 bounded cross-register review; full closure pending.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
+
 ## CP-095F.16c bounded cross-register eligibility audit — 11 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F16c_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16c_Eligibility_Closure_Register.json): F.3 and C.7–9 reopened; 3/3 overlay hashes matched, 9 answers, 38 unique source IDs (42 source-scope references), 24 unique lineage pair keys, 2 explicit discrepancies. 12/12 aggregate, 30/30 overlay and 90/90 answer checks passed; zero exceptions. Prior 15 aggregate and 63 row checks inspected, not rerun. Cumulative 26/130 answers, 139/530 sources, 9/44 overlays, 14 explicit discrepancies. Next CP-095F.16d — C.10–12 and F.4 bounded cross-register review; full closure pending.
