@@ -1,0 +1,1562 @@
+{
+  "checkpoint": "CP-095F.16i",
+  "date": "2026-12-11",
+  "base_commit": "965d3bff22c66f78fb9f7c43a0cb21d95042bc6e",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "prior_closure_blob": "65d2624f23108e0c97e734397a8e3405eb0ce093",
+  "eligibility_register": {
+    "path": "docs/PRAMAAN360_CP095F9_Eligibility_Register.json",
+    "blob": "84e6b790a5abe9227caa1292d6326f01b71b270a"
+  },
+  "status": "bounded_structural_review_passed",
+  "counts": {
+    "eligibility_registers": 1,
+    "overlays": 3,
+    "answers": 9,
+    "unique_answers": 9,
+    "sources": 27,
+    "unique_sources": 27,
+    "source_scope_references": 30,
+    "discrepancies": 0,
+    "linked_discrepancies": 0,
+    "linked_lineage_pairs": 31,
+    "additional_lineage_references": 2,
+    "prior_context_candidate_references": 2,
+    "canonical_discrepancy_context_references": 3,
+    "prose_scope_notes": 2,
+    "historical_tests": 38,
+    "synthetic_tests": 24,
+    "source_derived_checks": 14,
+    "historical_tests_rerun": 0,
+    "recorded_aggregate_checks": 20,
+    "recorded_row_checks": 108,
+    "new_overlay_checks": 30,
+    "new_answer_checks": 108,
+    "historical_pdf_failures_prose_only": 11
+  },
+  "cumulative": {
+    "eligibility_registers": 9,
+    "overlays": 27,
+    "unique_answers": 79,
+    "unique_sources": 373,
+    "discrepancies": 34,
+    "historical_tests": 72,
+    "synthetic_tests": 51,
+    "source_derived_checks": 21
+  },
+  "overlay_checks": [
+    {
+      "version": "9.9C.25",
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "blob": "a62031e497400e0980d0e17a60222a76234fb570",
+      "source_ids": [
+        "S99C25-01",
+        "S99C25-02",
+        "S99C25-03",
+        "S99C25-04",
+        "S99C25-05",
+        "S99C25-06",
+        "S99C25-07",
+        "S99C25-08",
+        "S99C25-09",
+        "S99C25-10",
+        "S99C25-11"
+      ],
+      "answer_ids": [
+        "A21-12",
+        "A21-16",
+        "A22-10"
+      ],
+      "test_ids": [
+        "M25-01",
+        "M25-02",
+        "M25-03",
+        "M25-04",
+        "M25-05",
+        "M25-06",
+        "M25-07",
+        "M25-08",
+        "M25-09",
+        "M25-10",
+        "M25-11",
+        "M25-12"
+      ],
+      "discrepancy_keys": [],
+      "discrepancy_field": null,
+      "explicit_discrepancy_field_present": false,
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A21-12",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A21-16",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A22-10",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded scope. Four PDF screenshots failed (NCRB standalone, revised full report, UNODC metadata, India Forum); text/index only. Prior image review preserved as earlier work, not repeated. No individual detention outcomes, flow-by-religion or crime estimates; no reconciled MP roster, ECI report files or verified religion coding, no raw audio/video or underlying FIR/court records; reported arrests not convictions. No personal identities extracted. Canonical master authority/counts inspected, not complete inherited reread. Canonical and C.1–24 exact/normalized and fragment-stripped candidate screening (346 earlier overlay records), split C.1–10 149, C.11–20 163, C.21–23 24, C.24 10. Same work/linked reporting not independent; semantic deduplication and content hashes remain open. Tests are isolated JS/arithmetic, not app tests or observed incidents. No canonical merge, independent approval, raw social data, deployment, publication or freeze."
+      ],
+      "observations": {
+        "prison": {
+          "date": "2024-12-31",
+          "total": 368883,
+          "classified": 337360,
+          "missing": 31523,
+          "missing_pct": 8.545527985838328,
+          "source_id": "S99C25-01",
+          "missingness_caution": "Maharashtra breakdown not supplied; no crime propensity inferred"
+        },
+        "representation": {
+          "india_forum": [
+            23,
+            26
+          ],
+          "news_minute": [
+            22,
+            27
+          ],
+          "indian_express_2014": 22,
+          "indian_express_2019_implied": 26,
+          "reconciled": null
+        }
+      },
+      "residual_url_screening": {
+        "target": "9.9C.24",
+        "target_blob": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "prior_count": 336,
+        "coverage": "C.1–20 no matches; C.21–23 matches as recorded",
+        "matches": [
+          {
+            "source_id": "S99C24-01",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-02",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-03",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-04",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-05",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-06",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-07",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-08",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-09",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          },
+          {
+            "source_id": "S99C24-10",
+            "exact": [],
+            "normalized": [],
+            "base": []
+          }
+        ]
+      },
+      "prose_scope_notes": []
+    },
+    {
+      "version": "9.9C.26",
+      "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+      "blob": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+      "source_ids": [
+        "S99C26-01",
+        "S99C26-02",
+        "S99C26-03",
+        "S99C26-04",
+        "S99C26-05",
+        "S99C26-06",
+        "S99C26-07",
+        "S99C26-08",
+        "S99C26-09"
+      ],
+      "answer_ids": [
+        "A23-04",
+        "A23-12",
+        "A24-11"
+      ],
+      "test_ids": [
+        "M26-01",
+        "M26-02",
+        "M26-03",
+        "M26-04",
+        "M26-05",
+        "M26-06",
+        "M26-07",
+        "M26-08",
+        "M26-09",
+        "M26-10",
+        "M26-11",
+        "M26-12",
+        "M26-13",
+        "M26-14"
+      ],
+      "discrepancy_keys": [],
+      "discrepancy_field": null,
+      "explicit_discrepancy_field_present": false,
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A23-04",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A23-12",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A24-11",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded scope. Four screenshot attempts failed (RS532 annexures, LS2376 Annex II, LS3516 p2); extracted official text used, earlier images not rechecked. Two linked media archive opens failed; no original footage or post authenticated. Original forest inventories, eligibility and property-level outcomes, final UAPA linked case cohorts and other disposal statuses unavailable. October press headline/body scope caveat open; same/overlapping forest data not independent or added. Canonical master authority/counts inspected, not full inherited reread. Canonical and C.1–25 exact/normalized and fragment-stripped URL candidate screening (357 prior overlay records; C.1–10 149 and C.11–20 163 had no matches; C.21–25 45 screened in this call). Semantic deduplication and content hashing remain open. Tests isolated JS, not production app tests or observed incidents. No canonical merge, independent approval, raw social data, deployment, publication or freeze."
+      ],
+      "observations": {
+        "uttarakhand": {
+          "april": {
+            "temples_ashrams_min": 300,
+            "mazars_mosques_strict_lower_bound": 35,
+            "gurdwaras": 2,
+            "source_id": "S99C26-01",
+            "complete": false
+          },
+          "october": {
+            "mazars": 501,
+            "temples": 47,
+            "gurdwara_encroachments": 2,
+            "madrasas": 3,
+            "mosques": 1,
+            "source_id": "S99C26-03",
+            "status": "press_attributed"
+          },
+          "december": {
+            "mazars_approx": 500,
+            "temples_approx": 50,
+            "source_id": "S99C26-02"
+          },
+          "forest_area": {
+            "encroached_ha": 11814.47,
+            "evicted_ha_preceding_two_years": 1294.92,
+            "source_id": "S99C26-04"
+          },
+          "matched_risk_ratio": null
+        },
+        "uapa": {
+          "source_id": "S99C26-08",
+          "period": "2014–2022",
+          "unit": "cases",
+          "rows": [
+            {
+              "year": 2014,
+              "registered": 976,
+              "acquitted": 24,
+              "convicted": 9
+            },
+            {
+              "year": 2015,
+              "registered": 897,
+              "acquitted": 65,
+              "convicted": 11
+            },
+            {
+              "year": 2016,
+              "registered": 922,
+              "acquitted": 22,
+              "convicted": 11
+            },
+            {
+              "year": 2017,
+              "registered": 901,
+              "acquitted": 33,
+              "convicted": 34
+            },
+            {
+              "year": 2018,
+              "registered": 1182,
+              "acquitted": 68,
+              "convicted": 34
+            },
+            {
+              "year": 2019,
+              "registered": 1226,
+              "acquitted": 64,
+              "convicted": 33
+            },
+            {
+              "year": 2020,
+              "registered": 796,
+              "acquitted": 99,
+              "convicted": 27
+            },
+            {
+              "year": 2021,
+              "registered": 814,
+              "acquitted": 39,
+              "convicted": 27
+            },
+            {
+              "year": 2022,
+              "registered": 1005,
+              "acquitted": 153,
+              "convicted": 36
+            }
+          ],
+          "totals": {
+            "registered": 8719,
+            "acquitted": 567,
+            "convicted": 222
+          },
+          "period_flow_ratio_pct": 2.546163550865925,
+          "restricted_two_outcomes_pct": 28.136882129277566,
+          "final_cohort_rate": null,
+          "pending_count": null
+        }
+      },
+      "residual_url_screening": null,
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.26",
+          "answer_id": "A23-04",
+          "source_id": "S99C26-03",
+          "issue": "October headline future tense versus body completed phrasing; preliminary and subsequent inventories not matched.",
+          "disposition": "preserve scope and original registry gap",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.6"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.27",
+      "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+      "blob": "228ab4625186a0053392cf94feced34d76d30d73",
+      "source_ids": [
+        "S99C27-01",
+        "S99C27-02",
+        "S99C27-03",
+        "S99C27-04",
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "answer_ids": [
+        "A25-03",
+        "A26-03",
+        "A26-05"
+      ],
+      "test_ids": [
+        "M27-01",
+        "M27-02",
+        "M27-03",
+        "M27-04",
+        "M27-05",
+        "M27-06",
+        "M27-07",
+        "M27-08",
+        "M27-09",
+        "M27-10",
+        "M27-11",
+        "M27-12"
+      ],
+      "discrepancy_keys": [],
+      "discrepancy_field": null,
+      "explicit_discrepancy_field_present": false,
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A25-03",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A26-03",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A26-05",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded scope. Original IFFI statement and festival transcript, full registry and scene-level fact check not acquired. Scroll short locator failed; indexed alternate path recovered, same work. IHL 2024 and 2025 screenshots (three attempts) failed; text used, prior image verification not claimed as fresh. No individual event-level independent verification, causal model, exposure or detection denominators. No exhaustive cross-religion prevalence inference. Canonical master authority/counts inspected, not full inherited reread. Canonical and C.1–26 exact/normalized and fragment-stripped locator screening (366 previous overlay records: 149,163,54) completed, no previous overlay matches; same article via alternate path manually linked. Not exhaustive semantic deduplication or content hashing. Tests isolated JS, not production tests or empirical incidents. No canonical merge, independent approval, raw social data, deployment, publication or freeze."
+      ],
+      "observations": {
+        "migrant_registry": [
+          {
+            "date": "2021-03-17",
+            "families": 44167,
+            "hindu_families": 39782,
+            "pandit_only_count": null,
+            "source_id": "S99C27-04"
+          },
+          {
+            "date": "2023-12-12",
+            "families": 46631,
+            "individuals": 157967,
+            "pandit_only_count": null,
+            "source_id": "S99C27-01"
+          }
+        ],
+        "ihl": {
+          "series": [
+            {
+              "year": 2023,
+              "events": 668,
+              "scope": "Muslim-targeted",
+              "source_id": "S99C27-07"
+            },
+            {
+              "year": 2024,
+              "events": 1165,
+              "scope": "Muslim and Christian targets",
+              "source_id": "S99C27-06"
+            },
+            {
+              "year": 2025,
+              "events": 1318,
+              "scope": "Muslim and Christian targets",
+              "source_id": "S99C27-05"
+            }
+          ],
+          "target_categories_2025": {
+            "only_muslim": 1156,
+            "only_christian": 29,
+            "both": 133,
+            "total": 1318,
+            "any_muslim": 1289,
+            "any_christian": 162
+          },
+          "governance_2025": {
+            "bjp_governed_or_administered": 1164,
+            "opposition_governed": 154
+          },
+          "governance_2023": 498,
+          "bjp_leader_speeches_events_2023": 100,
+          "causal_estimate": null
+        }
+      },
+      "residual_url_screening": null,
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.27",
+          "answer_id": "A25-03",
+          "source_id": "S99C27-04",
+          "issue": "Finding records PIB full body acquired; revisit limitation retains earlier extract-only wording.",
+          "disposition": "retain both original fields; distinguish historical limitation and recorded later acquisition without inferring independent verification",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.6"
+        }
+      ]
+    }
+  ],
+  "executed_aggregate_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "prior_chain": true,
+    "recorded_checks": true,
+    "counts": true,
+    "answer_partition": true,
+    "source_partition": true,
+    "cumulative_no_overlap": true,
+    "discrepancy_links": true,
+    "overlay_checks": true,
+    "answer_checks": true,
+    "gates": true,
+    "residual_metadata": true,
+    "methodology_partition": true,
+    "observations_separate": true
+  },
+  "exceptions": [],
+  "missing_discrepancy_answer_links": [],
+  "eligibility_index": [
+    {
+      "answer_id": "A21-12",
+      "version": "9.9C.25",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No flow, case duration, bail or causal estimates computed.",
+      "required_next": "Matched admissions, release, case duration, bail, offense and exposure cohorts; reconcile missing religious classification without imputation.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C25-01",
+        "S99C25-02",
+        "S99C25-03"
+      ],
+      "canonical_source_ids": [
+        "S42-01",
+        "S21-08"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S42-01",
+        "S21-08"
+      ],
+      "prior_review_event_indices": [
+        24
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+      "original_answer_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [
+        {
+          "version": "9.9C.25",
+          "field": "revisits",
+          "answer_id": "A21-12",
+          "source_id": "S99C25-01",
+          "target": "C42-01",
+          "basis": "Revised 2024 NCRB standalone table explicitly shares S42-01 work; missingness and revised totals retained, no new explanation of revision.",
+          "relationship_is_identity": false,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.5"
+        }
+      ],
+      "lineage_pair_keys": [
+        "S42-01|S99C25-01",
+        "S42-02|S99C25-02"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M25-01",
+          "answer_id": "A21-12",
+          "description": "National category sum",
+          "passed": true,
+          "expected": "337360",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-02",
+          "answer_id": "A21-12",
+          "description": "Unclassified count",
+          "passed": true,
+          "expected": "31523",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-03",
+          "answer_id": "A21-12",
+          "description": "Conditional extreme bounds contain classified share",
+          "passed": true,
+          "expected": "Missingness bounds only, no imputation",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-04",
+          "answer_id": "A21-12",
+          "description": "Same entry counts different year-end stock",
+          "passed": true,
+          "expected": "10 vs 60; synthetic",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-05",
+          "answer_id": "A21-12",
+          "description": "Same stock different admissions",
+          "passed": true,
+          "expected": "10 each; synthetic",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-06",
+          "answer_id": "A21-12",
+          "description": "Missing or invalid denominator rejected",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A21-16",
+      "version": "9.9C.25",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No member-by-member historical roster, date or category reconciliation; do not infer faith solely from names.",
+      "required_next": "Dated official election results and member-by-member roster with defensible public self-identification and category/date reconciliation; no religion inferred from names.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C25-04",
+        "S99C25-05",
+        "S99C25-06",
+        "S99C25-07",
+        "S99C25-08"
+      ],
+      "canonical_source_ids": [
+        "S63-04",
+        "S63-06",
+        "S63-07",
+        "S63-08",
+        "S21-13",
+        "S21-15"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S63-04",
+        "S63-06",
+        "S63-07",
+        "S63-08",
+        "S21-13",
+        "S21-15"
+      ],
+      "prior_review_event_indices": [
+        306
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+      "original_answer_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/14"
+      ],
+      "prior_context_candidate_links": [
+        {
+          "version": "9.9C.25",
+          "field": "revisits",
+          "answer_id": "A21-16",
+          "source_id": "S99C25-04",
+          "target": "C63-01",
+          "basis": "Same unresolved 2014/2019 representation-series disagreements; roster and denominator reconciliation remain open. Link is to finding context, not a new discrepancy ID.",
+          "relationship_is_identity": false,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.5"
+        }
+      ],
+      "lineage_pair_keys": [
+        "S21-13|S99C25-04",
+        "S63-06|S99C25-04",
+        "S63-07|S99C25-05",
+        "S21-14|S99C25-06",
+        "S63-04|S99C25-06",
+        "S21-15|S99C25-07",
+        "S99C2-10|S99C25-04",
+        "S99C2-05|S99C25-06"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M25-07",
+          "answer_id": "A21-16",
+          "description": "Series disagreements preserved",
+          "passed": true,
+          "expected": "One-seat discrepancy each year",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-08",
+          "answer_id": "A21-16",
+          "description": "Distinct possible denominators give distinct shares",
+          "passed": true,
+          "expected": "Synthetic scope example, not observed share",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-09",
+          "answer_id": "A21-16",
+          "description": "No averaging disputed counts",
+          "passed": true,
+          "expected": "22.5 and 26.5 are not valid headcounts",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A22-10",
+      "version": "9.9C.25",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No independent audio authentication, boycott implementation or harm measurement.",
+      "required_next": "Original authenticated artifacts, individual case records and adjudicated outcomes; independent boycott implementation or harm measurement if claimed.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C25-09",
+        "S99C25-10",
+        "S99C25-11"
+      ],
+      "canonical_source_ids": [
+        "S22-10",
+        "S22-09"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S22-10",
+        "S22-09"
+      ],
+      "prior_review_event_indices": [
+        137
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+      "original_answer_blob": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S22-10|S99C25-09",
+        "S22-09|S99C25-10",
+        "S99C25-10|S99C3-01"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M25-10",
+          "answer_id": "A22-10",
+          "description": "One individual observation does not entail another's conduct",
+          "passed": true,
+          "expected": "Countermodel to group inference",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-11",
+          "answer_id": "A22-10",
+          "description": "Arrest does not establish conviction",
+          "passed": true,
+          "expected": "Procedural stage not equivalent",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M25-12",
+          "answer_id": "A22-10",
+          "description": "Different messages cannot be equated without linkage",
+          "passed": true,
+          "expected": "Distinct provisional artifact keys; no same-case assertion",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A23-04",
+      "version": "9.9C.26",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No valid religion-specific demolition risk ratio; original survey and removal registry absent. Neither equal nor unequal enforcement can be quantified from these counts.",
+      "required_next": "Original forest/property inventory, eligibility rules, matched property identifiers and removal outcomes by period and authority; separate hectares and property counts.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C26-01",
+        "S99C26-02",
+        "S99C26-03",
+        "S99C26-04"
+      ],
+      "canonical_source_ids": [
+        "S68-02",
+        "S68-03",
+        "S68-04",
+        "S23-06",
+        "S23-07"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S68-02",
+        "S68-03",
+        "S68-04",
+        "S23-06",
+        "S23-07"
+      ],
+      "prior_review_event_indices": [
+        366
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+      "original_answer_blob": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S23-06|S99C26-01",
+        "S68-02|S99C26-01",
+        "S23-07|S99C26-02",
+        "S68-03|S99C26-02",
+        "S23-08|S99C26-04",
+        "S68-04|S99C26-04"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M26-01",
+          "answer_id": "A23-04",
+          "description": "Mismatched property scopes rejected",
+          "passed": true,
+          "expected": "no risk ratio; illustrative scope tokens",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-02",
+          "answer_id": "A23-04",
+          "description": "Unit mismatch rejected",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-03",
+          "answer_id": "A23-04",
+          "description": "Missing denominator rejected",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-04",
+          "answer_id": "A23-04",
+          "description": "Valid matched synthetic cohort",
+          "passed": true,
+          "expected": "20% only in synthetic model",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A23-12",
+      "version": "9.9C.26",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Not a general conclusion about all flag claims.",
+      "required_next": "Original media and provenance, independent authentication of object, date, place and caption; motive requires separate evidence.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C26-05",
+        "S99C26-06",
+        "S99C26-07"
+      ],
+      "canonical_source_ids": [
+        "S66-05",
+        "S23-17"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S66-05",
+        "S23-17"
+      ],
+      "prior_review_event_indices": [
+        342
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+      "original_answer_blob": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S23-17|S99C26-05",
+        "S66-05|S99C26-05"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M26-05",
+          "answer_id": "A23-12",
+          "description": "Genuine national flag compatible with false caption",
+          "passed": true,
+          "expected": "object and caption independent",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-06",
+          "answer_id": "A23-12",
+          "description": "Religious flag compatible with supported caption",
+          "passed": true,
+          "expected": "do not assume universal falsehood",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-07",
+          "answer_id": "A23-12",
+          "description": "Missing object identity stays unresolved",
+          "passed": true,
+          "expected": "no forced flag identity",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A24-11",
+      "version": "9.9C.26",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No cohort linkage or all disposal statuses; do not infer pending count by subtraction.",
+      "required_next": "Linked case cohorts with full disposal statuses, observation period and case/person distinctions; no pending inference by subtraction.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C26-08",
+        "S99C26-09"
+      ],
+      "canonical_source_ids": [
+        "S24-13"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S24-13"
+      ],
+      "prior_review_event_indices": [
+        119
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.4_Answer_Supplement.json",
+      "original_answer_blob": "282a0df585f22601bb38aaa7d4747af108979539",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S24-13|S99C26-08"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M26-08",
+          "answer_id": "A24-11",
+          "description": "Annex II annual registrations sum",
+          "passed": true,
+          "expected": "8719",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-09",
+          "answer_id": "A24-11",
+          "description": "Annex II annual acquittals sum",
+          "passed": true,
+          "expected": "567",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-10",
+          "answer_id": "A24-11",
+          "description": "Annex II annual convictions sum",
+          "passed": true,
+          "expected": "222",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-11",
+          "answer_id": "A24-11",
+          "description": "Period flow arithmetic",
+          "passed": true,
+          "expected": "2.5462%, not final cohort rate",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-12",
+          "answer_id": "A24-11",
+          "description": "Two-category outcome arithmetic",
+          "passed": true,
+          "expected": "28.14%, not full disposal or cohort rate",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-13",
+          "answer_id": "A24-11",
+          "description": "Same period flows permit distinct cohort outcomes",
+          "passed": true,
+          "expected": "synthetic: old versus new cohort convictions; final rates unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M26-14",
+          "answer_id": "A24-11",
+          "description": "Cases and persons cannot share denominator",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A25-03",
+      "version": "9.9C.27",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "PIB number covers registered migrant families, not exclusively Pandits; only search extracts accessed in this phase; film factual claims require separate verification.",
+      "required_next": "Original festival record, original migrant registry with category/date scope and independent scene-level historical verification.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C27-01",
+        "S99C27-02",
+        "S99C27-03",
+        "S99C27-04"
+      ],
+      "canonical_source_ids": [
+        "S63-09",
+        "S63-10",
+        "S63-11",
+        "S25-02",
+        "S25-03",
+        "S25-04"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S63-09",
+        "S63-10",
+        "S63-11",
+        "S25-02",
+        "S25-03",
+        "S25-04"
+      ],
+      "prior_review_event_indices": [
+        308
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.5_Answer_Supplement.json",
+      "original_answer_blob": "545f19367c7fc8324de55bb897992c4c2ceb8f97",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S25-02|S99C27-01",
+        "S25-03|S99C27-02",
+        "S63-11|S99C27-04"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C27-03",
+          "target": "S25-04",
+          "field": "related_canonical_source_ids",
+          "source_url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen",
+          "target_url": "https://scroll.in/article/1038544/",
+          "decision_id": "L095D3B1-006",
+          "decision_checkpoint": "CP-095D.3b.1",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b1_Related_Lineage_Register.json",
+          "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+          "classification": "alternate_article_path_candidate",
+          "rationale": "Same Scroll article ID 1038544, same date and topic; canonical short path failed, indexed recovery only.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C27-03",
+          "target": "S63-09",
+          "field": "related_canonical_source_ids",
+          "source_url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen",
+          "target_url": "https://scroll.in/article/1038544/",
+          "decision_id": "L095D3B1-007",
+          "decision_checkpoint": "CP-095D.3b.1",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b1_Related_Lineage_Register.json",
+          "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+          "classification": "alternate_article_path_candidate",
+          "rationale": "Same Scroll article ID 1038544, same date and topic; canonical short path failed, indexed recovery only.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "historical_methodology_tests": [
+        {
+          "id": "M27-01",
+          "answer_id": "A25-03",
+          "description": "Film criticism alone does not determine historical proposition",
+          "passed": true,
+          "expected": "Two hypothetical logical models, not a denial of documented displacement",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-02",
+          "answer_id": "A25-03",
+          "description": "Verified displacement does not authenticate every film scene",
+          "passed": true,
+          "expected": "Separate propositions",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-03",
+          "answer_id": "A25-03",
+          "description": "2021 Hindu family subset within total",
+          "passed": true,
+          "expected": "4385 remainder is not an inferred religious breakdown",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A26-03",
+      "version": "9.9C.27",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Not a symmetric cross-religion sample. Do not interpret missing target categories as zero harm.",
+      "required_next": "Comparable target-category sampling, detection and exposure denominators, independent event review; unobserved categories remain unknown.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "canonical_source_ids": [
+        "S67-01",
+        "S67-03",
+        "S26-01"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S67-01",
+        "S67-03",
+        "S26-01"
+      ],
+      "prior_review_event_indices": [
+        356
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+      "original_answer_blob": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/16"
+      ],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S26-01|S99C27-05",
+        "S67-01|S99C27-05",
+        "S39-23|S99C27-06",
+        "S67-02|S99C27-06",
+        "S67-03|S99C27-07",
+        "S99C27-05|S99C31-01"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M27-04",
+          "answer_id": "A26-03",
+          "description": "Unique 2025 target categories reconcile",
+          "passed": true,
+          "expected": "1318",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-05",
+          "answer_id": "A26-03",
+          "description": "Inclusive target counts reconcile via overlap",
+          "passed": true,
+          "expected": "Overlap 133 counted once in union",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-06",
+          "answer_id": "A26-03",
+          "description": "Unmonitored category represented as unknown rather than zero",
+          "passed": true,
+          "expected": "Unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-07",
+          "answer_id": "A26-03",
+          "description": "Identical actual event counts compatible with different detection totals",
+          "passed": true,
+          "expected": "Synthetic 80 vs 20 detected",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A26-05",
+      "version": "9.9C.27",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No causal model, exposure denominators or independently verified event-level records.",
+      "required_next": "Verified event-level speaker/organiser, tenure, exposure, detection and enforcement data and defensible causal design.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "canonical_source_ids": [
+        "S67-01",
+        "S67-02",
+        "S67-03",
+        "S26-01"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S67-01",
+        "S67-02",
+        "S67-03",
+        "S26-01"
+      ],
+      "prior_review_event_indices": [
+        358
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+      "original_answer_blob": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/16"
+      ],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S26-01|S99C27-05",
+        "S67-01|S99C27-05",
+        "S39-23|S99C27-06",
+        "S67-02|S99C27-06",
+        "S67-03|S99C27-07",
+        "S99C27-05|S99C31-01"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M27-08",
+          "answer_id": "A26-05",
+          "description": "2025 jurisdiction grouping reconciles",
+          "passed": true,
+          "expected": "1318; geography not causal attribution",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-09",
+          "answer_id": "A26-05",
+          "description": "2023 geography vs speaker totals differ",
+          "passed": true,
+          "expected": "Distinct attributes, no subtraction to infer joint categories",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-10",
+          "answer_id": "A26-05",
+          "description": "Same governing jurisdiction does not determine organizer or speaker",
+          "passed": true,
+          "expected": "Two hypothetical models",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-11",
+          "answer_id": "A26-05",
+          "description": "Larger counts can correspond to lower exposure rates",
+          "passed": true,
+          "expected": "Synthetic 10% vs 20%; no observed rate",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M27-12",
+          "answer_id": "A26-05",
+          "description": "Missing exposure denominator blocks rate",
+          "passed": true,
+          "expected": "No comparable incidence rate",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    }
+  ],
+  "limitations": [
+    "Bounded structural review only; historical source access limitations retained, no external source recheck.",
+    "C.1–24 prior results carried, not rerun. Three absent discrepancy fields remain absent in originals; absence is not evidence of no contradictions.",
+    "Historical methodology tests are retained as recorded, not rerun. Source-derived checks and observations do not establish independently authenticated empirical findings, incident counts or production test results.",
+    "C.25 residual C.24 screening metadata matched; original URL comparisons not rerun. C.26–27 prose scope notes retained without creating discrepancy IDs or adjudicating the underlying facts.",
+    "Required next fields are assessor synthesis of original acquisition gaps, not new findings. Check flags serialized from executed comparisons at same pinned HEAD."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.16j — C.28–30 and F.10 bounded methodological eligibility cross-register review"
+}
