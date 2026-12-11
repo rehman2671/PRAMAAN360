@@ -1,0 +1,1784 @@
+{
+  "checkpoint": "CP-095F.16k",
+  "date": "2026-12-11",
+  "base_commit": "9b7c37f137045767cc397d5b532754a1f5d3d308",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "prior_closure_blob": "4e190bcef7fe94f18bed8d433c84d4fd78d62e75",
+  "eligibility_register": {
+    "path": "docs/PRAMAAN360_CP095F11_Eligibility_Register.json",
+    "blob": "f9ef25e4355e3f38df088a78a61bb162c0e822b4"
+  },
+  "status": "bounded_structural_review_passed",
+  "counts": {
+    "eligibility_registers": 1,
+    "overlays": 3,
+    "answers": 9,
+    "unique_answers": 9,
+    "sources": 26,
+    "unique_sources": 26,
+    "source_scope_references": 26,
+    "discrepancies": 3,
+    "linked_discrepancies": 3,
+    "linked_lineage_pairs": 33,
+    "additional_lineage_references": 2,
+    "prior_context_candidate_references": 0,
+    "canonical_discrepancy_context_references": 2,
+    "prose_scope_notes": 4,
+    "historical_tests": 36,
+    "synthetic_tests": 27,
+    "source_derived_checks": 9,
+    "historical_tests_rerun": 0,
+    "recorded_aggregate_checks": 23,
+    "recorded_row_checks": 108,
+    "new_overlay_checks": 30,
+    "new_answer_checks": 108,
+    "historical_pdf_failures_prose_only": 6
+  },
+  "cumulative": {
+    "eligibility_registers": 11,
+    "overlays": 33,
+    "unique_answers": 97,
+    "unique_sources": 428,
+    "discrepancies": 37,
+    "historical_tests": 143,
+    "synthetic_tests": 104,
+    "source_derived_checks": 39
+  },
+  "overlay_checks": [
+    {
+      "version": "9.9C.31",
+      "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+      "blob": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+      "source_ids": [
+        "S99C31-01",
+        "S99C31-02",
+        "S99C31-03",
+        "S99C31-04",
+        "S99C31-05",
+        "S99C31-06",
+        "S99C31-07",
+        "S99C31-08",
+        "S99C31-09",
+        "S99C31-10",
+        "S99C31-11"
+      ],
+      "answer_ids": [
+        "A29-09",
+        "A29-14",
+        "A29-15"
+      ],
+      "test_ids": [
+        "M31-01",
+        "M31-02",
+        "M31-03",
+        "M31-04",
+        "M31-05",
+        "M31-06",
+        "M31-07",
+        "M31-08",
+        "M31-09",
+        "M31-10",
+        "M31-11",
+        "M31-12",
+        "M31-13"
+      ],
+      "discrepancy_keys": [
+        "9.9C.31/discrepancy_candidates/0"
+      ],
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [
+        {
+          "id": "D99C31-01",
+          "source_id": "S99C31-03",
+          "table_vandalism": 25,
+          "narrative_vandalism": 24,
+          "status": "open",
+          "resolution": "Seek publisher clarification and matched roster; retain both values."
+        }
+      ],
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A29-09",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A29-14",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A29-15",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit. Canonical master authority/counts and relevant records inspected, not complete fresh inherited reread. Two PDF pages visually checked (EFI index14, SCI index9), four screenshot failures (IHL9/12, EFI8/15). No full roster audit or cross-source incident overlap. BOOM and CaseMine indexed only, India Code direct locator and court order mirror failed; no authenticated HC order or latest docket. No original social media or individual identity inference. C.31 exact/normalized screening against 718 canonical records and C.30 only; C.1–29 residual pending, including prior C.30 vs C.1–28 pending. No exhaustive semantic dedup or content hashing. Tests isolated arithmetic and synthetic logic, not application tests. No canonical merge, independent approval or publication."
+      ],
+      "observations": {
+        "ihl": {
+          "total": 1318,
+          "muslim_targeted": 1289,
+          "christian_targeted": 162,
+          "both": 133,
+          "source_id": "S99C31-01"
+        },
+        "efi": {
+          "total": 747,
+          "received_reports": "over 915",
+          "category_counts": [
+            86,
+            7,
+            110,
+            98,
+            27,
+            8,
+            27,
+            1,
+            112,
+            42,
+            204,
+            25
+          ],
+          "category_labels": [
+            "Arrested",
+            "Church Burnt",
+            "Church/Worship Stopped",
+            "Falsely Accused/Arrested",
+            "Forced Conversion",
+            "Gender Violence",
+            "Hate Campaign",
+            "Murder",
+            "Physical Violence",
+            "Social Opposition/Boycott",
+            "Threat/Harassment",
+            "Vandalism"
+          ],
+          "month_counts": [
+            50,
+            58,
+            78,
+            52,
+            58,
+            68,
+            66,
+            54,
+            67,
+            73,
+            38,
+            85
+          ],
+          "state_counts": [
+            217,
+            177,
+            51,
+            47,
+            38,
+            31,
+            30,
+            25,
+            20,
+            20,
+            19,
+            13,
+            12,
+            10,
+            8,
+            6,
+            6,
+            6,
+            5,
+            3,
+            3
+          ],
+          "source_id": "S99C31-03"
+        },
+        "combined_unique_events": null,
+        "case": {
+          "case_number": "CRMP 1532/2026",
+          "fir": "32/2024",
+          "decision_date": "2026-06-17",
+          "publication_date": "2026-07-12",
+          "reported_stage": "quash_refused",
+          "latest_trial_status": null
+        }
+      },
+      "residual_locator_screening": null,
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.31",
+          "answer_id": "A29-09",
+          "source_id": "S99C31-03",
+          "issue": "Revisit limitation says EFI release only; finding records full-report locator and selected aggregate pages.",
+          "disposition": "retain both; selected pages do not establish full report or event linkage",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.7"
+        },
+        {
+          "version": "9.9C.31",
+          "answer_id": "A29-15",
+          "source_id": "S99C31-08",
+          "issue": "Case-specific indexed order details obtained while limitation retains earlier general-only wording.",
+          "disposition": "preserve prior wording and new indexed access; no authenticated order",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.7"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.32",
+      "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+      "blob": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+      "source_ids": [
+        "S99C32-01",
+        "S99C32-02",
+        "S99C32-03",
+        "S99C32-04",
+        "S99C32-05",
+        "S99C32-06",
+        "S99C32-07"
+      ],
+      "answer_ids": [
+        "A29-16",
+        "A32-07",
+        "A32-11"
+      ],
+      "test_ids": [
+        "M32-01",
+        "M32-02",
+        "M32-03",
+        "M32-04",
+        "M32-05",
+        "M32-06",
+        "M32-07",
+        "M32-08",
+        "M32-09",
+        "M32-10",
+        "M32-11",
+        "M32-12"
+      ],
+      "discrepancy_keys": [],
+      "discrepancy_field": null,
+      "explicit_discrepancies": null,
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A29-16",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A32-07",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A32-11",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit; canonical master authority/counts and relevant records inspected, not complete fresh inherited reread. No authenticated Madras HC order, original speech or later appeal status. Two indexed court mirrors and Manchester caption direct opens failed; Indian Express linked order anchor did not resolve to order. No fresh BNS review; preserve C.30/C.31 legal evidence. No survey microdata, independent attitude measures, causal estimates or Persian witnesses; 1569 visit remains curatorial attribution. No PDF opened in this batch. C.30–31 residual and C.32 cross-overlay URL screening completed in four bounded groups after first oversized call failed; no semantic dedup or content hashing. Isolated synthetic and arithmetic checks, not product tests. No canonical merge, independent approval, raw social data, implementation or publication."
+      ],
+      "observations": {
+        "case": {
+          "decision_date": "2026-06-01",
+          "alleged_event_date": "2024-09-09",
+          "reported_proceeding": "STC 1132/2025",
+          "reported_crime": "381/2024",
+          "reported_sections": [
+            "BNS196(1)(a)",
+            "BNS353(2)"
+          ],
+          "reported_outcome": "quashed",
+          "authenticated_order": false,
+          "appeal_status": null
+        },
+        "survey": {
+          "fieldwork": [
+            "2019-11-17",
+            "2020-03-23"
+          ],
+          "published": "2021-06-29",
+          "unweighted_sample": 29999,
+          "sample_counts": [
+            22975,
+            3336,
+            1782,
+            1011,
+            719,
+            109,
+            67
+          ],
+          "sample_categories": [
+            "Hindu",
+            "Muslim",
+            "Sikh",
+            "Christian",
+            "Buddhist",
+            "Jain",
+            "other/unaffiliated"
+          ],
+          "reported_friendship_percent": {
+            "national_all": 45,
+            "national_most": 40,
+            "national_mixed": 13,
+            "hindu_all": 47,
+            "hindu_most": 39,
+            "muslim_all_or_most": 88,
+            "muslim_all": 45,
+            "muslim_south_all": 19,
+            "jain_all_or_most": 72,
+            "jain_all": 28,
+            "jain_most": 45
+          },
+          "causal_hostility_estimate": null
+        },
+        "historical": {
+          "memoir_pages": [
+            72,
+            73
+          ],
+          "persian_witness_verified": false,
+          "akbar_visit_reported_year": 1569,
+          "visit_primary_source_acquired": false,
+          "collective_attribution_allowed": false
+        }
+      },
+      "residual_locator_screening": {
+        "normalization": "trim, strip HTTP(S) and leading www, fragment and terminal slash, lowercase; query preserved; candidate only",
+        "input_ref": "f2761fb04d8b1afd2b49355a09396f4e8c4785f0",
+        "prior_register_counts": [
+          {
+            "batch": 1,
+            "count": 16
+          },
+          {
+            "batch": 2,
+            "count": 18
+          },
+          {
+            "batch": 3,
+            "count": 19
+          },
+          {
+            "batch": 4,
+            "count": 17
+          },
+          {
+            "batch": 5,
+            "count": 16
+          },
+          {
+            "batch": 6,
+            "count": 15
+          },
+          {
+            "batch": 7,
+            "count": 15
+          },
+          {
+            "batch": 8,
+            "count": 10
+          },
+          {
+            "batch": 9,
+            "count": 13
+          },
+          {
+            "batch": 10,
+            "count": 10
+          },
+          {
+            "batch": 11,
+            "count": 18
+          },
+          {
+            "batch": 12,
+            "count": 15
+          },
+          {
+            "batch": 13,
+            "count": 15
+          },
+          {
+            "batch": 14,
+            "count": 18
+          },
+          {
+            "batch": 15,
+            "count": 17
+          },
+          {
+            "batch": 16,
+            "count": 20
+          },
+          {
+            "batch": 17,
+            "count": 19
+          },
+          {
+            "batch": 18,
+            "count": 11
+          },
+          {
+            "batch": 19,
+            "count": 19
+          },
+          {
+            "batch": 20,
+            "count": 11
+          },
+          {
+            "batch": 21,
+            "count": 9
+          },
+          {
+            "batch": 22,
+            "count": 7
+          },
+          {
+            "batch": 23,
+            "count": 8
+          },
+          {
+            "batch": 24,
+            "count": 10
+          },
+          {
+            "batch": 25,
+            "count": 11
+          },
+          {
+            "batch": 26,
+            "count": 9
+          },
+          {
+            "batch": 27,
+            "count": 7
+          },
+          {
+            "batch": 28,
+            "count": 11
+          },
+          {
+            "batch": 29,
+            "count": 9
+          },
+          {
+            "batch": 30,
+            "count": 9
+          },
+          {
+            "batch": 31,
+            "count": 11
+          }
+        ],
+        "c30": {
+          "targets": 9,
+          "compared": 384,
+          "scope": "C.1–28",
+          "matches": []
+        },
+        "c31": {
+          "targets": 11,
+          "compared": 393,
+          "scope": "C.1–29",
+          "matches": [
+            {
+              "id": "S99C31-01",
+              "prior_id": "S99C27-05",
+              "exact": true,
+              "normalized": true,
+              "relationship": "same URL recheck; not independent source"
+            }
+          ]
+        },
+        "c32": {
+          "targets": 7,
+          "compared": 413,
+          "scope": "C.1–31",
+          "matches": []
+        },
+        "limitation": "Only exact/normalized URL candidate screening; no full semantic or content dedup. Existing overlays unchanged; supplemental correction of screening status only."
+      },
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.32",
+          "answer_id": "A32-07",
+          "source_id": "S99C32-04",
+          "issue": "Jain combined all/most rounded 72 versus individual rounded 28 and 45.",
+          "disposition": "retain published combined result; no recomputation or assumed error",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.7"
+        },
+        {
+          "version": "9.9C.32",
+          "answer_id": "A29-16",
+          "source_id": "S99C32-01",
+          "issue": "Reported quash order versus limitation of no independently checked specific decision.",
+          "disposition": "distinguish reported disposition and unavailable authenticated order",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.7"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.33",
+      "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+      "blob": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+      "source_ids": [
+        "S99C33-01",
+        "S99C33-02",
+        "S99C33-03",
+        "S99C33-04",
+        "S99C33-05",
+        "S99C33-06",
+        "S99C33-07",
+        "S99C33-08"
+      ],
+      "answer_ids": [
+        "A32-21",
+        "A33-02",
+        "A33-15"
+      ],
+      "test_ids": [
+        "M33-01",
+        "M33-02",
+        "M33-03",
+        "M33-04",
+        "M33-05",
+        "M33-06",
+        "M33-07",
+        "M33-08",
+        "M33-09",
+        "M33-10",
+        "M33-11"
+      ],
+      "discrepancy_keys": [
+        "9.9C.33/discrepancy_candidates/0",
+        "9.9C.33/discrepancy_candidates/1"
+      ],
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [
+        {
+          "id": "D99C33-01",
+          "source_ids": [
+            "S99C33-01",
+            "S99C33-02"
+          ],
+          "issue": "Catalogue identifies Muslim partner; translation says non-Jew. Specificity difference, not necessarily contradiction.",
+          "status": "open"
+        },
+        {
+          "id": "D99C33-02",
+          "source_ids": [
+            "S99C33-03"
+          ],
+          "issue": "Main catalogue August1199 and unidentified parties versus related description 1198 and named parties; do not silently choose.",
+          "status": "open_inherited"
+        }
+      ],
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A32-21",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A33-02",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A33-15",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit; canonical master authority and relevant records inspected, not entire inherited master freshly reread. Original manuscript images, independent original-language reading, full related Geniza series, Gandhi original Hindi/audio/manuscripts, Meerut magistrate inquiry, commission report, land registry/title orders and current title unavailable/not acquired. Two PDF screenshot attempts failed; official extracted text only. Parliamentary speech attribution and court administrative disposition not title evidence. Geniza catalogue/translation and 1198/1199 ambiguities retained. URL screening completed against C.1–32, not exhaustive semantic/content dedup. Isolated synthetic/arithmetic checks are not application tests. No canonical merge, independent approval, raw social data, deployment or publication."
+      ],
+      "observations": {
+        "geniza": {
+          "partnership_shelfmark": "T-S G1.20",
+          "catalogue_partner": "Muslim",
+          "translation_partner": "non-Jew",
+          "persecution_shelfmark": "Moss. IV,7",
+          "main_description_date": "August 1199",
+          "related_description_date": "1198",
+          "images_checked": false
+        },
+        "gandhi": {
+          "diary_date": "1947-09-19",
+          "speech_date": "1947-09-25",
+          "original_language_verified": false
+        },
+        "meerut": {
+          "parliamentary_debate_date": "1982-10-05",
+          "magistrate_report_date_as_reported": "1982-08-20",
+          "commission_report_year": 1988,
+          "state_affidavit_date": "1998-12-08",
+          "scr_report_year": 1999,
+          "title_adjudication_acquired": false,
+          "current_title": null
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "6ad4479c893ef00841694acbc98be7214eb59e1a",
+        "normalization": "trim; strip HTTP(S), leading www, fragment, terminal slash; lowercase; query preserved; candidate only",
+        "prior_register_counts": [
+          {
+            "batch": 1,
+            "count": 16
+          },
+          {
+            "batch": 2,
+            "count": 18
+          },
+          {
+            "batch": 3,
+            "count": 19
+          },
+          {
+            "batch": 4,
+            "count": 17
+          },
+          {
+            "batch": 5,
+            "count": 16
+          },
+          {
+            "batch": 6,
+            "count": 15
+          },
+          {
+            "batch": 7,
+            "count": 15
+          },
+          {
+            "batch": 8,
+            "count": 10
+          },
+          {
+            "batch": 9,
+            "count": 13
+          },
+          {
+            "batch": 10,
+            "count": 10
+          },
+          {
+            "batch": 11,
+            "count": 18
+          },
+          {
+            "batch": 12,
+            "count": 15
+          },
+          {
+            "batch": 13,
+            "count": 15
+          },
+          {
+            "batch": 14,
+            "count": 18
+          },
+          {
+            "batch": 15,
+            "count": 17
+          },
+          {
+            "batch": 16,
+            "count": 20
+          },
+          {
+            "batch": 17,
+            "count": 19
+          },
+          {
+            "batch": 18,
+            "count": 11
+          },
+          {
+            "batch": 19,
+            "count": 19
+          },
+          {
+            "batch": 20,
+            "count": 11
+          },
+          {
+            "batch": 21,
+            "count": 9
+          },
+          {
+            "batch": 22,
+            "count": 7
+          },
+          {
+            "batch": 23,
+            "count": 8
+          },
+          {
+            "batch": 24,
+            "count": 10
+          },
+          {
+            "batch": 25,
+            "count": 11
+          },
+          {
+            "batch": 26,
+            "count": 9
+          },
+          {
+            "batch": 27,
+            "count": 7
+          },
+          {
+            "batch": 28,
+            "count": 11
+          },
+          {
+            "batch": 29,
+            "count": 9
+          },
+          {
+            "batch": 30,
+            "count": 9
+          },
+          {
+            "batch": 31,
+            "count": 11
+          },
+          {
+            "batch": 32,
+            "count": 7
+          }
+        ],
+        "targets": 8,
+        "compared": 420,
+        "scope": "C.1–32",
+        "matches": [
+          {
+            "id": "S99C33-06",
+            "prior_id": "S99C8-01",
+            "exact": true
+          },
+          {
+            "id": "S99C33-06",
+            "prior_id": "S99C9-01",
+            "exact": true
+          }
+        ],
+        "limitation": "Exact/normalized URL screening only. Distinct locators can describe the same underlying manuscript or work; preserve lineage, no semantic or content completeness claim."
+      },
+      "prose_scope_notes": []
+    }
+  ],
+  "executed_aggregate_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "prior_chain": true,
+    "recorded_checks": true,
+    "counts": true,
+    "answer_partition": true,
+    "source_partition": true,
+    "cumulative_no_overlap": true,
+    "discrepancy_links": true,
+    "overlay_checks": true,
+    "answer_checks": true,
+    "gates": true,
+    "screening_metadata": true,
+    "methodology_partition": true,
+    "observations_separate": true
+  },
+  "prior_eligibility_validation_failure": {
+    "check": "source_count",
+    "incorrect_expected": 27,
+    "actual": 26,
+    "corrected_basis": "Original overlay counts 11+7+8 match CP-095A inventory and CP-095E.10 closure; corrected expectation and reran all checks; no original record edited."
+  },
+  "exceptions": [],
+  "missing_discrepancy_answer_links": [],
+  "eligibility_index": [
+    {
+      "answer_id": "A29-09",
+      "version": "9.9C.31",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "EFI release only; full report and cross-dataset event linkage not examined.",
+      "required_next": "Harmonized incident units, target definitions, full rosters and event matching; publisher clarification of 25 versus 24 vandalism entries.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C31-01",
+        "S99C31-02",
+        "S99C31-03"
+      ],
+      "canonical_source_ids": [
+        "S67-01",
+        "S67-04",
+        "S29-06",
+        "S29-07"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S67-01",
+        "S67-04",
+        "S29-06",
+        "S29-07"
+      ],
+      "prior_review_event_indices": [
+        360
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+      "original_answer_blob": "bbb019728b081dcadd738497544049bf0e883a23",
+      "discrepancy_keys": [
+        "9.9C.31/discrepancy_candidates/0"
+      ],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S26-01|S99C31-01",
+        "S67-01|S99C31-01",
+        "S29-07|S99C31-02",
+        "S67-04|S99C31-02",
+        "S99C27-05|S99C31-01"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M31-01",
+          "answer_id": "A29-09",
+          "description": "EFI table sum",
+          "passed": true,
+          "expected": "747",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-02",
+          "answer_id": "A29-09",
+          "description": "EFI month sum",
+          "passed": true,
+          "expected": "747",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-03",
+          "answer_id": "A29-09",
+          "description": "EFI state sum",
+          "passed": true,
+          "expected": "747",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-04",
+          "answer_id": "A29-09",
+          "description": "IHL target overlap",
+          "passed": true,
+          "expected": "1318",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-05",
+          "answer_id": "A29-09",
+          "description": "EFI discrepancy changes table sum",
+          "passed": true,
+          "expected": "746 if changed; retain original",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-06",
+          "answer_id": "A29-09",
+          "description": "Synthetic overlap",
+          "passed": true,
+          "expected": "3 not 4",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-07",
+          "answer_id": "A29-09",
+          "description": "Synthetic disjoint set",
+          "passed": true,
+          "expected": "4 only when comparable disjoint units",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A29-14",
+      "version": "9.9C.31",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Editorial hate classification is separate from legal guilt; no particular conversion claim reverified.",
+      "required_next": "Original authenticated media, distinct falsity/context/intent evidence and case-specific statutory elements; shared denial not independent confirmation.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C31-04",
+        "S99C31-05",
+        "S99C31-06"
+      ],
+      "canonical_source_ids": [
+        "S65-01",
+        "S29-12"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S65-01",
+        "S29-12"
+      ],
+      "prior_review_event_indices": [
+        327
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+      "original_answer_blob": "bbb019728b081dcadd738497544049bf0e883a23",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S29-12|S99C31-04",
+        "S24-12|S99C31-06",
+        "S29-03|S99C31-06",
+        "S99C30-06|S99C31-06"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M31-08",
+          "answer_id": "A29-14",
+          "description": "False not necessarily hateful",
+          "passed": true,
+          "expected": "separate fields",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-09",
+          "answer_id": "A29-14",
+          "description": "True fact may be used in hateful expression",
+          "passed": true,
+          "expected": "separate fields",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-10",
+          "answer_id": "A29-14",
+          "description": "Unknown hate classification preserved",
+          "passed": true,
+          "expected": "unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A29-15",
+      "version": "9.9C.31",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Underlying specific anti-Hindu speech order not reviewed here; general procedural principle only.",
+      "required_next": "Authenticated High Court order, dated alleged-offence evidence and current trial/appeal docket; distinguish procedural and merits findings.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C31-07",
+        "S99C31-08",
+        "S99C31-09",
+        "S99C31-10",
+        "S99C31-11"
+      ],
+      "canonical_source_ids": [
+        "S65-02",
+        "S29-13"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S65-02",
+        "S29-13"
+      ],
+      "prior_review_event_indices": [
+        328
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+      "original_answer_blob": "bbb019728b081dcadd738497544049bf0e883a23",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S29-13|S99C31-07",
+        "S65-02|S99C31-11"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M31-11",
+          "answer_id": "A29-15",
+          "description": "Refusal to quash not conviction",
+          "passed": true,
+          "expected": "false",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-12",
+          "answer_id": "A29-15",
+          "description": "Charge framing not conviction",
+          "passed": true,
+          "expected": "false",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M31-13",
+          "answer_id": "A29-15",
+          "description": "Conviction distinct procedural status",
+          "passed": true,
+          "expected": "true only for synthetic conviction state",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A29-16",
+      "version": "9.9C.32",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No specific accusation or prosecution decision independently checked.",
+      "required_next": "Authenticated High Court order, original speech, applicable statutory elements and later appeal status; no blanket inference from accusation or quashing.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C32-01",
+        "S99C32-02",
+        "S99C32-03"
+      ],
+      "canonical_source_ids": [
+        "S65-01",
+        "S65-02",
+        "S29-14"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S65-01",
+        "S65-02",
+        "S29-14"
+      ],
+      "prior_review_event_indices": [
+        329
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+      "original_answer_blob": "bbb019728b081dcadd738497544049bf0e883a23",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S29-14|S99C32-01"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M32-01",
+          "answer_id": "A29-16",
+          "description": "Allegation only never auto-prosecutable",
+          "passed": true,
+          "expected": "insufficient",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-02",
+          "answer_id": "A29-16",
+          "description": "Even complete candidate inputs require legal review",
+          "passed": true,
+          "expected": "review required",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-03",
+          "answer_id": "A29-16",
+          "description": "Label swap invariant",
+          "passed": true,
+          "expected": "same standard",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-04",
+          "answer_id": "A29-16",
+          "description": "Quash stage distinct from conviction",
+          "passed": true,
+          "expected": "distinct labels",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A32-07",
+      "version": "9.9C.32",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No causal inference or independent behavioral measure.",
+      "required_next": "Survey microdata, weighted estimates and independent behavioral measures; account for opportunity, composition and confounders before causal inference.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C32-04",
+        "S99C32-05"
+      ],
+      "canonical_source_ids": [
+        "S32-04",
+        "S32-05"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S32-04",
+        "S32-05"
+      ],
+      "prior_review_event_indices": [
+        44
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+      "original_answer_blob": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S006|S99C32-04",
+        "S32-04|S99C32-04",
+        "S32-05|S99C32-05"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M32-05",
+          "answer_id": "A32-07",
+          "description": "Reported sample components sum",
+          "passed": true,
+          "expected": "29999",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-06",
+          "answer_id": "A32-07",
+          "description": "Rounded national all/most subtotal",
+          "passed": true,
+          "expected": "85% arithmetic on displayed values only",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-07",
+          "answer_id": "A32-07",
+          "description": "Same friendship proportion compatible with different opportunities",
+          "passed": true,
+          "expected": "80% both; different network context",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-08",
+          "answer_id": "A32-07",
+          "description": "Same composition compatible with different motives",
+          "passed": true,
+          "expected": "same 80%, motive not identified",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-09",
+          "answer_id": "A32-07",
+          "description": "Rounded combined need not equal sum of rounded cells",
+          "passed": true,
+          "expected": "synthetic 73 vs 72",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A32-11",
+      "version": "9.9C.32",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Curatorial account not original visit record; no comprehensive period comparison.",
+      "required_next": "Original-language manuscript witnesses and authenticated visit records; contextualize each ruler, date and action, no collective attribution.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C32-06",
+        "S99C32-07"
+      ],
+      "canonical_source_ids": [
+        "S32-07",
+        "S32-08"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S32-07",
+        "S32-08"
+      ],
+      "prior_review_event_indices": [
+        202
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+      "original_answer_blob": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S32-07|S99C32-06",
+        "S32-08|S99C32-07"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M32-10",
+          "answer_id": "A32-11",
+          "description": "Distinct actor events retained",
+          "passed": true,
+          "expected": "2 separate actor events",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-11",
+          "answer_id": "A32-11",
+          "description": "Patronage cannot cancel harm record",
+          "passed": true,
+          "expected": "harm record retained",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M32-12",
+          "answer_id": "A32-11",
+          "description": "Unknown actor cannot inherit another actor's conduct",
+          "passed": true,
+          "expected": "unknown, not attributed",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A32-21",
+      "version": "9.9C.33",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No extrapolation across periods, jurisdictions or contemporary populations.",
+      "required_next": "Original manuscript images, original-language reading and broader contextual series; reconcile catalogue specificity and date/attribution ambiguities.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C33-01",
+        "S99C33-02",
+        "S99C33-03"
+      ],
+      "canonical_source_ids": [
+        "S32-16",
+        "S32-17"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S32-16",
+        "S32-17"
+      ],
+      "prior_review_event_indices": [
+        212
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+      "original_answer_blob": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f",
+      "discrepancy_keys": [
+        "9.9C.33/discrepancy_candidates/0",
+        "9.9C.33/discrepancy_candidates/1"
+      ],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/11"
+      ],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S32-16|S99C33-01",
+        "S32-17|S99C33-03"
+      ],
+      "additional_lineage_decisions": [
+        {
+          "source": "S99C33-01",
+          "target": "S99C33-02",
+          "field": "related_current_source_ids",
+          "source_url": "https://geniza.princeton.edu/en/documents/35703/",
+          "target_url": "https://geniza.princeton.edu/en/documents/35703/scholarship/",
+          "decision_id": "L095D3B2-001",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_manuscript_catalogue_and_edition",
+          "rationale": "Same manuscript T-S G1.20; catalogue and edition/translation differ in specificity of religious identification. Preserve non-Jew vs Muslim attribution; original image not checked.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        },
+        {
+          "source": "S99C33-02",
+          "target": "S99C33-01",
+          "field": "related_current_source_ids",
+          "source_url": "https://geniza.princeton.edu/en/documents/35703/scholarship/",
+          "target_url": "https://geniza.princeton.edu/en/documents/35703/",
+          "decision_id": "L095D3B2-002",
+          "decision_checkpoint": "CP-095D.3b.2",
+          "decision_register_path": "docs/PRAMAAN360_CP095D3b2_Related_Lineage_Register.json",
+          "decision_register_blob": "c2bd0e5346f7ba3d8aef5e56cab41415fcbb11a7",
+          "classification": "same_manuscript_catalogue_and_edition",
+          "rationale": "Same manuscript T-S G1.20; catalogue and edition/translation differ in specificity of religious identification. Preserve non-Jew vs Muslim attribution; original image not checked.",
+          "content_identity_verified": false,
+          "independent_corroboration_established": false,
+          "merge_allowed": false,
+          "publication_allowed": false
+        }
+      ],
+      "historical_methodology_tests": [
+        {
+          "id": "M33-01",
+          "answer_id": "A32-21",
+          "description": "Different historical event types coexist",
+          "passed": true,
+          "expected": "2 categories retained",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-02",
+          "answer_id": "A32-21",
+          "description": "Historical event does not identify every member",
+          "passed": true,
+          "expected": "no attribution",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-03",
+          "answer_id": "A32-21",
+          "description": "Same manuscript two locators not two independent records",
+          "passed": true,
+          "expected": "one manuscript lineage",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-04",
+          "answer_id": "A32-21",
+          "description": "Date ambiguity retained",
+          "passed": true,
+          "expected": "two reported dates, unresolved",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A33-02",
+      "version": "9.9C.33",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "Normative and evidentiary rule, not measurement of responsibility.",
+      "required_next": "Evidence linking specific actors to particular conduct and applicable legal findings; distinguish normative rule from verification of attributed atrocities.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C33-04",
+        "S99C33-05"
+      ],
+      "canonical_source_ids": [
+        "S33-01",
+        "S33-02"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S33-01",
+        "S33-02"
+      ],
+      "prior_review_event_indices": [
+        220
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+      "original_answer_blob": "62c41befef0babd0c5199dcc56716a8217d063f8",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S33-01|S99C33-04",
+        "S39-02|S99C33-04",
+        "S75-05|S99C33-04",
+        "S33-02|S99C33-05"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M33-05",
+          "answer_id": "A33-02",
+          "description": "Different-country actor cannot inherit liability",
+          "passed": true,
+          "expected": "no link",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-06",
+          "answer_id": "A33-02",
+          "description": "Identity label swap leaves rule unchanged",
+          "passed": true,
+          "expected": "same evidence threshold",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-07",
+          "answer_id": "A33-02",
+          "description": "Reported allegation not proven conduct",
+          "passed": true,
+          "expected": "unknown retained",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    },
+    {
+      "answer_id": "A33-15",
+      "version": "9.9C.33",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "candidate_limitation": "No cadastral records, title deeds or adjudication obtained.",
+      "required_next": "Original magistrate inquiry, commission report, cadastral map, deeds, municipal registers and final title orders/current title.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "source_ids": [
+        "S99C33-06",
+        "S99C33-07",
+        "S99C33-08"
+      ],
+      "canonical_source_ids": [
+        "S64-02",
+        "S33-08"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S64-02",
+        "S33-08"
+      ],
+      "prior_review_event_indices": [
+        317
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+      "original_answer_blob": "62c41befef0babd0c5199dcc56716a8217d063f8",
+      "discrepancy_keys": [],
+      "canonical_discrepancy_context_keys": [
+        "v9.0/discrepancies/12"
+      ],
+      "prior_context_candidate_links": [],
+      "lineage_pair_keys": [
+        "S017|S99C33-06",
+        "S24-06|S99C33-06",
+        "S33-08|S99C33-06",
+        "S39-04|S99C33-06",
+        "S64-02|S99C33-06",
+        "S72-02|S99C33-06",
+        "S77-07|S99C33-06",
+        "S99C33-06|S99C8-01",
+        "S99C33-06|S99C9-01",
+        "S99C33-06|S99C42-05"
+      ],
+      "additional_lineage_decisions": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M33-08",
+          "answer_id": "A33-15",
+          "description": "Two competing claims not authenticated title",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-09",
+          "answer_id": "A33-15",
+          "description": "Matched parcel required",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-10",
+          "answer_id": "A33-15",
+          "description": "Inquiry disposition not title judgment",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M33-11",
+          "answer_id": "A33-15",
+          "description": "Administrative chronology",
+          "passed": true,
+          "expected": "reported dates in order, not proof of title",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "count_as_incident": false
+    }
+  ],
+  "limitations": [
+    "Bounded structural review only; historical source access limitations retained, no external source recheck.",
+    "C.1–30 prior results carried, not rerun. C.32 absent discrepancy field preserved; absence is not evidence of no contradictions. Three explicit C.31/33 discrepancy candidates remain open.",
+    "Historical methodology tests retained as recorded, not rerun. Source-derived checks and observations do not establish independently authenticated empirical findings, incident counts or production test results.",
+    "C.32 recorded recovery of C.30 and C.31 residual screening; C.32–33 screening metadata and inventory counts matched, not original URL comparisons rerun or actual locator equality newly checked. Original pending flags remain historically intact.",
+    "Four E.10 prose scope notes retained without creating discrepancy IDs or adjudicating underlying facts. Required next fields are assessor synthesis of recorded acquisition gaps. Check flags serialized from executed comparisons at same pinned HEAD."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.16l — C.34–36 and F.12 bounded methodological eligibility cross-register review"
+}
