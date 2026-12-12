@@ -1,0 +1,1842 @@
+{
+  "checkpoint": "CP-095F.16l",
+  "date": "2026-12-13",
+  "base_commit": "de649c4197c19f87959a5719c70ddff5bd317f34",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "eligibility_register": {
+    "path": "docs/PRAMAAN360_CP095F12_Eligibility_Register.json",
+    "blob": "e3750b3e6bae9427210a47aa9e530ccada3c61ac"
+  },
+  "status": "bounded_structural_review_completed",
+  "counts": {
+    "overlays": 3,
+    "answers": 9,
+    "unique_answers": 9,
+    "sources": 29,
+    "unique_sources": 29,
+    "source_scope_references": 34,
+    "discrepancies": 4,
+    "linked_lineage_pairs": 33,
+    "historical_tests": 35,
+    "synthetic_tests": 27,
+    "source_derived_checks": 8,
+    "historical_tests_rerun": 0,
+    "recorded_aggregate_checks": 23,
+    "recorded_row_checks": 108,
+    "new_overlay_checks": 30,
+    "new_answer_checks": 108,
+    "prose_scope_notes": 2
+  },
+  "cumulative": {
+    "eligibility_registers": 12,
+    "overlays": 36,
+    "unique_answers": 106,
+    "unique_sources": 457,
+    "discrepancies": 41,
+    "historical_tests": 178,
+    "synthetic_tests": 131,
+    "source_derived_checks": 47
+  },
+  "overlay_checks": [
+    {
+      "version": "9.9C.34",
+      "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "source_ids": [
+        "S99C34-01",
+        "S99C34-02",
+        "S99C34-03",
+        "S99C34-04",
+        "S99C34-05",
+        "S99C34-06",
+        "S99C34-07",
+        "S99C34-08",
+        "S99C34-09"
+      ],
+      "answer_ids": [
+        "A34-02",
+        "A34-10",
+        "A34-11"
+      ],
+      "test_ids": [
+        "M34-01",
+        "M34-02",
+        "M34-03",
+        "M34-04",
+        "M34-05",
+        "M34-06",
+        "M34-07",
+        "M34-08",
+        "M34-09",
+        "M34-10",
+        "M34-11"
+      ],
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [
+        {
+          "id": "D99C34-01",
+          "source_id": "S99C34-01",
+          "issue": "Clause5.3 reports 33186 in 1966–71 stream, action5.4 uses 33015; scope/date of second denominator unclear",
+          "status": "open"
+        },
+        {
+          "id": "D99C34-02",
+          "source_id": "S99C34-01",
+          "issue": "Clause5.3 cites Foreigners (Tribunals) Order 1964; action5.8 line71 says 1946; preserve source wording, no silent correction",
+          "status": "open"
+        }
+      ],
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A34-02",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A34-10",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A34-11",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit; canonical master authority and relevant records inspected, not entire inherited master freshly reread. Two SCI PDF screenshots failed; extracted text only. No full current legal audit, individual citizenship determination, original pamphlet or original SAHMAT report, financial trails, case roster or organization-level coordination evidence acquired. Desktop and mobile Rediff body opens failed. HRW follow-up is not independent corroboration of allegations. Exact/normalized URL screening against 718 canonical records and C.33 only; C.1–32 residual screening pending before consolidation. No semantic/content dedup or content hashes. Checks are isolated synthetic and arithmetic, not product tests. All publication, original Facebook and production gates retained."
+      ],
+      "observations": {
+        "accord": {
+          "clause_5_base_date": "1966-01-01",
+          "clause_5_8_cutoff": "1971-03-25",
+          "historical_declared_foreigners_as_of": "2016-03-31",
+          "reported_total": 75489,
+          "reported_1966_71": 33186,
+          "reported_post_1971": 42303,
+          "alternate_1966_71_scope": 33015,
+          "individual_status": null
+        },
+        "court": {
+          "decision_date": "2024-10-17",
+          "citation": "2024 INSC 789",
+          "majority": 4,
+          "dissent": 1,
+          "screenshots_verified": 0
+        },
+        "pamphlet": {
+          "translation_recovered": true,
+          "original_acquired": false,
+          "authorship_disputed": true,
+          "transaction_evidence_acquired": false,
+          "coordination_evidence_acquired": false
+        }
+      },
+      "residual_locator_screening": null,
+      "prose_scope_notes": []
+    },
+    {
+      "version": "9.9C.35",
+      "path": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "source_ids": [
+        "S99C35-01",
+        "S99C35-02",
+        "S99C35-03",
+        "S99C35-04",
+        "S99C35-05",
+        "S99C35-06",
+        "S99C35-07",
+        "S99C35-08",
+        "S99C35-09",
+        "S99C35-10",
+        "S99C35-11",
+        "S99C35-12"
+      ],
+      "answer_ids": [
+        "A35-02",
+        "A35-04",
+        "A35-08"
+      ],
+      "test_ids": [
+        "M35-01",
+        "M35-02",
+        "M35-03",
+        "M35-04",
+        "M35-05",
+        "M35-06",
+        "M35-07",
+        "M35-08",
+        "M35-09",
+        "M35-10",
+        "M35-11",
+        "M35-12"
+      ],
+      "discrepancy_field": null,
+      "explicit_discrepancies": [],
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A35-02",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A35-04",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A35-08",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit, canonical authority and relevant records inspected, not complete fresh inherited master reread. Lok Sabha PDF screenshot failed; extracted text and separate indexed debate passage only. No original participant roster, consent, durable conversion outcome, court/investigation record, C-01 workbook, independent demographic model replication or campaign roster. Prior Pew 2026 methodology, C-01 catalogue direct open, Sansad HTML and IE lite locator failed; access limitations retained. C.34 residual screening completed against C.1–32; C.35 screened against canonical and C.34 only, C.1–33 pending. Exact/normalized URL not content equivalence. Tests are isolated synthetic/arithmetic checks, not product tests. All 130 canonical needs and all publication, original Facebook and production gates remain open."
+      ],
+      "observations": {
+        "agra": {
+          "reported_persons_approx": 200,
+          "reported_families": 57,
+          "same_event_reported": true,
+          "verified_unique_persons": null,
+          "consent": null,
+          "durable_conversion": null
+        },
+        "census": {
+          "period": "2001–2011",
+          "growth_percent": {
+            "all": 17.7,
+            "Hindu": 16.8,
+            "Muslim": 24.6,
+            "Christian": 15.5,
+            "Sikh": 8.4,
+            "Buddhist": 6.1,
+            "Jain": 5.4
+          },
+          "growth_gap_pp": 7.8,
+          "coordinated_intent": null
+        },
+        "campaign": {
+          "announcement": "2014-12-27",
+          "field_report": "2015-03-13",
+          "organizer_estimate_lower_bound": 500,
+          "verified_count": null,
+          "underlying_conspiracy_established": false
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "139ed6195b09f1a23c7f50543839a98da68c758b",
+        "normalization": "trim, strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c34": {
+          "targets": 9,
+          "compared": 420,
+          "scope": "C.1–32",
+          "matches": [
+            {
+              "id": "S99C34-05",
+              "prior_id": "S99C20-03",
+              "exact": true,
+              "normalized": true,
+              "relationship": "same HRW 2002 work"
+            }
+          ]
+        },
+        "c35": {
+          "scope": "canonical and C.34 screened; C.1–33 pending"
+        },
+        "limitation": "URL candidates only, no semantic or content-equivalence proof"
+      },
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.35",
+          "answer_id": "A35-02",
+          "source_id": "S99C35-01",
+          "issue": "Reported approximately 200 persons versus 57 families from same event.",
+          "disposition": "different units; no sum or verified unique roster",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.7"
+        }
+      ]
+    },
+    {
+      "version": "9.9C.36",
+      "path": "docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json",
+      "blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "source_ids": [
+        "S99C36-01",
+        "S99C36-02",
+        "S99C36-03",
+        "S99C36-04",
+        "S99C36-05",
+        "S99C36-06",
+        "S99C36-07",
+        "S99C36-08"
+      ],
+      "answer_ids": [
+        "A35-10",
+        "A35-16",
+        "A35-21"
+      ],
+      "test_ids": [
+        "M36-01",
+        "M36-02",
+        "M36-03",
+        "M36-04",
+        "M36-05",
+        "M36-06",
+        "M36-07",
+        "M36-08",
+        "M36-09",
+        "M36-10",
+        "M36-11",
+        "M36-12"
+      ],
+      "discrepancy_field": "discrepancy_candidates",
+      "explicit_discrepancies": [
+        {
+          "id": "D99C36-01",
+          "source_id": "S99C36-05",
+          "issue": "Earlier national Hindu and Muslim NFHS III/IV rates differ in Tables3/4; possible scope/weight differences not established. Preserve both arrays; do not silently choose.",
+          "status": "open"
+        },
+        {
+          "id": "D99C36-02",
+          "source_ids": [
+            "S99C36-01",
+            "S99C36-02",
+            "S99C36-03"
+          ],
+          "issue": "Reported preliminary/later species results and sample provenance unresolved without original reports and identifiers; not established that identical specimen tested.",
+          "status": "open_inherited"
+        }
+      ],
+      "checks": {
+        "hash": true,
+        "inventory": true,
+        "answers": true,
+        "sources": true,
+        "discrepancy_schema": true,
+        "discrepancy_originals": true,
+        "tests": true,
+        "gates": true,
+        "context": true,
+        "historic_validation": true
+      },
+      "answer_checks": [
+        {
+          "answer_id": "A35-10",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A35-16",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        },
+        {
+          "answer_id": "A35-21",
+          "checks": {
+            "queue": true,
+            "original": true,
+            "prior_sources": true,
+            "prior_events": true,
+            "source_links": true,
+            "source_scope": true,
+            "lineage_links": true,
+            "additional_lineage": true,
+            "discrepancy_links": true,
+            "methodology": true,
+            "gate": true,
+            "acquisition": true
+          }
+        }
+      ],
+      "retained_limits": [
+        "Bounded audit; canonical authority/counts and relevant records inspected, not entire inherited master freshly reread. No original lab reports, chain-of-custody documents, individual possession/slaughter evidence or case disposition; TOI/Newslaundry indexed only and NDTV unreadable. No original speech recording, microdata, survey weight replication, fertility model or legal audit of plural marriage. IIPS Tables1,3,4 visually checked; earlier Table3/4 national estimates unresolved. No original land records, current permission, enforcement data or adjudication. C.35 residual completed; C.36 C.1–34 residual pending. Exact/normalized URL matching not content equivalence. Synthetic/arithmetic checks not product tests. All 130 canonical needs and publication, original Facebook and production gates remain open."
+      ],
+      "observations": {
+        "dadri": {
+          "preliminary_report_date": "2015-09-29",
+          "reported_preliminary_species": "goat",
+          "later_report_date": "2015-10-03",
+          "reported_later_species": "cow or progeny",
+          "original_reports_acquired": false,
+          "chain_of_custody": null,
+          "individual_possession": null,
+          "individual_slaughter": null
+        },
+        "iips": {
+          "brief": "21",
+          "publication": "June 2022",
+          "unit": "currently married women aged 15–49 reporting other wives",
+          "table1_all": [
+            1.9,
+            1.6,
+            1.4
+          ],
+          "rounds": [
+            "2005–06",
+            "2015–16",
+            "2019–21"
+          ],
+          "table3": {
+            "Hindu": [
+              1.9,
+              1.4,
+              1.3
+            ],
+            "Muslim": [
+              2.9,
+              2.1,
+              1.9
+            ],
+            "grouped_others": [
+              2.9,
+              3.2,
+              1.6
+            ]
+          },
+          "table4": {
+            "Hindu": [
+              1.8,
+              1.5,
+              1.3
+            ],
+            "Muslim": [
+              2.6,
+              2,
+              1.9
+            ],
+            "Christian": [
+              2.4,
+              2,
+              2.1
+            ],
+            "Sikh": [
+              0.3,
+              0.3,
+              0.5
+            ],
+            "Buddhist": [
+              3.8,
+              1.8,
+              1.3
+            ],
+            "residual_others": [
+              1.7,
+              2.7,
+              2.5
+            ]
+          },
+          "fertility_causal_effect": null
+        },
+        "gurugram": {
+          "protest_report": "2018-05-01",
+          "arrangement_report": "2018-05-11",
+          "reported_public": 13,
+          "reported_community": 24,
+          "current_permission": null,
+          "title": null
+        }
+      },
+      "residual_locator_screening": {
+        "input_ref": "cfb696744316f36531520b52dcce6473e366842e",
+        "normalization": "trim, strip HTTP(S), leading www, fragment and terminal slash; lowercase; query preserved",
+        "c35": {
+          "targets": 12,
+          "compared": 428,
+          "scope": "C.1–33",
+          "group_counts": [
+            126,
+            126,
+            94,
+            82
+          ],
+          "matches": []
+        },
+        "c36": {
+          "scope": "canonical and C.35 screened; C.1–34 pending"
+        },
+        "limitation": "URL candidates only; not content or semantic equivalence."
+      },
+      "prose_scope_notes": [
+        {
+          "version": "9.9C.36",
+          "answer_id": "A35-16",
+          "source_id": "S99C36-05",
+          "issue": "Finding records IIPS brief and tables while limitation retains earlier no representative marriage data reviewed wording.",
+          "disposition": "Preserve both; survey estimand and original microdata/causal limitations distinct.",
+          "new_discrepancy_id": null,
+          "new_resolution": false,
+          "checkpoint": "CP-095E.8"
+        }
+      ]
+    }
+  ],
+  "executed_aggregate_checks": {
+    "canonical_hash": true,
+    "closure_hash": true,
+    "prior_scope": true,
+    "recorded_checks": true,
+    "counts": true,
+    "answer_partition": true,
+    "source_partition": true,
+    "prior_canonical_queue": true,
+    "discrepancy_links": true,
+    "overlay_checks": true,
+    "answer_checks": true,
+    "gates": true,
+    "screening_metadata": true,
+    "methodology_partition": true,
+    "observations_separate": true
+  },
+  "first_pass": {
+    "aggregate_passed": 14,
+    "aggregate_total": 15,
+    "failed_check": "recorded_checks",
+    "cause": "Validator incorrectly treated F.12 executed_checks object as array and read .length. All 30 overlay and 108 answer checks passed; those checks were not rerun."
+  },
+  "targeted_followup": {
+    "recorded_checks": true,
+    "method": "Object.keys length=23, all 23 values true, all 108 prior row check values true; F.12 blob matched. Historical tests not rerun."
+  },
+  "exceptions": [],
+  "eligibility_index": [
+    {
+      "answer_id": "A34-02",
+      "version": "9.9C.34",
+      "overlay_path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "overlay_blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No individual citizenship assessment or current comprehensive statutory audit.",
+      "candidate_finding": "Official Assam Accord clauses and 2024 SCI majority disposition and Chandrachud opinion rechecked. Section6A-specific dates and conditions are not a universal citizenship test; language/religion do not establish foreign nationality. Preserve historical implementation figures and tribunal-order year discrepancy; no individual classification or full current immigration law audit.",
+      "candidate_limitation": "No individual citizenship assessment or current comprehensive statutory audit.",
+      "required_next": "Authenticated applicable citizenship statutes and individual documentary evidence where lawfully relevant; reconcile historic implementation denominators and tribunal-order date wording; no identity proxies.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S56-01",
+        "S34-01",
+        "S34-02"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S56-01",
+        "S34-01",
+        "S34-02"
+      ],
+      "prior_review_event_indices": [
+        228
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+      "original_answer_blob": "a166891313cbc8d40a8040e4e12e8ea03c859d9d",
+      "source_scopes": [
+        {
+          "id": "S99C34-01",
+          "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+          "locator": "HTML lines39–54,55–82,83–87",
+          "access": "official_body_read",
+          "finding": "Clause 5 specifies arrival dates and detection/registration procedures; clause 6 cultural safeguards distinct. Historical implementation figures at lines61–62 differ in cohort counts without clear reconciliation; not current counts. Clause5.3 names 1964 tribunal order while action-taken line71 says 1946, preserve discrepancy.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-02",
+          "url": "https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2024",
+          "locator": "2024 INSC 789, 17 October 2024",
+          "access": "official_summary_read",
+          "finding": "Five-judge bench 4:1 upheld Section6A. Summary distinguishes cultural rights and immigration enforcement; not individual nationality decision.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-03",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+          "locator": "Extracted lines450–457,463–469; screenshot index13 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Majority directions distinguish pre-1966, 1966–24 March1971 and later entrants within Section6A scope; conditional eligibility and statutory machinery. Do not generalize to every citizenship route or infer status from identity.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-04",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Judgement_17-Oct-2024.pdf#page=73",
+          "locator": "Chandrachud opinion printed p73 paras99–100, extracted lines1212–1218; screenshot index72 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Mere presence of different ethnic groups does not itself infringe Article29(1); evidence needed of interference with cultural conservation. Distinguish cultural claim from individual citizenship.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S34-01|S99C34-01",
+        "S27-07|S99C34-02",
+        "S27-06|S99C34-03"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.34/discrepancy_candidates/0",
+        "9.9C.34/discrepancy_candidates/1"
+      ],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M34-01",
+          "answer_id": "A34-02",
+          "description": "Language only insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-02",
+          "answer_id": "A34-02",
+          "description": "Religion only insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-03",
+          "answer_id": "A34-02",
+          "description": "Legal evidence requires person match",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-04",
+          "answer_id": "A34-02",
+          "description": "Accord reported split arithmetic",
+          "passed": true,
+          "expected": "75489; historical source arithmetic only",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-05",
+          "answer_id": "A34-02",
+          "description": "Different reported historical cohort totals retained",
+          "passed": true,
+          "expected": "171 difference, unresolved scope",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A34-10",
+      "version": "9.9C.34",
+      "overlay_path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "overlay_blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No transactions, audits or adjudicated financing findings reviewed.",
+      "candidate_finding": "HRW chapter VI and Appendix B recover the allegation and its translation lineage. Financial allegation requires transaction-level evidence, attribution, legally relevant elements and adjudication; no ledgers, audits, investigation or judgments acquired. Authorship denied and provenance open; PTI locator unavailable on both variants.",
+      "candidate_limitation": "No transactions, audits or adjudicated financing findings reviewed.",
+      "required_next": "Original authenticated pamphlet and provenance, transaction-level records, recipients, applicable legal elements and adjudicated outcomes; no guilt inferred from allegation.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S34-08",
+        "S54-01",
+        "S34-09"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S34-08",
+        "S54-01",
+        "S34-09"
+      ],
+      "prior_review_event_indices": [
+        195
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+      "original_answer_blob": "a166891313cbc8d40a8040e4e12e8ea03c859d9d",
+      "source_scopes": [
+        {
+          "id": "S99C34-05",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML lines45–47,74, notes206–208",
+          "access": "publisher_body_read",
+          "finding": "Reports circulation of a boycott pamphlet containing financial and relationship allegations, unresolved origin and VHP authorship denial. Note206 cites PTI/Rediff. Not transactions or proof of coordination.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-06",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-10.htm",
+          "locator": "HTML lines3–16,25–31; translated from Gujarati via SAHMAT; note328",
+          "access": "publisher_translation_read",
+          "finding": "Published translation reproduces allegations and discriminatory boycott demands. Same report work as chapter VI; translation chain, not authenticated original pamphlet, financial records or organizational proof. No raw pamphlet reproduced in this overlay.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-07",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "HTML lines17–22, notes258–260",
+          "access": "publisher_body_read",
+          "finding": "Follow-up refers back to earlier HRW report and documents attributed boycott effects. Same allegation lineage, not independent confirmation of pamphlet claims.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-08",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Direct open failed; HRW note206 citation retained",
+          "access": "prior_locator_unreadable",
+          "finding": "No current body read; prior review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-09",
+          "url": "https://m.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Indexed title dated 12 March 2002; direct open failed",
+          "access": "indexed_only",
+          "finding": "Same article as desktop locator, not independent corroboration.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S018|S99C34-05",
+        "S23-18|S99C34-05",
+        "S34-08|S99C34-05",
+        "S39-07|S99C34-05",
+        "S64-04|S99C34-05",
+        "S72-05|S99C34-05",
+        "S34-09|S99C34-07",
+        "S64-05|S99C34-07",
+        "S77-09|S99C34-07",
+        "S54-01|S99C34-08",
+        "S99C20-03|S99C34-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M34-06",
+          "answer_id": "A34-10",
+          "description": "Pamphlet allegation not transaction",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-07",
+          "answer_id": "A34-10",
+          "description": "Transfer without relevant legal elements insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-08",
+          "answer_id": "A34-10",
+          "description": "Two locators same work",
+          "passed": true,
+          "expected": "one work lineage",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A34-11",
+      "version": "9.9C.34",
+      "overlay_path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "overlay_blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "Original pamphlet provenance unresolved; follow-up from same organization is not independent corroboration.",
+      "candidate_finding": "The same translated pamphlet contains relationship allegations; source documents circulation, not an organized conspiracy. Voluntary relationships, individual coercion allegations and proven coordination distinct. No original artefact, case roster or organizational links established. HRW 2003 is follow-up, not independent verification of allegations.",
+      "candidate_limitation": "Original pamphlet provenance unresolved; follow-up from same organization is not independent corroboration.",
+      "required_next": "Original artifact and provenance, individual consent and coercion evidence, independently verified case roster and specific organizational coordination evidence.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S64-04",
+        "S64-05",
+        "S34-08",
+        "S34-09"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S64-04",
+        "S64-05",
+        "S34-08",
+        "S34-09"
+      ],
+      "prior_review_event_indices": [
+        318
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+      "original_answer_blob": "a166891313cbc8d40a8040e4e12e8ea03c859d9d",
+      "source_scopes": [
+        {
+          "id": "S99C34-05",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML lines45–47,74, notes206–208",
+          "access": "publisher_body_read",
+          "finding": "Reports circulation of a boycott pamphlet containing financial and relationship allegations, unresolved origin and VHP authorship denial. Note206 cites PTI/Rediff. Not transactions or proof of coordination.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-06",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-10.htm",
+          "locator": "HTML lines3–16,25–31; translated from Gujarati via SAHMAT; note328",
+          "access": "publisher_translation_read",
+          "finding": "Published translation reproduces allegations and discriminatory boycott demands. Same report work as chapter VI; translation chain, not authenticated original pamphlet, financial records or organizational proof. No raw pamphlet reproduced in this overlay.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-07",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "HTML lines17–22, notes258–260",
+          "access": "publisher_body_read",
+          "finding": "Follow-up refers back to earlier HRW report and documents attributed boycott effects. Same allegation lineage, not independent confirmation of pamphlet claims.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-08",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Direct open failed; HRW note206 citation retained",
+          "access": "prior_locator_unreadable",
+          "finding": "No current body read; prior review retained.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C34-09",
+          "url": "https://m.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Indexed title dated 12 March 2002; direct open failed",
+          "access": "indexed_only",
+          "finding": "Same article as desktop locator, not independent corroboration.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S018|S99C34-05",
+        "S23-18|S99C34-05",
+        "S34-08|S99C34-05",
+        "S39-07|S99C34-05",
+        "S64-04|S99C34-05",
+        "S72-05|S99C34-05",
+        "S34-09|S99C34-07",
+        "S64-05|S99C34-07",
+        "S77-09|S99C34-07",
+        "S54-01|S99C34-08",
+        "S99C20-03|S99C34-05"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M34-09",
+          "answer_id": "A34-11",
+          "description": "Interfaith relationship alone not coordination",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-10",
+          "answer_id": "A34-11",
+          "description": "Individual allegation alone not network",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M34-11",
+          "answer_id": "A34-11",
+          "description": "Evidence links trigger review, not automatic guilt",
+          "passed": true,
+          "expected": "review required",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-02",
+      "version": "9.9C.35",
+      "overlay_path": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No participant roster, consent or durable conversion verification.",
+      "candidate_finding": "Official Lok Sabha text and indexed debate link the 200 persons and 57 families to the same Agra event; units cannot be added and counts are reported not verified. Contemporaneous news accounts preserve participants' alleged inducement and continued religious identification alongside organizers' denials. No person-level roster, consent assessment, investigation outcome or durable conversion determination.",
+      "candidate_limitation": "No participant roster, consent or durable conversion verification.",
+      "required_next": "Matched participant units and deduplicated roster, consent and durable outcome evidence, original investigation or court records; do not add persons and households.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S35-01",
+        "S35-02",
+        "S35-03"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S35-01",
+        "S35-02",
+        "S35-03"
+      ],
+      "prior_review_event_indices": [
+        247
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C35-01",
+          "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+          "locator": "Printed p120, extracted lines1845–1850; screenshot index119 failed; base locator failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Member reports 200 persons at Agra Madhunagar conversion ceremony and alleged inducements. Statement in debate, not judicial finding.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-02",
+          "url": "https://sansad.in/ls/debates/view-debate?dbslno=2303&ls=16&session=3",
+          "locator": "Indexed Hindi passage mentions approximately 200 people from 57 families; direct open failed",
+          "access": "official_indexed_only",
+          "finding": "Explicit same-incident unit linkage in indexed statement; same parliamentary debate lineage, not separate verification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-03",
+          "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+          "locator": "HTML lines17–38",
+          "access": "secondary_body_read",
+          "finding": "Reports 57 families and stated census-related campaign objective. Organizer rejects coercion/inducement. Not a roster or proof of long-term religious identification.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-04",
+          "url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+          "locator": "HTML lines131–156",
+          "access": "secondary_body_read",
+          "finding": "Approximately 200 people; participant accounts of alleged inducements and continued Muslim identification, organizers deny inducements. Preserve contested accounts, not final adjudication.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-01|S99C35-01",
+        "S35-02|S99C35-03",
+        "S35-03|S99C35-04"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M35-01",
+          "answer_id": "A35-02",
+          "description": "Mixed units cannot sum",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-02",
+          "answer_id": "A35-02",
+          "description": "Same unit but overlap unknown cannot sum",
+          "passed": true,
+          "expected": "null",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-03",
+          "answer_id": "A35-02",
+          "description": "Disjoint comparable counts may sum",
+          "passed": true,
+          "expected": "5 synthetic",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-04",
+          "answer_id": "A35-02",
+          "description": "Consent not inferred from attendance",
+          "passed": true,
+          "expected": "unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-04",
+      "version": "9.9C.35",
+      "overlay_path": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "Model is conditional, not proof that no individual coercion or unlawful activity exists. No historical pamphlet authentication or independent model replication. A1-011 and A1-043 remain unresolved.",
+      "candidate_finding": "RGI release confirms growth and share figures; C-01 catalogue identified but raw workbook unavailable. Pew 2021 causes chapter acknowledges fertility, age structure, mortality, migration and switching; model residual differences persist after selected controls and cannot identify causal religion effect or coordinated intent. VHP reported resolution is attributed interpretation, not demographic proof. Prior 2026 projection retained with access failure; no extrapolation or individual motive inference.",
+      "candidate_limitation": "Model is conditional, not proof that no individual coercion or unlawful activity exists. No historical pamphlet authentication or independent model replication. A1-011 and A1-043 remain unresolved.",
+      "required_next": "Original census workbook and harmonized demographic components, independently replicated conditional model and separate evidence of intent if alleged; retain unresolved lead IDs.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S35-04",
+        "S35-08",
+        "S87-01",
+        "S87-02",
+        "S87-04"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S35-04",
+        "S35-08",
+        "S87-01",
+        "S87-02",
+        "S87-04"
+      ],
+      "prior_review_event_indices": [
+        177,
+        451
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C35-05",
+          "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+          "locator": "HTML lines11–23",
+          "access": "official_body_read",
+          "finding": "2011 national shares and 2001–11 growth rates: all India17.7%, Hindu16.8%, Muslim24.6%, Christian15.5%, Sikh8.4%, Buddhist6.1%, Jain5.4%. Shares and growth distinct.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-06",
+          "url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+          "locator": "Indexed catalogue title; direct open failed",
+          "access": "official_indexed_only",
+          "finding": "Original table locator identified; workbook not acquired or inspected.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-07",
+          "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+          "locator": "HTML lines101–115,122–123",
+          "access": "publisher_body_read",
+          "finding": "Historical census-based population trends; acknowledges possible Christian undercount. No independent replication of counts.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-08",
+          "url": "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/",
+          "locator": "HTML lines115–130,138–160",
+          "access": "publisher_body_read",
+          "finding": "Fertility main driver; age structure, mortality, migration and switching matter. Mixed-effects model controls selected covariates in cohort of women in their 40s in 2015; residual differences remain; not quantified causal effect of religion or proof of intent.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-09",
+          "url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+          "locator": "HTML lines83–118",
+          "access": "secondary_body_read",
+          "finding": "Reported organizational interpretation of census growth and claims about intentional growth; evidence of attributed rhetoric, not proof of demographic conspiracy.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-10",
+          "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior v8.7 conditional-model findings retained, not freshly verified.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-04|S99C35-05",
+        "S41-07|S99C35-05",
+        "S001|S99C35-06",
+        "S87-04|S99C35-07",
+        "S35-08|S99C35-09",
+        "S87-02|S99C35-10"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M35-05",
+          "answer_id": "A35-04",
+          "description": "Growth rate gap in percentage points",
+          "passed": true,
+          "expected": "7.8 pp",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-06",
+          "answer_id": "A35-04",
+          "description": "Rounded census shares sum",
+          "passed": true,
+          "expected": "100.0%",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-07",
+          "answer_id": "A35-04",
+          "description": "Different demographic flows same end population",
+          "passed": true,
+          "expected": "120 both",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-08",
+          "answer_id": "A35-04",
+          "description": "Growth alone does not identify intent",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-08",
+      "version": "9.9C.35",
+      "overlay_path": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "overlay_blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No case-level investigation or consent assessment.",
+      "candidate_finding": "December announcement and March field report establish reported campaign purpose and some observed-by-reporter interviews, not the alleged opposing conspiracy. Organizer's estimate of at least 500 is unverified, not an aggregate count to merge. Keep voluntary relationships, individual allegations, consent and proven coordination separate. Equal evidence standard.",
+      "candidate_limitation": "No case-level investigation or consent assessment.",
+      "required_next": "Original campaign records, independently verified case-level allegations and consent evidence; attributed organizer estimate is not verified prevalence.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S35-05",
+        "S35-06"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S35-05",
+        "S35-06"
+      ],
+      "prior_review_event_indices": [
+        251
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C35-11",
+          "url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+          "locator": "HTML lines83–120",
+          "access": "secondary_body_read",
+          "finding": "Organizer states planned February17 campaign and its justification; alleges opposing conspiracy without independent supporting evidence in article. Announcement not proof of implementation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C35-12",
+          "url": "https://indianexpress.com/article/india/india-others/love-jihad-gets-a-bengal-reply-bahu-lao-beti-bachao-purify-muslim-brides/",
+          "locator": "HTML lines18–27,48–70; prior /lite/ locator failed",
+          "access": "secondary_body_read",
+          "finding": "Reports field interviews and attributed organizer estimate of at least 500 women over preceding year. Estimate not audited, no case roster or consent assessment. Campaign evidence not proof of alleged opposing conspiracy.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-05|S99C35-11"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M35-09",
+          "answer_id": "A35-08",
+          "description": "Campaign statement alone not proof",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-10",
+          "answer_id": "A35-08",
+          "description": "Case allegation without linkage not coordination",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-11",
+          "answer_id": "A35-08",
+          "description": "Actor linkage and coordination evidence require review",
+          "passed": true,
+          "expected": "review required",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M35-12",
+          "answer_id": "A35-08",
+          "description": "Estimate not verified count",
+          "passed": true,
+          "expected": "unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-10",
+      "version": "9.9C.36",
+      "overlay_path": "docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json",
+      "overlay_blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No chain of custody, ownership or case outcome verified.",
+      "candidate_finding": "Contemporary IE article reports preliminary September29 and later October3 2015 laboratory findings; later June2016 indexed TOI and Newslaundry police accounts dispute residence collection. No original laboratory report, sample identifiers or custody chain, possession evidence, slaughter attribution or current case disposition acquired. A species result cannot prove any specific individual's conduct; violence not justified by food allegation.",
+      "candidate_limitation": "No chain of custody, ownership or case outcome verified.",
+      "required_next": "Original lab reports, specimen identifiers, chain of custody, separately verified possession or slaughter evidence and case disposition.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S35-09",
+        "S35-10",
+        "S35-11"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S35-09",
+        "S35-10",
+        "S35-11"
+      ],
+      "prior_review_event_indices": [
+        253
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C36-01",
+          "url": "https://indianexpress.com/article/india/india-news-india/dadri-lynching-meat-sample-belongs-to-a-cow-or-its-progeny-says-forensic-lab/",
+          "locator": "HTML lines69–74,99–116; publication June1 2016, updated June2",
+          "access": "secondary_body_read",
+          "finding": "Reports preliminary examination September29 2015 suggesting goat, followed by October3 laboratory report identifying cow or progeny. Reports distinct procedural positions of counsel. Original reports and sample identifiers not acquired; do not infer continuity.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C36-02",
+          "url": "https://timesofindia.indiatimes.com/city/noida/Its-beef-says-report-but-sample-not-from-Akhlaq-house/articleshow/52530167.cms",
+          "locator": "Indexed passage attributed to senior UP Police officer; direct open failed",
+          "access": "indexed_only",
+          "finding": "Officer says sample collected outside residence and result does not prove individual storage or consumption. No original collection memo.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C36-03",
+          "url": "https://www.newslaundry.com/amp/story/2016%2F06%2F01%2Fdadri-lynching-did-the-media-get-it-wrong",
+          "locator": "Indexed passage describing reporter contact with police circle officer; direct open failed",
+          "access": "indexed_only",
+          "finding": "Officer reportedly denied collecting sample from home or refrigerator. Independent reporting contact, not independent laboratory or custody evidence.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-09|S99C36-01",
+        "S35-10|S99C36-02",
+        "S99C11-01|S99C36-01",
+        "S99C11-02|S99C36-02"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.36/discrepancy_candidates/1"
+      ],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M36-01",
+          "answer_id": "A35-10",
+          "description": "Species alone no individual attribution",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-02",
+          "answer_id": "A35-10",
+          "description": "Custody without person linkage insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-03",
+          "answer_id": "A35-10",
+          "description": "Link evidence triggers review not automatic guilt",
+          "passed": true,
+          "expected": "review required",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-16",
+      "version": "9.9C.36",
+      "overlay_path": "docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json",
+      "overlay_blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No original recording, representative marriage data or causal estimate reviewed.",
+      "candidate_finding": "IIPS June2022 brief uses reported currently married women ages15–49, not a census of husbands, number of wives per man or fertility outcomes. National reported prevalence declines 1.9 to1.4% from NFHS III to V. Table4 current religion values transcribed; Table3 grouped Others different from Table4 residual Others. Earlier national Hindu/Muslim figures differ between Tables3 and4, no reconciliation without methods/weights. Political speech not a demographic mechanism; no causal estimate or original speech recording.",
+      "candidate_limitation": "No original recording, representative marriage data or causal estimate reviewed.",
+      "required_next": "Original speech, survey microdata and weights, reconciled table categories, fertility outcomes and defensible causal design; distinguish respondents from husbands.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S35-18",
+        "S35-04"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S35-18",
+        "S35-04"
+      ],
+      "prior_review_event_indices": [
+        258
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C36-04",
+          "url": "https://www.indiatoday.in/india/story/sakshi-maharaj-uttar-pradesh-muslims-953668-2017-01-07",
+          "locator": "HTML lines165–192",
+          "access": "secondary_body_read",
+          "finding": "Reports political speech attributing population growth to plural marriage and large families. No original recording or empirical causal evidence acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C36-05",
+          "url": "https://www.iipsindia.ac.in/sites/default/files/Research_Brief_No21_Polygyny.pdf",
+          "locator": "p1 extracted lines24–30; printed pp2–4, PDF indices1–3 visually checked; Tables1,3,4",
+          "access": "publisher_pdf_text_and_three_images_read",
+          "finding": "Analysis of currently married women aged15–49 reporting other wives of husband. Table1 all India NFHS III/IV/V 1.9/1.6/1.4%. Table4 NFHS V Hindu1.3 Muslim1.9 Christian2.1 Sikh0.5 Buddhist1.3 Other2.5%. Table3 uses grouped Others1.6, not Table4 residual Other2.5. Earlier national Hindu/Muslim rates differ between Tables3/4; preserve both. No fertility estimate, individual motive or microdata replication.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-18|S99C36-04"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [
+        "9.9C.36/discrepancy_candidates/0"
+      ],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M36-04",
+          "answer_id": "A35-16",
+          "description": "Table1 national decline",
+          "passed": true,
+          "expected": "0.5 percentage points",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-05",
+          "answer_id": "A35-16",
+          "description": "Table4 NFHSV Hindu/Muslim gap",
+          "passed": true,
+          "expected": "0.6 percentage points",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-06",
+          "answer_id": "A35-16",
+          "description": "Table3/Table4 NFHSIII Muslim discrepancy",
+          "passed": true,
+          "expected": "0.3 percentage points",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-07",
+          "answer_id": "A35-16",
+          "description": "Same reported prevalence compatible with different fertility",
+          "passed": true,
+          "expected": "fertility not identified",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-08",
+          "answer_id": "A35-16",
+          "description": "Grouped category not residual category",
+          "passed": true,
+          "expected": "different denominators",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    },
+    {
+      "answer_id": "A35-21",
+      "version": "9.9C.36",
+      "overlay_path": "docs/PRAMAAN360_v9.9c36_Evidence_Strengthening_Register.json",
+      "overlay_blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "queue_status": "methodological_review_only",
+      "candidate_status": "methodological_review_only",
+      "canonical_limitation": "No site-level title, permission orders, enforcement or comparison data. Reported figures are a dated arrangement, not current law.",
+      "candidate_finding": "May1 protest letter allegations and denial documented; May11 report attributes 13 public and24 community spaces to representative after meeting. A dated arrangement cannot establish present permission or land title. Distinguish temporary use, permission, nuisance, permanent construction, encroachment and ownership. No site-level original orders or adjudication acquired. Equal standard across religious gatherings.",
+      "candidate_limitation": "No site-level title, permission orders, enforcement or comparison data. Reported figures are a dated arrangement, not current law.",
+      "required_next": "Original site-level title, permissions, applicable orders and dated enforcement/comparison evidence; separate temporary use, nuisance, encroachment and ownership.",
+      "required_next_basis": "assessor synthesis of recorded acquisition gaps, not new findings",
+      "canonical_source_ids": [
+        "S64-06",
+        "S64-07",
+        "S35-23",
+        "S35-24"
+      ],
+      "prior_source_ids_as_recorded": [
+        "S64-06",
+        "S64-07",
+        "S35-23",
+        "S35-24"
+      ],
+      "prior_review_event_indices": [
+        319
+      ],
+      "original_answer_path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+      "original_answer_blob": "9a71dd622d2a820c080d2b94e2890e3df0193d0d",
+      "source_scopes": [
+        {
+          "id": "S99C36-06",
+          "url": "https://indianexpress.com/article/india/gurgaon-outfits-demand-allow-namaz-only-in-areas-with-over-50-muslims-5157790/",
+          "locator": "HTML lines69–75,102–109",
+          "access": "secondary_body_read",
+          "finding": "Reports protest letter alleging encroachment and slogans, and worshippers denying allegations. No original letter or parcel title acquired.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C36-07",
+          "url": "https://indianexpress.com/article/cities/delhi/gurgaon-13-spaces-identified-for-namaz-5172108/",
+          "locator": "HTML lines75–80,94–99",
+          "access": "secondary_body_read",
+          "finding": "Reports meeting with administration and police, representative attributes 13 public and 24 community sites. Reported dated arrangement; not current permission, official title or proof of permanent occupation.",
+          "content_sha256": null
+        },
+        {
+          "id": "S99C36-08",
+          "url": "https://www.ndtv.com/gurgaon-news/issue-beyond-namaz-right-wing-body-on-row-over-prayers-in-open-spaces-in-gurugram-1850928",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Retain prior indexed report as access-limited; no fresh body read.",
+          "content_sha256": null
+        }
+      ],
+      "lineage_pair_keys": [
+        "S35-23|S99C36-06",
+        "S64-06|S99C36-06",
+        "S64-07|S99C36-07",
+        "S35-24|S99C36-08"
+      ],
+      "additional_lineage_decisions": [],
+      "canonical_discrepancy_context_keys": [],
+      "overlay_discrepancy_keys": [],
+      "prior_context_candidate_links": [],
+      "historical_methodology_tests": [
+        {
+          "id": "M36-09",
+          "answer_id": "A35-21",
+          "description": "Prayer alone insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-10",
+          "answer_id": "A35-21",
+          "description": "Site and occupation alone insufficient",
+          "passed": true,
+          "expected": "not established",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-11",
+          "answer_id": "A35-21",
+          "description": "Dated permission not current permission",
+          "passed": true,
+          "expected": "unknown",
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M36-12",
+          "answer_id": "A35-21",
+          "description": "Reported site arithmetic only",
+          "passed": true,
+          "expected": "37 if disjoint; not title or current authorization",
+          "synthetic": false,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ],
+      "historical_tests_rerun": false,
+      "disposition": "retain_internal_methodology_only_no_canonical_promotion",
+      "independent_approved": false,
+      "publication_allowed": false,
+      "promote": false,
+      "count_as_incident": false,
+      "checks": {
+        "queue_match": true,
+        "prior_source_set": true,
+        "prior_events": true,
+        "status_match": true,
+        "revisit_match": true,
+        "source_endpoints": true,
+        "gate": true,
+        "source_flags": true,
+        "lineage_flags": true,
+        "methodology_flags": true,
+        "acquisition_gap_recorded": true,
+        "original_answer_ref": true
+      }
+    }
+  ],
+  "limitations": [
+    "Repository-only structural review; no external factual recheck. Three historical PDF screenshot failures retained (two SCI, one Lok Sabha); three IIPS pages historically visually checked, not repeated.",
+    "Cumulative counts are arithmetic carry-forward; global unique source and answer verification reserved for full closure. Original C.36 residual screening pending in this batch; later recovery not reopened.",
+    "Historical methodology tests and F.12 checks inspected, not rerun; no application tests. All acquisition gaps retained."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.16m — C.37–39 and F.13 bounded cross-register review; full closure pending."
+}
