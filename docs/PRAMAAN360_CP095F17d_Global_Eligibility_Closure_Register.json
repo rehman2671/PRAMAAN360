@@ -1,0 +1,5628 @@
+{
+  "checkpoint": "CP-095F.17d",
+  "date": "2026-12-13",
+  "base_commit": "adcaba50226caf026cbfac015f2fdd70b5c43368",
+  "status": "structural_eligibility_closure_completed_no_evidence_promotion",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "global_group_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP095F17a_Global_Eligibility_Register.json",
+      "blob": "cf24ff3fb725d3093479205faa3786c5906609a6"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095F17b_Global_Eligibility_Register.json",
+      "blob": "1eb5a245909edc62a462067694b6b1da87d96904"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095F17c_Global_Eligibility_Register.json",
+      "blob": "22ca7cf41baa6c936284dad08dc44a7ebca8b843"
+    }
+  ],
+  "source_integrity_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP095C1_Source_Integrity_Register.json",
+      "blob": "7a672b3213da9a99dae8facf00d10fbf0ba25a9c"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C2_Source_Integrity_Register.json",
+      "blob": "50609ed4ae1fdd0c1607a8d6b68e7a1ca3208289"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C3_Source_Integrity_Register.json",
+      "blob": "1f6cb9eaa341e3ef2fa39cb5615f03facf0c4be0"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C4_Source_Integrity_Register.json",
+      "blob": "495bbac966c88d7bdc419bee42b2bf0a99844941"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C5_Source_Integrity_Register.json",
+      "blob": "70e43e1f2f8fe5adee8a5265f567deb16191754a"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C6_Source_Integrity_Register.json",
+      "blob": "b93b5290373c22fcff072cf26a9832ec76634bae"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C7_Source_Integrity_Register.json",
+      "blob": "0495f82e326f488d093faee13100821f500a793d"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C8_Source_Integrity_Register.json",
+      "blob": "43a0fb9b38c65800d78096558b6550bc2b63c63e"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP095C9_Source_Integrity_Register.json",
+      "blob": "890935746b3f83fc46ba3dd65d8cd465823f22ac"
+    }
+  ],
+  "counts": {
+    "eligibility_registers": 15,
+    "bounded_closure_registers": 15,
+    "global_groups": 3,
+    "answer_ids": 130,
+    "source_ids": 530,
+    "overlays": 44,
+    "source_integrity_registers": 9,
+    "unknown_content_hashes": 530,
+    "lineage_pair_keys": 342,
+    "lineage_references": 437,
+    "additional_lineage_decisions": 48,
+    "additional_lineage_references": 50,
+    "discrepancy_keys": 44,
+    "discrepancy_references": 49,
+    "canonical_discrepancy_rows": 27,
+    "canonical_context_keys": 9,
+    "related_discrepancy_links": 5,
+    "context_candidate_links": 4,
+    "supplemental_links": 1,
+    "historical_tests": 271,
+    "synthetic_tests": 210,
+    "source_derived_checks": 61,
+    "historical_tests_rerun": 0,
+    "acquisition_requirements": 130,
+    "aggregate_checks": 27,
+    "unresolved_structural_exceptions": 0
+  },
+  "executed_aggregate_checks": {
+    "canonical_pin": true,
+    "global_chain": true,
+    "global_checks": true,
+    "batch_coverage": true,
+    "answer_exact": true,
+    "source_exact": true,
+    "overlay_exact": true,
+    "source_integrity_pins": true,
+    "canonical_source_collision": true,
+    "lineage_exact": true,
+    "additional_exact": true,
+    "discrepancy_exact": true,
+    "canonical_context_valid": true,
+    "related_links": true,
+    "context_links": true,
+    "supplemental_links": true,
+    "row_checks": true,
+    "test_partition": true,
+    "history_f16b": true,
+    "history_f16h": true,
+    "history_f16k": true,
+    "history_f16l": true,
+    "history_f17c": true,
+    "residual_recovery": true,
+    "acquisition_complete": true,
+    "status_partition": true,
+    "canonical_gates": true
+  },
+  "source_integrity_checks": [
+    {
+      "version": "9.9C.1",
+      "original_blob": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+      "source_ids": [
+        "S99C1-01",
+        "S99C1-02",
+        "S99C1-03",
+        "S99C1-04",
+        "S99C1-05",
+        "S99C1-06",
+        "S99C1-07",
+        "S99C1-08",
+        "S99C1-09",
+        "S99C1-10",
+        "S99C1-11",
+        "S99C1-12",
+        "S99C1-13",
+        "S99C1-14",
+        "S99C1-15",
+        "S99C1-16"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.2",
+      "original_blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-03",
+        "S99C2-04",
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-09",
+        "S99C2-10",
+        "S99C2-11",
+        "S99C2-12",
+        "S99C2-13",
+        "S99C2-14",
+        "S99C2-15",
+        "S99C2-16",
+        "S99C2-17",
+        "S99C2-18"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.3",
+      "original_blob": "18cb84452b1edd480b67b077202e6bfc6c610798",
+      "source_ids": [
+        "S99C3-01",
+        "S99C3-02",
+        "S99C3-03",
+        "S99C3-04",
+        "S99C3-05",
+        "S99C3-06",
+        "S99C3-07",
+        "S99C3-08",
+        "S99C3-09",
+        "S99C3-10",
+        "S99C3-11",
+        "S99C3-12",
+        "S99C3-13",
+        "S99C3-14",
+        "S99C3-15",
+        "S99C3-16",
+        "S99C3-17",
+        "S99C3-18",
+        "S99C3-19"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.4",
+      "original_blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+      "source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03",
+        "S99C4-04",
+        "S99C4-05",
+        "S99C4-06",
+        "S99C4-07",
+        "S99C4-08",
+        "S99C4-09",
+        "S99C4-10",
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-13",
+        "S99C4-14",
+        "S99C4-15",
+        "S99C4-16",
+        "S99C4-17"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.5",
+      "original_blob": "cf615541c30af57a123486a9efe92f922e373239",
+      "source_ids": [
+        "S99C5-01",
+        "S99C5-02",
+        "S99C5-03",
+        "S99C5-04",
+        "S99C5-05",
+        "S99C5-06",
+        "S99C5-07",
+        "S99C5-08",
+        "S99C5-09",
+        "S99C5-10",
+        "S99C5-11",
+        "S99C5-12",
+        "S99C5-13",
+        "S99C5-14",
+        "S99C5-15",
+        "S99C5-16"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.6",
+      "original_blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+      "source_ids": [
+        "S99C6-01",
+        "S99C6-02",
+        "S99C6-03",
+        "S99C6-04",
+        "S99C6-05",
+        "S99C6-06",
+        "S99C6-07",
+        "S99C6-08",
+        "S99C6-09",
+        "S99C6-10",
+        "S99C6-11",
+        "S99C6-12",
+        "S99C6-13",
+        "S99C6-14",
+        "S99C6-15"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.7",
+      "original_blob": "8f41efe4dafa17b164a5781269e37af60472bd34",
+      "source_ids": [
+        "S99C7-01",
+        "S99C7-02",
+        "S99C7-03",
+        "S99C7-04",
+        "S99C7-05",
+        "S99C7-06",
+        "S99C7-07",
+        "S99C7-08",
+        "S99C7-09",
+        "S99C7-10",
+        "S99C7-11",
+        "S99C7-12",
+        "S99C7-13",
+        "S99C7-14",
+        "S99C7-15"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.8",
+      "original_blob": "efff61e69b484d18883939171dbb2436db77adb9",
+      "source_ids": [
+        "S99C8-01",
+        "S99C8-02",
+        "S99C8-03",
+        "S99C8-04",
+        "S99C8-05",
+        "S99C8-06",
+        "S99C8-07",
+        "S99C8-08",
+        "S99C8-09",
+        "S99C8-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.9",
+      "original_blob": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+      "source_ids": [
+        "S99C9-01",
+        "S99C9-02",
+        "S99C9-03",
+        "S99C9-04",
+        "S99C9-05",
+        "S99C9-06",
+        "S99C9-07",
+        "S99C9-08",
+        "S99C9-09",
+        "S99C9-10",
+        "S99C9-11",
+        "S99C9-12",
+        "S99C9-13"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.10",
+      "original_blob": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+      "source_ids": [
+        "S99C10-01",
+        "S99C10-02",
+        "S99C10-03",
+        "S99C10-04",
+        "S99C10-05",
+        "S99C10-06",
+        "S99C10-07",
+        "S99C10-08",
+        "S99C10-09",
+        "S99C10-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.11",
+      "original_blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+      "source_ids": [
+        "S99C11-01",
+        "S99C11-02",
+        "S99C11-03",
+        "S99C11-04",
+        "S99C11-05",
+        "S99C11-06",
+        "S99C11-07",
+        "S99C11-08",
+        "S99C11-09",
+        "S99C11-10",
+        "S99C11-11",
+        "S99C11-12",
+        "S99C11-13",
+        "S99C11-14",
+        "S99C11-15",
+        "S99C11-16",
+        "S99C11-17",
+        "S99C11-18"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.12",
+      "original_blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+      "source_ids": [
+        "S99C12-01",
+        "S99C12-02",
+        "S99C12-03",
+        "S99C12-04",
+        "S99C12-05",
+        "S99C12-06",
+        "S99C12-07",
+        "S99C12-08",
+        "S99C12-09",
+        "S99C12-10",
+        "S99C12-11",
+        "S99C12-12",
+        "S99C12-13",
+        "S99C12-14",
+        "S99C12-15"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.13",
+      "original_blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+      "source_ids": [
+        "S99C13-01",
+        "S99C13-02",
+        "S99C13-03",
+        "S99C13-04",
+        "S99C13-05",
+        "S99C13-06",
+        "S99C13-07",
+        "S99C13-08",
+        "S99C13-09",
+        "S99C13-10",
+        "S99C13-11",
+        "S99C13-12",
+        "S99C13-13",
+        "S99C13-14",
+        "S99C13-15"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.14",
+      "original_blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+      "source_ids": [
+        "S99C14-01",
+        "S99C14-02",
+        "S99C14-03",
+        "S99C14-04",
+        "S99C14-05",
+        "S99C14-06",
+        "S99C14-07",
+        "S99C14-08",
+        "S99C14-09",
+        "S99C14-10",
+        "S99C14-11",
+        "S99C14-12",
+        "S99C14-13",
+        "S99C14-14",
+        "S99C14-15",
+        "S99C14-16",
+        "S99C14-17",
+        "S99C14-18"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.15",
+      "original_blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+      "source_ids": [
+        "S99C15-01",
+        "S99C15-02",
+        "S99C15-03",
+        "S99C15-04",
+        "S99C15-05",
+        "S99C15-06",
+        "S99C15-07",
+        "S99C15-08",
+        "S99C15-09",
+        "S99C15-10",
+        "S99C15-11",
+        "S99C15-12",
+        "S99C15-13",
+        "S99C15-14",
+        "S99C15-15",
+        "S99C15-16",
+        "S99C15-17"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.16",
+      "original_blob": "ec15902ff95cf19c409aaaf462689b1240ea6b43",
+      "source_ids": [
+        "S99C16-01",
+        "S99C16-02",
+        "S99C16-03",
+        "S99C16-04",
+        "S99C16-05",
+        "S99C16-06",
+        "S99C16-07",
+        "S99C16-08",
+        "S99C16-09",
+        "S99C16-10",
+        "S99C16-11",
+        "S99C16-12",
+        "S99C16-13",
+        "S99C16-14",
+        "S99C16-15",
+        "S99C16-16",
+        "S99C16-17",
+        "S99C16-18",
+        "S99C16-19",
+        "S99C16-20"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.17",
+      "original_blob": "d457fb4d855e2ec26cdf4f040e1ad1bd1f6712c3",
+      "source_ids": [
+        "S99C17-01",
+        "S99C17-02",
+        "S99C17-03",
+        "S99C17-04",
+        "S99C17-05",
+        "S99C17-06",
+        "S99C17-07",
+        "S99C17-08",
+        "S99C17-09",
+        "S99C17-10",
+        "S99C17-11",
+        "S99C17-12",
+        "S99C17-13",
+        "S99C17-14",
+        "S99C17-15",
+        "S99C17-16",
+        "S99C17-17",
+        "S99C17-18",
+        "S99C17-19"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.18",
+      "original_blob": "750e14332d34cdbc4de8fbd94b71b8e84890c484",
+      "source_ids": [
+        "S99C18-01",
+        "S99C18-02",
+        "S99C18-03",
+        "S99C18-04",
+        "S99C18-05",
+        "S99C18-06",
+        "S99C18-07",
+        "S99C18-08",
+        "S99C18-09",
+        "S99C18-10",
+        "S99C18-11"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.19",
+      "original_blob": "1c276a20a88fc838ff65705c728d3a99c02da033",
+      "source_ids": [
+        "S99C19-01",
+        "S99C19-02",
+        "S99C19-03",
+        "S99C19-04",
+        "S99C19-05",
+        "S99C19-06",
+        "S99C19-07",
+        "S99C19-08",
+        "S99C19-09",
+        "S99C19-10",
+        "S99C19-11",
+        "S99C19-12",
+        "S99C19-13",
+        "S99C19-14",
+        "S99C19-15",
+        "S99C19-16",
+        "S99C19-17",
+        "S99C19-18",
+        "S99C19-19"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.20",
+      "original_blob": "894a1aa9c98749114171446376e3380b45f8b2b4",
+      "source_ids": [
+        "S99C20-01",
+        "S99C20-02",
+        "S99C20-03",
+        "S99C20-04",
+        "S99C20-05",
+        "S99C20-06",
+        "S99C20-07",
+        "S99C20-08",
+        "S99C20-09",
+        "S99C20-10",
+        "S99C20-11"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.21",
+      "original_blob": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+      "source_ids": [
+        "S99C21-01",
+        "S99C21-02",
+        "S99C21-03",
+        "S99C21-04",
+        "S99C21-05",
+        "S99C21-06",
+        "S99C21-07",
+        "S99C21-08",
+        "S99C21-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.22",
+      "original_blob": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+      "source_ids": [
+        "S99C22-01",
+        "S99C22-02",
+        "S99C22-03",
+        "S99C22-04",
+        "S99C22-05",
+        "S99C22-06",
+        "S99C22-07"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.23",
+      "original_blob": "0c88234530b29e15b9f513661b496f9a097c7436",
+      "source_ids": [
+        "S99C23-01",
+        "S99C23-02",
+        "S99C23-03",
+        "S99C23-04",
+        "S99C23-05",
+        "S99C23-06",
+        "S99C23-07",
+        "S99C23-08"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.24",
+      "original_blob": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+      "source_ids": [
+        "S99C24-01",
+        "S99C24-02",
+        "S99C24-03",
+        "S99C24-04",
+        "S99C24-05",
+        "S99C24-06",
+        "S99C24-07",
+        "S99C24-08",
+        "S99C24-09",
+        "S99C24-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.25",
+      "original_blob": "a62031e497400e0980d0e17a60222a76234fb570",
+      "source_ids": [
+        "S99C25-01",
+        "S99C25-02",
+        "S99C25-03",
+        "S99C25-04",
+        "S99C25-05",
+        "S99C25-06",
+        "S99C25-07",
+        "S99C25-08",
+        "S99C25-09",
+        "S99C25-10",
+        "S99C25-11"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.26",
+      "original_blob": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+      "source_ids": [
+        "S99C26-01",
+        "S99C26-02",
+        "S99C26-03",
+        "S99C26-04",
+        "S99C26-05",
+        "S99C26-06",
+        "S99C26-07",
+        "S99C26-08",
+        "S99C26-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.27",
+      "original_blob": "228ab4625186a0053392cf94feced34d76d30d73",
+      "source_ids": [
+        "S99C27-01",
+        "S99C27-02",
+        "S99C27-03",
+        "S99C27-04",
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.28",
+      "original_blob": "ed25eded2b29198f801bc6fb771fb190330d171b",
+      "source_ids": [
+        "S99C28-01",
+        "S99C28-02",
+        "S99C28-03",
+        "S99C28-04",
+        "S99C28-05",
+        "S99C28-06",
+        "S99C28-07",
+        "S99C28-08",
+        "S99C28-09",
+        "S99C28-10",
+        "S99C28-11"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.29",
+      "original_blob": "e532fef645e86bc359232f6a49182888d039eda1",
+      "source_ids": [
+        "S99C29-01",
+        "S99C29-02",
+        "S99C29-03",
+        "S99C29-04",
+        "S99C29-05",
+        "S99C29-06",
+        "S99C29-07",
+        "S99C29-08",
+        "S99C29-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.30",
+      "original_blob": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+      "source_ids": [
+        "S99C30-01",
+        "S99C30-02",
+        "S99C30-03",
+        "S99C30-04",
+        "S99C30-05",
+        "S99C30-06",
+        "S99C30-07",
+        "S99C30-08",
+        "S99C30-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.31",
+      "original_blob": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+      "source_ids": [
+        "S99C31-01",
+        "S99C31-02",
+        "S99C31-03",
+        "S99C31-04",
+        "S99C31-05",
+        "S99C31-06",
+        "S99C31-07",
+        "S99C31-08",
+        "S99C31-09",
+        "S99C31-10",
+        "S99C31-11"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.32",
+      "original_blob": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+      "source_ids": [
+        "S99C32-01",
+        "S99C32-02",
+        "S99C32-03",
+        "S99C32-04",
+        "S99C32-05",
+        "S99C32-06",
+        "S99C32-07"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.33",
+      "original_blob": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+      "source_ids": [
+        "S99C33-01",
+        "S99C33-02",
+        "S99C33-03",
+        "S99C33-04",
+        "S99C33-05",
+        "S99C33-06",
+        "S99C33-07",
+        "S99C33-08"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.34",
+      "original_blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+      "source_ids": [
+        "S99C34-01",
+        "S99C34-02",
+        "S99C34-03",
+        "S99C34-04",
+        "S99C34-05",
+        "S99C34-06",
+        "S99C34-07",
+        "S99C34-08",
+        "S99C34-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.35",
+      "original_blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+      "source_ids": [
+        "S99C35-01",
+        "S99C35-02",
+        "S99C35-03",
+        "S99C35-04",
+        "S99C35-05",
+        "S99C35-06",
+        "S99C35-07",
+        "S99C35-08",
+        "S99C35-09",
+        "S99C35-10",
+        "S99C35-11",
+        "S99C35-12"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.36",
+      "original_blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+      "source_ids": [
+        "S99C36-01",
+        "S99C36-02",
+        "S99C36-03",
+        "S99C36-04",
+        "S99C36-05",
+        "S99C36-06",
+        "S99C36-07",
+        "S99C36-08"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.37",
+      "original_blob": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+      "source_ids": [
+        "S99C37-01",
+        "S99C37-02",
+        "S99C37-03",
+        "S99C37-04",
+        "S99C37-05",
+        "S99C37-06",
+        "S99C37-07",
+        "S99C37-08",
+        "S99C37-09",
+        "S99C37-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.38",
+      "original_blob": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+      "source_ids": [
+        "S99C38-01",
+        "S99C38-02",
+        "S99C38-03",
+        "S99C38-04",
+        "S99C38-05",
+        "S99C38-06",
+        "S99C38-07"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.39",
+      "original_blob": "7b7e74d777aa10532679fae1339771219a20287b",
+      "source_ids": [
+        "S99C39-01",
+        "S99C39-02",
+        "S99C39-03",
+        "S99C39-04",
+        "S99C39-05",
+        "S99C39-06",
+        "S99C39-07",
+        "S99C39-08",
+        "S99C39-09",
+        "S99C39-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.40",
+      "original_blob": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+      "source_ids": [
+        "S99C40-01",
+        "S99C40-02",
+        "S99C40-03",
+        "S99C40-04",
+        "S99C40-05",
+        "S99C40-06",
+        "S99C40-07",
+        "S99C40-08",
+        "S99C40-09",
+        "S99C40-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.41",
+      "original_blob": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+      "source_ids": [
+        "S99C41-01",
+        "S99C41-02",
+        "S99C41-03",
+        "S99C41-04",
+        "S99C41-05",
+        "S99C41-06",
+        "S99C41-07",
+        "S99C41-08"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.42",
+      "original_blob": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+      "source_ids": [
+        "S99C42-01",
+        "S99C42-02",
+        "S99C42-03",
+        "S99C42-04",
+        "S99C42-05",
+        "S99C42-06",
+        "S99C42-07",
+        "S99C42-08",
+        "S99C42-09",
+        "S99C42-10"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.43",
+      "original_blob": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+      "source_ids": [
+        "S99C43-01",
+        "S99C43-02",
+        "S99C43-03",
+        "S99C43-04",
+        "S99C43-05",
+        "S99C43-06",
+        "S99C43-07",
+        "S99C43-08",
+        "S99C43-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    },
+    {
+      "version": "9.9C.44",
+      "original_blob": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+      "source_ids": [
+        "S99C44-01",
+        "S99C44-02",
+        "S99C44-03",
+        "S99C44-04",
+        "S99C44-05",
+        "S99C44-06",
+        "S99C44-07",
+        "S99C44-08",
+        "S99C44-09"
+      ],
+      "checks": {
+        "hash": true,
+        "path": true,
+        "source_ids": true,
+        "source_count": true,
+        "integrity_flags": true,
+        "unknown_hashes": true
+      }
+    }
+  ],
+  "answer_reference_checks": [
+    {
+      "answer_id": "A15-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A18-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A21-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A21-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-07",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-01",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-07",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A27-13",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A27-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-19",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-20",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-01",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-02",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-03",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-07",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-13",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-01",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-13",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-19",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-21",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-01",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-07",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-21",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A40-02",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "KB016",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A15-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A16-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A18-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A18-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A18-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A19-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A19-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A20-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A21-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A21-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A22-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A23-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A24-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A25-03",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-03",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A26-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A27-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A28-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A28-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A28-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A28-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-14",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A29-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A32-07",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A32-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A32-21",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-02",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A33-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-02",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A34-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-02",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-08",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-10",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A35-21",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-15",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-19",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-23",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-24",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A36-26",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-05",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A37-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-03",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-06",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-13",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-17",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-18",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-23",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A38-24",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-09",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-11",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-12",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-16",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-18",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A39-20",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    },
+    {
+      "answer_id": "A40-04",
+      "checks": {
+        "queue": true,
+        "source_scope": true,
+        "lineage": true,
+        "additional": true,
+        "discrepancy": true,
+        "canonical_context": true,
+        "acquisition": true,
+        "prior_checks": true
+      }
+    }
+  ],
+  "validation_history": {
+    "f16b": {
+      "status": "bounded_structural_review_passed_after_schema_followup",
+      "exceptions": [
+        {
+          "version": "9.9C.6",
+          "answer_id": "A26-09",
+          "check": "additional_lineage"
+        },
+        {
+          "version": "9.9C.6",
+          "answer_id": "A26-12",
+          "check": "additional_lineage"
+        },
+        {
+          "version": "9.9C.6",
+          "answer_id": "A27-13",
+          "check": "additional_lineage"
+        }
+      ],
+      "schema_followup": {
+        "base_commit": "359cb84e120064811deecb865b2aa1b132dbb1e9",
+        "initial_closure_blob": "3b98a01c83b94037c537a824ba3642bdacc2e2db",
+        "initial_audit_blob": "e231ab6149854a13f8bd7b01641b806867d6ed77",
+        "reason": "F.2 stores source/target/decision_id reference triples rather than full decision objects. Initial whole-object equality comparison was inappropriate for this historical schema.",
+        "executed_checks": [
+          {
+            "answer_id": "A26-09",
+            "references": [
+              {
+                "reference": {
+                  "source": "S99C6-05",
+                  "target": "S78-09",
+                  "decision_id": "L095D3B1-001"
+                },
+                "matched_count": 1,
+                "classification": "shared_catalogue_lineage",
+                "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                "passed": true
+              }
+            ],
+            "passed": true
+          },
+          {
+            "answer_id": "A26-12",
+            "references": [
+              {
+                "reference": {
+                  "source": "S99C6-08",
+                  "target": "S34-16",
+                  "decision_id": "L095D3B1-002"
+                },
+                "matched_count": 1,
+                "classification": "same_judgment_alternate_host",
+                "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                "passed": true
+              },
+              {
+                "reference": {
+                  "source": "S99C6-09",
+                  "target": "S34-16",
+                  "decision_id": "L095D3B1-003"
+                },
+                "matched_count": 1,
+                "classification": "same_judgment_alternate_host",
+                "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                "passed": true
+              }
+            ],
+            "passed": true
+          },
+          {
+            "answer_id": "A27-13",
+            "references": [
+              {
+                "reference": {
+                  "source": "S99C6-13",
+                  "target": "S63-12",
+                  "decision_id": "L095D3B1-004"
+                },
+                "matched_count": 1,
+                "classification": "attributed_republication",
+                "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                "passed": true
+              }
+            ],
+            "passed": true
+          }
+        ],
+        "all_references_verified": true,
+        "unresolved_structural_exceptions": 0,
+        "initial_failures_preserved": true,
+        "scope": "Only the three failed additional-lineage checks were rechecked; other checks carried from initial audit.",
+        "corrected_aggregate_checks": {
+          "canonical_hash": true,
+          "register_identity": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "lineage_links": true,
+          "overlay_checks": true,
+          "answer_checks": true,
+          "gates": true
+        }
+      },
+      "prior_eligibility_validation_failure": null,
+      "first_pass": null,
+      "executed_aggregate_checks": {
+        "canonical_hash": true,
+        "register_identity": true,
+        "prior_chain": true,
+        "recorded_checks": true,
+        "counts": true,
+        "answer_partition": true,
+        "source_partition": true,
+        "cumulative_no_overlap": true,
+        "discrepancy_links": true,
+        "lineage_links": true,
+        "overlay_checks": true,
+        "answer_checks": false,
+        "gates": true
+      },
+      "original_recorded_checks": {
+        "canonical_hash": true,
+        "closure_hash": true,
+        "lineage_hash": true,
+        "prior_hash": true,
+        "original_hashes": true,
+        "canonical_gate": true,
+        "nine_unique": true,
+        "cumulative_unique": true,
+        "prior_partition": true,
+        "expected_overlay_order": true,
+        "all_row_checks": true,
+        "no_promotions": true,
+        "all_canonical_needs_retained": true,
+        "prior_gate_counts": true
+      }
+    },
+    "f16h": {
+      "status": "bounded_structural_review_passed_after_validator_correction",
+      "exceptions": [],
+      "schema_followup": null,
+      "prior_eligibility_validation_failure": null,
+      "first_pass": null,
+      "other_validation_fields": {
+        "initial_aggregate_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "overlay_checks": true,
+          "gates": true,
+          "residual_metadata": true,
+          "methodology_partition": true,
+          "observations_separate": true,
+          "answer_checks": false
+        },
+        "initial_exceptions": [
+          {
+            "version": "9.9C.22",
+            "answer_id": "KB016",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.22",
+            "answer_id": "A15-09",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.22",
+            "answer_id": "A16-04",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.23",
+            "answer_id": "A18-05",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.23",
+            "answer_id": "A18-08",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.23",
+            "answer_id": "A18-17",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.24",
+            "answer_id": "A19-05",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.24",
+            "answer_id": "A19-16",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          },
+          {
+            "version": "9.9C.24",
+            "answer_id": "A20-06",
+            "check": "methodology",
+            "initial_result": false,
+            "reason": "Validator incorrectly compared row-level boolean false with numeric zero.",
+            "actual_historical_tests_rerun": false,
+            "corrected_result": true
+          }
+        ],
+        "validator_followup": {
+          "cause": "Row-level historical_tests_rerun is boolean false; batch-level count is numeric 0. Initial validator expected numeric 0 in both.",
+          "resolution": "Reopened exact pinned F.8 and C.22–24 blobs; all 9 targeted row checks passed on explicit boolean false and exact test-record equality, status and restrictions.",
+          "checks": [
+            {
+              "answer_id": "KB016",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A15-09",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A16-04",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A18-05",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A18-08",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A18-17",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A19-05",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A19-16",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            },
+            {
+              "answer_id": "A20-06",
+              "checks": {
+                "status": true,
+                "exact_test_records": true,
+                "test_restrictions": true,
+                "rerun_boolean": true
+              },
+              "passed": true
+            }
+          ],
+          "corrected_aggregate": true,
+          "original_artifacts_modified": false,
+          "historical_tests_rerun": 0
+        }
+      },
+      "executed_aggregate_checks": {
+        "canonical_hash": true,
+        "closure_hash": true,
+        "prior_chain": true,
+        "recorded_checks": true,
+        "counts": true,
+        "answer_partition": true,
+        "source_partition": true,
+        "cumulative_no_overlap": true,
+        "discrepancy_links": true,
+        "overlay_checks": true,
+        "answer_checks": true,
+        "gates": true,
+        "residual_metadata": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      },
+      "original_recorded_checks": {
+        "canonical_hash": true,
+        "closure_hash": true,
+        "lineage_hash": true,
+        "prior_hash": true,
+        "original_hashes": true,
+        "canonical_gate": true,
+        "nine_unique": true,
+        "cumulative_unique": true,
+        "prior_partition": true,
+        "expected_overlay_order": true,
+        "all_row_checks": true,
+        "no_promotions": true,
+        "all_canonical_needs_retained": true,
+        "prior_gate_counts": true,
+        "discrepancy_absence_preserved": true,
+        "source_count": true,
+        "historical_test_coverage": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      }
+    },
+    "f16k": {
+      "status": "bounded_structural_review_passed",
+      "exceptions": [],
+      "schema_followup": null,
+      "prior_eligibility_validation_failure": {
+        "check": "source_count",
+        "incorrect_expected": 27,
+        "actual": 26,
+        "corrected_basis": "Original overlay counts 11+7+8 match CP-095A inventory and CP-095E.10 closure; corrected expectation and reran all checks; no original record edited."
+      },
+      "first_pass": null,
+      "other_validation_fields": {
+        "prior_eligibility_validation_failure": {
+          "check": "source_count",
+          "incorrect_expected": 27,
+          "actual": 26,
+          "corrected_basis": "Original overlay counts 11+7+8 match CP-095A inventory and CP-095E.10 closure; corrected expectation and reran all checks; no original record edited."
+        }
+      },
+      "executed_aggregate_checks": {
+        "canonical_hash": true,
+        "closure_hash": true,
+        "prior_chain": true,
+        "recorded_checks": true,
+        "counts": true,
+        "answer_partition": true,
+        "source_partition": true,
+        "cumulative_no_overlap": true,
+        "discrepancy_links": true,
+        "overlay_checks": true,
+        "answer_checks": true,
+        "gates": true,
+        "screening_metadata": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      },
+      "original_recorded_checks": {
+        "canonical_hash": true,
+        "master_authority": true,
+        "closure_hash": true,
+        "lineage_hash": true,
+        "prior_hash": true,
+        "original_hashes": true,
+        "canonical_gate": true,
+        "unique_nine": true,
+        "cumulative_unique": true,
+        "prior_partition": true,
+        "expected_overlay_order": true,
+        "all_row_checks": true,
+        "no_promotions": true,
+        "all_canonical_needs_retained": true,
+        "prior_gate_counts": true,
+        "discrepancy_fields_preserved": true,
+        "discrepancy_entries_match": true,
+        "discrepancy_links_covered": true,
+        "source_count": true,
+        "source_inventory_match": true,
+        "historical_test_coverage": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      }
+    },
+    "f16l": {
+      "status": "bounded_structural_review_completed",
+      "exceptions": [],
+      "schema_followup": null,
+      "prior_eligibility_validation_failure": null,
+      "first_pass": {
+        "aggregate_passed": 14,
+        "aggregate_total": 15,
+        "failed_check": "recorded_checks",
+        "cause": "Validator incorrectly treated F.12 executed_checks object as array and read .length. All 30 overlay and 108 answer checks passed; those checks were not rerun."
+      },
+      "other_validation_fields": {
+        "targeted_followup": {
+          "recorded_checks": true,
+          "method": "Object.keys length=23, all 23 values true, all 108 prior row check values true; F.12 blob matched. Historical tests not rerun."
+        }
+      },
+      "executed_aggregate_checks": {
+        "canonical_hash": true,
+        "closure_hash": true,
+        "prior_scope": true,
+        "recorded_checks": true,
+        "counts": true,
+        "answer_partition": true,
+        "source_partition": true,
+        "prior_canonical_queue": true,
+        "discrepancy_links": true,
+        "overlay_checks": true,
+        "answer_checks": true,
+        "gates": true,
+        "screening_metadata": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      },
+      "original_recorded_checks": {
+        "canonical_hash": true,
+        "master_authority": true,
+        "closure_hash": true,
+        "lineage_hash": true,
+        "prior_hash": true,
+        "original_hashes": true,
+        "canonical_gate": true,
+        "unique_nine": true,
+        "cumulative_unique": true,
+        "prior_partition": true,
+        "expected_overlay_order": true,
+        "all_row_checks": true,
+        "no_promotions": true,
+        "all_canonical_needs_retained": true,
+        "prior_gate_counts": true,
+        "discrepancy_fields_preserved": true,
+        "discrepancy_entries_match": true,
+        "discrepancy_links_covered": true,
+        "source_count": true,
+        "source_inventory_match": true,
+        "historical_test_coverage": true,
+        "methodology_partition": true,
+        "observations_separate": true
+      }
+    },
+    "f17c": {
+      "initial_validation": {
+        "aggregate_passed": 12,
+        "aggregate_total": 13,
+        "failed_aggregate": "discrepancy_exact",
+        "failed_batch": 12,
+        "failed_overlay_checks": [
+          "9.9C.34 discrepancy_set",
+          "9.9C.36 discrepancy_set"
+        ],
+        "initial_discrepancy_count": 40,
+        "cause": "F.16l overlay summaries omitted discrepancy_keys; original entries and answer-level links retained. Corrected in global register only."
+      },
+      "schema_notes": [
+        {
+          "batch": 12,
+          "version": "9.9C.34",
+          "note": "Missing overlay discrepancy_keys field; prior executed validation reopened original overlay and matched original entries, F.12 links, E.10 keys and original blob. Reconstructed here from pinned answer rows.",
+          "original_blob": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+          "recovered_keys": [
+            "9.9C.34/discrepancy_candidates/0",
+            "9.9C.34/discrepancy_candidates/1"
+          ],
+          "verified": true
+        },
+        {
+          "batch": 12,
+          "version": "9.9C.35",
+          "note": "Missing overlay discrepancy_keys field; prior executed validation reopened original overlay and matched original entries, F.12 links, E.10 keys and original blob. Reconstructed here from pinned answer rows.",
+          "original_blob": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+          "recovered_keys": [],
+          "verified": true
+        },
+        {
+          "batch": 12,
+          "version": "9.9C.36",
+          "note": "Missing overlay discrepancy_keys field; prior executed validation reopened original overlay and matched original entries, F.12 links, E.10 keys and original blob. Reconstructed here from pinned answer rows.",
+          "original_blob": "59abae0847b98d4d26dda5f619b16c3b29581d5a",
+          "recovered_keys": [
+            "9.9C.36/discrepancy_candidates/0",
+            "9.9C.36/discrepancy_candidates/1"
+          ],
+          "verified": true
+        },
+        {
+          "batch": 12,
+          "note": "Missing F.16l prior_closure_blob; predecessor verified at recorded base commit in preceding executed pass; source_ids derived from retained source_scopes when absent.",
+          "base_commit": "de649c4197c19f87959a5719c70ddff5bd317f34",
+          "prior_closure_blob_at_base": "90207edfbebe0e1bce22ca5a4eb71be583caf867",
+          "verified": true
+        }
+      ],
+      "persistence_recovery": {
+        "reason": "Corrected validation executed and emitted all 13 true results before connector tool-call limit prevented tree creation. This separate call reconstructs output from ten re-fetched pinned input registers and checks reconstructed counts. Check booleans are records of the preceding executed validation, not claims of new execution in reconstruction."
+      }
+    }
+  },
+  "residual_locator_reconciliation": {
+    "basis": "Separate executed pass in this checkpoint; original historical screening preserved; reconstruction from recorded URLs only.",
+    "normalization": "trim; remove scheme, leading www, fragment, one terminal slash; lowercase entire remainder; query retained (case folded)",
+    "early_eligibility_pins": [
+      {
+        "path": "docs/PRAMAAN360_CP095F1_Eligibility_Register.json",
+        "blob": "ef6a246c281c6d6f2e1351fd03bd0fc7b340088e"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F2_Eligibility_Register.json",
+        "blob": "c136288819b8f3e250dcf392dba97e654a6c1732"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F3_Eligibility_Register.json",
+        "blob": "43a52ba6247a5eba7ffc26d56813b606a5bded77"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F4_Eligibility_Register.json",
+        "blob": "47a0bb85fb60c26b2107c2f8c7fe6286fc09a227"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F5_Eligibility_Register.json",
+        "blob": "5d590bd75a0cb4457cfdd154a7f8ddfbd1400d71"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F6_Eligibility_Register.json",
+        "blob": "13203193036521fa2d24f709feaa05d4ad571a4c"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095F7_Eligibility_Register.json",
+        "blob": "aed8dfcb0ddad269501067181b7cb1e59ca461f5"
+      }
+    ],
+    "late_source_integrity_pins": [
+      {
+        "path": "docs/PRAMAAN360_CP095C5_Source_Integrity_Register.json",
+        "blob": "70e43e1f2f8fe5adee8a5265f567deb16191754a"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095C6_Source_Integrity_Register.json",
+        "blob": "b93b5290373c22fcff072cf26a9832ec76634bae"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095C7_Source_Integrity_Register.json",
+        "blob": "0495f82e326f488d093faee13100821f500a793d"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095C8_Source_Integrity_Register.json",
+        "blob": "43a0fb9b38c65800d78096558b6550bc2b63c63e"
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095C9_Source_Integrity_Register.json",
+        "blob": "890935746b3f83fc46ba3dd65d8cd465823f22ac"
+      }
+    ],
+    "unique_locator_ids": 530,
+    "conflicting_id_urls": 0,
+    "invalid_locator_records": 0,
+    "c44": {
+      "targets": 9,
+      "prior": 521,
+      "comparisons": 4689,
+      "matches": [
+        {
+          "target": "S99C44-01",
+          "prior": "S99C21-01",
+          "exact": true,
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+        }
+      ]
+    },
+    "c43_c42": {
+      "comparisons": 90,
+      "matches": []
+    },
+    "prior_f17a": {
+      "scope": "C.43 vs C.42 newly compared using CP-095C.9 source-locator inventory; C.44 full earlier coverage recovered from CP-095A, not rerun against all 521",
+      "c43_c42": {
+        "targets": 9,
+        "prior": 10,
+        "comparisons": 90,
+        "matches": []
+      },
+      "c44_prior_recorded": {
+        "targets": 9,
+        "compared_c1_c42": 512,
+        "compared_c43": 9,
+        "all_prior": 521,
+        "normalization": "trim; remove scheme, leading www, fragment, one terminal slash; lowercase entire remainder; query retained (case folded)",
+        "matches": [
+          {
+            "target": "S99C44-01",
+            "prior": "S99C21-01",
+            "exact": true,
+            "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+          }
+        ]
+      },
+      "c44_c42_c43_spotcheck": {
+        "comparisons": 171,
+        "matches": []
+      },
+      "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+      "source_integrity_blob": "890935746b3f83fc46ba3dd65d8cd465823f22ac",
+      "checks": {
+        "inventory_hash": true,
+        "source_integrity_pins": true,
+        "c43_c42_counts": true,
+        "c44_recorded_scope": true,
+        "c44_spotcheck_counts": true
+      }
+    }
+  },
+  "discrepancy_relationships": {
+    "related_row_links": [
+      {
+        "from": "9.9C.2/discrepancies/0",
+        "target_id": "C63-01",
+        "target_namespace": "canonical",
+        "target_keys": [
+          "v9.0/discrepancies/14"
+        ],
+        "identity": false
+      },
+      {
+        "from": "9.9C.2/discrepancies/1",
+        "target_id": "C63-01",
+        "target_namespace": "canonical",
+        "target_keys": [
+          "v9.0/discrepancies/14"
+        ],
+        "identity": false
+      },
+      {
+        "from": "9.9C.2/discrepancies/2",
+        "target_id": "C63-01",
+        "target_namespace": "canonical",
+        "target_keys": [
+          "v9.0/discrepancies/14"
+        ],
+        "identity": false
+      },
+      {
+        "from": "9.9C.33/discrepancy_candidates/0",
+        "target_id": "C55-01",
+        "target_namespace": "canonical",
+        "target_keys": [
+          "v9.0/discrepancies/11",
+          "v9.0/correction_actions_since_v6/0"
+        ],
+        "identity": false
+      },
+      {
+        "from": "9.9C.36/discrepancy_candidates/1",
+        "target_id": "C99C11-01",
+        "target_namespace": "overlay",
+        "target_keys": [
+          "9.9C.11/discrepancies/0"
+        ],
+        "identity": false
+      }
+    ],
+    "context_candidate_links": [
+      {
+        "version": "9.9C.22",
+        "field": "sources",
+        "source_id": "S99C22-01",
+        "answer_id": "KB016",
+        "target": "C16-03",
+        "basis": "Same 2011 state submission, 27,345 decisions to regularise; distinction from completed regularisation retained.",
+        "relationship_is_identity": false,
+        "new_resolution": false,
+        "checkpoint": "CP-095E.5"
+      },
+      {
+        "version": "9.9C.25",
+        "field": "revisits",
+        "answer_id": "A21-12",
+        "source_id": "S99C25-01",
+        "target": "C42-01",
+        "basis": "Revised 2024 NCRB standalone table explicitly shares S42-01 work; missingness and revised totals retained, no new explanation of revision.",
+        "relationship_is_identity": false,
+        "new_resolution": false,
+        "checkpoint": "CP-095E.5"
+      },
+      {
+        "version": "9.9C.25",
+        "field": "revisits",
+        "answer_id": "A21-16",
+        "source_id": "S99C25-04",
+        "target": "C63-01",
+        "basis": "Same unresolved 2014/2019 representation-series disagreements; roster and denominator reconciliation remain open. Link is to finding context, not a new discrepancy ID.",
+        "relationship_is_identity": false,
+        "new_resolution": false,
+        "checkpoint": "CP-095E.5"
+      },
+      {
+        "version": "9.9C.30",
+        "field": "revisits",
+        "answer_id": "A28-10",
+        "source_id": "S99C30-01",
+        "target": "C51-01",
+        "basis": "NSS 552 Statement 3.8 extracted rural Hindu MPCE 888 matches the canonical discrepancy's primary-extraction side; alternative 883 and failed image check remain unresolved. No new visual verification or resolution.",
+        "relationship_is_identity": false,
+        "new_resolution": false,
+        "checkpoint": "CP-095E.6"
+      }
+    ],
+    "supplemental_links": [
+      {
+        "from": "9.9C.40/discrepancy_candidates/0",
+        "to": "v9.0/source_scope_corrections/0",
+        "basis": "Canonical prior_source_id S38-04 and first_publication_date 2025-03-19 match the later candidate's source ID and proposed publication date. Retain canonical title and historical correction, not a new factual resolution.",
+        "identity": false,
+        "new_resolution": false
+      }
+    ]
+  },
+  "acquisition_queue": [
+    {
+      "answer_id": "A15-08",
+      "status": "insufficient_evidence",
+      "required_next": "Obtain original 2011/2013 affidavits and annexures, WRIC26941/2013 Oct25 and SLP CC4766/2014 Mar10 original orders, 2021 compliance returns and 2025 border administrative register with action and religion-specific denominators.",
+      "source_ids": [
+        "S99C1-01",
+        "S99C1-02",
+        "S99C1-03",
+        "S99C1-04",
+        "S99C1-05",
+        "S99C1-06",
+        "S99C1-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A18-09",
+      "status": "insufficient_evidence",
+      "required_next": "Obtain 1959 Roerich pp90–94 via accession4260 or lawful digital copy and Persian 1864 pp147–148, independent translation and earliest duration attribution. Retry on new access.",
+      "source_ids": [
+        "S99C1-08",
+        "S99C1-09",
+        "S99C1-10",
+        "S99C1-11",
+        "S99C1-12",
+        "S99C1-13",
+        "S99C1-14",
+        "S99C1-15",
+        "S99C1-16"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A21-15",
+      "status": "partial_secondary_support",
+      "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-03",
+        "S99C2-04",
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-09",
+        "S99C2-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A21-17",
+      "status": "partial_secondary_support",
+      "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "source_ids": [
+        "S99C2-01",
+        "S99C2-02",
+        "S99C2-03",
+        "S99C2-04",
+        "S99C2-05",
+        "S99C2-06",
+        "S99C2-07",
+        "S99C2-08",
+        "S99C2-09",
+        "S99C2-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-04",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original dated agenda, adopted resolution, meeting minutes or official full text; distinguish premeeting discussion, first-day speeches, final wording and reported issue framing.",
+      "source_ids": [
+        "S99C2-11",
+        "S99C2-12",
+        "S99C2-13",
+        "S99C2-14",
+        "S99C2-15",
+        "S99C2-16",
+        "S99C2-17",
+        "S99C2-18"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-07",
+      "status": "partial_secondary_support",
+      "required_next": "Retry only with lawful original footage/recording, authenticated FIR or non-identifying authoritative clinical clarification, and final case outcome. Resolve 2019/2020 discrepancy using original record; preserve broadcaster response.",
+      "source_ids": [
+        "S99C3-01",
+        "S99C3-02",
+        "S99C3-03",
+        "S99C3-04",
+        "S99C3-05",
+        "S99C3-06",
+        "S99C3-07",
+        "S99C3-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-08",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire official dated police statements, redacted/authenticated FIR and final court disposition if publicly available; distinguish custody/quarantine from diagnosis or guilt.",
+      "source_ids": [
+        "S99C3-09",
+        "S99C3-10",
+        "S99C3-11",
+        "S99C3-12",
+        "S99C3-13",
+        "S99C3-14"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-09",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire accessible original upload metadata and lawful playback/frame-match with reported 2020 clip, verify date and context; no identity inference from appearance, names or captions.",
+      "source_ids": [
+        "S99C3-15",
+        "S99C3-16",
+        "S99C3-17",
+        "S99C3-18",
+        "S99C3-19"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-12",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire 2022 stall allocations/cancellations, committee records, exact 2002 rules and applicable amendments; compare cases and lawful scope with independent legal review.",
+      "source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03",
+        "S99C4-04",
+        "S99C4-05",
+        "S99C4-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-01",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original July6 briefing, investigation/charge/disposition records, engineering breach assessment and local hydrology; no community blame or causal attribution without evidence.",
+      "source_ids": [
+        "S99C4-07",
+        "S99C4-08",
+        "S99C4-09",
+        "S99C4-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-06",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire matched shop roster, closure and reopening dates, non-identifying economic data and original administrative orders; link next A23-07 trial only by same underlying event, keep judicial proceeding distinct.",
+      "source_ids": [
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-13",
+        "S99C4-14",
+        "S99C4-15",
+        "S99C4-16",
+        "S99C4-17"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-07",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain redacted certified trial judgment, CNR and appeal docket through authorized court lookup; preserve minor privacy.",
+      "source_ids": [
+        "S99C5-01",
+        "S99C5-02",
+        "S99C5-03",
+        "S99C5-04",
+        "S99C5-05",
+        "S99C5-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-09",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain redacted FIR, final report, college disciplinary record, original flag design and authenticated footage through authorized access.",
+      "source_ids": [
+        "S99C5-07",
+        "S99C5-08",
+        "S99C5-09",
+        "S99C5-10",
+        "S99C5-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-15",
+      "status": "partial_secondary_support",
+      "required_next": "Independently compare complete authenticated recording with transcript, establish version and timestamp, review separate factual allegations individually.",
+      "source_ids": [
+        "S99C5-12",
+        "S99C5-13",
+        "S99C5-14",
+        "S99C5-15",
+        "S99C5-16"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-09",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original dated manifesto and authenticate full launch recording, then trace implementation separately.",
+      "source_ids": [
+        "S99C6-01",
+        "S99C6-02",
+        "S99C6-03",
+        "S99C6-04",
+        "S99C6-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-12",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire certified FIR 888/13, SIT final report, court acceptance order and appeal/revision status; authenticate non-graphic provenance via authorized archival metadata.",
+      "source_ids": [
+        "S99C6-06",
+        "S99C6-07",
+        "S99C6-08",
+        "S99C6-09",
+        "S99C6-10",
+        "S99C6-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A27-13",
+      "status": "partial_secondary_support",
+      "required_next": "Seek publisher sampling frame/codebook, aggregate category counts and independent recoding under privacy/no-corpus policy; authenticated media provenance and case order/docket.",
+      "source_ids": [
+        "S99C6-12",
+        "S99C6-13",
+        "S99C6-14",
+        "S99C6-15"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A27-14",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire readable dated police clarification and authorized non-graphic original metadata; reconcile geographical naming via authoritative local records. Separate actual migration research.",
+      "source_ids": [
+        "S99C7-01",
+        "S99C7-02",
+        "S99C7-03",
+        "S99C7-04",
+        "S99C7-05",
+        "S99C7-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-11",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire authenticated non-graphic source metadata and full speech transcript from publisher; verify certified local police/court records and current disposition. Do not infer guilt, identities from image or collective blame.",
+      "source_ids": [
+        "S99C7-07",
+        "S99C7-08",
+        "S99C7-09",
+        "S99C7-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-12",
+      "status": "partial_secondary_support",
+      "required_next": "Seek redacted local case and reliable non-graphic archival metadata; no graphic video retrieval or retention; independent review of linkage, not victim identity.",
+      "source_ids": [
+        "S99C7-11",
+        "S99C7-12",
+        "S99C7-13",
+        "S99C7-14",
+        "S99C7-15"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-08",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain authorized MHA file pages19–43/c, The Hindu 12 Oct1961 exact columns and campus/police records; verify transcription and rumour origin.",
+      "source_ids": [
+        "S99C8-01",
+        "S99C8-02",
+        "S99C8-03",
+        "S99C8-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-09",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original Badr issue, 1965 ceasefire debate and dated press/police records; separate testimony, opinion and verified cases.",
+      "source_ids": [
+        "S99C8-01",
+        "S99C8-05",
+        "S99C8-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-10",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain authorized 1971 Home Department edition and any 1970 version; inspect pp57–58,84–90 and exhibit references; authenticate exact original pamphlets and alleged religious-insult chronology.",
+      "source_ids": [
+        "S99C8-01",
+        "S99C8-07",
+        "S99C8-08",
+        "S99C8-09",
+        "S99C8-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-11",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain authorized Vol I–III findings and cited original exhibits P58/P117–123/G321–327; compare actual organizer rules and participation evidence.",
+      "source_ids": [
+        "S99C9-01",
+        "S99C9-02",
+        "S99C9-03",
+        "S99C9-04",
+        "S99C9-05",
+        "S99C9-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-12",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain full original PUCL report (Menon/Banerjee, October 1978) and National Minorities Commission report/1979 first annual report; verify exact claims and administrative response.",
+      "source_ids": [
+        "S99C9-01",
+        "S99C9-07",
+        "S99C9-08",
+        "S99C9-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-14",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original 1982 contemporary reporting and Engineer 1984b pp263–270, exact edition, original speeches and administrative records. Do not infer collective responsibility.",
+      "source_ids": [
+        "S99C9-01",
+        "S99C9-10",
+        "S99C9-11",
+        "S99C9-12",
+        "S99C9-13"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-14",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire certified October21 and November13 orders, original interim report, team mandate and coverage; preserve adult agency and avoid storing unnecessary identifiers.",
+      "source_ids": [
+        "S99C10-01",
+        "S99C10-02",
+        "S99C10-03",
+        "S99C10-04",
+        "S99C10-05",
+        "S99C10-06",
+        "S99C10-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-15",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain certified case record WPHC158/2009, all interim orders, Dec31 report and subsequent reports, Nov6 2013 disposal order; reconcile filing vs report date and scope. Official route identified but inaccessible directly.",
+      "source_ids": [
+        "S99C10-02",
+        "S99C10-03",
+        "S99C10-04",
+        "S99C10-06",
+        "S99C10-08",
+        "S99C10-09",
+        "S99C10-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-16",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original CID tables and data dictionary; reconcile age/sex unit, missing-person case vs unique person, unresolved cases, ascertainment, conversion consent/coercion coding and selection. No population extrapolation.",
+      "source_ids": [
+        "S99C10-02",
+        "S99C10-03",
+        "S99C10-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-09",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original veterinary, Mathura and Lucknow reports, sample identifiers, seizure memo, seal and chain-of-custody/dispatch records; certified orders and distinct case chronology.",
+      "source_ids": [
+        "S99C11-01",
+        "S99C11-02",
+        "S99C11-03",
+        "S99C11-04",
+        "S99C11-05",
+        "S99C11-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-17",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire authorized redacted official clarification, arrest/custody and FIR records, scope and timestamp for counts, and certified court disposition; no minor names.",
+      "source_ids": [
+        "S99C11-07",
+        "S99C11-08",
+        "S99C11-09",
+        "S99C11-10",
+        "S99C11-11",
+        "S99C11-12"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-19",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire official readable statements, redacted FIR 803/18 and 839/18, applicable court orders and case disposition; distinguish death allegation, threat and institutional attribution.",
+      "source_ids": [
+        "S99C11-13",
+        "S99C11-14",
+        "S99C11-15",
+        "S99C11-16",
+        "S99C11-17",
+        "S99C11-18"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-20",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original non-graphic media metadata, authenticated upload date, local procession records and independent flag comparison.",
+      "source_ids": [
+        "S99C12-01",
+        "S99C12-02",
+        "S99C12-03",
+        "S99C12-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-01",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire certified 2017 nomination/result, dated incident complaint and official disposal; authenticate older clip and original metadata. Verify precise polling date and party name separately.",
+      "source_ids": [
+        "S99C12-05",
+        "S99C12-06",
+        "S99C12-07",
+        "S99C12-08",
+        "S99C12-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-02",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original broadcaster article and upload metadata, correction and redacted police record; independently verify video match only via authorized non-graphic material.",
+      "source_ids": [
+        "S99C12-10",
+        "S99C12-11",
+        "S99C12-12",
+        "S99C12-13",
+        "S99C12-14",
+        "S99C12-15"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-03",
+      "status": "partial_secondary_support",
+      "required_next": "Authenticated audio/full recording, FIR and amended case record, final disposition; distinguish organizer denial from independent audio verification.",
+      "source_ids": [
+        "S99C13-01",
+        "S99C13-02",
+        "S99C13-03",
+        "S99C13-04",
+        "S99C13-05",
+        "S99C13-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-05",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire redacted station log, receipt/return record and authenticated CCTV; no identity inference or clinical claim.",
+      "source_ids": [
+        "S99C13-07",
+        "S99C13-08",
+        "S99C13-09",
+        "S99C13-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-06",
+      "status": "partial_secondary_support",
+      "required_next": "Redacted Naupada FIR and disposal, authenticated earlier video metadata, reconcile event date and independently verify provenance without retaining raw video.",
+      "source_ids": [
+        "S99C13-11",
+        "S99C13-12",
+        "S99C13-13",
+        "S99C13-14",
+        "S99C13-15"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-07",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original police statement/drill log and authorized non-graphic recording metadata; scope to selected clip.",
+      "source_ids": [
+        "S99C14-01",
+        "S99C14-02",
+        "S99C14-03",
+        "S99C14-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-08",
+      "status": "partial_secondary_support",
+      "required_next": "Authenticate 2018 and 2017 uploads, full April11 broadcast and translation/context; no medical inference without epidemiological evidence.",
+      "source_ids": [
+        "S99C14-05",
+        "S99C14-06",
+        "S99C14-07",
+        "S99C14-08",
+        "S99C14-09",
+        "S99C14-10",
+        "S99C14-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-13",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original DHPP press release, redacted forensic and judicial records, reconcile case identifiers, dates and non-graphic provenance via authorized independent reviewer; do not obtain/retain graphic video.",
+      "source_ids": [
+        "S99C14-12",
+        "S99C14-13",
+        "S99C14-14",
+        "S99C14-15",
+        "S99C14-16",
+        "S99C14-17",
+        "S99C14-18"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-16",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire certified April16 order, linked FIR/CNR and current appeal docket; distinguish evidence admissibility, evidentiary weight and offence ingredients.",
+      "source_ids": [
+        "S99C15-01",
+        "S99C15-02",
+        "S99C15-03",
+        "S99C15-04",
+        "S99C15-05",
+        "S99C15-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-17",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire official court copies, FIR265 and full docket (BA2038/2021 CNR HRGR01-008625-2021), July19 order and final trial/appeal outcome. Do not reuse earlier juvenile case details.",
+      "source_ids": [
+        "S99C15-07",
+        "S99C15-08",
+        "S99C15-09",
+        "S99C15-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-01",
+      "status": "partial_secondary_support",
+      "required_next": "Authenticate complete recording and transcript alignment, retrieve April25 and May22 official letters and complaint dispositions; cross-reference existing manifesto and population claim records before any new canonical answer.",
+      "source_ids": [
+        "S99C15-11",
+        "S99C15-12",
+        "S99C15-13",
+        "S99C15-14",
+        "S99C15-15",
+        "S99C15-16",
+        "S99C15-17"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-10",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire certified resolutions, dispatch/receipt registers, written withdrawals, notices and decisions; matched vendor/tenancy outcomes. Preserve individual scope.",
+      "source_ids": [
+        "S99C16-01",
+        "S99C16-02",
+        "S99C16-03",
+        "S99C16-04",
+        "S99C16-05",
+        "S99C16-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-12",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire original Mangaluru South/Pandeshwar FIR and HC petition number, interim and subsequent orders, current trial/disposition; matched stall records. Do not infer universal vendor exclusion.",
+      "source_ids": [
+        "S99C16-07",
+        "S99C16-08",
+        "S99C16-09",
+        "S99C16-10",
+        "S99C16-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-13",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire official Class XII booklet, authenticated historical before/after complete textbook editions across languages and independent editorial comparison. Do not substitute later reprints or infer motive.",
+      "source_ids": [
+        "S99C16-12",
+        "S99C16-13",
+        "S99C16-14",
+        "S99C16-15",
+        "S99C16-16",
+        "S99C16-17",
+        "S99C16-18",
+        "S99C16-19",
+        "S99C16-20"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-14",
+      "status": "partial_secondary_support",
+      "required_next": "Authorized non-identifying metadata or redacted confirmation if lawful; no juvenile record intrusion.",
+      "source_ids": [
+        "S99C17-01",
+        "S99C17-02",
+        "S99C17-03",
+        "S99C17-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-19",
+      "status": "partial_secondary_support",
+      "required_next": "Redacted FIR, laboratory result, final disposition and non-graphic metadata.",
+      "source_ids": [
+        "S99C17-05",
+        "S99C17-06",
+        "S99C17-07",
+        "S99C17-08",
+        "S99C17-09",
+        "S99C17-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-21",
+      "status": "partial_secondary_support",
+      "required_next": "Original notice, post metadata, certified order and current High Grounds95/2024 docket.",
+      "source_ids": [
+        "S99C17-11",
+        "S99C17-12",
+        "S99C17-13",
+        "S99C17-14",
+        "S99C17-15",
+        "S99C17-16",
+        "S99C17-17",
+        "S99C17-18",
+        "S99C17-19"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-01",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire non-identifying survivor accounts and local retaliation records; keep attack, assistance and reprisals distinct.",
+      "source_ids": [
+        "S99C18-01",
+        "S99C18-02",
+        "S99C18-03",
+        "S99C18-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-07",
+      "status": "partial_secondary_support",
+      "required_next": "Redacted FIR, charge sheet, police statement, final disposition and recording date.",
+      "source_ids": [
+        "S99C18-05",
+        "S99C18-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-08",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire operative rules and exemptions, event permission and police order; preserve minor privacy and distinguish time-limit explanation from legal finding.",
+      "source_ids": [
+        "S99C18-07",
+        "S99C18-08",
+        "S99C18-09",
+        "S99C18-10",
+        "S99C18-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-11",
+      "status": "partial_secondary_support",
+      "required_next": "Authenticate original non-graphic upload metadata, original official incident statement and full adjudication record, independent localization.",
+      "source_ids": [
+        "S99C19-01",
+        "S99C19-02",
+        "S99C19-03",
+        "S99C19-04",
+        "S99C19-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-21",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire authorized non-graphic media provenance and independent landmark comparison; original upload dates and separate local records.",
+      "source_ids": [
+        "S99C19-06",
+        "S99C19-07",
+        "S99C19-08",
+        "S99C19-09",
+        "S99C19-10",
+        "S99C19-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-05",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain certified August8 Assembly proceedings/table index, complete commission report with submission cover and pagination, official Cabinet record; preserve reported findings separately from judicial outcomes.",
+      "source_ids": [
+        "S99C19-12",
+        "S99C19-13",
+        "S99C19-14",
+        "S99C19-15",
+        "S99C19-16",
+        "S99C19-17",
+        "S99C19-18",
+        "S99C19-19"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-06",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire CPDR/APCLC Oct1998 p7, National Alliance of Women 1999 report p45 and Times of India Ahmedabad Sep3 1999 issue; authenticate and compare original fliers.",
+      "source_ids": [
+        "S99C20-01",
+        "S99C20-02",
+        "S99C20-03",
+        "S99C20-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-10",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain The Hindu Sep10 p9, Dainik Jagaran Muzaffarnagar Sep8–9 original issues and authenticated altered variants; record version direction and independent reviewer.",
+      "source_ids": [
+        "S99C20-05",
+        "S99C20-06",
+        "S99C20-07",
+        "S99C20-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-14",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire lawful non-identifying recording metadata and independent translation, earlier archived texts and redacted official case record if available; preserve privacy.",
+      "source_ids": [
+        "S99C20-09",
+        "S99C20-10",
+        "S99C20-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-17",
+      "status": "partial_secondary_support",
+      "required_next": "Obtain W.P.(PIL)6547/2022 orders 12/20 Sep and subsequent SCI orders/affidavits.",
+      "source_ids": [
+        "S99C21-01",
+        "S99C21-02",
+        "S99C21-03",
+        "S99C21-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A40-02",
+      "status": "partial_secondary_support",
+      "required_next": "Acquire authenticated 1951 and 1957 manifesto scans, exact pages and complete citizenship clauses.",
+      "source_ids": [
+        "S99C21-05",
+        "S99C21-06",
+        "S99C21-07",
+        "S99C21-08",
+        "S99C21-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "KB016",
+      "status": "methodological_review_only",
+      "required_next": "Matched unique property inventories, eligibility and inspection/enforcement cohorts, exposure, comparable authorities and time periods; missingness audit.",
+      "source_ids": [
+        "S99C22-01"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A15-09",
+      "status": "methodological_review_only",
+      "required_next": "Matched enforcement denominators at each stage, comparable cohorts and confounders; no causal estimate from neutral rules alone.",
+      "source_ids": [
+        "S99C22-02",
+        "S99C22-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A16-04",
+      "status": "methodological_review_only",
+      "required_next": "Original dated affidavits, annexures, orders, unique property identifiers and disposition histories; reconcile coverage and overlap.",
+      "source_ids": [
+        "S99C22-04",
+        "S99C22-05",
+        "S99C22-06",
+        "S99C22-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A18-05",
+      "status": "methodological_review_only",
+      "required_next": "Authenticate cited original orders and chronicles; match site, date, action, implementation and scope separately.",
+      "source_ids": [
+        "S99C23-01",
+        "S99C23-02"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A18-08",
+      "status": "methodological_review_only",
+      "required_next": "Acquire annual-report page image, photo2166 and full stratigraphic field records; establish independent actor/date/duration evidence if available.",
+      "source_ids": [
+        "S99C23-03",
+        "S99C23-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A18-17",
+      "status": "methodological_review_only",
+      "required_next": "Original resolution/adoption record, official election and franchise records, negotiations and individual actions; no group culpability inference.",
+      "source_ids": [
+        "S99C23-05",
+        "S99C23-06",
+        "S99C23-07",
+        "S99C23-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A19-05",
+      "status": "methodological_review_only",
+      "required_next": "Final commission report, later operative legal instruments and complete docket; distinguish appointment, extension, submission and legal change.",
+      "source_ids": [
+        "S99C24-01",
+        "S99C24-02",
+        "S99C24-03",
+        "S99C24-04",
+        "S99C24-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A19-16",
+      "status": "methodological_review_only",
+      "required_next": "Repeated matched experiments, comparable pre-period and sample/measurement methods; separate sample evidence from change or causal government effect.",
+      "source_ids": [
+        "S99C24-06",
+        "S99C24-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A20-06",
+      "status": "methodological_review_only",
+      "required_next": "Comparable population classifications and coverage, component demographic data and independently grounded causal evidence; no persecution rate from shares alone.",
+      "source_ids": [
+        "S99C24-08",
+        "S99C24-09",
+        "S99C24-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A21-12",
+      "status": "methodological_review_only",
+      "required_next": "Matched admissions, release, case duration, bail, offense and exposure cohorts; reconcile missing religious classification without imputation.",
+      "source_ids": [
+        "S99C25-01",
+        "S99C25-02",
+        "S99C25-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A21-16",
+      "status": "methodological_review_only",
+      "required_next": "Dated official election results and member-by-member roster with defensible public self-identification and category/date reconciliation; no religion inferred from names.",
+      "source_ids": [
+        "S99C25-04",
+        "S99C25-05",
+        "S99C25-06",
+        "S99C25-07",
+        "S99C25-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A22-10",
+      "status": "methodological_review_only",
+      "required_next": "Original authenticated artifacts, individual case records and adjudicated outcomes; independent boycott implementation or harm measurement if claimed.",
+      "source_ids": [
+        "S99C25-09",
+        "S99C25-10",
+        "S99C25-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-04",
+      "status": "methodological_review_only",
+      "required_next": "Original forest/property inventory, eligibility rules, matched property identifiers and removal outcomes by period and authority; separate hectares and property counts.",
+      "source_ids": [
+        "S99C26-01",
+        "S99C26-02",
+        "S99C26-03",
+        "S99C26-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A23-12",
+      "status": "methodological_review_only",
+      "required_next": "Original media and provenance, independent authentication of object, date, place and caption; motive requires separate evidence.",
+      "source_ids": [
+        "S99C26-05",
+        "S99C26-06",
+        "S99C26-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A24-11",
+      "status": "methodological_review_only",
+      "required_next": "Linked case cohorts with full disposal statuses, observation period and case/person distinctions; no pending inference by subtraction.",
+      "source_ids": [
+        "S99C26-08",
+        "S99C26-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A25-03",
+      "status": "methodological_review_only",
+      "required_next": "Original festival record, original migrant registry with category/date scope and independent scene-level historical verification.",
+      "source_ids": [
+        "S99C27-01",
+        "S99C27-02",
+        "S99C27-03",
+        "S99C27-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-03",
+      "status": "methodological_review_only",
+      "required_next": "Comparable target-category sampling, detection and exposure denominators, independent event review; unobserved categories remain unknown.",
+      "source_ids": [
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-05",
+      "status": "methodological_review_only",
+      "required_next": "Verified event-level speaker/organiser, tenure, exposure, detection and enforcement data and defensible causal design.",
+      "source_ids": [
+        "S99C27-05",
+        "S99C27-06",
+        "S99C27-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-08",
+      "status": "methodological_review_only",
+      "required_next": "Original matched household/person roster, district and NCM reports, NHRC action-taken report and household-level reason evidence; preserve heterogeneous reasons and units.",
+      "source_ids": [
+        "S99C28-01",
+        "S99C28-02",
+        "S99C28-03",
+        "S99C28-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-11",
+      "status": "methodological_review_only",
+      "required_next": "Specific audited transactions, recipients, applicable prohibitions and investigation outcomes; complete applicable product, country and date scope before legal conclusions.",
+      "source_ids": [
+        "S99C28-05",
+        "S99C28-06",
+        "S99C28-07",
+        "S99C28-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A26-14",
+      "status": "methodological_review_only",
+      "required_next": "Common sampling frame, item-level recoding and overlap crosswalk, exposure denominators and platform coverage; do not add publisher outputs.",
+      "source_ids": [
+        "S99C28-09",
+        "S99C28-10",
+        "S99C28-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A27-12",
+      "status": "methodological_review_only",
+      "required_next": "Original census numeric workbooks and reconciled metadata, births/deaths and movement components, separately grounded legal-status measures with period and jurisdiction scope.",
+      "source_ids": [
+        "S99C29-01",
+        "S99C29-02",
+        "S99C29-03",
+        "S99C29-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A28-05",
+      "status": "methodological_review_only",
+      "required_next": "Lawful relevant ownership records and defensible voluntary public self-identification only where needed; distinguish legal, registered and beneficial ownership; no proxy inference or personal identity dataset.",
+      "source_ids": [
+        "S99C29-05",
+        "S99C29-06",
+        "S99C29-07",
+        "S99C29-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A28-06",
+      "status": "methodological_review_only",
+      "required_next": "Matched firm-level shipments, product, fiscal period, volume/value and entity/plant crosswalk; retain inaccessible later registry and prior fiscal-year scope.",
+      "source_ids": [
+        "S99C29-05",
+        "S99C29-06",
+        "S99C29-07",
+        "S99C29-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A28-10",
+      "status": "methodological_review_only",
+      "required_next": "Defined poverty threshold and weighted person-level consumption distribution; original table images and survey documentation; no headcount from means alone.",
+      "source_ids": [
+        "S99C30-01",
+        "S99C30-02",
+        "S99C30-03",
+        "S99C30-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A28-12",
+      "status": "methodological_review_only",
+      "required_next": "Harmonized survey instruments, recall, population, imputation, weights and price base, comparable unit-level distributions; no religion-specific trend inferred.",
+      "source_ids": [
+        "S99C30-01",
+        "S99C30-03",
+        "S99C30-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-08",
+      "status": "methodological_review_only",
+      "required_next": "Case-specific context, authenticated expression and applicable statutory elements, original Rabat appendix and relevant judicial authority; independent legal review, no automated guilt.",
+      "source_ids": [
+        "S99C30-06",
+        "S99C30-07",
+        "S99C30-08",
+        "S99C30-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-09",
+      "status": "methodological_review_only",
+      "required_next": "Harmonized incident units, target definitions, full rosters and event matching; publisher clarification of 25 versus 24 vandalism entries.",
+      "source_ids": [
+        "S99C31-01",
+        "S99C31-02",
+        "S99C31-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-14",
+      "status": "methodological_review_only",
+      "required_next": "Original authenticated media, distinct falsity/context/intent evidence and case-specific statutory elements; shared denial not independent confirmation.",
+      "source_ids": [
+        "S99C31-04",
+        "S99C31-05",
+        "S99C31-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-15",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated High Court order, dated alleged-offence evidence and current trial/appeal docket; distinguish procedural and merits findings.",
+      "source_ids": [
+        "S99C31-07",
+        "S99C31-08",
+        "S99C31-09",
+        "S99C31-10",
+        "S99C31-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A29-16",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated High Court order, original speech, applicable statutory elements and later appeal status; no blanket inference from accusation or quashing.",
+      "source_ids": [
+        "S99C32-01",
+        "S99C32-02",
+        "S99C32-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A32-07",
+      "status": "methodological_review_only",
+      "required_next": "Survey microdata, weighted estimates and independent behavioral measures; account for opportunity, composition and confounders before causal inference.",
+      "source_ids": [
+        "S99C32-04",
+        "S99C32-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A32-11",
+      "status": "methodological_review_only",
+      "required_next": "Original-language manuscript witnesses and authenticated visit records; contextualize each ruler, date and action, no collective attribution.",
+      "source_ids": [
+        "S99C32-06",
+        "S99C32-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A32-21",
+      "status": "methodological_review_only",
+      "required_next": "Original manuscript images, original-language reading and broader contextual series; reconcile catalogue specificity and date/attribution ambiguities.",
+      "source_ids": [
+        "S99C33-01",
+        "S99C33-02",
+        "S99C33-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-02",
+      "status": "methodological_review_only",
+      "required_next": "Evidence linking specific actors to particular conduct and applicable legal findings; distinguish normative rule from verification of attributed atrocities.",
+      "source_ids": [
+        "S99C33-04",
+        "S99C33-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A33-15",
+      "status": "methodological_review_only",
+      "required_next": "Original magistrate inquiry, commission report, cadastral map, deeds, municipal registers and final title orders/current title.",
+      "source_ids": [
+        "S99C33-06",
+        "S99C33-07",
+        "S99C33-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-02",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated applicable citizenship statutes and individual documentary evidence where lawfully relevant; reconcile historic implementation denominators and tribunal-order date wording; no identity proxies.",
+      "source_ids": [
+        "S99C34-01",
+        "S99C34-02",
+        "S99C34-03",
+        "S99C34-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-10",
+      "status": "methodological_review_only",
+      "required_next": "Original authenticated pamphlet and provenance, transaction-level records, recipients, applicable legal elements and adjudicated outcomes; no guilt inferred from allegation.",
+      "source_ids": [
+        "S99C34-05",
+        "S99C34-06",
+        "S99C34-07",
+        "S99C34-08",
+        "S99C34-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A34-11",
+      "status": "methodological_review_only",
+      "required_next": "Original artifact and provenance, individual consent and coercion evidence, independently verified case roster and specific organizational coordination evidence.",
+      "source_ids": [
+        "S99C34-05",
+        "S99C34-06",
+        "S99C34-07",
+        "S99C34-08",
+        "S99C34-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-02",
+      "status": "methodological_review_only",
+      "required_next": "Matched participant units and deduplicated roster, consent and durable outcome evidence, original investigation or court records; do not add persons and households.",
+      "source_ids": [
+        "S99C35-01",
+        "S99C35-02",
+        "S99C35-03",
+        "S99C35-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-04",
+      "status": "methodological_review_only",
+      "required_next": "Original census workbook and harmonized demographic components, independently replicated conditional model and separate evidence of intent if alleged; retain unresolved lead IDs.",
+      "source_ids": [
+        "S99C35-05",
+        "S99C35-06",
+        "S99C35-07",
+        "S99C35-08",
+        "S99C35-09",
+        "S99C35-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-08",
+      "status": "methodological_review_only",
+      "required_next": "Original campaign records, independently verified case-level allegations and consent evidence; attributed organizer estimate is not verified prevalence.",
+      "source_ids": [
+        "S99C35-11",
+        "S99C35-12"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-10",
+      "status": "methodological_review_only",
+      "required_next": "Original lab reports, specimen identifiers, chain of custody, separately verified possession or slaughter evidence and case disposition.",
+      "source_ids": [
+        "S99C36-01",
+        "S99C36-02",
+        "S99C36-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-16",
+      "status": "methodological_review_only",
+      "required_next": "Original speech, survey microdata and weights, reconciled table categories, fertility outcomes and defensible causal design; distinguish respondents from husbands.",
+      "source_ids": [
+        "S99C36-04",
+        "S99C36-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A35-21",
+      "status": "methodological_review_only",
+      "required_next": "Original site-level title, permissions, applicable orders and dated enforcement/comparison evidence; separate temporary use, nuisance, encroachment and ownership.",
+      "source_ids": [
+        "S99C36-06",
+        "S99C36-07",
+        "S99C36-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-11",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated financial and security records, specific conduct and applicable legal elements, complete court docket and final merits findings; separate submissions and interim observations.",
+      "source_ids": [
+        "S99C37-01",
+        "S99C37-02",
+        "S99C37-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-15",
+      "status": "methodological_review_only",
+      "required_next": "Original FIR, authenticated trial order and current appeal/docket status; distinguish individual disposition from other cases and allegations.",
+      "source_ids": [
+        "S99C37-04",
+        "S99C37-05",
+        "S99C37-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-19",
+      "status": "methodological_review_only",
+      "required_next": "Audited transaction records, recipient attribution, applicable legal elements and competent investigation outcomes; distinguish dated export conformity framework from financial findings.",
+      "source_ids": [
+        "S99C37-07",
+        "S99C37-08",
+        "S99C37-09",
+        "S99C37-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-23",
+      "status": "methodological_review_only",
+      "required_next": "Probability-based audience sampling, participant denominators, national sampling frame and separate outcome/causal evidence; local observations remain local.",
+      "source_ids": [
+        "S99C38-01",
+        "S99C38-02",
+        "S99C38-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-24",
+      "status": "methodological_review_only",
+      "required_next": "Representative matched offence cohorts, eligible-population denominators, consistent definitions and legal stages, reporting coverage and defensible causal design; no identity inference from names.",
+      "source_ids": [
+        "S99C38-04",
+        "S99C38-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A36-26",
+      "status": "methodological_review_only",
+      "required_next": "Lawful aggregate measurement with exact query interval/settings, documented sampling and unit definitions, independent replication, deduplication and event linkage; do not acquire prohibited raw social corpus.",
+      "source_ids": [
+        "S99C38-03",
+        "S99C38-04",
+        "S99C38-05",
+        "S99C38-06",
+        "S99C38-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-05",
+      "status": "methodological_review_only",
+      "required_next": "Applicable dated statutes and exemptions, competent determinations and lawfully relevant individual evidence; no family-size or religious proxies, no personal records collected.",
+      "source_ids": [
+        "S99C39-01",
+        "S99C39-02",
+        "S99C39-03",
+        "S99C39-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A37-11",
+      "status": "methodological_review_only",
+      "required_next": "Original parcel-level cadastral, ownership, planning, approval and adjudication records; distinguish demands, permissions, title and removal orders.",
+      "source_ids": [
+        "S99C39-05",
+        "S99C39-06",
+        "S99C39-07",
+        "S99C39-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-03",
+      "status": "methodological_review_only",
+      "required_next": "Independently verified evidence linking specific actors to specific conduct and applicable legal elements; maintain victim justice and avoid extrapolation from selected assistance or protest reports.",
+      "source_ids": [
+        "S99C39-09",
+        "S99C39-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-04",
+      "status": "methodological_review_only",
+      "required_next": "Original police dossier, recordings, case-linked evidence and independent causal design distinguishing film controversy, other triggers and specific acts.",
+      "source_ids": [
+        "S99C40-01",
+        "S99C40-02"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-06",
+      "status": "methodological_review_only",
+      "required_next": "Original FIR, subsequent official orders, sanction decision and complete current docket; distinguish procedural direction, investigation, trial and disposition.",
+      "source_ids": [
+        "S99C40-03",
+        "S99C40-04",
+        "S99C40-05",
+        "S99C40-06"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-13",
+      "status": "methodological_review_only",
+      "required_next": "Underlying return orders and competent nationality/citizenship determinations using relevant lawful evidence, not linguistic proxies; no personal identity records collected.",
+      "source_ids": [
+        "S99C40-07",
+        "S99C40-08",
+        "S99C40-09",
+        "S99C40-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-17",
+      "status": "methodological_review_only",
+      "required_next": "Original census C-01 table, reconcile conflicting enumerated totals, independently validated forecast model and distinct legal-status denominator.",
+      "source_ids": [
+        "S99C41-01",
+        "S99C41-02",
+        "S99C41-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-18",
+      "status": "methodological_review_only",
+      "required_next": "Original recording, competent orders and matched roll-change evidence with lawful privacy protections; distinguish objections, verification, grounds and legal review; historical attribution only.",
+      "source_ids": [
+        "S99C41-04",
+        "S99C41-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-23",
+      "status": "methodological_review_only",
+      "required_next": "Representative statewide sampling and matched transaction cohorts, separately measured outcomes, independent replication and bounded geography/time.",
+      "source_ids": [
+        "S99C41-06",
+        "S99C41-07",
+        "S99C41-08"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A38-24",
+      "status": "methodological_review_only",
+      "required_next": "Original fair resolution, authenticated court order, application and permit registers, deduplicated affected-unit counts and representative matched vendor sample.",
+      "source_ids": [
+        "S99C42-01",
+        "S99C42-02",
+        "S99C42-03",
+        "S99C42-04"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-04",
+      "status": "methodological_review_only",
+      "required_next": "Original inquiry report and dated authenticated transaction evidence, recipients, use, applicable law and competent findings; modern aggregate remittance survey not historical audit.",
+      "source_ids": [
+        "S99C42-05",
+        "S99C42-06",
+        "S99C42-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-09",
+      "status": "methodological_review_only",
+      "required_next": "Original trial and High Court judgments, cited historical reports and subsequent complete appellate docket; distinguish attributed theories, separate proceedings and final findings.",
+      "source_ids": [
+        "S99C42-08",
+        "S99C42-09",
+        "S99C42-10"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-11",
+      "status": "methodological_review_only",
+      "required_next": "Independent case and coordination evidence, with authenticated organizational records where relevant; preserve search-hit measurement and partial-year limits, no incident inference from narrative circulation.",
+      "source_ids": [
+        "S99C43-01",
+        "S99C43-02"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-12",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated original case evidence, chargesheet and complete judicial docket; separate claimed justification, investigative hypothesis and adjudication; no graphic media collection.",
+      "source_ids": [
+        "S99C43-03",
+        "S99C43-04",
+        "S99C43-05"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-16",
+      "status": "methodological_review_only",
+      "required_next": "Competent final inquiry and authenticated lawful record-level evidence; distinguish identity, citizenship and birth-date evidence; no personal identifiers or targeted profiling.",
+      "source_ids": [
+        "S99C43-06",
+        "S99C43-07",
+        "S99C43-08",
+        "S99C43-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-18",
+      "status": "methodological_review_only",
+      "required_next": "Original census tables, harmonized boundaries and demographic components, separately validated migration/legal-status denominator, full affidavits and authenticated court records; distinguish shares from counts.",
+      "source_ids": [
+        "S99C44-01",
+        "S99C44-02",
+        "S99C44-03"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A39-20",
+      "status": "methodological_review_only",
+      "required_next": "Original directions, matched institution-level inspection cohort, reasoned findings and subsequent legal developments; protect minors and avoid identity proxies.",
+      "source_ids": [
+        "S99C44-04",
+        "S99C44-05",
+        "S99C44-06",
+        "S99C44-07"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    },
+    {
+      "answer_id": "A40-04",
+      "status": "methodological_review_only",
+      "required_next": "Authenticated original utterance, speaker, date, place, context, transcript and translation with independent corroboration and permissions; editorial summary not direct quote.",
+      "source_ids": [
+        "S99C44-08",
+        "S99C44-09"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false
+    }
+  ],
+  "limitations": [
+    "Global closure concerns recorded structural coverage only; original overlays verified via previously hash-pinned inventories, not all 44 freshly reopened in this checkpoint. Full inherited master not reread.",
+    "Locator comparison executed using stored URLs in F.1–7 and C.5–9; 530 unknown content hashes; no content equivalence, semantic deduplication or independent corroboration established.",
+    "Historical tests and prior validator corrections inspected, not rerun; no application tests or new external factual verification. All source access limitations and acquisition requirements preserved through referenced registers.",
+    "All 130 canonical evidence requirements, 15 unresolved legacy leads, original social research and independent approval gates remain open. No production implementation, public release or canonical promotion authorized."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "exceptions": [],
+  "next": "CP-095G — controlled consolidation review: design a candidate-only consolidation plan, preserve v9.0 authority and source/claim/version provenance, all acquisition gaps and gates; no canonical promotion, publication or production implementation without explicit authorization and satisfied gates."
+}
