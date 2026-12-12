@@ -898,6 +898,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095F17a_Global_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F17a_Global_Eligibility_Register.json): F.1–5 and F.16a–e reopened; 44/130 unique answer IDs, 232/530 unique source IDs and 15/44 overlays matched across the bounded group, no unresolved exceptions. CP-095A recorded C.44 full prior screening (521 records) recovered; C.43 vs C.42 90 new locator comparisons yielded 0 candidate matches. Historical source access and validation limits retained. Global closure pending. CP-095F.17b — global reconciliation groups F.6–10 and F.16f–j; then F.11–15/F.16k–o and final cross-group set equality. No canonical promotions.
 - All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
 
+## CP-095F.17b bounded global eligibility reconciliation — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F17b_Global_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F17b_Global_Eligibility_Register.json): F.6–10 and F.16f–j reopened; 44 distinct answer IDs, 170 distinct source IDs, 15 overlays, 11 discrepancy keys and 107 historical methodology tests (77 synthetic, 30 source-derived) reconciled; no overlap with F.17a for answer, source, overlay or discrepancy IDs. 11/11 aggregate checks passed; zero unresolved exceptions. Combined unique coverage 88/130 answers, 402/530 sources, 30/44 overlays, 34/44 explicit discrepancies. All 59 partial-secondary and 2 insufficient-evidence queue IDs covered; not resolved. Historical validation and source limitations retained. CP-095F.17c — global reconciliation groups F.11–15 and F.16k–o; then final cross-group exact set equality and gate validation. No canonical promotions.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
