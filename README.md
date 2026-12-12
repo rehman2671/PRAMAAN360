@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-095F.17a bounded global eligibility reconciliation — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F17a_Global_Eligibility_Audit.md) and [register](docs/PRAMAAN360_CP095F17a_Global_Eligibility_Register.json): F.1–5 and F.16a–e reopened; 44/130 unique answer IDs, 232/530 unique source IDs and 15/44 overlays matched across the bounded group, no unresolved exceptions. CP-095A recorded C.44 full prior screening (521 records) recovered; C.43 vs C.42 90 new locator comparisons yielded 0 candidate matches. Historical source access and validation limits retained. Global closure pending. CP-095F.17b — global reconciliation groups F.6–10 and F.16f–j; then F.11–15/F.16k–o and final cross-group set equality. No canonical promotions.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
+
+
 ## CP-095F.16o bounded cross-register eligibility audit — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F16o_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16o_Eligibility_Closure_Register.json): F.15 and C.43–44 reopened; 2/2 overlay hashes matched, 6 methodology-only answers, 18 unique source IDs (18 references), 16 unique lineage pair keys and 6 additional explicit lineage decisions. One measurement clarification retained without resolution, C.43 explicit empty array and 3 prose scope notes preserved. 24 historical methodology tests retained (20 synthetic, 4 source-derived; none rerun). 15/15 aggregate, 20/20 overlay and 72/72 answer checks passed; zero exceptions. C.42–43 residual screening metadata compared, comparisons not rerun; C.43 recorded C.1–41 scope and C.44 deferred status retained. Cumulative carry-forward 130/130 answers, 530/530 sources, 44/44 overlays, 44 explicit discrepancies, 271 historical methodology tests (210 synthetic, 61 source-derived). All bounded groups now covered; global uniqueness and closure still pending. CP-095F.17 — final cross-register eligibility closure: globally reconcile F.1–15 and F.16a–o against canonical queue, 44 original overlay inventories, D.4 and E.10; verify unique IDs, hashes, partitions, lineage, discrepancy coverage, acquisition gaps and unchanged gates; explicitly resolve or retain C.44 residual screening coverage gap before controlled consolidation review. No promotions.

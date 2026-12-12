@@ -1,0 +1,2677 @@
+{
+  "checkpoint": "CP-095F.17a",
+  "date": "2026-12-13",
+  "base_commit": "880e0fc126daf168cb774b0a65fec06134072e7e",
+  "canonical_blob": "68b18c86878d1b39c976be67d8500e39b66f7151",
+  "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+  "lineage_closure_blob": "de5ba10401fa1f777f3c0f72b9da08cd5185a724",
+  "discrepancy_closure_blob": "1b155d176dd337619796ca5d74e86f8cf5af61f2",
+  "status": "bounded_global_reconciliation_completed",
+  "counts": {
+    "eligibility_registers": 5,
+    "closure_registers": 5,
+    "answers": 44,
+    "sources": 232,
+    "overlays": 15,
+    "discrepancies": 23
+  },
+  "pairs": [
+    {
+      "batch": 1,
+      "eligibility_path": "docs/PRAMAAN360_CP095F1_Eligibility_Register.json",
+      "eligibility_blob": "ef6a246c281c6d6f2e1351fd03bd0fc7b340088e",
+      "closure_path": "docs/PRAMAAN360_CP095F16a_Eligibility_Closure_Register.json",
+      "closure_blob": "37fad5450c52539c895eb1ce78e28276ad4eddb7",
+      "checks": {
+        "hashes": true,
+        "eligibility_blob": true,
+        "prior_chain": true,
+        "answers": true,
+        "overlays": true,
+        "rows": true,
+        "gates": true
+      },
+      "overlays": [
+        {
+          "version": "9.9C.1",
+          "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+          "blob": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+          "source_ids": [
+            "S99C1-01",
+            "S99C1-02",
+            "S99C1-03",
+            "S99C1-04",
+            "S99C1-05",
+            "S99C1-06",
+            "S99C1-07",
+            "S99C1-08",
+            "S99C1-09",
+            "S99C1-10",
+            "S99C1-11",
+            "S99C1-12",
+            "S99C1-13",
+            "S99C1-14",
+            "S99C1-15",
+            "S99C1-16"
+          ],
+          "answer_ids": [
+            "A15-08",
+            "A18-09"
+          ],
+          "discrepancy_keys": [
+            "9.9C.1/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.2",
+          "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+          "blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+          "source_ids": [
+            "S99C2-01",
+            "S99C2-02",
+            "S99C2-03",
+            "S99C2-04",
+            "S99C2-05",
+            "S99C2-06",
+            "S99C2-07",
+            "S99C2-08",
+            "S99C2-09",
+            "S99C2-10",
+            "S99C2-11",
+            "S99C2-12",
+            "S99C2-13",
+            "S99C2-14",
+            "S99C2-15",
+            "S99C2-16",
+            "S99C2-17",
+            "S99C2-18"
+          ],
+          "answer_ids": [
+            "A21-15",
+            "A21-17",
+            "A22-04"
+          ],
+          "discrepancy_keys": [
+            "9.9C.2/discrepancies/0",
+            "9.9C.2/discrepancies/1",
+            "9.9C.2/discrepancies/2"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.3",
+          "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+          "blob": "18cb84452b1edd480b67b077202e6bfc6c610798",
+          "source_ids": [
+            "S99C3-01",
+            "S99C3-02",
+            "S99C3-03",
+            "S99C3-04",
+            "S99C3-05",
+            "S99C3-06",
+            "S99C3-07",
+            "S99C3-08",
+            "S99C3-09",
+            "S99C3-10",
+            "S99C3-11",
+            "S99C3-12",
+            "S99C3-13",
+            "S99C3-14",
+            "S99C3-15",
+            "S99C3-16",
+            "S99C3-17",
+            "S99C3-18",
+            "S99C3-19"
+          ],
+          "answer_ids": [
+            "A22-07",
+            "A22-08",
+            "A22-09"
+          ],
+          "discrepancy_keys": [
+            "9.9C.3/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "answer_id": "A15-08",
+          "version": "9.9C.1",
+          "queue_status": "insufficient_evidence",
+          "source_ids": [
+            "S99C1-01",
+            "S99C1-02",
+            "S99C1-03",
+            "S99C1-04",
+            "S99C1-05",
+            "S99C1-06",
+            "S99C1-07"
+          ],
+          "lineage_pair_keys": [
+            "S83-02|S99C1-06"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.1/discrepancies/0"
+          ],
+          "canonical_context_keys": [
+            "v9.0/discrepancy_candidates_since_v80/0",
+            "v9.0/correction_actions_since_v80/1"
+          ],
+          "required_next": "Obtain original 2011/2013 affidavits and annexures, WRIC26941/2013 Oct25 and SLP CC4766/2014 Mar10 original orders, 2021 compliance returns and 2025 border administrative register with action and religion-specific denominators.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A18-09",
+          "version": "9.9C.1",
+          "queue_status": "insufficient_evidence",
+          "source_ids": [
+            "S99C1-08",
+            "S99C1-09",
+            "S99C1-10",
+            "S99C1-11",
+            "S99C1-12",
+            "S99C1-13",
+            "S99C1-14",
+            "S99C1-15",
+            "S99C1-16"
+          ],
+          "lineage_pair_keys": [
+            "S46-01|S99C1-08",
+            "S75-02|S99C1-08",
+            "S18-08|S99C1-16"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancy_candidates_since_v80/0",
+            "v9.0/correction_actions_since_v80/1"
+          ],
+          "required_next": "Obtain 1959 Roerich pp90–94 via accession4260 or lawful digital copy and Persian 1864 pp147–148, independent translation and earliest duration attribution. Retry on new access.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A21-15",
+          "version": "9.9C.2",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C2-01",
+            "S99C2-02",
+            "S99C2-03",
+            "S99C2-04",
+            "S99C2-05",
+            "S99C2-06",
+            "S99C2-07",
+            "S99C2-08",
+            "S99C2-09",
+            "S99C2-10"
+          ],
+          "lineage_pair_keys": [
+            "S21-14|S99C2-05",
+            "S63-04|S99C2-05",
+            "S21-16|S99C2-06",
+            "S63-05|S99C2-06",
+            "S21-13|S99C2-10",
+            "S63-06|S99C2-10",
+            "S99C2-10|S99C25-04",
+            "S99C2-05|S99C25-06"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.2/discrepancies/0",
+            "9.9C.2/discrepancies/1",
+            "9.9C.2/discrepancies/2"
+          ],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A21-17",
+          "version": "9.9C.2",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C2-01",
+            "S99C2-02",
+            "S99C2-03",
+            "S99C2-04",
+            "S99C2-05",
+            "S99C2-06",
+            "S99C2-07",
+            "S99C2-08",
+            "S99C2-09",
+            "S99C2-10"
+          ],
+          "lineage_pair_keys": [
+            "S21-14|S99C2-05",
+            "S63-04|S99C2-05",
+            "S21-16|S99C2-06",
+            "S63-05|S99C2-06",
+            "S21-13|S99C2-10",
+            "S63-06|S99C2-10",
+            "S99C2-10|S99C25-04",
+            "S99C2-05|S99C25-06"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.2/discrepancies/0",
+            "9.9C.2/discrepancies/1",
+            "9.9C.2/discrepancies/2"
+          ],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/14"
+          ],
+          "required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A22-04",
+          "version": "9.9C.2",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C2-11",
+            "S99C2-12",
+            "S99C2-13",
+            "S99C2-14",
+            "S99C2-15",
+            "S99C2-16",
+            "S99C2-17",
+            "S99C2-18"
+          ],
+          "lineage_pair_keys": [
+            "S61-05|S99C2-11",
+            "S61-06|S99C2-12",
+            "S22-08|S99C2-13"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original dated agenda, adopted resolution, meeting minutes or official full text; distinguish premeeting discussion, first-day speeches, final wording and reported issue framing.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A22-07",
+          "version": "9.9C.3",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C3-01",
+            "S99C3-02",
+            "S99C3-03",
+            "S99C3-04",
+            "S99C3-05",
+            "S99C3-06",
+            "S99C3-07",
+            "S99C3-08"
+          ],
+          "lineage_pair_keys": [
+            "S22-09|S99C3-01",
+            "S52-05|S99C3-02",
+            "S99C25-10|S99C3-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.3/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Retry only with lawful original footage/recording, authenticated FIR or non-identifying authoritative clinical clarification, and final case outcome. Resolve 2019/2020 discrepancy using original record; preserve broadcaster response.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A22-08",
+          "version": "9.9C.3",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C3-09",
+            "S99C3-10",
+            "S99C3-11",
+            "S99C3-12",
+            "S99C3-13",
+            "S99C3-14"
+          ],
+          "lineage_pair_keys": [
+            "S22-11|S99C3-09"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire official dated police statements, redacted/authenticated FIR and final court disposition if publicly available; distinguish custody/quarantine from diagnosis or guilt.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A22-09",
+          "version": "9.9C.3",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C3-15",
+            "S99C3-16",
+            "S99C3-17",
+            "S99C3-18",
+            "S99C3-19"
+          ],
+          "lineage_pair_keys": [
+            "S22-12|S99C3-15",
+            "S52-07|S99C3-16"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire accessible original upload metadata and lawful playback/frame-match with reported 2020 clip, verify date and context; no identity inference from appearance, names or captions.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        }
+      ],
+      "retained_validation": {
+        "status": "bounded_structural_review_only",
+        "exceptions": [],
+        "schema_followup": null,
+        "prior_eligibility_validation_failure": null,
+        "first_pass": null,
+        "executed_aggregate_checks": {
+          "canonical_hash": true,
+          "register_identity": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "discrepancy_links": true,
+          "lineage_links": true,
+          "overlay_checks": true,
+          "answer_checks": true,
+          "gates": true
+        },
+        "original_recorded_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "lineage_hash": true,
+          "original_hashes": true,
+          "canonical_gate": true,
+          "eight_unique": true,
+          "expected_overlay_order": true,
+          "all_row_checks": true,
+          "no_promotions": true,
+          "all_canonical_needs_retained": true,
+          "prior_gate_counts": true
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "eligibility_path": "docs/PRAMAAN360_CP095F2_Eligibility_Register.json",
+      "eligibility_blob": "c136288819b8f3e250dcf392dba97e654a6c1732",
+      "closure_path": "docs/PRAMAAN360_CP095F16b_Eligibility_Closure_Register.json",
+      "closure_blob": "bb5ecb07b0cdd7959e513e94dc7423b899573d9f",
+      "checks": {
+        "hashes": true,
+        "eligibility_blob": true,
+        "prior_chain": true,
+        "answers": true,
+        "overlays": true,
+        "rows": true,
+        "gates": true
+      },
+      "overlays": [
+        {
+          "version": "9.9C.4",
+          "path": "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json",
+          "blob": "191c3385a2ed842edc174e3b1d339d14279a7714",
+          "source_ids": [
+            "S99C4-01",
+            "S99C4-02",
+            "S99C4-03",
+            "S99C4-04",
+            "S99C4-05",
+            "S99C4-06",
+            "S99C4-07",
+            "S99C4-08",
+            "S99C4-09",
+            "S99C4-10",
+            "S99C4-11",
+            "S99C4-12",
+            "S99C4-13",
+            "S99C4-14",
+            "S99C4-15",
+            "S99C4-16",
+            "S99C4-17"
+          ],
+          "answer_ids": [
+            "A22-12",
+            "A23-01",
+            "A23-06"
+          ],
+          "discrepancy_keys": [
+            "9.9C.4/discrepancies/0",
+            "9.9C.4/discrepancies/1",
+            "9.9C.4/discrepancies/2"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.5",
+          "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+          "blob": "cf615541c30af57a123486a9efe92f922e373239",
+          "source_ids": [
+            "S99C5-01",
+            "S99C5-02",
+            "S99C5-03",
+            "S99C5-04",
+            "S99C5-05",
+            "S99C5-06",
+            "S99C5-07",
+            "S99C5-08",
+            "S99C5-09",
+            "S99C5-10",
+            "S99C5-11",
+            "S99C5-12",
+            "S99C5-13",
+            "S99C5-14",
+            "S99C5-15",
+            "S99C5-16"
+          ],
+          "answer_ids": [
+            "A23-07",
+            "A23-09",
+            "A23-15"
+          ],
+          "discrepancy_keys": [
+            "9.9C.5/discrepancies/0",
+            "9.9C.5/discrepancies/1"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.6",
+          "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+          "blob": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+          "source_ids": [
+            "S99C6-01",
+            "S99C6-02",
+            "S99C6-03",
+            "S99C6-04",
+            "S99C6-05",
+            "S99C6-06",
+            "S99C6-07",
+            "S99C6-08",
+            "S99C6-09",
+            "S99C6-10",
+            "S99C6-11",
+            "S99C6-12",
+            "S99C6-13",
+            "S99C6-14",
+            "S99C6-15"
+          ],
+          "answer_ids": [
+            "A26-09",
+            "A26-12",
+            "A27-13"
+          ],
+          "discrepancy_keys": [
+            "9.9C.6/discrepancies/0",
+            "9.9C.6/discrepancies/1"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "answer_id": "A22-12",
+          "version": "9.9C.4",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C4-01",
+            "S99C4-02",
+            "S99C4-03",
+            "S99C4-04",
+            "S99C4-05",
+            "S99C4-06"
+          ],
+          "lineage_pair_keys": [
+            "S22-16|S99C4-01",
+            "S68-01|S99C4-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.4/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire 2022 stall allocations/cancellations, committee records, exact 2002 rules and applicable amendments; compare cases and lawful scope with independent legal review.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A23-01",
+          "version": "9.9C.4",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C4-07",
+            "S99C4-08",
+            "S99C4-09",
+            "S99C4-10"
+          ],
+          "lineage_pair_keys": [
+            "S23-02|S99C4-07",
+            "S71-02|S99C4-07"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original July6 briefing, investigation/charge/disposition records, engineering breach assessment and local hydrology; no community blame or causal attribution without evidence.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A23-06",
+          "version": "9.9C.4",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C4-11",
+            "S99C4-12",
+            "S99C4-13",
+            "S99C4-14",
+            "S99C4-15",
+            "S99C4-16",
+            "S99C4-17"
+          ],
+          "lineage_pair_keys": [
+            "S23-09|S99C4-11",
+            "S68-05|S99C4-11"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.4/discrepancies/1",
+            "9.9C.4/discrepancies/2"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire matched shop roster, closure and reopening dates, non-identifying economic data and original administrative orders; link next A23-07 trial only by same underlying event, keep judicial proceeding distinct.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A23-07",
+          "version": "9.9C.5",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C5-01",
+            "S99C5-02",
+            "S99C5-03",
+            "S99C5-04",
+            "S99C5-05",
+            "S99C5-06"
+          ],
+          "lineage_pair_keys": [
+            "S78-06|S99C5-01",
+            "S78-07|S99C5-02"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Obtain redacted certified trial judgment, CNR and appeal docket through authorized court lookup; preserve minor privacy.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A23-09",
+          "version": "9.9C.5",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C5-07",
+            "S99C5-08",
+            "S99C5-09",
+            "S99C5-10",
+            "S99C5-11"
+          ],
+          "lineage_pair_keys": [
+            "S23-14|S99C5-07",
+            "S66-02|S99C5-07"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.5/discrepancies/0",
+            "9.9C.5/discrepancies/1"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Obtain redacted FIR, final report, college disciplinary record, original flag design and authenticated footage through authorized access.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A23-15",
+          "version": "9.9C.5",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C5-12",
+            "S99C5-13",
+            "S99C5-14",
+            "S99C5-15",
+            "S99C5-16"
+          ],
+          "lineage_pair_keys": [
+            "S23-21|S99C5-15",
+            "S69-03|S99C5-15"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Independently compare complete authenticated recording with transcript, establish version and timestamp, review separate factual allegations individually.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A26-09",
+          "version": "9.9C.6",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C6-01",
+            "S99C6-02",
+            "S99C6-03",
+            "S99C6-04",
+            "S99C6-05"
+          ],
+          "lineage_pair_keys": [
+            "S26-06|S99C6-01",
+            "S68-10|S99C6-01",
+            "S78-10|S99C6-01"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C6-05",
+              "target": "S78-09",
+              "decision_id": "L095D3B1-001"
+            }
+          ],
+          "discrepancy_keys": [
+            "9.9C.6/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original dated manifesto and authenticate full launch recording, then trace implementation separately.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A26-12",
+          "version": "9.9C.6",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C6-06",
+            "S99C6-07",
+            "S99C6-08",
+            "S99C6-09",
+            "S99C6-10",
+            "S99C6-11"
+          ],
+          "lineage_pair_keys": [
+            "S26-10|S99C6-06",
+            "S26-11|S99C6-07",
+            "S66-06|S99C6-07"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C6-08",
+              "target": "S34-16",
+              "decision_id": "L095D3B1-002"
+            },
+            {
+              "source": "S99C6-09",
+              "target": "S34-16",
+              "decision_id": "L095D3B1-003"
+            }
+          ],
+          "discrepancy_keys": [
+            "9.9C.6/discrepancies/1"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire certified FIR 888/13, SIT final report, court acceptance order and appeal/revision status; authenticate non-graphic provenance via authorized archival metadata.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A27-13",
+          "version": "9.9C.6",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C6-12",
+            "S99C6-13",
+            "S99C6-14",
+            "S99C6-15"
+          ],
+          "lineage_pair_keys": [
+            "S27-14|S99C6-12",
+            "S63-12|S99C6-12"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C6-13",
+              "target": "S63-12",
+              "decision_id": "L095D3B1-004"
+            }
+          ],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Seek publisher sampling frame/codebook, aggregate category counts and independent recoding under privacy/no-corpus policy; authenticated media provenance and case order/docket.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        }
+      ],
+      "retained_validation": {
+        "status": "bounded_structural_review_passed_after_schema_followup",
+        "exceptions": [
+          {
+            "version": "9.9C.6",
+            "answer_id": "A26-09",
+            "check": "additional_lineage"
+          },
+          {
+            "version": "9.9C.6",
+            "answer_id": "A26-12",
+            "check": "additional_lineage"
+          },
+          {
+            "version": "9.9C.6",
+            "answer_id": "A27-13",
+            "check": "additional_lineage"
+          }
+        ],
+        "schema_followup": {
+          "base_commit": "359cb84e120064811deecb865b2aa1b132dbb1e9",
+          "initial_closure_blob": "3b98a01c83b94037c537a824ba3642bdacc2e2db",
+          "initial_audit_blob": "e231ab6149854a13f8bd7b01641b806867d6ed77",
+          "reason": "F.2 stores source/target/decision_id reference triples rather than full decision objects. Initial whole-object equality comparison was inappropriate for this historical schema.",
+          "executed_checks": [
+            {
+              "answer_id": "A26-09",
+              "references": [
+                {
+                  "reference": {
+                    "source": "S99C6-05",
+                    "target": "S78-09",
+                    "decision_id": "L095D3B1-001"
+                  },
+                  "matched_count": 1,
+                  "classification": "shared_catalogue_lineage",
+                  "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                  "passed": true
+                }
+              ],
+              "passed": true
+            },
+            {
+              "answer_id": "A26-12",
+              "references": [
+                {
+                  "reference": {
+                    "source": "S99C6-08",
+                    "target": "S34-16",
+                    "decision_id": "L095D3B1-002"
+                  },
+                  "matched_count": 1,
+                  "classification": "same_judgment_alternate_host",
+                  "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                  "passed": true
+                },
+                {
+                  "reference": {
+                    "source": "S99C6-09",
+                    "target": "S34-16",
+                    "decision_id": "L095D3B1-003"
+                  },
+                  "matched_count": 1,
+                  "classification": "same_judgment_alternate_host",
+                  "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                  "passed": true
+                }
+              ],
+              "passed": true
+            },
+            {
+              "answer_id": "A27-13",
+              "references": [
+                {
+                  "reference": {
+                    "source": "S99C6-13",
+                    "target": "S63-12",
+                    "decision_id": "L095D3B1-004"
+                  },
+                  "matched_count": 1,
+                  "classification": "attributed_republication",
+                  "decision_register_blob": "3a26beeb760a23ab7d4aea278d54b771f948ee34",
+                  "passed": true
+                }
+              ],
+              "passed": true
+            }
+          ],
+          "all_references_verified": true,
+          "unresolved_structural_exceptions": 0,
+          "initial_failures_preserved": true,
+          "scope": "Only the three failed additional-lineage checks were rechecked; other checks carried from initial audit.",
+          "corrected_aggregate_checks": {
+            "canonical_hash": true,
+            "register_identity": true,
+            "prior_chain": true,
+            "recorded_checks": true,
+            "counts": true,
+            "answer_partition": true,
+            "source_partition": true,
+            "cumulative_no_overlap": true,
+            "discrepancy_links": true,
+            "lineage_links": true,
+            "overlay_checks": true,
+            "answer_checks": true,
+            "gates": true
+          }
+        },
+        "prior_eligibility_validation_failure": null,
+        "first_pass": null,
+        "executed_aggregate_checks": {
+          "canonical_hash": true,
+          "register_identity": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "lineage_links": true,
+          "overlay_checks": true,
+          "answer_checks": false,
+          "gates": true
+        },
+        "original_recorded_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "lineage_hash": true,
+          "prior_hash": true,
+          "original_hashes": true,
+          "canonical_gate": true,
+          "nine_unique": true,
+          "cumulative_unique": true,
+          "prior_partition": true,
+          "expected_overlay_order": true,
+          "all_row_checks": true,
+          "no_promotions": true,
+          "all_canonical_needs_retained": true,
+          "prior_gate_counts": true
+        }
+      }
+    },
+    {
+      "batch": 3,
+      "eligibility_path": "docs/PRAMAAN360_CP095F3_Eligibility_Register.json",
+      "eligibility_blob": "43a52ba6247a5eba7ffc26d56813b606a5bded77",
+      "closure_path": "docs/PRAMAAN360_CP095F16c_Eligibility_Closure_Register.json",
+      "closure_blob": "bf958050ccb43be1e51806c51e86d64855cd4e49",
+      "checks": {
+        "hashes": true,
+        "eligibility_blob": true,
+        "prior_chain": true,
+        "answers": true,
+        "overlays": true,
+        "rows": true,
+        "gates": true
+      },
+      "overlays": [
+        {
+          "version": "9.9C.7",
+          "path": "docs/PRAMAAN360_v9.9c7_Evidence_Strengthening_Register.json",
+          "blob": "8f41efe4dafa17b164a5781269e37af60472bd34",
+          "source_ids": [
+            "S99C7-01",
+            "S99C7-02",
+            "S99C7-03",
+            "S99C7-04",
+            "S99C7-05",
+            "S99C7-06",
+            "S99C7-07",
+            "S99C7-08",
+            "S99C7-09",
+            "S99C7-10",
+            "S99C7-11",
+            "S99C7-12",
+            "S99C7-13",
+            "S99C7-14",
+            "S99C7-15"
+          ],
+          "answer_ids": [
+            "A27-14",
+            "A29-11",
+            "A29-12"
+          ],
+          "discrepancy_keys": [
+            "9.9C.7/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.8",
+          "path": "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json",
+          "blob": "efff61e69b484d18883939171dbb2436db77adb9",
+          "source_ids": [
+            "S99C8-01",
+            "S99C8-02",
+            "S99C8-03",
+            "S99C8-04",
+            "S99C8-05",
+            "S99C8-06",
+            "S99C8-07",
+            "S99C8-08",
+            "S99C8-09",
+            "S99C8-10"
+          ],
+          "answer_ids": [
+            "A33-08",
+            "A33-09",
+            "A33-10"
+          ],
+          "discrepancy_keys": [
+            "9.9C.8/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.9",
+          "path": "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json",
+          "blob": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+          "source_ids": [
+            "S99C9-01",
+            "S99C9-02",
+            "S99C9-03",
+            "S99C9-04",
+            "S99C9-05",
+            "S99C9-06",
+            "S99C9-07",
+            "S99C9-08",
+            "S99C9-09",
+            "S99C9-10",
+            "S99C9-11",
+            "S99C9-12",
+            "S99C9-13"
+          ],
+          "answer_ids": [
+            "A33-11",
+            "A33-12",
+            "A33-14"
+          ],
+          "discrepancy_keys": [],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "answer_id": "A27-14",
+          "version": "9.9C.7",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C7-01",
+            "S99C7-02",
+            "S99C7-03",
+            "S99C7-04",
+            "S99C7-05",
+            "S99C7-06"
+          ],
+          "lineage_pair_keys": [
+            "S27-15|S99C7-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.7/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire readable dated police clarification and authorized non-graphic original metadata; reconcile geographical naming via authoritative local records. Separate actual migration research.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A29-11",
+          "version": "9.9C.7",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C7-07",
+            "S99C7-08",
+            "S99C7-09",
+            "S99C7-10"
+          ],
+          "lineage_pair_keys": [
+            "S29-09|S99C7-07",
+            "S66-10|S99C7-07"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire authenticated non-graphic source metadata and full speech transcript from publisher; verify certified local police/court records and current disposition. Do not infer guilt, identities from image or collective blame.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A29-12",
+          "version": "9.9C.7",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C7-11",
+            "S99C7-12",
+            "S99C7-13",
+            "S99C7-14",
+            "S99C7-15"
+          ],
+          "lineage_pair_keys": [
+            "S29-10|S99C7-11",
+            "S66-11|S99C7-11"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Seek redacted local case and reliable non-graphic archival metadata; no graphic video retrieval or retention; independent review of linkage, not victim identity.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-08",
+          "version": "9.9C.8",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C8-01",
+            "S99C8-02",
+            "S99C8-03",
+            "S99C8-04"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C8-01",
+            "S24-06|S99C8-01",
+            "S33-08|S99C8-01",
+            "S39-04|S99C8-01",
+            "S64-02|S99C8-01",
+            "S72-02|S99C8-01",
+            "S77-07|S99C8-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C8-01",
+            "S99C42-05|S99C8-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Obtain authorized MHA file pages19–43/c, The Hindu 12 Oct1961 exact columns and campus/police records; verify transcription and rumour origin.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-09",
+          "version": "9.9C.8",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C8-01",
+            "S99C8-05",
+            "S99C8-06"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C8-01",
+            "S24-06|S99C8-01",
+            "S33-08|S99C8-01",
+            "S39-04|S99C8-01",
+            "S64-02|S99C8-01",
+            "S72-02|S99C8-01",
+            "S77-07|S99C8-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C8-01",
+            "S99C42-05|S99C8-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Acquire original Badr issue, 1965 ceasefire debate and dated press/police records; separate testimony, opinion and verified cases.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-10",
+          "version": "9.9C.8",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C8-01",
+            "S99C8-07",
+            "S99C8-08",
+            "S99C8-09",
+            "S99C8-10"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C8-01",
+            "S24-06|S99C8-01",
+            "S33-08|S99C8-01",
+            "S39-04|S99C8-01",
+            "S64-02|S99C8-01",
+            "S72-02|S99C8-01",
+            "S77-07|S99C8-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C8-01",
+            "S99C42-05|S99C8-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.8/discrepancies/0"
+          ],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Obtain authorized 1971 Home Department edition and any 1970 version; inspect pp57–58,84–90 and exhibit references; authenticate exact original pamphlets and alleged religious-insult chronology.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-11",
+          "version": "9.9C.9",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C9-01",
+            "S99C9-02",
+            "S99C9-03",
+            "S99C9-04",
+            "S99C9-05",
+            "S99C9-06"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C9-01",
+            "S24-06|S99C9-01",
+            "S33-08|S99C9-01",
+            "S39-04|S99C9-01",
+            "S64-02|S99C9-01",
+            "S72-02|S99C9-01",
+            "S77-07|S99C9-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C9-01",
+            "S99C42-05|S99C9-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Obtain authorized Vol I–III findings and cited original exhibits P58/P117–123/G321–327; compare actual organizer rules and participation evidence.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-12",
+          "version": "9.9C.9",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C9-01",
+            "S99C9-07",
+            "S99C9-08",
+            "S99C9-09"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C9-01",
+            "S24-06|S99C9-01",
+            "S33-08|S99C9-01",
+            "S39-04|S99C9-01",
+            "S64-02|S99C9-01",
+            "S72-02|S99C9-01",
+            "S77-07|S99C9-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C9-01",
+            "S99C42-05|S99C9-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Obtain full original PUCL report (Menon/Banerjee, October 1978) and National Minorities Commission report/1979 first annual report; verify exact claims and administrative response.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A33-14",
+          "version": "9.9C.9",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C9-01",
+            "S99C9-10",
+            "S99C9-11",
+            "S99C9-12",
+            "S99C9-13"
+          ],
+          "lineage_pair_keys": [
+            "S017|S99C9-01",
+            "S24-06|S99C9-01",
+            "S33-08|S99C9-01",
+            "S39-04|S99C9-01",
+            "S64-02|S99C9-01",
+            "S72-02|S99C9-01",
+            "S77-07|S99C9-01",
+            "S99C8-01|S99C9-01",
+            "S99C33-06|S99C9-01",
+            "S99C42-05|S99C9-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [
+            "v9.0/discrepancies/12"
+          ],
+          "required_next": "Acquire original 1982 contemporary reporting and Engineer 1984b pp263–270, exact edition, original speeches and administrative records. Do not infer collective responsibility.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        }
+      ],
+      "retained_validation": {
+        "status": "bounded_structural_review_passed",
+        "exceptions": [],
+        "schema_followup": null,
+        "prior_eligibility_validation_failure": null,
+        "first_pass": null,
+        "executed_aggregate_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "overlay_checks": true,
+          "answer_checks": true,
+          "gates": true
+        },
+        "original_recorded_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "lineage_hash": true,
+          "prior_hash": true,
+          "original_hashes": true,
+          "canonical_gate": true,
+          "nine_unique": true,
+          "cumulative_unique": true,
+          "prior_partition": true,
+          "expected_overlay_order": true,
+          "all_row_checks": true,
+          "no_promotions": true,
+          "all_canonical_needs_retained": true,
+          "prior_gate_counts": true,
+          "explicit_discrepancy_coverage": true
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "eligibility_path": "docs/PRAMAAN360_CP095F4_Eligibility_Register.json",
+      "eligibility_blob": "47a0bb85fb60c26b2107c2f8c7fe6286fc09a227",
+      "closure_path": "docs/PRAMAAN360_CP095F16d_Eligibility_Closure_Register.json",
+      "closure_blob": "da8d3ca32ec87a925afea09cad85e735fb7c449d",
+      "checks": {
+        "hashes": true,
+        "eligibility_blob": true,
+        "prior_chain": true,
+        "answers": true,
+        "overlays": true,
+        "rows": true,
+        "gates": true
+      },
+      "overlays": [
+        {
+          "version": "9.9C.10",
+          "path": "docs/PRAMAAN360_v9.9c10_Evidence_Strengthening_Register.json",
+          "blob": "b1037efbaa565bd6c01e013bf3e2d7d036c6fe4d",
+          "source_ids": [
+            "S99C10-01",
+            "S99C10-02",
+            "S99C10-03",
+            "S99C10-04",
+            "S99C10-05",
+            "S99C10-06",
+            "S99C10-07",
+            "S99C10-08",
+            "S99C10-09",
+            "S99C10-10"
+          ],
+          "answer_ids": [
+            "A34-14",
+            "A34-15",
+            "A34-16"
+          ],
+          "discrepancy_keys": [
+            "9.9C.10/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.11",
+          "path": "docs/PRAMAAN360_v9.9c11_Evidence_Strengthening_Register.json",
+          "blob": "afa837552ebbeb741e675d294b5d16b97070d93a",
+          "source_ids": [
+            "S99C11-01",
+            "S99C11-02",
+            "S99C11-03",
+            "S99C11-04",
+            "S99C11-05",
+            "S99C11-06",
+            "S99C11-07",
+            "S99C11-08",
+            "S99C11-09",
+            "S99C11-10",
+            "S99C11-11",
+            "S99C11-12",
+            "S99C11-13",
+            "S99C11-14",
+            "S99C11-15",
+            "S99C11-16",
+            "S99C11-17",
+            "S99C11-18"
+          ],
+          "answer_ids": [
+            "A35-09",
+            "A35-17",
+            "A35-19"
+          ],
+          "discrepancy_keys": [
+            "9.9C.11/discrepancies/0",
+            "9.9C.11/discrepancies/1"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.12",
+          "path": "docs/PRAMAAN360_v9.9c12_Evidence_Strengthening_Register.json",
+          "blob": "4658975894ef6523bf7798a1e0dd33c4470f3a35",
+          "source_ids": [
+            "S99C12-01",
+            "S99C12-02",
+            "S99C12-03",
+            "S99C12-04",
+            "S99C12-05",
+            "S99C12-06",
+            "S99C12-07",
+            "S99C12-08",
+            "S99C12-09",
+            "S99C12-10",
+            "S99C12-11",
+            "S99C12-12",
+            "S99C12-13",
+            "S99C12-14",
+            "S99C12-15"
+          ],
+          "answer_ids": [
+            "A35-20",
+            "A36-01",
+            "A36-02"
+          ],
+          "discrepancy_keys": [],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "answer_id": "A34-14",
+          "version": "9.9C.10",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C10-01",
+            "S99C10-02",
+            "S99C10-03",
+            "S99C10-04",
+            "S99C10-05",
+            "S99C10-06",
+            "S99C10-07"
+          ],
+          "lineage_pair_keys": [
+            "S34-12|S99C10-01",
+            "S34-13|S99C10-02",
+            "S34-14|S99C10-03"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C10-04",
+              "target": "S34-14",
+              "decision_id": "L095D3B1-005"
+            }
+          ],
+          "discrepancy_keys": [
+            "9.9C.10/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire certified October21 and November13 orders, original interim report, team mandate and coverage; preserve adult agency and avoid storing unnecessary identifiers.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A34-15",
+          "version": "9.9C.10",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C10-02",
+            "S99C10-03",
+            "S99C10-04",
+            "S99C10-06",
+            "S99C10-08",
+            "S99C10-09",
+            "S99C10-10"
+          ],
+          "lineage_pair_keys": [
+            "S34-13|S99C10-02",
+            "S34-14|S99C10-03"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C10-04",
+              "target": "S34-14",
+              "decision_id": "L095D3B1-005"
+            }
+          ],
+          "discrepancy_keys": [
+            "9.9C.10/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Obtain certified case record WPHC158/2009, all interim orders, Dec31 report and subsequent reports, Nov6 2013 disposal order; reconcile filing vs report date and scope. Official route identified but inaccessible directly.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A34-16",
+          "version": "9.9C.10",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C10-02",
+            "S99C10-03",
+            "S99C10-04"
+          ],
+          "lineage_pair_keys": [
+            "S34-13|S99C10-02",
+            "S34-14|S99C10-03"
+          ],
+          "additional_lineage_decisions": [
+            {
+              "source": "S99C10-04",
+              "target": "S34-14",
+              "decision_id": "L095D3B1-005"
+            }
+          ],
+          "discrepancy_keys": [
+            "9.9C.10/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original CID tables and data dictionary; reconcile age/sex unit, missing-person case vs unique person, unresolved cases, ascertainment, conversion consent/coercion coding and selection. No population extrapolation.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A35-09",
+          "version": "9.9C.11",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-01",
+            "S99C11-02",
+            "S99C11-03",
+            "S99C11-04",
+            "S99C11-05",
+            "S99C11-06"
+          ],
+          "lineage_pair_keys": [
+            "S35-09|S99C11-01",
+            "S35-10|S99C11-02",
+            "S99C11-01|S99C36-01",
+            "S99C11-02|S99C36-02"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.11/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original veterinary, Mathura and Lucknow reports, sample identifiers, seizure memo, seal and chain-of-custody/dispatch records; certified orders and distinct case chronology.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A35-17",
+          "version": "9.9C.11",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-07",
+            "S99C11-08",
+            "S99C11-09",
+            "S99C11-10",
+            "S99C11-11",
+            "S99C11-12"
+          ],
+          "lineage_pair_keys": [
+            "S35-19|S99C11-08"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.11/discrepancies/1"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire authorized redacted official clarification, arrest/custody and FIR records, scope and timestamp for counts, and certified court disposition; no minor names.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A35-19",
+          "version": "9.9C.11",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C11-13",
+            "S99C11-14",
+            "S99C11-15",
+            "S99C11-16",
+            "S99C11-17",
+            "S99C11-18"
+          ],
+          "lineage_pair_keys": [
+            "S35-21|S99C11-14"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire official readable statements, redacted FIR 803/18 and 839/18, applicable court orders and case disposition; distinguish death allegation, threat and institutional attribution.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A35-20",
+          "version": "9.9C.12",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-01",
+            "S99C12-02",
+            "S99C12-03",
+            "S99C12-04"
+          ],
+          "lineage_pair_keys": [
+            "S35-22|S99C12-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original non-graphic media metadata, authenticated upload date, local procession records and independent flag comparison.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-01",
+          "version": "9.9C.12",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-05",
+            "S99C12-06",
+            "S99C12-07",
+            "S99C12-08",
+            "S99C12-09"
+          ],
+          "lineage_pair_keys": [
+            "S36-01|S99C12-05"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire certified 2017 nomination/result, dated incident complaint and official disposal; authenticate older clip and original metadata. Verify precise polling date and party name separately.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-02",
+          "version": "9.9C.12",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C12-10",
+            "S99C12-11",
+            "S99C12-12",
+            "S99C12-13",
+            "S99C12-14",
+            "S99C12-15"
+          ],
+          "lineage_pair_keys": [
+            "S36-02|S99C12-10",
+            "S66-13|S99C12-10"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original broadcaster article and upload metadata, correction and redacted police record; independently verify video match only via authorized non-graphic material.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        }
+      ],
+      "retained_validation": {
+        "status": "bounded_structural_review_passed",
+        "exceptions": [],
+        "schema_followup": null,
+        "prior_eligibility_validation_failure": null,
+        "first_pass": null,
+        "executed_aggregate_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "overlay_checks": true,
+          "answer_checks": true,
+          "gates": true
+        },
+        "original_recorded_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "lineage_hash": true,
+          "prior_hash": true,
+          "original_hashes": true,
+          "canonical_gate": true,
+          "nine_unique": true,
+          "cumulative_unique": true,
+          "prior_partition": true,
+          "expected_overlay_order": true,
+          "all_row_checks": true,
+          "no_promotions": true,
+          "all_canonical_needs_retained": true,
+          "prior_gate_counts": true,
+          "explicit_discrepancy_coverage": true
+        }
+      }
+    },
+    {
+      "batch": 5,
+      "eligibility_path": "docs/PRAMAAN360_CP095F5_Eligibility_Register.json",
+      "eligibility_blob": "5d590bd75a0cb4457cfdd154a7f8ddfbd1400d71",
+      "closure_path": "docs/PRAMAAN360_CP095F16e_Eligibility_Closure_Register.json",
+      "closure_blob": "68c8bf2788821f4562b7d278f2b5a74c5940e9a4",
+      "checks": {
+        "hashes": true,
+        "eligibility_blob": true,
+        "prior_chain": true,
+        "answers": true,
+        "overlays": true,
+        "rows": true,
+        "gates": true
+      },
+      "overlays": [
+        {
+          "version": "9.9C.13",
+          "path": "docs/PRAMAAN360_v9.9c13_Evidence_Strengthening_Register.json",
+          "blob": "bc9481d5fbb75acff9fabca5c2c47650af2f6c6d",
+          "source_ids": [
+            "S99C13-01",
+            "S99C13-02",
+            "S99C13-03",
+            "S99C13-04",
+            "S99C13-05",
+            "S99C13-06",
+            "S99C13-07",
+            "S99C13-08",
+            "S99C13-09",
+            "S99C13-10",
+            "S99C13-11",
+            "S99C13-12",
+            "S99C13-13",
+            "S99C13-14",
+            "S99C13-15"
+          ],
+          "answer_ids": [
+            "A36-03",
+            "A36-05",
+            "A36-06"
+          ],
+          "discrepancy_keys": [
+            "9.9C.13/discrepancies/0"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.14",
+          "path": "docs/PRAMAAN360_v9.9c14_Evidence_Strengthening_Register.json",
+          "blob": "45c45dbadf25e60ac193866b5e1623a15dc06318",
+          "source_ids": [
+            "S99C14-01",
+            "S99C14-02",
+            "S99C14-03",
+            "S99C14-04",
+            "S99C14-05",
+            "S99C14-06",
+            "S99C14-07",
+            "S99C14-08",
+            "S99C14-09",
+            "S99C14-10",
+            "S99C14-11",
+            "S99C14-12",
+            "S99C14-13",
+            "S99C14-14",
+            "S99C14-15",
+            "S99C14-16",
+            "S99C14-17",
+            "S99C14-18"
+          ],
+          "answer_ids": [
+            "A36-07",
+            "A36-08",
+            "A36-13"
+          ],
+          "discrepancy_keys": [
+            "9.9C.14/discrepancies/0",
+            "9.9C.14/discrepancies/1"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        },
+        {
+          "version": "9.9C.15",
+          "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+          "blob": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+          "source_ids": [
+            "S99C15-01",
+            "S99C15-02",
+            "S99C15-03",
+            "S99C15-04",
+            "S99C15-05",
+            "S99C15-06",
+            "S99C15-07",
+            "S99C15-08",
+            "S99C15-09",
+            "S99C15-10",
+            "S99C15-11",
+            "S99C15-12",
+            "S99C15-13",
+            "S99C15-14",
+            "S99C15-15",
+            "S99C15-16",
+            "S99C15-17"
+          ],
+          "answer_ids": [
+            "A36-16",
+            "A36-17",
+            "A37-01"
+          ],
+          "discrepancy_keys": [
+            "9.9C.15/discrepancies/0",
+            "9.9C.15/discrepancies/1",
+            "9.9C.15/discrepancies/2"
+          ],
+          "test_ids": [],
+          "checks": {
+            "hash": true,
+            "path": true,
+            "source_count": true,
+            "source_set": true,
+            "answer_set": true,
+            "discrepancy_set": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "answer_id": "A36-03",
+          "version": "9.9C.13",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-01",
+            "S99C13-02",
+            "S99C13-03",
+            "S99C13-04",
+            "S99C13-05",
+            "S99C13-06"
+          ],
+          "lineage_pair_keys": [
+            "S36-04|S99C13-01",
+            "S36-05|S99C13-02"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Authenticated audio/full recording, FIR and amended case record, final disposition; distinguish organizer denial from independent audio verification.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-05",
+          "version": "9.9C.13",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-07",
+            "S99C13-08",
+            "S99C13-09",
+            "S99C13-10"
+          ],
+          "lineage_pair_keys": [
+            "S59-04|S99C13-07",
+            "S36-07|S99C13-08",
+            "S59-03|S99C13-09"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire redacted station log, receipt/return record and authenticated CCTV; no identity inference or clinical claim.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-06",
+          "version": "9.9C.13",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C13-11",
+            "S99C13-12",
+            "S99C13-13",
+            "S99C13-14",
+            "S99C13-15"
+          ],
+          "lineage_pair_keys": [
+            "S36-08|S99C13-11"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.13/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Redacted Naupada FIR and disposal, authenticated earlier video metadata, reconcile event date and independently verify provenance without retaining raw video.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-07",
+          "version": "9.9C.14",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-01",
+            "S99C14-02",
+            "S99C14-03",
+            "S99C14-04"
+          ],
+          "lineage_pair_keys": [
+            "S36-09|S99C14-01"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original police statement/drill log and authorized non-graphic recording metadata; scope to selected clip.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-08",
+          "version": "9.9C.14",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-05",
+            "S99C14-06",
+            "S99C14-07",
+            "S99C14-08",
+            "S99C14-09",
+            "S99C14-10",
+            "S99C14-11"
+          ],
+          "lineage_pair_keys": [
+            "S36-10|S99C14-05",
+            "S36-11|S99C14-08",
+            "S59-05|S99C14-10"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Authenticate 2018 and 2017 uploads, full April11 broadcast and translation/context; no medical inference without epidemiological evidence.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-13",
+          "version": "9.9C.14",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C14-12",
+            "S99C14-13",
+            "S99C14-14",
+            "S99C14-15",
+            "S99C14-16",
+            "S99C14-17",
+            "S99C14-18"
+          ],
+          "lineage_pair_keys": [
+            "S36-34|S99C14-12",
+            "S66-14|S99C14-12"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.14/discrepancies/0",
+            "9.9C.14/discrepancies/1"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire original DHPP press release, redacted forensic and judicial records, reconcile case identifiers, dates and non-graphic provenance via authorized independent reviewer; do not obtain/retain graphic video.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-16",
+          "version": "9.9C.15",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-01",
+            "S99C15-02",
+            "S99C15-03",
+            "S99C15-04",
+            "S99C15-05",
+            "S99C15-06"
+          ],
+          "lineage_pair_keys": [
+            "S36-22|S99C15-01",
+            "S71-03|S99C15-01",
+            "S78-08|S99C15-02",
+            "S99C15-01|S99C37-05"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.15/discrepancies/0"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire certified April16 order, linked FIR/CNR and current appeal docket; distinguish evidence admissibility, evidentiary weight and offence ingredients.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A36-17",
+          "version": "9.9C.15",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-07",
+            "S99C15-08",
+            "S99C15-09",
+            "S99C15-10"
+          ],
+          "lineage_pair_keys": [],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [
+            "9.9C.15/discrepancies/1",
+            "9.9C.15/discrepancies/2"
+          ],
+          "canonical_context_keys": [],
+          "required_next": "Acquire official court copies, FIR265 and full docket (BA2038/2021 CNR HRGR01-008625-2021), July19 order and final trial/appeal outcome. Do not reuse earlier juvenile case details.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        },
+        {
+          "answer_id": "A37-01",
+          "version": "9.9C.15",
+          "queue_status": "partial_secondary_support",
+          "source_ids": [
+            "S99C15-11",
+            "S99C15-12",
+            "S99C15-13",
+            "S99C15-14",
+            "S99C15-15",
+            "S99C15-16",
+            "S99C15-17"
+          ],
+          "lineage_pair_keys": [
+            "S99C15-15|S99C17-11"
+          ],
+          "additional_lineage_decisions": [],
+          "discrepancy_keys": [],
+          "canonical_context_keys": [],
+          "required_next": "Authenticate complete recording and transcript alignment, retrieve April25 and May22 official letters and complaint dispositions; cross-reference existing manifesto and population claim records before any new canonical answer.",
+          "checks": {
+            "queue": true,
+            "source_coverage": true,
+            "overlay_identity": true,
+            "lineage": true,
+            "additional_lineage": true,
+            "discrepancy": true,
+            "canonical_context": true,
+            "gates": true,
+            "acquisition": true,
+            "prior_checks": true
+          }
+        }
+      ],
+      "retained_validation": {
+        "status": "bounded_structural_review_passed",
+        "exceptions": [],
+        "schema_followup": null,
+        "prior_eligibility_validation_failure": null,
+        "first_pass": null,
+        "executed_aggregate_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "prior_chain": true,
+          "recorded_checks": true,
+          "counts": true,
+          "answer_partition": true,
+          "source_partition": true,
+          "cumulative_no_overlap": true,
+          "discrepancy_links": true,
+          "overlay_checks": true,
+          "answer_checks": true,
+          "gates": true
+        },
+        "original_recorded_checks": {
+          "canonical_hash": true,
+          "closure_hash": true,
+          "lineage_hash": true,
+          "prior_hash": true,
+          "original_hashes": true,
+          "canonical_gate": true,
+          "nine_unique": true,
+          "cumulative_unique": true,
+          "prior_partition": true,
+          "expected_overlay_order": true,
+          "all_row_checks": true,
+          "no_promotions": true,
+          "all_canonical_needs_retained": true,
+          "prior_gate_counts": true,
+          "explicit_discrepancy_coverage": true
+        }
+      }
+    }
+  ],
+  "executed_aggregate_checks": {
+    "canonical_hash": true,
+    "unique_answers": true,
+    "unique_sources": true,
+    "unique_overlays": true,
+    "canonical_queue_subset": true,
+    "no_canonical_source_collision": true,
+    "counts": true,
+    "residual_checks": true
+  },
+  "residual_locator_reconciliation": {
+    "scope": "C.43 vs C.42 newly compared using CP-095C.9 source-locator inventory; C.44 full earlier coverage recovered from CP-095A, not rerun against all 521",
+    "c43_c42": {
+      "targets": 9,
+      "prior": 10,
+      "comparisons": 90,
+      "matches": []
+    },
+    "c44_prior_recorded": {
+      "targets": 9,
+      "compared_c1_c42": 512,
+      "compared_c43": 9,
+      "all_prior": 521,
+      "normalization": "trim; remove scheme, leading www, fragment, one terminal slash; lowercase entire remainder; query retained (case folded)",
+      "matches": [
+        {
+          "target": "S99C44-01",
+          "prior": "S99C21-01",
+          "exact": true,
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+        }
+      ]
+    },
+    "c44_c42_c43_spotcheck": {
+      "comparisons": 171,
+      "matches": []
+    },
+    "inventory_blob": "ad8a1b0a31307edb866583de1f73aea6452dcf8e",
+    "source_integrity_blob": "890935746b3f83fc46ba3dd65d8cd465823f22ac",
+    "checks": {
+      "inventory_hash": true,
+      "source_integrity_pins": true,
+      "c43_c42_counts": true,
+      "c44_recorded_scope": true,
+      "c44_spotcheck_counts": true
+    }
+  },
+  "exceptions": [],
+  "limitations": [
+    "Global closure not complete; F.6–15 and F.16f–o not reopened in this batch. Original overlays are referenced through prior hash-pinned inventories, not freshly reopened. Historical checks not rerun.",
+    "C.43 vs C.42 URL comparison uses prior recorded locator strings, not live source contents. CP-095A recorded full C.44 comparison recovered, not rerun globally. URL candidates are not content identity or independent corroboration.",
+    "Canonical master authority inspected; entire inherited text not reread. No new factual verification, independent approval or application tests."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "next": "CP-095F.17b — global reconciliation groups F.6–10 and F.16f–j; then F.11–15/F.16k–o and final cross-group set equality. No canonical promotions."
+}
