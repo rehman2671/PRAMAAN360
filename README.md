@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-095G.1e bounded candidate projection — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1e_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1e_Candidate_Projection.json): C.25–30, 18 answer routes, 56 candidate source IDs, 93/93 structural checks passed (78 overlay and 15 aggregate). All six original discrepancy fields absent, not empty; 18 original next fields absent, acquisition requirements retained separately from pinned plan routes. 73 historical methodology tests preserved, not rerun (107 cumulative). No cross-batch answer/source ID overlap. Cumulative 30/44 overlays, 88/130 answer routes, 402/530 candidate source IDs, 34/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1f — project C.31–36 using the revisits schema; global G.1 closure and G.2–4 remain pending.
+- All acquisition, independent review, original social research and release gates retained.
+
+
 ## CP-095G.1d bounded candidate projection — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G1d_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1d_Candidate_Projection.json): C.19–24, 17 answer routes, 64 candidate source IDs, 3 explicit discrepancies, 93/93 structural checks passed (78 overlay and 15 aggregate). Original answers/revisits schema and pointers retained; C.21 open_discrepancies explicitly empty, C.22–24 discrepancy fields absent. Nine methodology-only original next fields absent; acquisition requirements retained separately from pinned plan routes. 34 historical methodology tests preserved, not rerun. No cross-batch answer/source ID overlap. Cumulative 24/44 overlays, 70/130 answer routes, 346/530 candidate source IDs, 34/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1e — project C.25–30 using the revisits schema; global G.1 closure and G.2–4 remain pending.
