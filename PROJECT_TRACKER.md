@@ -928,6 +928,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095G1b_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1b_Candidate_Projection.json): C.7–12, 18 answer routes, 81 candidate source IDs, 5 explicit discrepancies, 93/93 structural checks passed (78 overlay and 15 aggregate). Original objects and metadata retained with pinned pointers; C.9/C.12 explicit empty discrepancy arrays preserved. No cross-batch answer/source ID overlap. Cumulative 12/44 overlays, 35/130 answer routes, 182/530 candidate source IDs, 17/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1c — project C.13–18 using the answers/promote_to_canonical schema; global G.1 closure and G.2–4 remain pending.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-095G.1c bounded candidate projection — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1c_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1c_Candidate_Projection.json): C.13–18, 18 answer routes, 100 candidate source IDs, 14 explicit discrepancies, 93/93 structural checks passed (78 overlay and 15 aggregate). Original answers/previous_status/promote_to_canonical/count_as_incident schema, original answer path/blob and review event pointers retained; derived findings container is navigation only. Historical PDF screenshot attempts and C.18 residual screening metadata retained, not rerun. No cross-batch answer/source ID overlap. Cumulative 18/44 overlays, 53/130 answer routes, 282/530 candidate source IDs, 31/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1d — project C.19–24 across the answers/revisits schema boundary; global G.1 closure and G.2–4 remain pending.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
