@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-095F.16n bounded cross-register eligibility audit — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095F16n_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16n_Eligibility_Closure_Register.json): F.14 and C.40–42 reopened; 3/3 overlay hashes matched, 9 methodology-only answers, 28 unique source IDs (28 references), 33 unique lineage pair keys and 17 additional explicit lineage decisions. Two existing explicit discrepancy entries retained without resolution, C.42 explicit empty array and 3 prose scope notes preserved. 36 historical methodology tests retained (29 synthetic, 7 source-derived; none rerun). 15/15 aggregate, 30/30 overlay and 108/108 answer checks passed; zero exceptions. C.39–41 residual screening metadata compared, comparisons not rerun; C.42 original deferred status retained. Cumulative carry-forward 124/130 answers, 512/530 sources, 42/44 overlays, 43 explicit discrepancies, 247 historical methodology tests (190 synthetic, 57 source-derived). CP-095F.16o — C.43–44 and F.15 bounded cross-register review; full closure pending.
+- All 130 canonical needs, 15 unresolved legacy leads and original gates retained. No evidence promotion or independent approval.
+
+
 ## CP-095F.16m bounded cross-register eligibility audit — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095F16m_Eligibility_Closure_Audit.md) and [register](docs/PRAMAAN360_CP095F16m_Eligibility_Closure_Register.json): F.13 and C.37–39 reopened; 3/3 overlay hashes matched, 9 methodology-only answers, 27 unique source IDs (30 references), 28 unique lineage pair keys and 10 additional explicit lineage decisions. No explicit discrepancy entries added; C.37 absent field distinguished from C.38–39 empty arrays. 3 prose scope notes retained. 33 historical methodology tests retained (30 synthetic, 3 source-derived; none rerun). 15/15 aggregate, 30/30 overlay and 108/108 answer checks passed; zero exceptions. C.36–38 residual screening metadata compared, comparisons not rerun; C.39 original deferred status retained. Cumulative carry-forward 115/130 answers, 484/530 sources, 39/44 overlays, 41 explicit discrepancies, 211 historical methodology tests (161 synthetic, 50 source-derived). CP-095F.16n — C.40–42 and F.14 bounded cross-register review; full closure pending.
