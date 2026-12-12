@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-095G.1a bounded candidate projection — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1a_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1a_Candidate_Projection.json): C.1–6, 17/130 answer routes, 101/530 candidate source IDs, 12 explicit discrepancies, 87/87 structural checks passed (78 overlay and 9 aggregate). Reconstructed from pinned inputs following unconfirmed prior persistence; original objects and metadata retained with pinned pointers. No canonical change, factual re-verification or historical test rerun. CP-095G.1b — project C.7–12 using the same lossless candidate-only contract; global G.1 closure and G.2–4 remain pending.
+- All acquisition, independent review, original social research and release gates retained.
+
+
 ## CP-095G controlled consolidation review — 13 December 2026
 
 - [Plan](docs/PRAMAAN360_CP095G_Controlled_Consolidation_Plan.md) and [routing register](docs/PRAMAAN360_CP095G_Controlled_Consolidation_Plan_Register.json): candidate-only consolidation plan and 130 answer routes / 44 original-overlay manifest entries, 530 candidate source IDs checked against canonical and CP-095A/B/D/E/F inventories. 17/17 plan consistency checks passed. v9.0 remains authoritative (411 answers, 718 sources, 455 review events); all 411 independent reviews pending, 59 legacy missing publication flags deny by default. Four proposed stages and ten proposed unexecuted tests; no projection or application built. All acquisition and release gates retained. CP-095G.1 — build the internal candidate-only projection in bounded original-overlay groups, starting C.1–6; preserve original schema, scope, provenance and missing fields; no canonical change, approval, implementation or publication.
