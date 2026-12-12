@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-095G.1g bounded candidate projection — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1g_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1g_Candidate_Projection.json): C.37–42, 18 answer routes, 55 candidate source IDs, 2 explicit discrepancy candidates, 93/93 structural checks passed (78 overlay and 15 aggregate). C.37 discrepancy field absent; C.38/39/42 explicitly empty arrays retained; C.40/41 entries retained. All 18 original next fields absent; acquisition requirements retained separately from pinned plan routes. Three C.38 shared sources preserve both answer attributions. 69 historical methodology tests preserved, not rerun (247 cumulative). No cross-batch answer/source ID overlap. Cumulative 42/44 overlays, 124/130 answer routes, 512/530 candidate source IDs, 43/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1h — project C.43–44 using the revisits schema; global G.1 closure and G.2–4 remain pending.
+- All acquisition, independent review, original social research and release gates retained.
+
+
 ## CP-095G.1f bounded candidate projection — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G1f_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1f_Candidate_Projection.json): C.31–36, 18 answer routes, 55 candidate source IDs, 7 explicit discrepancy candidates, 93/93 structural checks passed (78 overlay and 15 aggregate). C.32/C.35 discrepancy fields absent; C.31/33/34/36 discrepancy_candidates retained. All 18 original next fields absent; acquisition requirements retained separately from pinned plan routes. Five C.34 shared sources preserve both answer attributions. 71 historical methodology tests preserved, not rerun (178 cumulative). No cross-batch answer/source ID overlap. Cumulative 36/44 overlays, 106/130 answer routes, 457/530 candidate source IDs, 41/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1g — project C.37–42 using the revisits schema; global G.1 closure and G.2–4 remain pending.
