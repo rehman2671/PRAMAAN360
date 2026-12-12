@@ -923,6 +923,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095G1a_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1a_Candidate_Projection.json): C.1–6, 17/130 answer routes, 101/530 candidate source IDs, 12 explicit discrepancies, 87/87 structural checks passed (78 overlay and 9 aggregate). Reconstructed from pinned inputs following unconfirmed prior persistence; original objects and metadata retained with pinned pointers. No canonical change, factual re-verification or historical test rerun. CP-095G.1b — project C.7–12 using the same lossless candidate-only contract; global G.1 closure and G.2–4 remain pending.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-095G.1b bounded candidate projection — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1b_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1b_Candidate_Projection.json): C.7–12, 18 answer routes, 81 candidate source IDs, 5 explicit discrepancies, 93/93 structural checks passed (78 overlay and 15 aggregate). Original objects and metadata retained with pinned pointers; C.9/C.12 explicit empty discrepancy arrays preserved. No cross-batch answer/source ID overlap. Cumulative 12/44 overlays, 35/130 answer routes, 182/530 candidate source IDs, 17/44 explicit discrepancies. No canonical change, factual re-verification or historical test rerun. CP-095G.1c — project C.13–18 using the answers/promote_to_canonical schema; global G.1 closure and G.2–4 remain pending.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
