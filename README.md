@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.5 demolition, flag and UAPA methodology — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.md) and [register](docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json): 11 source observations; four HTML rechecks, four official PDF text reads, one successful and four failed page-image checks, three direct/linked failures. Official MHA alternate locator visually verifies all nine UAPA rows; no matched cohort. Forest survey and removals not matched; October headline/body caveat retained, AFP original media still unavailable. 18/18 isolated checks passed (14 reconstructed historical, four new). CP-096C.6 — bounded P3 methodology and source acquisition for A25-03, A26-03, A26-05 in canonical order. 15/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.4 prison, representation and boycott methodology — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.md) and [register](docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json): 12 source observations, two PDF text reads and two failed page-image checks, five HTML bodies, three direct-open failures and two limited/indexed leads. NCRB missingness reconciled arithmetically; C63-01 remains unresolved; linked media and distinct procedural scopes retained. 17/17 isolated checks passed (12 reconstructed historical, five new); no empirical promotion. CP-096C.5 — bounded P3 methodology and source acquisition for A23-04, A23-12, A24-11 in canonical order. 12/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
