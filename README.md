@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.19 causation, procedure and nationality methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.md) and [register](docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json): 14 locator observations; three HTML bodies, three PDF texts, eight failed opens (five indexed), two successful and one failed page-image checks. D99C40-01 first publication date confirmed; Supreme Court 16 May scheduling order and MHA USQ4371 Census language annexure acquired. Later sanction status not verified; original HC and Census PDFs unavailable. 18/18 isolated checks passed (12 reconstructed historical, six new; 14 synthetic and four source arithmetic/metadata/chronology). CP-096C.20 — bounded P3 methodology and source acquisition for A38-17, A38-18, A38-23 in canonical order. 57/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.18 immigration, property and responsibility methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.md) and [register](docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json): 13 locator observations; five HTML bodies, two official PDF texts, four successful page images, six failed direct opens (three indexed). Section16 specific burden-of-proof scope visually checked; 2025 commencement distinguished from 2024 rhetoric; Tigra demands and administrative services not parcel adjudication. 17/17 isolated checks passed (11 reconstructed historical, six new; 16 synthetic, one chronological). CP-096C.19 — bounded P3 methodology and source acquisition for A38-04, A38-06, A38-13 in canonical order. 54/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
