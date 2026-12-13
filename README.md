@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.14 judicial and election record acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.json): nine observations, three PDF extracted texts, two HTML bodies, one indexed recheck and three direct-open failures; three PDF page-image failures. Earlier Haridwar bail docket lead, Pataudi order recheck and official 16 Nov2024 ECI letter referencing April25/May22 notice/advisory number recovered. C99C15-01/02/03 retained; no target certified judgment/FIR/appeal, complete recording or original ECI letters acquired. Three statuses unchanged. 16/16 metadata checks passed. CP-096B.15 — bounded P2 acquisition for A37-10, A37-12, A37-13 in canonical order. Retain all 42 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.13 broadcast and provenance acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json): nine observations, six HTML bodies and NBSA annual-report extracted text (Common Order 96, 16 Jun2021; two page-image failures). Additional police/community interviews, Brazilian official access routes, one failed court portal open. NBSA censure and removal direction documented at regulatory scope; D01 upload-date discrepancy open; C99C14-01/02 retained. No original media, standalone order, drill log or Brazilian target case records. Three statuses unchanged. 17/17 metadata checks passed. CP-096B.14 — bounded P2 acquisition for A36-16, A36-17, A37-01 in canonical order. Retain all 39 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator; reconcile NBSA institutional record before any promotion.
