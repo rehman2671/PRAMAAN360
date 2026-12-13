@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.13 citizenship, funding and pamphlet methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.md) and [register](docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json): ten locator observations; four HTML bodies, two PDF texts, two relevant successful page images and one adjacent unrelated image, one failed screenshot and four failed direct opens (one indexed). Section6A scope and HRW translation lineage rechecked; D99C34-01/02 retained, registration-count difference CP096C13-D01 open. 17/17 isolated checks passed (11 reconstructed historical, six new; 14 synthetic and three arithmetic). CP-096C.14 — bounded P3 methodology and source acquisition for A35-02, A35-04, A35-08 in canonical order. 39/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.12 historical relations, responsibility and title methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.md) and [register](docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json): 11 locator observations; seven HTML bodies, two PDF texts, two failed direct opens and three failed screenshots. Related Geniza T-S28.11 catalogue dated1202 acquired; 1198/1199 ambiguity retained. Gandhi reproductions rechecked; alternate court-hosted 1999 order text and same-work reproduction recovered, no title adjudication. 16/16 isolated checks passed (11 reconstructed historical, five new). CP-096C.13 — bounded P3 methodology and source acquisition for A34-02, A34-10, A34-11 in canonical order. 36/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
