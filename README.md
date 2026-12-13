@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097A.5 acquisition inventory and coverage — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097A5_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A5_Acquisition_Inventory_Coverage.json): 8 additional CP-096 registers (C.9–16), 24 rows, 24 unique IDs, 95 source-array entries; 0 extra IDs, 12 status mismatches, 0 phase mismatches, 12 gate exceptions, 0 release exceptions, 0 overlap with prior groups. Cumulative 39/46 registers, 109/130 IDs, 113 rows, 418 source-array entries. Batch exceptions remain; no empirical validation or promotion. CP-097A.6 — investigate current inventory exceptions before extending C coverage. No automatic promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097A.4 acquisition inventory and coverage — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097A4_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A4_Acquisition_Inventory_Coverage.json): 8 additional CP-096 registers (C.1–8), 24 rows, 24 unique IDs, 76 source-array entries; 0 extra IDs, 0 status mismatches, 0 phase mismatches, 0 gate exceptions, 0 release exceptions, 0 overlap with prior groups. Cumulative 31/46 registers, 85/130 IDs, 89 rows, 323 source-array entries. Batch clean; no empirical validation or promotion. CP-097A.5 — inventory CP-096C.9–16 (linked positions 32–39); reconcile against canonical v9.0 and preceding inventories, then C.17–23. Cross-overlay source, test and discrepancy reconciliation remains pending. No automatic promotion.
