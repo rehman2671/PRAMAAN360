@@ -1229,6 +1229,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.md) and [register](docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json): nine locator observations, three HTML bodies, two PDF texts, four indexed body failures, two failed screenshots. 8 Aug HC counsel attribution and 8 Nov SC notice/interim direction distinguished; 452 versus approximately 454 reported madrasas (CP096C23-D01 open); editorial provenance rechecked. 15/15 isolated checks passed (10 reconstructed historical, five new; M44-11/12 deferred). Scheduled P3 bounded coverage reported 69/69; all 69 methodology-only, 59 P2 and both P1 remain open, six requests unsubmitted and P0 blocked. Proposed CP-097A: reconcile CP-096A/B/C bounded acquisition registers against the 130 canonical open IDs, exact blob pins, duplicate/lineage candidates, discrepancies, actual test scope and unresolved gaps; no automatic promotion. Reopen acquisition only on material new lawful access or exact target locator. P0 remains blocked on original list and lawful access.
 - All acquisition, independent review, original social research and release gates retained.
 
+
+## CP-097A.1 acquisition inventory and coverage — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097A1_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A1_Acquisition_Inventory_Coverage.json): 8/46 linked CP-096 registers inventoried at pinned HEAD (A.1–3, B.1–5); 21 answer rows, 17/130 unique IDs, 80 source-array entries; 0 extra, 0 status mismatches, 0 phase mismatches, 0 answer gate flag exceptions, 0 release exceptions. No empirical validation or canonical promotion. Full inventory split after tool-call limit. CP-097A.2 — inventory CP-096B.6–13 (linked register positions 9–16), reconcile against v9.0 and CP-097A.1; continue remaining B/C groups, then cross-overlay source, test and discrepancy reconciliation. No automatic promotion.
+- All 130 needs and gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
