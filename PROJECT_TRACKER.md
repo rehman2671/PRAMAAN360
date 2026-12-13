@@ -1053,6 +1053,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.md) and [register](docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json): ten observations; NCM holding for Madon Vol I Parts I–III, official 1 Dec1978 and 12 Jul1979 Rajya Sabha extracted texts, 1991 second-edition passages and 1984 edition locator. Three distinct PDF page-image checks failed. No target original inquiry/PUCL/commission reports, exact 1984 pages or original exhibits acquired. Edition notes CP096B8-D01/02 open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.9 — bounded P2 acquisition for A34-14, A34-15, A34-16 in canonical order. Retain all 24 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Seek certified CID and court records, distinguish missing-person samples from population prevalence and protect adult agency.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-096B.9 CID and judicial record acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json): nine access observations, three indexed direct-open failures, official party-name CAPTCHA form and copy-procedure text, two failed PDF page-image checks. Same-author LiveLaw body and prior secondary figures reconciled arithmetically; no original reports, certified order or dataset acquired. All three statuses unchanged; prior discrepancy retained. 15/15 metadata/arithmetic checks passed. CP-096B.10 — bounded P2 acquisition for A35-09, A35-17, A35-19 in canonical order. Retain all 27 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A34-14/15/16 only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
