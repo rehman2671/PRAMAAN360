@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.18 immigration, property and responsibility methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.md) and [register](docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json): 13 locator observations; five HTML bodies, two official PDF texts, four successful page images, six failed direct opens (three indexed). Section16 specific burden-of-proof scope visually checked; 2025 commencement distinguished from 2024 rhetoric; Tigra demands and administrative services not parcel adjudication. 17/17 isolated checks passed (11 reconstructed historical, six new; 16 synthetic, one chronological). CP-096C.19 — bounded P3 methodology and source acquisition for A38-04, A38-06, A38-13 in canonical order. 54/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.17 audience, crime and digital units methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.md) and [register](docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json): nine locator observations; eight HTML bodies and one failed archive locator. Theatre observations and police precautions kept distinct; CrowdTangle approximate/lower-bound figures rechecked, historical codebook accrual-window caveat and two linked older fact-checks recorded. No raw query, incident roster or national survey acquired. 17/17 isolated checks passed (11 reconstructed historical, six new; 15 synthetic, two qualifier/chronology). CP-096C.18 — bounded P3 methodology and source acquisition for A37-05, A37-11, A38-03 in canonical order. 51/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
