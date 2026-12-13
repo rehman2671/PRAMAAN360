@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.5 manifesto, case and AI acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.md) and [register](docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json): nine observations, two official PDF extracted texts and two failed page-image checks, four direct-access failures. General 2017 white-paper release, reported SIT submission/acceptance chronology, official WP(C)24/2022 cause-list locator and separate December2025 study indexed. No original manifesto, certified case disposition, exact application order or independent recoding. C99C6-01/02 and new CP096B5-D01 remain open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.6 — bounded P2 acquisition for A27-14, A29-11, A29-12 in canonical order. Retain all 15 prior P2 gaps, both P1 blockers, six unsubmitted requests and P0. Non-graphic provenance only; protect minors.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.4 trial, flag and speech acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.md) and [register](docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json): ten access observations, five substantive HTML body reads, three direct-open failures and one video footer-only access. E-True Copy procedure, Perambra reported exhibit submission, national flag reference and alternate speech recording locator documented; no target judgment, appeal, physical exhibit, FIR or playback alignment. C99C5-01/02 and event-date ambiguity retained. All three remain partial_secondary_support. 14/14 metadata checks passed. CP-096B.5 — bounded P2 acquisition for A26-09, A26-12, A27-13 in canonical queue order; retain all 12 prior P2 gaps, both P1 blockers, six unsubmitted requests and P0.
