@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.12 misinformation and police provenance acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json): 12 observations, four HTML bodies, eight direct-open failures. BOOM Hindi officer account and TOI contemporaneous text reviewed; Maharashtra official FIR form accessible, Indore route indexed only. C99C13-01 retained, CP096B12-D01 currency-return chronology open. No original audio, CCTV, station log, receipt, FIR or final order acquired; three statuses unchanged. 17/17 metadata checks passed. CP-096B.13 — bounded P2 acquisition for A36-07, A36-08, A36-13 in canonical order. Retain all 36 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.11 video and election provenance acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json): 14 observations, six HTML bodies, eight observation-level direct-open failures. Official Muzaffarnagar April11 schedule and BSP party name acquired, separate Sambhal/other clip scope clarified, AFP-linked Neth article 57722 and video locators found but inaccessible. CP096B11-D01 bounded context correction, D02 open locator discrepancy. No target original footage, certified municipal result, complaint or police file. Three statuses unchanged. 17/17 metadata checks passed. CP-096B.12 — bounded P2 acquisition for A36-03, A36-05, A36-06 in canonical order. Retain all 33 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A35-20/A36-01/A36-02 only on material new permitted access or exact record locator.
