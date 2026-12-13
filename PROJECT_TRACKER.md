@@ -1319,6 +1319,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - All 130 needs and gates retained.
 
 
+## CP-097B.9 expanded relationship and nested reference inventory — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B9_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B9_Expanded_Reference_Inventory.json): Eight B.6–13 original pins matched; 86 source entries, 239 structured occurrences, 173/173 prior selected occurrences accounted for (168 exact-key, five scope-enriched), 66 additional field occurrences, 30 full-ID prose occurrences and one shorthand candidate. 43 heuristic source relationship/role declarations inventoried. Zero unresolved structured references or local scope exceptions; 8/9 structural checks passed; original exact-key failure preserved. No source verification or promotion. CP-097B.10 — expanded reference inventory for CP-096B.14–20; then C groups before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

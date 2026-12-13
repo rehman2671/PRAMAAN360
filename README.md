@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.9 expanded relationship and nested reference inventory — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B9_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B9_Expanded_Reference_Inventory.json): Eight B.6–13 original pins matched; 86 source entries, 239 structured occurrences, 173/173 prior selected occurrences accounted for (168 exact-key, five scope-enriched), 66 additional field occurrences, 30 full-ID prose occurrences and one shorthand candidate. 43 heuristic source relationship/role declarations inventoried. Zero unresolved structured references or local scope exceptions; 8/9 structural checks passed; original exact-key failure preserved. No source verification or promotion. CP-097B.10 — expanded reference inventory for CP-096B.14–20; then C groups before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097B.8 expanded relationship and nested reference inventory — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097B8_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B8_Expanded_Reference_Inventory.json): eight A.1–3/B.1–5 original pins matched; 80 source entries, 188 structured occurrences, all 164 prior selected occurrences accounted for (153 exact-key matches, 11 scope-enriched discrepancy keys), 24 additional field occurrences, 42 full-ID prose occurrences and 2 shorthand candidates. Zero unresolved structured or local scope exceptions; 8/9 checks passed including follow-up reconciliation, original exact-key failure preserved. Two request schedule pointers verified; six requests remain draft. Original counts, source declarations and any failed checks retained; no source verification or promotion. CP-097B.9 — apply expanded source relationship and nested reference inventory to CP-096B.6–13; preserve prior selected counts, raw shorthand and unresolved fields. Continue remaining groups before semantic adjudication of 516 locator candidate pairs, discrepancies and actual test evidence. No automatic merge or promotion.
