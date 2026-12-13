@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.2 media record retrieval — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.md) and [register](docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json): 12 access/locator observations, seven direct-open failures; official court and citizen-service routes indexed, alternate media metadata routes unsuccessful. No target primary evidence or request submission; A22-07/08/09 remain partial_secondary_support, D99C3-01 open. 10/10 metadata checks passed. CP-096B.3 — bounded P2 acquisition for A24-05, A27-14, A28-13 in canonical queue order. Retain all six preceding P2 gaps, both P1 blockers, six unsubmitted requests and P0; reopen these three media cases only on material access or exact new locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.1 representation and resolution acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.md) and [register](docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json): 13 bounded acquisition observations; ECI all-religion IUML3/NC2 party totals recovered in extracted text (two screenshot failures). Same-publisher June6/8 vectors differ but each sums24; D99C2-01/02/03 and C63-01 retained. 2014 English/Hindi indexed reports distinguish literal term omission from topic framing; original party records missing. 17/17 metadata/arithmetic checks passed. A21-15, A21-17, A22-04 remain partial_secondary_support; no source promotion or independent approval. CP-096B.2 — bounded P2 acquisition for A22-07, A22-08, A22-09 in canonical order; retain first three P2 gaps, both P1 blockers, six unsubmitted requests and P0 gate. Reopen prior P2 records only with material source or method access; no repeated identical searches.
