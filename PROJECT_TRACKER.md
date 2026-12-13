@@ -1277,6 +1277,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP097B1_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B1_Source_Integrity.json): 8/8 input register pins matched; 80/495 source-array entries, 80 unique IDs; 164 structured references checked, zero reference or scope exceptions, zero canonical/earlier ID collisions. Compared against 718 canonical source rows and 530 earlier indexed locators; 25 candidate pairs (12 canonical exact, 11 earlier exact, one canonical strict-normalized, one within-batch strict-normalized). 7/7 structural checks passed. All 80 content hashes unknown; 12 source-level independent flags absent and two P0 access-policy records have no answer ID. No source content re-verification, semantic adjudication or canonical promotion. CP-097B.2 — reconcile CP-096B.6–13 source entries, compare with canonical and earlier locator indexes and CP-097B.1; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.
 - All 130 needs and gates retained.
 
+
+## CP-097B.2 source integrity reconciliation — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B2_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B2_Source_Integrity.json): eight B.6–13 register pins matched; 86 unique source/access IDs, 173 selected structured references, zero checked reference or scope exceptions, ID collisions or publication flag exceptions. 27 locator candidate pairs (22 earlier-overlay exact, three canonical exact, one canonical broader, one within-batch broader); no matches against preceding 80 entries under recorded rules. 7/7 structural checks passed. All 86 content hashes unknown. Cumulative 166/495 source-array entries, 16 registers, 337 selected references, 52 candidate pairs and 12 previously absent independent flags. Nested references and semantic lineage adjudication deferred. No canonical promotion. CP-097B.3 — reconcile CP-096B.14–20 source entries against canonical, earlier overlay locator indexes and CP-097B.1–2; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

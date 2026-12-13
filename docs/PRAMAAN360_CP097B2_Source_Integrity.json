@@ -1,0 +1,4520 @@
+{
+  "checkpoint": "CP-097B.2",
+  "date": "2026-12-14",
+  "base_commit": "2e90753f81ad53fd997b11264da8826d87d62766",
+  "status": "candidate_source_integrity_bounded",
+  "input_pins": {
+    "canonical": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "inventory": "71dbae7d79405e90a49771344ef26c9333f0ff22",
+    "prior_source_integrity": "7d163fa1882b08971d6f25797b9bc3c842296a74",
+    "earlier_locator_indexes": [
+      {
+        "path": "docs/PRAMAAN360_CP095D2a_Declared_Relationship_Register.json",
+        "sha": "0603a713bea69665969893dc2c7751c620a16547",
+        "entries": 149
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095D2b_Declared_Relationship_Register.json",
+        "sha": "63f045dc968e99f76060d8df5ed364c8e9687fca",
+        "entries": 163
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095D2c_Declared_Relationship_Register.json",
+        "sha": "f2fd2cfe2f5558d5f37c69e32379aebc08d71f2e",
+        "entries": 90
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095D2d_Declared_Relationship_Register.json",
+        "sha": "82f0232b2da453d961d029e18ed5ad51be87fc2f",
+        "entries": 92
+      },
+      {
+        "path": "docs/PRAMAAN360_CP095D2e_Declared_Relationship_Register.json",
+        "sha": "ec8d1e71a9b42bc0fbfc48653fdcb2ebd395e27c",
+        "entries": 36
+      }
+    ]
+  },
+  "summary": {
+    "registers": 8,
+    "entries": 86,
+    "unique_ids": 86,
+    "canonical_index": 718,
+    "earlier_index": 530,
+    "previous_batch_index": 80,
+    "reference_count": 173,
+    "reference_exceptions": 0,
+    "scope_exceptions": 0,
+    "prose_id_mentions": 0,
+    "unresolved_prose_mentions": 0,
+    "unmapped_source_scopes": 0,
+    "pin_exceptions": 0,
+    "id_collisions": 0,
+    "flag_exceptions": 0,
+    "missing_or_non_http_urls": 0,
+    "unknown_content_hash": 86,
+    "missing_row_independent_flags": 0,
+    "pairs": 27,
+    "pair_counts": {
+      "earlier_overlay:exact": 22,
+      "canonical:broader_only": 1,
+      "within_batch:broader_only": 1,
+      "canonical:exact": 3
+    }
+  },
+  "cumulative": {
+    "entries": 166,
+    "registers": 16,
+    "reference_count": 337,
+    "reference_exceptions": 0,
+    "pairs": 52,
+    "unknown_content_hash": 166,
+    "missing_row_independent_flags": 12
+  },
+  "docs": [
+    {
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "sha": "2f6c7a1c37d2ac663beea44c63baf6fdb7fd79b0",
+      "expected_sha": "2f6c7a1c37d2ac663beea44c63baf6fdb7fd79b0",
+      "checkpoint": "CP-096B.6",
+      "source_count": 11,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "sha": "385a1d6e10020b9b95c7e018f0a992fd66803b5f",
+      "expected_sha": "385a1d6e10020b9b95c7e018f0a992fd66803b5f",
+      "checkpoint": "CP-096B.7",
+      "source_count": 10,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "sha": "4f56adc3a1968b321cd3d763ed86426cc8667685",
+      "expected_sha": "4f56adc3a1968b321cd3d763ed86426cc8667685",
+      "checkpoint": "CP-096B.8",
+      "source_count": 10,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "sha": "f966ffb50b665b1a556ecdadf8285f2eb4df548a",
+      "expected_sha": "f966ffb50b665b1a556ecdadf8285f2eb4df548a",
+      "checkpoint": "CP-096B.9",
+      "source_count": 9,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "sha": "d2cfff974220c4137dc617c91f0ca25d898bf842",
+      "expected_sha": "d2cfff974220c4137dc617c91f0ca25d898bf842",
+      "checkpoint": "CP-096B.10",
+      "source_count": 11,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "sha": "49d129a5fc9dc7736103316666206dc6f99d7b8f",
+      "expected_sha": "49d129a5fc9dc7736103316666206dc6f99d7b8f",
+      "checkpoint": "CP-096B.11",
+      "source_count": 14,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "sha": "24952a01b50e29c75a341011763d1c553f406814",
+      "expected_sha": "24952a01b50e29c75a341011763d1c553f406814",
+      "checkpoint": "CP-096B.12",
+      "source_count": 12,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "sha": "28674a04c59cb502dc0ad522bc47c50772eb80a6",
+      "expected_sha": "28674a04c59cb502dc0ad522bc47c50772eb80a6",
+      "checkpoint": "CP-096B.13",
+      "source_count": 9,
+      "answer_array": "findings",
+      "source_array": "attempts",
+      "release": false
+    }
+  ],
+  "field_inventory": [
+    {
+      "checkpoint": "CP-096B.6",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "content_sha256",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "discrepancies",
+        "additional_discrepancy",
+        "checks",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "content_sha256",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "discrepancies",
+        "checks",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "content_sha256",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "discrepancies",
+        "edition_notes",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "source_fields": [
+        "id",
+        "answer_ids",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "primary_target_acquired",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "reported_statistics",
+        "prior_discrepancies",
+        "request_plan",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "source_fields": [
+        "id",
+        "answer_ids",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "primary_target_acquired",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "prior_discrepancies",
+        "new_discrepancies",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "primary_target_acquired",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "prior_discrepancies",
+        "context_corrections",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "primary_target_acquired",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "prior_discrepancies",
+        "new_discrepancies",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "source_fields": [
+        "id",
+        "answer_id",
+        "url",
+        "locator",
+        "access",
+        "finding",
+        "primary_target_acquired",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "answer_fields": [
+        "answer_id",
+        "prior_queue",
+        "prior_source_ids",
+        "status",
+        "next",
+        "promote",
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "top_fields": [
+        "checkpoint",
+        "date",
+        "base_commit",
+        "status",
+        "input_pins",
+        "attempts",
+        "findings",
+        "prior_discrepancies",
+        "new_discrepancies",
+        "limitations",
+        "canonical_open_needs",
+        "unresolved_legacy_leads",
+        "canonical_promotions",
+        "independent_approvals",
+        "public_release_allowed",
+        "facebook_pages",
+        "facebook_threads",
+        "implementation_status",
+        "next",
+        "checks"
+      ]
+    }
+  ],
+  "source_locator_index": [
+    {
+      "id": "CP096B6-R01",
+      "url": "https://nadia.gov.in/village-panchayats/",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A27-14"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R02",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27872/download/31041/DH_19_2001_NAD.pdf#page=59",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A27-14"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R03",
+      "url": "https://rumorscanner.com/en/fact-check-en/illegal-bangladeshi-immigrants-going-back-bangladesh-after-sir-fake-claim/179336",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A27-14"
+      ],
+      "scope": null,
+      "access": "body_read_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R04",
+      "url": "https://www.dailymirror.lk/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-11"
+      ],
+      "scope": null,
+      "access": "body_read_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R05",
+      "url": "https://www.dailymirror.lk/print/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-11"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R06",
+      "url": "https://dailynews.lk/2023/07/10/lawnorder/22586/eight-remanded-for-alleged-assault-of-monk-two-women/",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-11"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R07",
+      "url": "https://adaderana.lk/news/91812",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-11"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R08",
+      "url": "https://agd.gov.lk/district-allocations/",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-11"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R09",
+      "url": "https://www.mp.gob.gt/informacion-publica/",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-12"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R10",
+      "url": "https://sicej.oj.gob.gt/consultas/frmConsultaGeneral.aspx",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-12"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B6-R11",
+      "url": "https://portal.oj.gob.gt/?page_id=6677",
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "answer_ids": [
+        "A29-12"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R01",
+      "url": "https://nehruarchive.in/documents/to-c-b-gupta-aligarh-muslim-university-troubles-10-october-1961-6o2yn",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-08"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R02",
+      "url": "https://nehruarchive.in/selectedworks/volume-71-series-2",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-08"
+      ],
+      "scope": null,
+      "access": "indexed_catalogue",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R03",
+      "url": "https://nationalarchives.nic.in/en/sop-supplying-non-digitized-records-national-archives-india?language_content_entity=en",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-08"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R04",
+      "url": "https://www.nationalarchives.nic.in/en/online-portal-abhilekh-patal",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-08"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R05",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/879767/1/03_XII_24-09-1965_p56_p119_PII.pdf",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-09"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R06",
+      "url": "https://www.alislam.org/badr/archive.php",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-09"
+      ],
+      "scope": null,
+      "access": "publisher_archive_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R07",
+      "url": "https://files.alislam.cloud/periodical/badr/B19651014.pdf",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-09"
+      ],
+      "scope": null,
+      "access": "pdf_metadata_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R08",
+      "url": "https://akhbarbadr.in/Archive/",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-09"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R09",
+      "url": "https://ci.nii.ac.jp/ncid/BA89252608",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-10"
+      ],
+      "scope": null,
+      "access": "library_catalogue_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B7-R10",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/494447/2/ID_70_19111969_3_p572_p668_15.pdf",
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "answer_ids": [
+        "A33-10"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R01",
+      "url": "https://www.ncm.nic.in/home/pdf/library/library_books.pdf#page=189",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-11"
+      ],
+      "scope": null,
+      "access": "indexed_catalogue_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R02",
+      "url": "https://books.google.com/books/about/Report_of_the_Commission_of_Inquiry_Into.html?id=_tMBAAAAMAAJ",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-11"
+      ],
+      "scope": null,
+      "access": "catalogue_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R03",
+      "url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf#page=175",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-11"
+      ],
+      "scope": null,
+      "access": "secondary_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R04",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/422836/1/PD_107_01121978_10_p138_p202_17.pdf#page=11",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-12"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R05",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/412032/1/PQ_110_12071979_S66_p20_p33.pdf#page=4",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-12"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R06",
+      "url": "https://books.google.com/books/about/Annual_Report_of_the_Minorities_Commissi.html?id=IAm2AAAAIAAJ",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-12"
+      ],
+      "scope": null,
+      "access": "catalogue_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R07",
+      "url": "https://www.sacw.net/article9347.html",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-12"
+      ],
+      "scope": null,
+      "access": "same_work_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R08",
+      "url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-14"
+      ],
+      "scope": null,
+      "access": "secondary_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R09",
+      "url": "https://books.google.com/books/about/Communal_Riots_in_Post_independence_Indi.html?id=jKd9wgEACAAJ",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-14"
+      ],
+      "scope": null,
+      "access": "indexed_catalogue_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B8-R10",
+      "url": "https://gsl.lbsnaa.gov.in/cgi-bin/koha/opac-detail.pl?biblionumber=21847&query_desc=",
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "answer_ids": [
+        "A33-14"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R01",
+      "url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "scope": null,
+      "access": "secondary_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R02",
+      "url": "https://www.livelaw.in/columns/busting-the-myth-behind-love-jihad-laws-made-by-eleven-states-column-by-cu-singh-senior-advocate-218349",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "scope": null,
+      "access": "secondary_body_read_same_author",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R03",
+      "url": "https://indianexpress.com/article/news-archive/web/cid-to-probe-love-jehad-cases/lite/",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R04",
+      "url": "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=68278",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R05",
+      "url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-15"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R06",
+      "url": "https://hcservices.ecourts.gov.in/ecourtindiaHC/cases/s_partyorder.php?court_code=1&dist_cd=1&stateNm=Karnataka&state_cd=3",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14",
+        "A34-15"
+      ],
+      "scope": null,
+      "access": "official_form_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R07",
+      "url": "https://karnatakajudiciary.kar.nic.in/hcklibrary/PDF/The_High_Court_of_Karnataka_Rules_1959.pdf",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "scope": null,
+      "access": "official_pdf_text_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R08",
+      "url": "https://ecommitteesci.gov.in/project/e-initiative-high-court-of-karnataka-bengaluru-dharwad-bench-and-kalaburgi-bench/",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "scope": null,
+      "access": "official_procedure_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B9-R09",
+      "url": "https://cjp.org.in/wp-content/uploads/2021/02/Application-for-Amendment-of-Writ-Petition-FINAL.pdf#page=16",
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "answer_ids": [
+        "A34-15"
+      ],
+      "scope": null,
+      "access": "indexed_pleading_locator_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R01",
+      "url": "https://indianexpress.com/article/cities/delhi/2015-dadri-lynching-accused-akhlaq-murder-seek-transfer-case-court-10462312/lite/",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R02",
+      "url": "https://timesofindia.indiatimes.com/city/noida/dadri-lynching-transfer-plea-rejected-daily-hearings-in-fast-track-court-from-feb-5/articleshow/127326214.cms",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R03",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/Akhlaq-killing-UP-govt-submits-report-to-court/articleshow/51692619.cms",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R04",
+      "url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R05",
+      "url": "https://www.hindustantimes.com/gurgaon/bhondsi-violence-cop-asked-to-explain-arrest-of-adult-as-a-juvenile/story-yEexJv6Vbm9oEo4hmyB8XO.html",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-17"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R06",
+      "url": "https://indianexpress.com/article/cities/delhi/padmaavat-protest-release-children-in-a-week-bhondsi-residents-tell-police-5060136/",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-17"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R07",
+      "url": "https://www.haryanapolice.gov.in/login/Citizen%20Services/ViewFIR/ViewFIR/Hyperlink",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-17"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R08",
+      "url": "https://uppolice.gov.in/",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09",
+        "A35-19"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R09",
+      "url": "https://cctnsup.gov.in/citizenportal/login.aspx?cd=MQA3ADEA",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-09",
+        "A35-19"
+      ],
+      "scope": null,
+      "access": "official_link_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R10",
+      "url": "https://www.altnews.in/sudarshan-news-spreads-disinformation-about-decree-by-mosque-against-up-police/",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-19"
+      ],
+      "scope": null,
+      "access": "secondary_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B10-R11",
+      "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/meerut/fir-registered-for-threatening-police-officer-in-baghpat/articleshow/65082301.cms",
+      "checkpoint": "CP-096B.10",
+      "path": "docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json",
+      "answer_ids": [
+        "A35-19"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R01",
+      "url": "https://www.indiatoday.in/fact-check/story/fact-check-this-protest-march-by-muslim-organisations-has-nothing-to-do-with-congress-victory-1409096-2018-12-13",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A35-20"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R02",
+      "url": "https://www.youtube.com/watch?v=QfY0wTo4Xi0",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A35-20"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R03",
+      "url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "secondary_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R04",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1570229&reg=48&lang=2",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "official_html_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R05",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1570795&lang=2&reg=48",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R06",
+      "url": "https://sec.up.nic.in/site/party.aspx",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "official_html_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R07",
+      "url": "https://sec.up.nic.in/eleclive/NewWinnerList.aspx",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "official_portal_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R08",
+      "url": "https://www.amarujala.com/amp/lucknow/up-local-body-polls-counting-starts",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R09",
+      "url": "https://timesofindia.indiatimes.com/city/bareilly/bsp-fields-fashion-designer-shaila-khan-for-post-of-rampur-nagar-palika-chairperson/amp_articleshow/61473366.cms",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R10",
+      "url": "https://www.youtube.com/watch?v=HLtskmgRKMs",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-01"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R11",
+      "url": "https://factcheck.afp.com/no-video-does-not-show-police-catching-burqa-clad-man-who-tried-vote-indian-elections",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-02"
+      ],
+      "scope": null,
+      "access": "secondary_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R12",
+      "url": "https://www.youtube.com/watch?v=k26YTw6bJnk",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-02"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R13",
+      "url": "https://nethnews.lk/article/57722",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-02"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B11-R14",
+      "url": "https://nethnews.lk/article/57706",
+      "checkpoint": "CP-096B.11",
+      "path": "docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-02"
+      ],
+      "scope": null,
+      "access": "direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R01",
+      "url": "https://indianexpress.com/article/india/lucknow-sedition-charges-dropped-over-anti-national-slogans-6172333/",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-03"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R02",
+      "url": "https://www.hindustantimes.com/lucknow/cops-do-flip-flop-on-sedition-charge-yet-again/story-8CgPLUKjfLff4psTx6PA7I_amp.html",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-03"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R03",
+      "url": "https://indianexpress.com/article/india/shahnawaj-alam-booked-in-two-more-cases-linked-to-anti-caa-stir-6484425/lite/",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-03"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R04",
+      "url": "https://hindi.boomlive.in/fake-news/video-of-currency-notes-found-in-indore-viral-with-false-communal-spin-7763",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R05",
+      "url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R06",
+      "url": "https://timesofindia.indiatimes.com/city/indore/cash-strewn-on-road-sparks-jitters-in-corona-hit-indore/articleshow/75191895.cms",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R07",
+      "url": "https://www.newindianexpress.com/nation/2020/apr/16/currency-notes-worth-rs-6500-on-road-spark-covid-19-fears-in-indore-cops-sanitize-them-2131069.html",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R08",
+      "url": "https://scroll.in/latest/959472/coronavirus-currency-notes-worth-over-rs-6400-thrown-on-indore-road-sparks-panic-among-residents/",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R09",
+      "url": "https://indore.mppolice.gov.in/fir-status/",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-05"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R10",
+      "url": "https://www.ndtv.com/mumbai-news/denied-home-cooked-food-undertrial-allegedly-attacks-mumbai-cops-in-naupada-area-of-thane-2187579",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-06"
+      ],
+      "scope": null,
+      "access": "secondary_body_recheck",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R11",
+      "url": "https://indianexpress.com/article/cities/mumbai/denied-home-cooked-food-undertrial-attacks-policemen-6292349/",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-06"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B12-R12",
+      "url": "https://citizen.mahapolice.gov.in/citizen/mh/PublishedFIRs.aspx",
+      "checkpoint": "CP-096B.12",
+      "path": "docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-06"
+      ],
+      "scope": null,
+      "access": "official_form_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R01",
+      "url": "https://www.boomlive.in/fake-news/mock-drill-video-from-up-goes-viral-with-communal-coronavirus-spin-7561",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-07"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R02",
+      "url": "https://www.newslaundry.com/2020/04/01/fact-check-video-from-2018-circulated-as-muslims-spreading-coronavirus",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-08"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R03",
+      "url": "https://www.boomlive.in/fake-news/false-video-shows-muslims-licking-utensils-to-spread-coronavirus-7477",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-08"
+      ],
+      "scope": null,
+      "access": "secondary_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R04",
+      "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/14th_AR_20-21.pdf#page=112",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-08"
+      ],
+      "scope": null,
+      "access": "institutional_pdf_text_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R05",
+      "url": "https://m.thewire.in/article/news/india-tv-tablighi-jamaat-spit-fake-news",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-08"
+      ],
+      "scope": null,
+      "access": "indexed_only",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R06",
+      "url": "https://www.policiacivil.ce.gov.br/acesso-a-informacao/",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-13"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R07",
+      "url": "https://www.tjce.jus.br/atos_normativos/portaria-no-652-2025/",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-13"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R08",
+      "url": "https://www.tjce.jus.br/ouvidoria/perguntas-frequentes/",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-13"
+      ],
+      "scope": null,
+      "access": "official_body_read",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    },
+    {
+      "id": "CP096B13-R09",
+      "url": "https://esaj.tjce.jus.br/cpopg/open.do",
+      "checkpoint": "CP-096B.13",
+      "path": "docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json",
+      "answer_ids": [
+        "A36-13"
+      ],
+      "scope": null,
+      "access": "indexed_direct_open_failed",
+      "content_sha256": null,
+      "raw_flags": {
+        "publication_allowed": false,
+        "independent_approved": false,
+        "promote": null,
+        "merge_allowed": null
+      },
+      "present_flags": [
+        "publication_allowed",
+        "independent_approved"
+      ],
+      "lineage": null
+    }
+  ],
+  "structured_references": [
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_source_ids",
+      "target": "S99C7-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A27-14",
+      "field": "prior_queue.source_ids",
+      "target": "S27-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_source_ids",
+      "target": "S99C7-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_source_ids",
+      "target": "S99C7-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_source_ids",
+      "target": "S99C7-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_source_ids",
+      "target": "S99C7-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_queue.source_ids",
+      "target": "S66-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-11",
+      "field": "prior_queue.source_ids",
+      "target": "S29-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_source_ids",
+      "target": "S99C7-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_source_ids",
+      "target": "S99C7-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_source_ids",
+      "target": "S99C7-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_source_ids",
+      "target": "S99C7-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_source_ids",
+      "target": "S99C7-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_queue.source_ids",
+      "target": "S66-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "answer_id": "A29-12",
+      "field": "prior_queue.source_ids",
+      "target": "S29-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "discrepancy_id": "C99C7-01",
+      "field": "discrepancies.source_ids",
+      "target": "S99C7-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "discrepancy_id": "C99C7-01",
+      "field": "discrepancies.source_ids",
+      "target": "S99C7-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "discrepancy_id": "C99C7-01",
+      "field": "discrepancies.source_ids",
+      "target": "S99C7-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_source_ids",
+      "target": "S99C8-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_source_ids",
+      "target": "S99C8-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_source_ids",
+      "target": "S99C8-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_source_ids",
+      "target": "S99C8-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-08",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-09",
+      "field": "prior_source_ids",
+      "target": "S99C8-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-09",
+      "field": "prior_source_ids",
+      "target": "S99C8-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-09",
+      "field": "prior_source_ids",
+      "target": "S99C8-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-09",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-09",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_source_ids",
+      "target": "S99C8-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_source_ids",
+      "target": "S99C8-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_source_ids",
+      "target": "S99C8-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_source_ids",
+      "target": "S99C8-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_source_ids",
+      "target": "S99C8-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "answer_id": "A33-10",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "discrepancy_id": "C99C8-01",
+      "field": "discrepancies.source_ids",
+      "target": "S99C8-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "discrepancy_id": "C99C8-01",
+      "field": "discrepancies.source_ids",
+      "target": "S99C8-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_source_ids",
+      "target": "S99C9-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_queue.source_ids",
+      "target": "S64-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-11",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_source_ids",
+      "target": "S99C9-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_source_ids",
+      "target": "S99C9-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_source_ids",
+      "target": "S99C9-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_source_ids",
+      "target": "S99C9-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-12",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_source_ids",
+      "target": "S99C9-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_source_ids",
+      "target": "S99C9-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_source_ids",
+      "target": "S99C9-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_source_ids",
+      "target": "S99C9-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_source_ids",
+      "target": "S99C9-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_queue.source_ids",
+      "target": "S64-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "answer_id": "A33-14",
+      "field": "prior_queue.source_ids",
+      "target": "S33-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_source_ids",
+      "target": "S99C10-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_queue.source_ids",
+      "target": "S34-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-14",
+      "field": "prior_queue.source_ids",
+      "target": "S34-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_source_ids",
+      "target": "S99C10-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_queue.source_ids",
+      "target": "S34-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-15",
+      "field": "prior_queue.source_ids",
+      "target": "S34-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-16",
+      "field": "prior_source_ids",
+      "target": "S99C10-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-16",
+      "field": "prior_source_ids",
+      "target": "S99C10-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-16",
+      "field": "prior_source_ids",
+      "target": "S99C10-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "answer_id": "A34-16",
+      "field": "prior_queue.source_ids",
+      "target": "S34-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_source_ids",
+      "target": "S99C11-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_queue.source_ids",
+      "target": "S35-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-09",
+      "field": "prior_queue.source_ids",
+      "target": "S35-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_source_ids",
+      "target": "S99C11-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-17",
+      "field": "prior_queue.source_ids",
+      "target": "S35-19",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-16",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-17",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_source_ids",
+      "target": "S99C11-18",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.10",
+      "answer_id": "A35-19",
+      "field": "prior_queue.source_ids",
+      "target": "S35-21",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A35-20",
+      "field": "prior_source_ids",
+      "target": "S99C12-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A35-20",
+      "field": "prior_source_ids",
+      "target": "S99C12-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A35-20",
+      "field": "prior_source_ids",
+      "target": "S99C12-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A35-20",
+      "field": "prior_source_ids",
+      "target": "S99C12-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A35-20",
+      "field": "prior_queue.source_ids",
+      "target": "S35-22",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_source_ids",
+      "target": "S99C12-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_source_ids",
+      "target": "S99C12-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_source_ids",
+      "target": "S99C12-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_source_ids",
+      "target": "S99C12-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_source_ids",
+      "target": "S99C12-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-01",
+      "field": "prior_queue.source_ids",
+      "target": "S36-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_source_ids",
+      "target": "S99C12-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_queue.source_ids",
+      "target": "S66-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.11",
+      "answer_id": "A36-02",
+      "field": "prior_queue.source_ids",
+      "target": "S36-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_source_ids",
+      "target": "S99C13-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_queue.source_ids",
+      "target": "S36-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-03",
+      "field": "prior_queue.source_ids",
+      "target": "S36-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_source_ids",
+      "target": "S99C13-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_source_ids",
+      "target": "S99C13-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_source_ids",
+      "target": "S99C13-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_source_ids",
+      "target": "S99C13-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_queue.source_ids",
+      "target": "S36-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_queue.source_ids",
+      "target": "S59-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-05",
+      "field": "prior_queue.source_ids",
+      "target": "S59-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_source_ids",
+      "target": "S99C13-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_source_ids",
+      "target": "S99C13-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_source_ids",
+      "target": "S99C13-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_source_ids",
+      "target": "S99C13-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_source_ids",
+      "target": "S99C13-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.12",
+      "answer_id": "A36-06",
+      "field": "prior_queue.source_ids",
+      "target": "S36-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-07",
+      "field": "prior_source_ids",
+      "target": "S99C14-01",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-07",
+      "field": "prior_source_ids",
+      "target": "S99C14-02",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-07",
+      "field": "prior_source_ids",
+      "target": "S99C14-03",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-07",
+      "field": "prior_source_ids",
+      "target": "S99C14-04",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-07",
+      "field": "prior_queue.source_ids",
+      "target": "S36-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-06",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-07",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-08",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-09",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_source_ids",
+      "target": "S99C14-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_queue.source_ids",
+      "target": "S36-10",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_queue.source_ids",
+      "target": "S59-05",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-08",
+      "field": "prior_queue.source_ids",
+      "target": "S36-11",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-12",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-13",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-15",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-16",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-17",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_source_ids",
+      "target": "S99C14-18",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "earlier_overlay"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_queue.source_ids",
+      "target": "S66-14",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    },
+    {
+      "checkpoint": "CP-096B.13",
+      "answer_id": "A36-13",
+      "field": "prior_queue.source_ids",
+      "target": "S36-34",
+      "local_exists": false,
+      "local_scope_match": null,
+      "target_exists": true,
+      "target_scope": "canonical"
+    }
+  ],
+  "prose_id_mentions": [],
+  "pairs": [
+    {
+      "source": "CP096B6-R05",
+      "other": "S99C7-09",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.dailymirror.lk/print/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692",
+      "other_url": "https://www.dailymirror.lk/print/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692"
+    },
+    {
+      "source": "CP096B7-R01",
+      "other": "S99C8-03",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://nehruarchive.in/documents/to-c-b-gupta-aligarh-muslim-university-troubles-10-october-1961-6o2yn",
+      "other_url": "https://nehruarchive.in/documents/to-c-b-gupta-aligarh-muslim-university-troubles-10-october-1961-6o2yn"
+    },
+    {
+      "source": "CP096B8-R05",
+      "other": "S24-07",
+      "scope": "canonical",
+      "type": "broader_only",
+      "source_url": "https://rsdebate.nic.in/bitstream/123456789/412032/1/PQ_110_12071979_S66_p20_p33.pdf#page=4",
+      "other_url": "https://rsdebate.nic.in/bitstream/123456789/412032/1/PQ_110_12071979_S66_p20_p33.pdf"
+    },
+    {
+      "source": "CP096B8-R07",
+      "other": "S99C9-07",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.sacw.net/article9347.html",
+      "other_url": "https://www.sacw.net/article9347.html"
+    },
+    {
+      "source": "CP096B8-R08",
+      "other": "CP096B8-R03",
+      "scope": "within_batch",
+      "type": "broader_only",
+      "source_url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf",
+      "other_url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf#page=175"
+    },
+    {
+      "source": "CP096B9-R01",
+      "other": "S34-13",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+      "other_url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/"
+    },
+    {
+      "source": "CP096B9-R01",
+      "other": "S99C10-02",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+      "other_url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/"
+    },
+    {
+      "source": "CP096B9-R03",
+      "other": "S99C10-07",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/news-archive/web/cid-to-probe-love-jehad-cases/lite/",
+      "other_url": "https://indianexpress.com/article/news-archive/web/cid-to-probe-love-jehad-cases/lite/"
+    },
+    {
+      "source": "CP096B9-R04",
+      "other": "S99C10-05",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=68278",
+      "other_url": "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=68278"
+    },
+    {
+      "source": "CP096B9-R05",
+      "other": "S99C10-06",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm",
+      "other_url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm"
+    },
+    {
+      "source": "CP096B9-R09",
+      "other": "S99C10-08",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://cjp.org.in/wp-content/uploads/2021/02/Application-for-Amendment-of-Writ-Petition-FINAL.pdf#page=16",
+      "other_url": "https://cjp.org.in/wp-content/uploads/2021/02/Application-for-Amendment-of-Writ-Petition-FINAL.pdf#page=16"
+    },
+    {
+      "source": "CP096B10-R04",
+      "other": "S99C11-04",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/",
+      "other_url": "https://indianexpress.com/article/cities/lucknow/mathura-lab-probing-meat-sample-had-returned-it-initially/lite/"
+    },
+    {
+      "source": "CP096B10-R10",
+      "other": "S99C11-13",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/sudarshan-news-spreads-disinformation-about-decree-by-mosque-against-up-police/",
+      "other_url": "https://www.altnews.in/sudarshan-news-spreads-disinformation-about-decree-by-mosque-against-up-police/"
+    },
+    {
+      "source": "CP096B10-R11",
+      "other": "S99C11-17",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/meerut/fir-registered-for-threatening-police-officer-in-baghpat/articleshow/65082301.cms",
+      "other_url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/meerut/fir-registered-for-threatening-police-officer-in-baghpat/articleshow/65082301.cms"
+    },
+    {
+      "source": "CP096B11-R01",
+      "other": "S99C12-04",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.indiatoday.in/fact-check/story/fact-check-this-protest-march-by-muslim-organisations-has-nothing-to-do-with-congress-victory-1409096-2018-12-13",
+      "other_url": "https://www.indiatoday.in/fact-check/story/fact-check-this-protest-march-by-muslim-organisations-has-nothing-to-do-with-congress-victory-1409096-2018-12-13"
+    },
+    {
+      "source": "CP096B11-R02",
+      "other": "S99C12-03",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.youtube.com/watch?v=QfY0wTo4Xi0",
+      "other_url": "https://www.youtube.com/watch?v=QfY0wTo4Xi0"
+    },
+    {
+      "source": "CP096B11-R03",
+      "other": "S36-01",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "other_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/"
+    },
+    {
+      "source": "CP096B11-R03",
+      "other": "S99C12-05",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/",
+      "other_url": "https://www.altnews.in/video-from-2017-viral-as-burqa-clad-women-casting-fake-votes-in-muzaffarnagar-ls-polls/"
+    },
+    {
+      "source": "CP096B11-R07",
+      "other": "S99C12-08",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://sec.up.nic.in/eleclive/NewWinnerList.aspx",
+      "other_url": "https://sec.up.nic.in/eleclive/NewWinnerList.aspx"
+    },
+    {
+      "source": "CP096B11-R09",
+      "other": "S99C12-07",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://timesofindia.indiatimes.com/city/bareilly/bsp-fields-fashion-designer-shaila-khan-for-post-of-rampur-nagar-palika-chairperson/amp_articleshow/61473366.cms",
+      "other_url": "https://timesofindia.indiatimes.com/city/bareilly/bsp-fields-fashion-designer-shaila-khan-for-post-of-rampur-nagar-palika-chairperson/amp_articleshow/61473366.cms"
+    },
+    {
+      "source": "CP096B11-R11",
+      "other": "S99C12-11",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://factcheck.afp.com/no-video-does-not-show-police-catching-burqa-clad-man-who-tried-vote-indian-elections",
+      "other_url": "https://factcheck.afp.com/no-video-does-not-show-police-catching-burqa-clad-man-who-tried-vote-indian-elections"
+    },
+    {
+      "source": "CP096B11-R14",
+      "other": "S99C12-12",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://nethnews.lk/article/57706",
+      "other_url": "https://nethnews.lk/article/57706"
+    },
+    {
+      "source": "CP096B12-R01",
+      "other": "S99C13-06",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/india/lucknow-sedition-charges-dropped-over-anti-national-slogans-6172333/",
+      "other_url": "https://indianexpress.com/article/india/lucknow-sedition-charges-dropped-over-anti-national-slogans-6172333/"
+    },
+    {
+      "source": "CP096B12-R05",
+      "other": "S59-03",
+      "scope": "canonical",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "other_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check"
+    },
+    {
+      "source": "CP096B12-R05",
+      "other": "S99C13-09",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check",
+      "other_url": "https://www.thequint.com/amp/story/news/webqoof/currency-notes-strewn-in-indore-to-spread-covid-19-its-fake-news-fact-check"
+    },
+    {
+      "source": "CP096B12-R10",
+      "other": "S99C13-12",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://www.ndtv.com/mumbai-news/denied-home-cooked-food-undertrial-allegedly-attacks-mumbai-cops-in-naupada-area-of-thane-2187579",
+      "other_url": "https://www.ndtv.com/mumbai-news/denied-home-cooked-food-undertrial-allegedly-attacks-mumbai-cops-in-naupada-area-of-thane-2187579"
+    },
+    {
+      "source": "CP096B12-R11",
+      "other": "S99C13-13",
+      "scope": "earlier_overlay",
+      "type": "exact",
+      "source_url": "https://indianexpress.com/article/cities/mumbai/denied-home-cooked-food-undertrial-attacks-policemen-6292349/",
+      "other_url": "https://indianexpress.com/article/cities/mumbai/denied-home-cooked-food-undertrial-attacks-policemen-6292349/"
+    }
+  ],
+  "exceptions": {
+    "missingRefs": [],
+    "scopeIssues": [],
+    "pinIssues": [],
+    "idCollisions": [],
+    "badFlags": [],
+    "missingUrl": [],
+    "unmapped": []
+  },
+  "checks": [
+    {
+      "name": "8 input register pins and counts",
+      "passed": true
+    },
+    {
+      "name": "unique source IDs",
+      "passed": true
+    },
+    {
+      "name": "no canonical or earlier or previous ID collisions",
+      "passed": true
+    },
+    {
+      "name": "structured references valid",
+      "passed": true
+    },
+    {
+      "name": "answer scopes valid",
+      "passed": true
+    },
+    {
+      "name": "release gates false",
+      "passed": true
+    },
+    {
+      "name": "prior locator indices complete at recorded scope",
+      "passed": true
+    }
+  ],
+  "normalization": {
+    "strict": "trim, strip HTTP(S), leading www, remove first slash immediately before query, fragment or end; preserve remaining case, query and fragment",
+    "broader": "trim, strip HTTP(S) and leading www, discard fragment, trim terminal slash and lowercase; candidate only"
+  },
+  "limitations": [
+    "Earlier 530 sources compared using five pinned CP-095D.2 locator indexes, not fresh reads of 44 original overlays. Previous 80 entries compared from pinned CP-097B.1; canonical 718 source rows read directly.",
+    "Selected explicit structured fields, scoped answer IDs and full ID tokens in lineage prose screened; field inventory retained. Nested notes, other fields, shorthand IDs and semantic lineage adjudication deferred. URL matching does not establish content identity or independent corroboration.",
+    "Missing flags remain missing; explicit null flags are rejected in this batch. No external source bodies or bytes reverified, no historical methodology tests rerun. No canonical promotion."
+  ],
+  "next_batch": "CP-097B.3 — reconcile CP-096B.14–20 source entries against canonical, earlier overlay locator indexes and CP-097B.1–2; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}
