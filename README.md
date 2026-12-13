@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.4 prison, representation and boycott methodology — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.md) and [register](docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json): 12 source observations, two PDF text reads and two failed page-image checks, five HTML bodies, three direct-open failures and two limited/indexed leads. NCRB missingness reconciled arithmetically; C63-01 remains unresolved; linked media and distinct procedural scopes retained. 17/17 isolated checks passed (12 reconstructed historical, five new); no empirical promotion. CP-096C.5 — bounded P3 methodology and source acquisition for A23-04, A23-12, A24-11 in canonical order. 12/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.3 legal, study and demographic methodology — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.md) and [register](docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json): seven source observations; S.O.1818(E) text recheck, publisher abstract, PEC tables1–4 visually verified; three direct-open failures, one indexed-only listing and one failed screenshot. C45-01 retained; new CP096C3-D01 cross-table total differences open. Ten reconstructed historical and five new checks: 15/15 passed, two historical checks deferred; 16/16 metadata checks passed. No empirical causal conclusions, final commission report or original study replication. CP-096C.4 — bounded P3 methodology and source acquisition for A21-12, A21-16, A22-10 in canonical order. 9/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
