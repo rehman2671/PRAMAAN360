@@ -963,6 +963,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP095G1ia_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ia_Global_Projection_Closure.json): C.1–12 and G.1a–b freshly reopened; 12/44 original overlays, 35/130 answer routes, 182/530 source IDs, 17/44 explicit discrepancies. 190/190 structural checks passed, exact original object/metadata equality, provenance, route, scope and unknowns retained. No unresolved structural exceptions within batch. Connector limit interrupted persistence after validation; reconstructed from pinned projections and manifest. CP-095G.1i-b — reopen C.13–24 against G.1c–d; then C.25–36 and C.37–44, followed by global cross-group closure before G.2. No promotions.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-095G.1i-b bounded global projection closure — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1ib_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ib_Global_Projection_Closure.json): C.13–24 and G.1c–d freshly reopened; 12 original overlays, 35 answer routes, 164 source IDs, 17 explicit discrepancies; 193/193 structural checks passed (180 overlay and 13 aggregate), exact original object/metadata equality, provenance, routes, scope and unknowns retained. C.21 explicit empty discrepancy array and C.22–24 absent fields retained; 34 historical methodology tests preserved, not rerun. Cross-batch sets exact and unique; cumulative 24/44 overlays, 70/130 answer routes, 346/530 source IDs, 34/44 discrepancies. No unresolved structural exceptions within batch. CP-095G.1i-c — reopen C.25–36 against G.1e–f; then C.37–44 and final global cross-group closure before G.2. No promotions.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
