@@ -1259,6 +1259,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP097A5_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A5_Acquisition_Inventory_Coverage.json): 8 additional CP-096 registers (C.9–16), 24 rows, 24 unique IDs, 95 source-array entries; 0 extra IDs, 12 status mismatches, 0 phase mismatches, 12 gate exceptions, 0 release exceptions, 0 overlap with prior groups. Cumulative 39/46 registers, 109/130 IDs, 113 rows, 418 source-array entries. Batch exceptions remain; no empirical validation or promotion. CP-097A.6 — investigate current inventory exceptions before extending C coverage. No automatic promotion.
 - All 130 needs and gates retained.
 
+
+## CP-097A.6 schema exception reconciliation — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097A6_Schema_Exception_Reconciliation.md) and [register](docs/PRAMAAN360_CP097A6_Schema_Exception_Reconciliation.json): four C.13–16 original blob pins and 12 IDs checked; status_before/status_after both match canonical; row promote absent, candidate overlay aggregate promotions/approvals zero and release false. Default-deny schema adapter resolves 12/12 inventory exceptions; 0 remain. 5/5 metadata and 15/15 isolated synthetic normalizer checks passed. Raw fields and prior history preserved; no canonical promotion. Cumulative 39/46 registers, 109/130 IDs, 113 rows, 418 source-array entries unchanged. CP-097A.7 — inventory CP-096C.17–23 (linked positions 40–46); apply explicit schema-aware normalization with default denial, reject inconsistent or unsupported fields, reconcile against canonical v9.0 and preceding inventories, verify full 130-ID and 46-register coverage. Then reconcile sources, tests and discrepancies. No automatic promotion.
+- All 130 needs and gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
