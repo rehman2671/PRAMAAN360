@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.10 forensic and police record acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json): 11 observations, four HTML bodies, seven direct-open failures. Later Dadri transfer proceedings reported; sealed lab submission indexed; Gurugram age-classification notice indexed; official UP FIR route located but direct access failed. No primary target records acquired. C99C11-01/02 and CP096B10-D01 open; three statuses unchanged. 15/15 metadata checks passed. CP-096B.11 — bounded P2 acquisition for A35-20, A36-01, A36-02 in canonical order. Retain all 30 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A35-09/17/19 only on material new access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.9 CID and judicial record acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json): nine access observations, three indexed direct-open failures, official party-name CAPTCHA form and copy-procedure text, two failed PDF page-image checks. Same-author LiveLaw body and prior secondary figures reconciled arithmetically; no original reports, certified order or dataset acquired. All three statuses unchanged; prior discrepancy retained. 15/15 metadata/arithmetic checks passed. CP-096B.10 — bounded P2 acquisition for A35-09, A35-17, A35-19 in canonical order. Retain all 27 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A34-14/15/16 only on material new permitted access or exact record locator.
