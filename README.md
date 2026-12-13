@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095G.3 candidate review and rollback — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G3_Candidate_Review_Rollback.md) and [register](docs/PRAMAAN360_CP095G3_Candidate_Review_Rollback.json): 1753/1753 distinct structural checks passed (initial 1750/1751; corrected missing independent_review schema, full rerun 1751/1751; two Git rollback checks). Eight projections reopened, deterministic full projected-object serialization in reversed input order identical; detached synthetic Git tree addition/removal restored exact original tree, main unchanged during probe. Canonical master/register/requirements pins unchanged; 59 missing legacy publication flags denied, 240 absent historical independent_review fields preserved. Connector limit interrupted persistence after validation; check inventory reconstructed from pinned closure. No application or factual re-verification. CP-095G.4 — research and authorization handoff: separate outstanding factual acquisitions, lawful original Facebook research, independent review and owner decisions; no automatic canonization or development.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-095G.2 candidate provenance and relationship cross-check — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G2_Provenance_Relationship_Audit.md) and [register](docs/PRAMAAN360_CP095G2_Provenance_Relationship_Audit.json): 3684/3684 distinct structural checks passed (3,530 first pass; 154 supplemental after namespace-validator correction, initial 153/154). All 342 lineage pairs, 48 additional decisions, 27 canonical and 44 overlay discrepancy rows, 5/4/1 relationship links, 20 prose scope notes and 130 acquisition requirements retained. Exact route endpoints and reference multiplicities; no merge, identity inference, new resolution or factual status change. No fresh original-overlay or external factual re-verification. CP-095G.3 — candidate-only review and rollback verification: deterministic repeatability, deny defaults, immutable v9.0 and requirements, original history and rollback; no publication or implementation.
