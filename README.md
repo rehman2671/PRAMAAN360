@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.1 source integrity reconciliation — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B1_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B1_Source_Integrity.json): 8/8 input register pins matched; 80/495 source-array entries, 80 unique IDs; 164 structured references checked, zero reference or scope exceptions, zero canonical/earlier ID collisions. Compared against 718 canonical source rows and 530 earlier indexed locators; 25 candidate pairs (12 canonical exact, 11 earlier exact, one canonical strict-normalized, one within-batch strict-normalized). 7/7 structural checks passed. All 80 content hashes unknown; 12 source-level independent flags absent and two P0 access-policy records have no answer ID. No source content re-verification, semantic adjudication or canonical promotion. CP-097B.2 — reconcile CP-096B.6–13 source entries, compare with canonical and earlier locator indexes and CP-097B.1; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097A.7 final acquisition inventory and coverage — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097A7_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A7_Acquisition_Inventory_Coverage.json): 7 additional registers (C.17–23), 21 rows, 21 IDs, 77 source-array entries; 0 normalization exceptions, 18 absent row promotion flags; 8/8 metadata checks passed. Cumulative 46/46 registers, 130/130 IDs, 134 rows, 495 source-array entries. Candidate inventory complete; no empirical validation or promotion. CP-097B.1 — candidate source integrity reconciliation for CP-096A.1–3 and B.1–5; use pinned CP-097A inventories, check source/access IDs, local and prior references, exact and normalized locator candidates against canonical v9.0 and earlier overlays, declared work lineages and content-hash missingness. Continue bounded groups before test and discrepancy reconciliation. No automatic promotion.
