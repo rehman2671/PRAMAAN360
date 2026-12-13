@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.8 inquiry, archive and edition acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.md) and [register](docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json): ten observations; NCM holding for Madon Vol I Parts I–III, official 1 Dec1978 and 12 Jul1979 Rajya Sabha extracted texts, 1991 second-edition passages and 1984 edition locator. Three distinct PDF page-image checks failed. No target original inquiry/PUCL/commission reports, exact 1984 pages or original exhibits acquired. Edition notes CP096B8-D01/02 open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.9 — bounded P2 acquisition for A34-14, A34-15, A34-16 in canonical order. Retain all 24 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Seek certified CID and court records, distinguish missing-person samples from population prevalence and protect adult agency.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.7 archival and parliamentary acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.md) and [register](docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json): ten observations, official 24 Sep1965 Lok Sabha and 19 Nov1969 Rajya Sabha extracted texts, exact Badr 14 Oct1965 issue locator (metadata only), authorized NAI routes and additional Reddy 1971 library holdings. Four failed PDF page-image checks; no original MHA facsimile, readable Badr pages, Reddy report body or exhibits. C99C8-01 open; all three statuses unchanged. 15/15 metadata checks passed. CP-096B.8 — bounded P2 acquisition for A33-11, A33-12, A33-14 in canonical order. Retain all 21 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Pursue original inquiries, contemporaneous sources and edition-specific records.
