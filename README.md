@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.16 coaching, procedure and financial methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.md) and [register](docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json): 16 locator observations; six full HTML bodies, one partial HTML, four PDF texts, five failed locators (two indexed), one successful and four failed page-image checks. New 23 Sep order reproduction and 5 Oct 2020 official order text, distinct procedural stages; Antil para13 visually checked, alternate Karnataka article recovered. Original 15 Sep order, Haridwar trial order and financial records still unavailable. 17/17 isolated checks passed (11 reconstructed historical, six new; 15 synthetic and two chronological). CP-096C.17 — bounded P3 methodology and source acquisition for A36-23, A36-24, A36-26 in canonical order. 48/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.15 forensic, marriage and land methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C15_Forensic_Marriage_Land_Methodology.md) and [register](docs/PRAMAAN360_CP096C15_Forensic_Marriage_Land_Methodology.json): ten locator observations; five HTML bodies, two same-work candidate PDF texts, three successful and one failed screenshots, three failed direct opens (two indexed). IIPS Tables1/3/4 visually checked; D99C36-01/02 retained and catalogue/issue date discrepancy CP096C15-D01 open. No original lab reports, microdata replication or parcel permission acquired. 18/18 isolated checks passed (12 reconstructed historical, six new; 12 synthetic and six arithmetic). CP-096C.16 — bounded P3 methodology and source acquisition for A36-11, A36-15, A36-19 in canonical order. 45/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
