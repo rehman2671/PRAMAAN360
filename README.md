@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.17 audience, crime and digital units methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.md) and [register](docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json): nine locator observations; eight HTML bodies and one failed archive locator. Theatre observations and police precautions kept distinct; CrowdTangle approximate/lower-bound figures rechecked, historical codebook accrual-window caveat and two linked older fact-checks recorded. No raw query, incident roster or national survey acquired. 17/17 isolated checks passed (11 reconstructed historical, six new; 15 synthetic, two qualifier/chronology). CP-096C.18 — bounded P3 methodology and source acquisition for A37-05, A37-11, A38-03 in canonical order. 51/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.16 coaching, procedure and financial methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.md) and [register](docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json): 16 locator observations; six full HTML bodies, one partial HTML, four PDF texts, five failed locators (two indexed), one successful and four failed page-image checks. New 23 Sep order reproduction and 5 Oct 2020 official order text, distinct procedural stages; Antil para13 visually checked, alternate Karnataka article recovered. Original 15 Sep order, Haridwar trial order and financial records still unavailable. 17/17 isolated checks passed (11 reconstructed historical, six new; 15 synthetic and two chronological). CP-096C.17 — bounded P3 methodology and source acquisition for A36-23, A36-24, A36-26 in canonical order. 48/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
