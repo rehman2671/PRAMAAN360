@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095G.1i-c bounded global projection closure — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1ic_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ic_Global_Projection_Closure.json): C.25–36 and G.1e–f freshly reopened; 12 original overlays, 36 answer routes, 111 source IDs, 7 explicit discrepancies; 193/193 structural checks passed (180 overlay and 13 aggregate), exact original object/metadata equality, provenance, routes, scope and unknowns retained. C.25–30/32/35 absent discrepancy fields and C.31/33/34/36 nonempty arrays preserved; 144 historical methodology tests retained, not rerun. Cross-batch sets exact and unique; cumulative 36/44 overlays, 106/130 answer routes, 457/530 source IDs, 41/44 discrepancies and 178/271 historical tests. No unresolved structural exceptions within batch. CP-095G.1i-d — reopen C.37–44 against G.1g–h; then final global cross-group closure before G.2. No promotions.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-095G.1i-b bounded global projection closure — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G1ib_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ib_Global_Projection_Closure.json): C.13–24 and G.1c–d freshly reopened; 12 original overlays, 35 answer routes, 164 source IDs, 17 explicit discrepancies; 193/193 structural checks passed (180 overlay and 13 aggregate), exact original object/metadata equality, provenance, routes, scope and unknowns retained. C.21 explicit empty discrepancy array and C.22–24 absent fields retained; 34 historical methodology tests preserved, not rerun. Cross-batch sets exact and unique; cumulative 24/44 overlays, 70/130 answer routes, 346/530 source IDs, 34/44 discrepancies. No unresolved structural exceptions within batch. CP-095G.1i-c — reopen C.25–36 against G.1e–f; then C.37–44 and final global cross-group closure before G.2. No promotions.
