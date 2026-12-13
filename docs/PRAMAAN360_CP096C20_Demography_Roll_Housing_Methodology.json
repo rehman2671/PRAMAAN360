@@ -1,0 +1,436 @@
+{
+  "checkpoint": "CP-096C.20",
+  "date": "2026-12-14",
+  "base_commit": "25c4fb71c36826e19e2747defb26c948668f0c06",
+  "status": "bounded_p3_methodology_candidate_only",
+  "input_pins": {
+    "AGENTS.md": "fa7fe007aca2a646d2a86069b185a29ac375ee0b",
+    "PROJECT_TRACKER.md": "52d982f52bdda2a143a484c768d65879c200d890",
+    "README.md": "07f0875bc8c2d1ee22026437076c1602fc9153cb",
+    "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md": "27b5613c6c7ce543744648161055658d193f1b6f",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+    "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json": "6c9a614f2002d03dcecb9b062dbdbf195edc6140"
+  },
+  "attempts": [
+    {
+      "id": "CP096C20-R01",
+      "answer_id": "A38-17",
+      "prior_id": "S99C41-01",
+      "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+      "access": "html_body",
+      "locator": "8 Jan2026 lines30–40",
+      "finding": "Attributed nearly 40% forecast for next census; category not equivalent to verified foreign nationality. No model or individual records.",
+      "work_lineage": "pti_assam_projection_2026",
+      "canonical_exact_url_matches": [
+        "S38-20",
+        "S71-11"
+      ],
+      "canonical_fragmentless_candidates": [
+        "S38-20",
+        "S71-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R02",
+      "answer_id": "A38-17",
+      "prior_id": "S99C41-03",
+      "url": "https://minorities.assam.gov.in/sites/default/files/swf_utility_folder/departments/wmd_uneecopscloud_com_oid_3/menu/document/population.pdf#page=39",
+      "access": "pdf_text_image_failed",
+      "locator": "printed p37, index38; current lines2205–2215,2239–2266; screenshot failed",
+      "finding": "Two 2011 totals 31205576 and 31169272; Muslim count10679345 and reported share34.22%. Migration attribution in committee report not validated. Earlier extraction line numbers not stable.",
+      "work_lineage": "assam_committee_population_report",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R03",
+      "answer_id": "A38-17",
+      "prior_id": "S99C41-02",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/11365",
+      "access": "indexed_then_direct_open_failed",
+      "locator": "C-01 Assam 2011 catalogue title",
+      "finding": "Index identifies religion table; direct open failed; no workbook acquired.",
+      "work_lineage": "census2011_assam_c01",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R04",
+      "answer_id": "A38-17",
+      "prior_id": null,
+      "url": "https://des.assam.gov.in/information-services/detail/state-profile-of-assam",
+      "access": "html_body",
+      "locator": "lines28–33,49–54",
+      "finding": "Official profile gives 2011 total31205576, male15939443, female15266133; supports first committee figure, not independent census. 2023 population explicitly projected.",
+      "work_lineage": "assam_des_state_profile",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R05",
+      "answer_id": "A38-18",
+      "prior_id": "S99C41-04",
+      "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+      "access": "html_body",
+      "locator": "first published28 Jan2026, updated23 Apr2026; lines17–24",
+      "finding": "Reports political statements and controversy over objections. No matched individual decision or roll-change records examined. No voting instructions or personal identifiers retained.",
+      "work_lineage": "ie_assam_revision_2026",
+      "canonical_exact_url_matches": [
+        "S38-21",
+        "S69-11"
+      ],
+      "canonical_fragmentless_candidates": [
+        "S38-21",
+        "S69-11"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R06",
+      "answer_id": "A38-18",
+      "prior_id": "S99C41-05",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=100",
+      "access": "pdf_text_image_checked",
+      "locator": "preface as amended to 1 Mar2024; printed p46, screenshot index99",
+      "finding": "Historical statutory compilation distinguishes amendment, transposition, deletion, factual verification and specified hearing requirements; sections23–24 distinct. Not a revision-specific or current legal audit.",
+      "work_lineage": "legislative_election_manual_2024",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R07",
+      "answer_id": "A38-23",
+      "prior_id": "S99C41-06",
+      "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+      "access": "html_body",
+      "locator": "2 Sep2025 lines22–59",
+      "finding": "Field report in Bareilly, Lucknow and Muzaffarnagar. Selected reported cases; no statewide sampling frame, denominator or trend estimate. Original date confirmed; later repost not freshly verified.",
+      "work_lineage": "quint_housing_2025",
+      "canonical_exact_url_matches": [
+        "S38-29",
+        "S68-14"
+      ],
+      "canonical_fragmentless_candidates": [
+        "S38-29",
+        "S68-14"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R08",
+      "answer_id": "A38-23",
+      "prior_id": "S99C41-07",
+      "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+      "access": "indexed_then_direct_open_failed",
+      "locator": "indexed abstract; direct open failed",
+      "finding": "No fresh PDF or page image; earlier full-text review not represented as current.",
+      "work_lineage": "wider_2016_55",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [
+        "S19-15"
+      ],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C20-R09",
+      "answer_id": "A38-23",
+      "prior_id": null,
+      "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+      "access": "html_body",
+      "locator": "lines6–10,18–30; working paper 55/2016, DOI10.35188/UNU-WIDER/2016/098-0",
+      "finding": "Publisher abstract gives callback probabilities0.35 upper-caste Hindu and0.22 Muslim applicants in online Delhi and large-suburb rental audit; notes imperfect callback-to-listing matching. Not UP statewide prevalence, completed tenancy or independent replication.",
+      "work_lineage": "wider_2016_55",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    }
+  ],
+  "revisits": [
+    {
+      "answer_id": "A38-17",
+      "status_before": "methodological_review_only",
+      "status_after": "methodological_review_only",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A38-18",
+      "status_before": "methodological_review_only",
+      "status_after": "methodological_review_only",
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A38-23",
+      "status_before": "methodological_review_only",
+      "status_after": "methodological_review_only",
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D99C41-01",
+      "source_ids": [
+        "S99C41-03"
+      ],
+      "field": "2011 Assam population total",
+      "values": [
+        31205576,
+        31169272
+      ],
+      "difference": 36304,
+      "status": "unresolved_original_table_needed",
+      "recheck": "Both figures confirmed in extracted printed p37, index38; screenshot failed. Official DES state profile corroborates first total and sex-count arithmetic. Original C-01 table unavailable; no explanation or canonical correction claimed.",
+      "additional_source_id": "CP096C20-R04"
+    }
+  ],
+  "observations": {
+    "assam": {
+      "reported_2011_muslim_count": 10679345,
+      "reported_share_percent": 34.22,
+      "alternative_totals": [
+        31205576,
+        31169272
+      ],
+      "computed_shares_percent": [
+        34.22,
+        34.26
+      ],
+      "foreign_national_count": null,
+      "forecast": {
+        "value": 40,
+        "qualifier": "nearly",
+        "attributed": true,
+        "model": null
+      }
+    },
+    "housing": {
+      "study": "WIDER 55/2016",
+      "scope": "Delhi and largest suburbs online rental audit",
+      "callback_probabilities": {
+        "upper_caste_Hindu": 0.35,
+        "Muslim": 0.22
+      },
+      "gap_pp": 13,
+      "up_statewide_prevalence": null,
+      "completed_tenancy": null
+    }
+  },
+  "methodology_contract": [
+    "Distinguish census religion, ancestry, citizenship and immigration status; forecasts require scope, assumptions, date, and validation; never infer foreign nationality from protected identity.",
+    "For historical evidence audit separate statements, objections, decisions, matched changes and legal findings. Require case-specific evidence; no voter-identifying data or voting guidance retained.",
+    "Distinguish field interviews, audit-experiment callbacks, completed tenancy and population prevalence; preserve geography, period, sampling frame, outcome and limitations. Apply equal standards across groups."
+  ],
+  "methodology_tests": [
+    {
+      "id": "M41-01",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-02",
+      "expected": [
+        0,
+        0.03
+      ],
+      "actual": [
+        0,
+        0.03
+      ],
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-03",
+      "expected": 36304,
+      "actual": 36304,
+      "passed": true,
+      "synthetic": false,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-04",
+      "expected": 34.22,
+      "actual": 34.22,
+      "passed": true,
+      "synthetic": false,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-05",
+      "expected": "deletion_not_established",
+      "actual": "deletion_not_established",
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-06",
+      "expected": "deletion_not_established",
+      "actual": "deletion_not_established",
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-07",
+      "expected": "legality_unresolved",
+      "actual": "legality_unresolved",
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-08",
+      "expected": 2,
+      "actual": 2,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-09",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-10",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-11",
+      "expected": 13,
+      "actual": 13,
+      "passed": true,
+      "synthetic": false,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M41-12",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "CP096C20-T01",
+      "expected": 31205576,
+      "actual": 31205576,
+      "passed": true,
+      "synthetic": false,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "CP096C20-T02",
+      "expected": 34.26,
+      "actual": 34.26,
+      "passed": true,
+      "synthetic": false,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "CP096C20-T03",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "CP096C20-T04",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "CP096C20-T05",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    }
+  ],
+  "test_note": "12 reconstructed historical and five new isolated JavaScript checks; 12 synthetic and five arithmetic. Checks are proposal fixtures, not production or empirical validation.",
+  "limitations": [
+    "Nine locator observations: five HTML bodies, two PDF texts, two failed direct opens (indexed); one PDF image succeeded and one failed. Original Census workbook and UNU-WIDER full PDF not acquired. Earlier Supreme Court nationality order not freshly reopened in this batch.",
+    "No verified nationality numerator, reproducible forecast, individual electoral-roll order or matched record, representative UP housing sample or rental microdata. No current revision-specific legal audit.",
+    "No canonical promotion, independent approval, raw social corpus or production implementation. Content hashes and broader cross-overlay deduplication remain open."
+  ],
+  "next_batch": {
+    "checkpoint": "CP-096C.21",
+    "answer_ids": [
+      "A38-24",
+      "A39-04",
+      "A39-09"
+    ]
+  },
+  "counts": {
+    "p3_bounded_revisited": 60,
+    "p3_methodology_only": 69,
+    "p2_open": 59,
+    "p1_blockers": 2,
+    "unsubmitted_requests": 6,
+    "canonical_promotions": 0,
+    "independent_approvals": 0,
+    "facebook_pages": 0,
+    "facebook_threads": 0
+  },
+  "public_release_allowed": false
+}
