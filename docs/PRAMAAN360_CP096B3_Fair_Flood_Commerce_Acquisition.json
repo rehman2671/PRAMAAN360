@@ -1,0 +1,330 @@
+{
+  "checkpoint": "CP-096B.3",
+  "date": "2026-12-13",
+  "base_commit": "47f0def79cc9923055d69a83b848bf150d71459b",
+  "status": "bounded_p2_acquisition_candidate_only",
+  "input_pins": {
+    "PROJECT_TRACKER.md": "eac663aef3515a9fdbb4e14c925c4d12519d5280",
+    "README.md": "59ed46eb0bd8fccc05799c2ee655aaaa13311a55",
+    "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md": "27b5613c6c7ce543744648161055658d193f1b6f",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP095G4_Research_Authorization_Handoff.json": "b8502a7c87d012480ee8fe94f05445c1c1cc7f9b",
+    "docs/PRAMAAN360_v9.9c4_Evidence_Strengthening_Register.json": "191c3385a2ed842edc174e3b1d339d14279a7714",
+    "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json": "8267ced3d6584ddad63973e75bf3857e4258acc1"
+  },
+  "queue_correction": {
+    "previous_tracker_next": [
+      "A24-05",
+      "A27-14",
+      "A28-13"
+    ],
+    "actual_next": [
+      "A22-12",
+      "A23-01",
+      "A23-06"
+    ],
+    "reason": "Pinned CP095G4 factual_acquisition_queue P2 positions 7–9 (1-based); A24-05 and A28-13 supported_with_scope latest review events 281 and 282; A27-14 later P2 position 16. Historical entries preserved; this checkpoint supersedes only erroneous forward pointer."
+  },
+  "attempts": [
+    {
+      "id": "CP096B3-R01",
+      "answer_id": "A22-12",
+      "url": "https://puclkarnataka.org/wp-content/uploads/2022/03/PUCL-letter-1.pdf",
+      "locator": "28 March 2022, extracted lines 11,26–29,35–41",
+      "access": "publisher_pdf_text_image_failed",
+      "finding": "Original advocacy representation recovered; refers to media reports and distinguishes immovable-property leases from temporary stall licences. Primary for PUCL position, not primary stall allocations or binding law. One screenshot failure.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R02",
+      "answer_id": "A22-12",
+      "url": "https://api.sci.gov.in/supremecourt/2021/14969/14969_2021_33_19_28389_Order_12-Jul-2021.pdf",
+      "locator": "WP(C)727/2021, 12 July 2021, pp1–2 lines43–58",
+      "access": "official_pdf_text_images_failed",
+      "finding": "Counsel recites 2015 High Court judgment and 2016 stay; court issues notice and directs listing with appeals. Concern is management committee notification, not a merits ruling on Rule31(12) or festival stalls. Two screenshot failures.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R03",
+      "answer_id": "A22-12",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-says-non-hindus-cannot-do-business-around-hindu-institutions-cites-rule",
+      "locator": "23 March 2022 assembly report, rule and CM response passages",
+      "access": "indexed_extended_excerpt",
+      "finding": "Reports minister invoking lease provision and CM promising examination of ground facts; not official assembly transcript or rule text.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R04",
+      "answer_id": "A22-12",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-misapplying-law-keep-muslim-traders-out-temple-festivals-162375",
+      "locator": "March 2022, A flawed reasoning section",
+      "access": "indexed_extended_excerpt",
+      "finding": "Reports contrary legal interpretation distinguishing lease and licence and cites PUCL; dependent on same representation for that point, not a judicial ruling. Assembly date March24 differs from March23 report; no transcript acquired.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R05",
+      "answer_id": "A23-01",
+      "url": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/es_2023-24.pdf#page=117",
+      "locator": "Economic Survey 2023–24, PDF p117 indexed excerpt",
+      "access": "indexed_direct_open_failed",
+      "finding": "Index describes statewide 2022 breaches and cuts; direct PDF and screenshot attempt failed. No local engineering assessment, causal share or motive inferred.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R06",
+      "answer_id": "A23-01",
+      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/cid-officials-visit-water-resources-department-office-in-silchar-601753",
+      "locator": "July 2022 indexed report on CID visit",
+      "access": "indexed_direct_open_failed",
+      "finding": "Reported CID questioning of engineers regarding embankment works; no official investigation file or outcome.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R07",
+      "answer_id": "A23-01",
+      "url": "https://timesofindia.indiatimes.com/india/cid-probes-dyke-sabotage-that-flooded-silchar-4-held/articleshow/92687570.cms",
+      "locator": "6 July 2022 indexed report",
+      "access": "indexed_only",
+      "finding": "Reported May23 water resources complaint and CID investigation; exact complaint date is a retrieval locator, not authenticated FIR or culpability finding.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R08",
+      "answer_id": "A23-06",
+      "url": "https://www.hindustantimes.com/cities/dehradun-news/trade-associations-shut-shops-in-protest-of-section-144-in-uttarkashi-s-purola-amid-right-wing-mahapanchayat-calls-101686811569325.html",
+      "locator": "15 June 2023 lines143,161–171,183–184",
+      "access": "body_read",
+      "finding": "Trade association attributed general one-day closure to protest of prohibitory orders. Keep this reported reason separate from earlier targeted closures and avoid summing cohorts.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096B3-R09",
+      "answer_id": "A23-06",
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/wont-allow-mahapanchayat-purola-administration-imposes-section-144/articleshow/101004135.cms",
+      "locator": "15 June 2023 indexed article",
+      "access": "indexed_only",
+      "finding": "Reports prohibitory order period June14–19 and proposed June20 reopening by some traders. Planned dates are not actual reopenings; original administrative order absent.",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "findings": [
+    {
+      "answer_id": "A22-12",
+      "prior_queue": {
+        "answer_id": "A22-12",
+        "question": "Were all Karnataka fairs subject to identical vendor exclusion?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 365,
+        "source_ids": [
+          "S68-01",
+          "S22-15",
+          "S22-16"
+        ],
+        "prior_review_source_ids": [
+          "S68-01"
+        ],
+        "limitation": "No complete statewide fair census, primary stall decisions or legal review.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "prior_source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03",
+        "S99C4-04",
+        "S99C4-05",
+        "S99C4-06"
+      ],
+      "status": "partial_secondary_support",
+      "next": "Acquire 2022 stall allocations/cancellations, committee records, exact 2002 rules and applicable amendments; compare cases and lawful scope with independent legal review.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A23-01",
+      "prior_queue": {
+        "answer_id": "A23-01",
+        "question": "Did the Silchar police establish a religious conspiracy?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 402,
+        "source_ids": [
+          "S71-01",
+          "S71-02",
+          "S23-01",
+          "S23-02"
+        ],
+        "prior_review_source_ids": [
+          "S71-01",
+          "S71-02"
+        ],
+        "limitation": "Police statement at that date, not a final adjudication or independent hydrological study. No original investigation file.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "prior_source_ids": [
+        "S99C4-07",
+        "S99C4-08",
+        "S99C4-09",
+        "S99C4-10"
+      ],
+      "status": "partial_secondary_support",
+      "next": "Acquire original July6 briefing, investigation/charge/disposition records, engineering breach assessment and local hydrology; no community blame or causal attribution without evidence.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A23-06",
+      "prior_queue": {
+        "answer_id": "A23-06",
+        "question": "Was the Purola allegation followed by real commercial disruption?",
+        "status": "partial_secondary_support",
+        "latest_event_index": 368,
+        "source_ids": [
+          "S68-05",
+          "S23-09"
+        ],
+        "prior_review_source_ids": [
+          "S68-05"
+        ],
+        "limitation": "Visible article opening only; no comprehensive shop roster, loss calculation or proof all traders left.",
+        "next_action": "Acquire missing primary material and independently corroborate the bounded source finding.",
+        "publication_allowed": false
+      },
+      "prior_source_ids": [
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-13",
+        "S99C4-14",
+        "S99C4-15",
+        "S99C4-16",
+        "S99C4-17"
+      ],
+      "status": "partial_secondary_support",
+      "next": "Acquire matched shop roster, closure and reopening dates, non-identifying economic data and original administrative orders; link next A23-07 trial only by same underlying event, keep judicial proceeding distinct.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D99C4-01",
+      "source_ids": [
+        "S99C4-01",
+        "S99C4-02",
+        "S99C4-03"
+      ],
+      "finding": "Bappanadu 2022 management denial of formal exclusion versus trader account of revoked stalls and media report of committee restriction; same local event, scope/decision chronology unresolved.",
+      "closed": false
+    },
+    {
+      "id": "D99C4-02",
+      "source_ids": [
+        "S99C4-11",
+        "S99C4-12",
+        "S99C4-14"
+      ],
+      "finding": "Purola reported closure start May27 vs May28; different establishments or date-count conventions possible, unverified. Keep 19th day June15 and 21 days June17 attributed.",
+      "closed": false
+    },
+    {
+      "id": "D99C4-03",
+      "source_ids": [
+        "S99C4-12",
+        "S99C4-13"
+      ],
+      "finding": "June17 reopening reports eight shops versus six shops. Possibly overlapping subsets, no matched roster or exhaustive count; neither add nor resolve.",
+      "closed": false
+    }
+  ],
+  "additional_scope_note": "March23 vs March24 assembly reporting date requires original proceedings; no resolution. No new statewide inference or new quantitative economic count.",
+  "checks": [
+    {
+      "name": "canonical pin",
+      "passed": true
+    },
+    {
+      "name": "master pin",
+      "passed": true
+    },
+    {
+      "name": "handoff pin",
+      "passed": true
+    },
+    {
+      "name": "overlay pin",
+      "passed": true
+    },
+    {
+      "name": "queue exact",
+      "passed": true
+    },
+    {
+      "name": "next queue exact",
+      "passed": true
+    },
+    {
+      "name": "supported IDs excluded",
+      "passed": true
+    },
+    {
+      "name": "A27-14 remains later",
+      "passed": true
+    },
+    {
+      "name": "all findings matched",
+      "passed": true
+    },
+    {
+      "name": "all attempt routes valid",
+      "passed": true
+    },
+    {
+      "name": "unique attempt IDs",
+      "passed": true
+    },
+    {
+      "name": "no promotion",
+      "passed": true
+    },
+    {
+      "name": "all three discrepancies open",
+      "passed": true
+    },
+    {
+      "name": "canonical counts unchanged",
+      "passed": true
+    }
+  ],
+  "limitations": "Two PDF texts accessed, three page screenshot failures plus one failed screenshot attempt on unavailable Economic Survey. Two direct-open failures among recorded new locators. No official 2002 rule version, signed stall allocation, local breach assessment, investigation outcome, administrative order, shop roster or economic loss acquired. No new canonical source IDs assigned; access observations require source lineage reconciliation before any consolidation. No requests submitted; no independent review or software tests.",
+  "canonical_open_needs": 130,
+  "unresolved_legacy_leads": 15,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "implementation_status": "not_started",
+  "next": "CP-096B.4 — bounded P2 acquisition for A23-07, A23-09, A23-15 in canonical order. Retain all prior nine P2 gaps, both P1 blockers, six unsubmitted requests, and P0; A27-14 remains later in queue."
+}
