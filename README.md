@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.4 trial, flag and speech acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.md) and [register](docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json): ten access observations, five substantive HTML body reads, three direct-open failures and one video footer-only access. E-True Copy procedure, Perambra reported exhibit submission, national flag reference and alternate speech recording locator documented; no target judgment, appeal, physical exhibit, FIR or playback alignment. C99C5-01/02 and event-date ambiguity retained. All three remain partial_secondary_support. 14/14 metadata checks passed. CP-096B.5 — bounded P2 acquisition for A26-09, A26-12, A27-13 in canonical queue order; retain all 12 prior P2 gaps, both P1 blockers, six unsubmitted requests and P0.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.3 fair, flood and commerce acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.md) and [register](docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json): corrected prior queue pointer against CP-095G.4; actual next IDs A22-12/A23-01/A23-06, not A24-05/A27-14/A28-13. Nine observations, PUCL representation and SC procedural text retrieved, three page-image failures and one unavailable-PDF screenshot attempt; two direct-open failures. No target primary stall, breach, final case or economic records. All three remain partial_secondary_support; D99C4-01/02/03 open. 14/14 metadata checks passed. CP-096B.4 — bounded P2 acquisition for A23-07, A23-09, A23-15 in canonical order. Retain all prior nine P2 gaps, both P1 blockers, six unsubmitted requests, and P0; A27-14 remains later in queue.
