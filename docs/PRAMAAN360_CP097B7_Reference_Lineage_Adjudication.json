@@ -1,0 +1,363 @@
+{
+  "checkpoint": "CP-097B.7",
+  "date": "2026-12-14",
+  "base_commit": "267079cf837450ece232426b1d1790e71381ac4f",
+  "status": "bounded_reference_encoding_and_lineage_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B6_Source_Integrity.json",
+      "sha": "3f6e57bc18ea40c566cd306fdbf947d40cfeae74"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+      "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+      "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7"
+    },
+    {
+      "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+      "sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+    },
+    {
+      "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+      "sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+    },
+    {
+      "path": "docs/PRAMAAN360_v5.4_Economic_Evidence_Audit.json",
+      "sha": "2ee2ae091d40565d07bb1dff0a99661f314267cf"
+    },
+    {
+      "path": "PROJECT_TRACKER.md",
+      "sha": "4f5c5910f8a003b0aba43f031e0336afe26449bb"
+    },
+    {
+      "path": "README.md",
+      "sha": "fc9f08a1dc0d19f611e7a09101803fdf5a076e2e"
+    }
+  ],
+  "summary": {
+    "original_reference_occurrences": 1207,
+    "original_failed_occurrences": 2,
+    "compound_resolved": 2,
+    "remaining_known_compound_exceptions": 0,
+    "component_links": 4,
+    "normalized_reference_occurrences": 1209,
+    "deferred_explicit_edges_rechecked": 2,
+    "external_html_bodies_retrieved": 5,
+    "checks_passed": 7,
+    "checks_total": 7,
+    "canonical_promotions": 0,
+    "independent_approvals": 0
+  },
+  "compound_adjudications": [
+    {
+      "id": "CP097B7-C01",
+      "original_exception": {
+        "checkpoint": "CP-096C.13",
+        "from": "CP096C13-R06",
+        "answer_ids": [
+          "A34-10",
+          "A34-11"
+        ],
+        "field": "source.prior_id",
+        "target": "S34-08/S64-04",
+        "local_exists": false,
+        "local_scope_match": null,
+        "target_scope": null,
+        "target_exists": false
+      },
+      "original_prior_id": "S34-08/S64-04",
+      "normalized_prior_source_ids": [
+        "S34-08",
+        "S64-04"
+      ],
+      "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "canonical_records": [
+        {
+          "id": "S34-08",
+          "title": "HRW, Gujarat 2002, Economic Boycotts and Hate Propaganda",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML chapter; pamphlet attribution disputed, origin untraced; same work as S018/S23-18",
+          "work_lineage": "hrw_gujarat_2002",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        {
+          "id": "S64-04",
+          "title": "HRW, Gujarat 2002, context of violence",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "Economic boycott section, pamphlet and authorship denial",
+          "access": "original_report_html_reviewed",
+          "prior_source_id": "S34-08",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        }
+      ],
+      "original_source_blob_links": [
+        {
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        {
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        }
+      ],
+      "canonical_edge": {
+        "source_id": "S64-04",
+        "related_source_id": "S34-08",
+        "relationship": "prior_source_record_not_independent",
+        "version": "6.4"
+      },
+      "answer_scope": [
+        {
+          "answer_id": "A34-10",
+          "base_source_ids": [
+            "S34-08",
+            "S34-09"
+          ],
+          "latest_review_source_ids": [
+            "S34-08",
+            "S54-01"
+          ],
+          "base_component_linked": true,
+          "later_component_in_latest_review": false
+        },
+        {
+          "answer_id": "A34-11",
+          "base_source_ids": [
+            "S34-08",
+            "S34-09"
+          ],
+          "latest_review_source_ids": [
+            "S64-04",
+            "S64-05"
+          ],
+          "base_component_linked": true,
+          "later_component_in_latest_review": true
+        }
+      ],
+      "decision": "resolved_reference_encoding_in_candidate_overlay",
+      "valid": true,
+      "independent_evidence_increment": 0,
+      "publication_allowed": false
+    },
+    {
+      "id": "CP097B7-C02",
+      "original_exception": {
+        "checkpoint": "CP-096C.13",
+        "from": "CP096C13-R08",
+        "answer_ids": [
+          "A34-10",
+          "A34-11"
+        ],
+        "field": "source.prior_id",
+        "target": "S34-09/S64-05",
+        "local_exists": false,
+        "local_scope_match": null,
+        "target_scope": null,
+        "target_exists": false
+      },
+      "original_prior_id": "S34-09/S64-05",
+      "normalized_prior_source_ids": [
+        "S34-09",
+        "S64-05"
+      ],
+      "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "canonical_records": [
+        {
+          "id": "S34-09",
+          "title": "HRW, Gujarat 2003, economic boycotts and ghettoization",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "HTML chapter, follows 2002 pamphlet and reports employment, housing and business effects; estimates attributed to NGOs, no replication",
+          "work_lineage": "hrw_gujarat_2003",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        {
+          "id": "S64-05",
+          "title": "HRW, Gujarat 2003, economic marginalization",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "Chapter X; economic effects, attribution to NGOs",
+          "access": "original_report_html_reviewed",
+          "prior_source_id": "S34-09",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        }
+      ],
+      "original_source_blob_links": [
+        {
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        {
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        }
+      ],
+      "canonical_edge": {
+        "source_id": "S64-05",
+        "related_source_id": "S34-09",
+        "relationship": "prior_source_record_not_independent",
+        "version": "6.4"
+      },
+      "answer_scope": [
+        {
+          "answer_id": "A34-10",
+          "base_source_ids": [
+            "S34-08",
+            "S34-09"
+          ],
+          "latest_review_source_ids": [
+            "S34-08",
+            "S54-01"
+          ],
+          "base_component_linked": true,
+          "later_component_in_latest_review": false
+        },
+        {
+          "answer_id": "A34-11",
+          "base_source_ids": [
+            "S34-08",
+            "S34-09"
+          ],
+          "latest_review_source_ids": [
+            "S64-04",
+            "S64-05"
+          ],
+          "base_component_linked": true,
+          "later_component_in_latest_review": true
+        }
+      ],
+      "decision": "resolved_reference_encoding_in_candidate_overlay",
+      "valid": true,
+      "independent_evidence_increment": 0,
+      "publication_allowed": false
+    }
+  ],
+  "explicit_lineage_adjudications": [
+    {
+      "id": "CP097B7-L01",
+      "raw": {
+        "from": "CP096C17-R04",
+        "to": "CP096C17-R08",
+        "relationship": "explicit_link_to_earlier_same_publisher_factcheck"
+      },
+      "from_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+      "to_url": "https://www.thequint.com/news/webqoof/woman-molested-by-man-in-jharkhand-shared-as-love-jihad",
+      "from_work_lineage": "quint_roundup_2022_11_24",
+      "to_work_lineage": "quint_factcheck_2019",
+      "answer_ids": [
+        "A36-24",
+        "A36-26"
+      ],
+      "locator": "roundup lines90–95, link34; target opened at recorded URL",
+      "structurally_valid": true,
+      "external_hyperlink_rechecked": true,
+      "decision": "same_publisher_explicit_citation_distinct_work_not_independent_corroboration",
+      "publication_allowed": false
+    },
+    {
+      "id": "CP097B7-L02",
+      "raw": {
+        "from": "CP096C17-R04",
+        "to": "CP096C17-R09",
+        "relationship": "explicit_link_to_earlier_same_publisher_factcheck"
+      },
+      "from_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+      "to_url": "https://www.thequint.com/news/webqoof/gurugram-haryana-murder-case-communal-spin-fact-check",
+      "from_work_lineage": "quint_roundup_2022_11_24",
+      "to_work_lineage": "quint_factcheck_2022_10_20",
+      "answer_ids": [
+        "A36-24",
+        "A36-26"
+      ],
+      "locator": "roundup lines99–100, link35; target opened at recorded URL",
+      "structurally_valid": true,
+      "external_hyperlink_rechecked": true,
+      "decision": "same_publisher_explicit_citation_distinct_work_not_independent_corroboration",
+      "publication_allowed": false
+    }
+  ],
+  "external_rechecks": [
+    {
+      "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "locator": "chapter VI lines44–48, notes206–208",
+      "result": "Publisher text rechecked: pamphlet origin untraced and authorship denied; not evidence of alleged financial transactions or organized conduct."
+    },
+    {
+      "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "locator": "chapter X lines16–19 and note258 at line54",
+      "result": "Publisher explicitly refers back to 2002 report and links its appendix; separate attributed follow-up effects are not independent confirmation of the pamphlet allegations."
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+      "locator": "24 Nov 2022, lines90–100, links34–35",
+      "result": "Both hyperlinks followed to exact registered target URLs."
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/woman-molested-by-man-in-jharkhand-shared-as-love-jihad",
+      "locator": "direct hyperlink from roundup; publisher body returned",
+      "result": "Target locator confirmed; no original police evidence acquired."
+    },
+    {
+      "url": "https://www.thequint.com/news/webqoof/gurugram-haryana-murder-case-communal-spin-fact-check",
+      "locator": "direct hyperlink from roundup; publisher body returned",
+      "result": "Target locator confirmed; no original police evidence acquired."
+    }
+  ],
+  "checks": [
+    {
+      "name": "10 input pins match",
+      "passed": true
+    },
+    {
+      "name": "two original failed occurrences retained",
+      "passed": true
+    },
+    {
+      "name": "four canonical components and exact locator plus historical lineage",
+      "passed": true
+    },
+    {
+      "name": "original answer scope retained without extending review coverage",
+      "passed": true
+    },
+    {
+      "name": "two deferred edges match original declarations",
+      "passed": true
+    },
+    {
+      "name": "two edge endpoints, scope and distinct work lineages checked",
+      "passed": true
+    },
+    {
+      "name": "all involved source rows and answer statuses remain non-promoted",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Only the two known compound strings and two explicitly deferred C.17 edges adjudicated; all 46 originals not reread for other relationship declarations. CP-097B.8 remains necessary.",
+    "1209 is 1207 historical selected occurrences minus two compound strings plus four component links; not a retroactive change to executed B.5 check or count, not unique links. Two C.17 edges are separate relationship declarations, not added to that count.",
+    "Five publisher HTML bodies returned in current lookup; original pamphlet, police records, raw CrowdTangle query, transaction records and complete underlying evidence not acquired. Source byte hashes still unknown; no historical tests rerun. Same-publisher citation does not prove independent corroboration. A34-10 later re-review scope not expanded from A34-11.",
+    "All 516 locator pairs, 130 evidence needs, 15 unresolved legacy leads, original Facebook research and release gates remain open; no merges, canonical promotion, or independent approval."
+  ],
+  "next_batch": "CP-097B.8 — inventory remaining explicit source relationship declarations and nested source reference fields across CP-096A/B/C in bounded groups, beginning with A.1–3 and B.1–5 (CP-097B.1 lacks a field inventory); then adjudicate 516 locator candidate pairs, discrepancies and actual test evidence. No automatic merge or promotion.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}

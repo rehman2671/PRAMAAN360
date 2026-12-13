@@ -1307,6 +1307,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - All 130 needs and gates retained.
 
 
+## CP-097B.7 compound reference and explicit lineage adjudication — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B7_Reference_Lineage_Adjudication.md) and [register](docs/PRAMAAN360_CP097B7_Reference_Lineage_Adjudication.json): both known compound strings resolved as four existing canonical component links in candidate overlay; original failed B.5 check and raw values retained. 1207 original selected reference occurrences, 1209 normalized occurrences; zero remaining known compound exceptions. Two C.17 same-publisher citation edges verified as distinct work links; five publisher HTML bodies rechecked. 7/7 structural checks passed. No independent corroboration or promotion inferred. Remaining explicit relationship inventory, 516 locator candidate pairs, discrepancies and historical test reconciliation open. CP-097B.8 — inventory remaining explicit source relationship declarations and nested source reference fields across CP-096A/B/C in bounded groups, beginning with A.1–3 and B.1–5 (CP-097B.1 lacks a field inventory); then adjudicate 516 locator candidate pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
