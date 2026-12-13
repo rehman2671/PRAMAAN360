@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.14 conversion, demography and countercampaign methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C14_Conversion_Demography_Countercampaign_Methodology.md) and [register](docs/PRAMAAN360_CP096C14_Conversion_Demography_Countercampaign_Methodology.json): 16 locator observations; eight HTML bodies, one PDF text with failed page image, seven failed direct opens (two indexed). US 2014 report links 57 families to approximately 200–250 persons; attributed estimate, not an independent count. Census release and historical Pew analysis rechecked; original workbook and participant roster unavailable; conflicting accounts retained. 18/18 isolated checks passed (12 reconstructed historical, six new; 14 synthetic, four arithmetic/transcription). CP-096C.15 — bounded P3 methodology and source acquisition for A35-10, A35-16, A35-21 in canonical order. 42/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.13 citizenship, funding and pamphlet methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.md) and [register](docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json): ten locator observations; four HTML bodies, two PDF texts, two relevant successful page images and one adjacent unrelated image, one failed screenshot and four failed direct opens (one indexed). Section6A scope and HRW translation lineage rechecked; D99C34-01/02 retained, registration-count difference CP096C13-D01 open. 17/17 isolated checks passed (11 reconstructed historical, six new; 14 synthetic and three arithmetic). CP-096C.14 — bounded P3 methodology and source acquisition for A35-02, A35-04, A35-08 in canonical order. 39/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
