@@ -1241,6 +1241,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP097A2_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A2_Acquisition_Inventory_Coverage.json): 8 additional CP-096 registers (B.6–13), 24 rows, 24 unique IDs, 86 source-array entries; 0 extra IDs, 0 status mismatches, 0 phase mismatches, 0 gate exceptions, 0 release exceptions, 0 overlap with prior group. Cumulative 16/46 registers, 41/130 IDs, 45 rows, 166 source-array entries. No empirical validation or promotion. CP-097A.3 — inventory CP-096B.14–20 (linked positions 17–23); reconcile against v9.0 and CP-097A.1–2, then proceed to C groups. Cross-overlay source, test and discrepancy reconciliation remains pending. No automatic promotion.
 - All 130 needs and gates retained.
 
+
+## CP-097A.3 acquisition inventory and coverage — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097A3_Acquisition_Inventory_Coverage.md) and [register](docs/PRAMAAN360_CP097A3_Acquisition_Inventory_Coverage.json): 7 additional CP-096 registers (B.14–20), 20 rows, 20 unique IDs, 81 source-array entries; 0 extra IDs, 0 status mismatches, 0 phase mismatches, 0 gate exceptions, 0 release exceptions, 0 overlap with prior groups. Cumulative 23/46 registers, 61/130 IDs, 65 rows, 247 source-array entries. A/B inventory set coverage complete; no empirical validation or promotion. CP-097A.4 — inventory CP-096C.1–8 (linked positions 24–31); reconcile against canonical v9.0 and CP-097A.1–3, then continue the remaining C groups. Cross-overlay source, test and discrepancy reconciliation remains pending. No automatic promotion.
+- All 130 needs and gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
