@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.18 media and Assembly record acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B18_Media_Assembly_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B18_Media_Assembly_Record_Acquisition.json): ten observations, five HTML body reads/rechecks, four direct-open failures and one indexed-only recheck. Official DKPP hearing record, reported September19 Raichur upload locator and contemporary Hindi August8 Assembly tabling report recovered. C99C19-01/02 and CP096B18-D01 media identity gap remain open; N01 earlier upload lead recorded. No target primary media, certified report, proceedings or final DKPP ruling acquired; three statuses unchanged. 16/16 metadata checks passed. CP-096B.19 — bounded P2 acquisition for A39-06, A39-10, A39-14 in canonical order. Retain all 54 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.17 survivor, police and noise-rule acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B17_Survivor_Police_Noise_Acquisition.md) and [register](docs/PRAMAAN360_CP096B17_Survivor_Police_Noise_Acquisition.json): 13 observations, seven secondary HTML body reads/rechecks, two limited locator/gallery reads, three direct-open failures and one government-hosted rules PDF text (page-image failure). PTI attributed assistance accounts, student association concerns, June19/26 police statement locators and Rule5 conditional exemptions recorded. C99C18-01/02 retained; CP096B17-N01 attribution distinction only. No target primary case or event record acquired; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.18 — bounded P2 acquisition for A38-11, A38-21, A39-05 in canonical order. Retain all 51 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three on material new permitted access or exact record locator.
