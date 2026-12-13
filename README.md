@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.22 narrative, justification and identity methodology — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.md) and [register](docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json): 12 locator observations; five HTML bodies, four PDF texts, three failed body opens (two indexed), four failed screenshots. Historical search table rechecked, same-work and chargesheet lineages retained; Section9, January2024 forms and October2025 UIDAI clarification text reviewed. No original chargesheet, final inquiry or personal records. 17/17 isolated checks passed (12 reconstructed historical, five new; 14 synthetic, three chronological). CP-096C.23 — bounded P3 methodology and source acquisition for A39-18, A39-20, A40-04 in canonical order. 66/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.21 vendor, remittance and judicial methodology — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.md) and [register](docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json): 11 locator observations; six HTML bodies, one partial HTML, two PDF texts, two inaccessible locators, two failed page-image checks. Madhi application stages kept distinct; RBI aggregate survey rechecked. Supreme Court 24 Apr and 6 May2025 orders text retrieved, not final appeal disposition. No original Madhi order, historical financial records or full merits docket. 17/17 isolated checks passed (12 reconstructed historical, five new; 13 synthetic, four arithmetic/chronology). CP-096C.22 — bounded P3 methodology and source acquisition for A39-11, A39-12, A39-16 in canonical order. 63/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
