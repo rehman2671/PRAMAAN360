@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095G.1i-a bounded global projection closure — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1ia_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ia_Global_Projection_Closure.json): C.1–12 and G.1a–b freshly reopened; 12/44 original overlays, 35/130 answer routes, 182/530 source IDs, 17/44 explicit discrepancies. 190/190 structural checks passed, exact original object/metadata equality, provenance, route, scope and unknowns retained. No unresolved structural exceptions within batch. Connector limit interrupted persistence after validation; reconstructed from pinned projections and manifest. CP-095G.1i-b — reopen C.13–24 against G.1c–d; then C.25–36 and C.37–44, followed by global cross-group closure before G.2. No promotions.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-095G.1h bounded candidate projection — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G1h_Candidate_Projection.md) and [register](docs/PRAMAAN360_CP095G1h_Candidate_Projection.json): C.43–44, 6 answer routes, 18 candidate source IDs, 1 explicit discrepancy candidate, 41/41 structural checks passed (26 overlay and 15 aggregate) after predecessor schema correction (initial 40/41). C.43 discrepancy array explicitly empty; C.44 measurement clarification retained. Original acquisition gaps and residual-screening metadata preserved; 24 historical methodology tests retained, not rerun. Exact cumulative answer/source/overlay ID sets match plan: 44/44 overlays, 130/130 answer routes, 530/530 candidate source IDs, 44/44 explicit discrepancies; 271 historical tests. No factual re-verification or canonical change. CP-095G.1i — final global G.1 projection closure: reconcile all eight projection registers against pinned original overlays and plan, including original object equality, unknowns and provenance; then G.2 relationship cross-check. No promotions.
