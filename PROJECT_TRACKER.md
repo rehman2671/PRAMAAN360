@@ -1158,6 +1158,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.md) and [register](docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json): 11 observations; four HTML bodies/metadata, one official PDF text, five failed direct opens and one indexed-only lead. MHA Gazette alternate text recovered, three page-image attempts failed. HCES current/constant-price values and adapted metadata rechecked; original historical NSS table remains unavailable. 16/16 isolated checks passed (11 reconstructed historical, five new). CP-096C.10 — bounded P3 methodology and source acquisition for A29-09, A29-14, A29-15 in canonical order. 27/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-096C.10 dataset, falsity and procedure methodology — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.md) and [register](docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json): 11 source observations; four HTML bodies, three PDF texts, three successful and three failed screenshots, four failed direct opens. EFI category and state tables visually checked; vandalism 25 versus 24 discrepancy retained. Separate indexed CRMP1226/2026 locator identified; original orders and overlap remain unavailable. 18/18 isolated checks passed (13 reconstructed historical, five new). CP-096C.11 — bounded P3 methodology and source acquisition for A29-16, A32-07, A32-11 in canonical order. 30/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
