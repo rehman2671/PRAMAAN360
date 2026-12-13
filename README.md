@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.11 video and election provenance acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B11_Video_Election_Provenance_Acquisition.json): 14 observations, six HTML bodies, eight observation-level direct-open failures. Official Muzaffarnagar April11 schedule and BSP party name acquired, separate Sambhal/other clip scope clarified, AFP-linked Neth article 57722 and video locators found but inaccessible. CP096B11-D01 bounded context correction, D02 open locator discrepancy. No target original footage, certified municipal result, complaint or police file. Three statuses unchanged. 17/17 metadata checks passed. CP-096B.12 — bounded P2 acquisition for A36-03, A36-05, A36-06 in canonical order. Retain all 33 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A35-20/A36-01/A36-02 only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.10 forensic and police record acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B10_Forensic_Police_Record_Acquisition.json): 11 observations, four HTML bodies, seven direct-open failures. Later Dadri transfer proceedings reported; sealed lab submission indexed; Gurugram age-classification notice indexed; official UP FIR route located but direct access failed. No primary target records acquired. C99C11-01/02 and CP096B10-D01 open; three statuses unchanged. 15/15 metadata checks passed. CP-096B.11 — bounded P2 acquisition for A35-20, A36-01, A36-02 in canonical order. Retain all 30 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen A35-09/17/19 only on material new access or exact record locator.
