@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.13 expanded relationship and nested reference inventory — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B13_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B13_Expanded_Reference_Inventory.json): Seven C.17–23 original pins matched; 77 source entries, 178 structured occurrences, 159/159 prior selected occurrences accounted for (159 exact-key), 19 additional field occurrences, 1 full-ID prose occurrence and 2 shorthand candidates. 2 explicit edges reconciled against B7 (2 valid); 173 source relationship/role declarations inventoried; 9 absent empirical flags retained. 0 unresolved structured references, 0 local scope exceptions, 0 unresolved prose and 0 unresolved shorthand; 11/11 structural checks passed. Original fields and failed historical checks preserved. Expanded inventory batches now cover 46/46 registers and 495/495 source entries; cross-batch reconciliation remains open. No source verification or promotion. CP-097B.14 — reconcile complete expanded inventory against B1–B7 and the acquisition manifest before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097B.12 expanded relationship and nested reference inventory — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097B12_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B12_Expanded_Reference_Inventory.json): Eight C.9–16 original pins matched; 95 source entries, 271 raw structured occurrences (273 normalized), 257/257 prior selected occurrences accounted for (257 exact-key), 14 additional field occurrences, 0 full-ID prose occurrences and 1 shorthand candidates. 2 raw compound strings retain B7 adjudications with 4 component links; 232 source relationship/role declarations inventoried. 0 unresolved structured references, 0 local scope exceptions, 0 unresolved prose and 0 unresolved shorthand; 10/10 structural checks passed. Original B5 failed check and raw fields preserved. No source verification or promotion. CP-097B.13 — expanded reference inventory for CP-096C.17–23, then reconcile complete inventory before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
