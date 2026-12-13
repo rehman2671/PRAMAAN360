@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.6 media provenance and records acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.md) and [register](docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json): 11 observations, four HTML bodies, historical census PDF text (one screenshot failure), six direct-open failures. Nadia administrative directory and drainage context, alternative Sri Lankan remand article and official court allocation route, Guatemala public-information and case lookup routes documented. No authenticated target media or case outcomes. C99C7-01 and new CP096B6-D01 open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.7 — bounded P2 acquisition for A33-08, A33-09, A33-10 in canonical order. Retain all 18 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Pursue original archival and inquiry sources; no inference of collective guilt.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.5 manifesto, case and AI acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.md) and [register](docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json): nine observations, two official PDF extracted texts and two failed page-image checks, four direct-access failures. General 2017 white-paper release, reported SIT submission/acceptance chronology, official WP(C)24/2022 cause-list locator and separate December2025 study indexed. No original manifesto, certified case disposition, exact application order or independent recoding. C99C6-01/02 and new CP096B5-D01 remain open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.6 — bounded P2 acquisition for A27-14, A29-11, A29-12 in canonical order. Retain all 15 prior P2 gaps, both P1 blockers, six unsubmitted requests and P0. Non-graphic provenance only; protect minors.
