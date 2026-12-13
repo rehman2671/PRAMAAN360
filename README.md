@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.15 exclusion and textbook record acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B15_Exclusion_Textbook_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B15_Exclusion_Textbook_Record_Acquisition.json): 12 observations, one official statutory PDF text (two page-image failures), two HTML bodies, one indexed-only excerpt and eight direct-open failures. Haryana section51 procedure, contemporary Mangaluru vendor-access reporting and Class XII rationalisation booklet p55 third-party reproduction recorded. C99C16-01–04 and new FIR date discrepancy CP096B15-D01 remain open; no target original notices, FIR/order or official Class XII booklet acquired. Three statuses unchanged. 17/17 metadata checks passed. CP-096B.16 — bounded P2 acquisition for A37-14, A37-19, A37-21 in canonical order. Retain all 45 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.14 judicial and election record acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.md) and [register](docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.json): nine observations, three PDF extracted texts, two HTML bodies, one indexed recheck and three direct-open failures; three PDF page-image failures. Earlier Haridwar bail docket lead, Pataudi order recheck and official 16 Nov2024 ECI letter referencing April25/May22 notice/advisory number recovered. C99C15-01/02/03 retained; no target certified judgment/FIR/appeal, complete recording or original ECI letters acquired. Three statuses unchanged. 16/16 metadata checks passed. CP-096B.15 — bounded P2 acquisition for A37-10, A37-12, A37-13 in canonical order. Retain all 42 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
