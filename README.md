@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.12 expanded relationship and nested reference inventory — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B12_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B12_Expanded_Reference_Inventory.json): Eight C.9–16 original pins matched; 95 source entries, 271 raw structured occurrences (273 normalized), 257/257 prior selected occurrences accounted for (257 exact-key), 14 additional field occurrences, 0 full-ID prose occurrences and 1 shorthand candidates. 2 raw compound strings retain B7 adjudications with 4 component links; 232 source relationship/role declarations inventoried. 0 unresolved structured references, 0 local scope exceptions, 0 unresolved prose and 0 unresolved shorthand; 10/10 structural checks passed. Original B5 failed check and raw fields preserved. No source verification or promotion. CP-097B.13 — expanded reference inventory for CP-096C.17–23, then reconcile complete inventory before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097B.11 expanded relationship and nested reference inventory — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097B11_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B11_Expanded_Reference_Inventory.json): Eight C.1–8 original pins matched; 76 source entries, 265 structured occurrences, 252/252 prior selected occurrences accounted for (252 exact-key, 0 scope-enriched), 13 additional field occurrences, 12 full-ID prose occurrences and 6 shorthand candidates. 97 source relationship/role declarations inventoried using explicit fields and heuristic prose screening. 0 unresolved structured references, 0 local scope exceptions, 0 unresolved prose references and 0 unresolved shorthand candidates; 9/9 structural checks passed. All exceptions and original counts preserved. No source verification or promotion. CP-097B.12 — expanded reference inventory for CP-096C.9–16; then C.17–23 before semantic adjudication of 516 locator pairs, discrepancies and actual test evidence. No automatic merge or promotion.
