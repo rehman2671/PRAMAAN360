@@ -1295,6 +1295,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - All 130 needs and gates retained.
 
 
+## CP-097B.5 source integrity reconciliation — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B5_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B5_Source_Integrity.json): eight C.9–16 register pins matched; 95 source/access entries, 257 selected structured reference occurrences, two unresolved compound prior_id strings (CP096C13-R06 S34-08/S64-04; CP096C13-R08 S34-09/S64-05), zero scope, ID collision, release or declared exact/fragmentless URL exceptions. 12/12 recognized before/after answer rows normalized default-deny under CP-097A.6; raw fields retained. 162 locator candidate pairs, 9/10 structural checks passed; failed reference-resolution check retained. All 95 content hashes unknown. Cumulative 418/495 entries, 39 registers, 1048 reference occurrences, two unresolved reference occurrences and 392 candidate pairs. No source body re-verification, semantic adjudication or canonical promotion. CP-097B.6 — reconcile CP-096C.17–23 source entries against canonical, earlier overlay locator indexes and CP-097B.1–5; retain unresolved references, schema variations, URL and lineage exceptions. No automatic merge or promotion. Compound IDs require explicit adjudication, not silent splitting.
+- All 130 needs and gates retained.
+
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
