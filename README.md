@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.13 broadcast and provenance acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B13_Broadcast_Provenance_Acquisition.json): nine observations, six HTML bodies and NBSA annual-report extracted text (Common Order 96, 16 Jun2021; two page-image failures). Additional police/community interviews, Brazilian official access routes, one failed court portal open. NBSA censure and removal direction documented at regulatory scope; D01 upload-date discrepancy open; C99C14-01/02 retained. No original media, standalone order, drill log or Brazilian target case records. Three statuses unchanged. 17/17 metadata checks passed. CP-096B.14 — bounded P2 acquisition for A36-16, A36-17, A37-01 in canonical order. Retain all 39 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator; reconcile NBSA institutional record before any promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096B.12 misinformation and police provenance acquisition — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.md) and [register](docs/PRAMAAN360_CP096B12_Misinformation_Police_Provenance_Acquisition.json): 12 observations, four HTML bodies, eight direct-open failures. BOOM Hindi officer account and TOI contemporaneous text reviewed; Maharashtra official FIR form accessible, Indore route indexed only. C99C13-01 retained, CP096B12-D01 currency-return chronology open. No original audio, CCTV, station log, receipt, FIR or final order acquired; three statuses unchanged. 17/17 metadata checks passed. CP-096B.13 — bounded P2 acquisition for A36-07, A36-08, A36-13 in canonical order. Retain all 36 preceding P2 gaps, both P1 blockers, six earlier unsubmitted requests and P0. Reopen these three only on material new permitted access or exact record locator.
