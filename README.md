@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-095G.1i-d bounded global projection closure — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP095G1id_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1id_Global_Projection_Closure.json): C.37–44 and G.1g–h freshly reopened; 8 original overlays, 24 answer routes, 73 source IDs, 3 explicit discrepancies; 133/133 structural checks passed (120 overlay and 13 aggregate), exact original object/metadata equality, provenance, routes, scope and unknowns retained. C.37 absent discrepancy field, C.38/39/42/43 empty arrays and C.40/41/44 nonempty arrays preserved; 93 historical methodology tests retained, not rerun. Cross-batch sets exact and unique; cumulative 44/44 overlays, 130/130 answer routes, 530/530 source IDs, 44/44 discrepancies and 271/271 historical tests. No unresolved structural exceptions within batch. CP-095G.1i — final global cross-group closure of G.1i-a/b/c/d against all eight projection registers and plan; confirm original-record equality coverage, hashes, exact ID sets, gates and unresolved limitations before G.2. No promotions.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-095G.1i-c bounded global projection closure — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP095G1ic_Global_Projection_Closure.md) and [register](docs/PRAMAAN360_CP095G1ic_Global_Projection_Closure.json): C.25–36 and G.1e–f freshly reopened; 12 original overlays, 36 answer routes, 111 source IDs, 7 explicit discrepancies; 193/193 structural checks passed (180 overlay and 13 aggregate), exact original object/metadata equality, provenance, routes, scope and unknowns retained. C.25–30/32/35 absent discrepancy fields and C.31/33/34/36 nonempty arrays preserved; 144 historical methodology tests retained, not rerun. Cross-batch sets exact and unique; cumulative 36/44 overlays, 106/130 answer routes, 457/530 source IDs, 41/44 discrepancies and 178/271 historical tests. No unresolved structural exceptions within batch. CP-095G.1i-d — reopen C.37–44 against G.1g–h; then final global cross-group closure before G.2. No promotions.
