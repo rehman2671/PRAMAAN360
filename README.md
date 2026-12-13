@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.3 source integrity reconciliation — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B3_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B3_Source_Integrity.json): 7 B.14–20 register pins checked; 81 source/access entries, 202 selected structured reference occurrences (including nested prior-queue fields), 0 reference exceptions, 0 scope exceptions, 61 locator candidate pairs, 7/7 structural checks passed. 81 content hashes unknown. Cumulative 247/495 source-array entries, 23 registers, 113 candidate pairs. No source body re-verification, semantic adjudication or canonical promotion. CP-097B.4 — reconcile CP-096C.1–8 source entries against canonical, earlier overlay locator indexes and CP-097B.1–3; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097B.2 source integrity reconciliation — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097B2_Source_Integrity.md) and [register](docs/PRAMAAN360_CP097B2_Source_Integrity.json): eight B.6–13 register pins matched; 86 unique source/access IDs, 173 selected structured references, zero checked reference or scope exceptions, ID collisions or publication flag exceptions. 27 locator candidate pairs (22 earlier-overlay exact, three canonical exact, one canonical broader, one within-batch broader); no matches against preceding 80 entries under recorded rules. 7/7 structural checks passed. All 86 content hashes unknown. Cumulative 166/495 source-array entries, 16 registers, 337 selected references, 52 candidate pairs and 12 previously absent independent flags. Nested references and semantic lineage adjudication deferred. No canonical promotion. CP-097B.3 — reconcile CP-096B.14–20 source entries against canonical, earlier overlay locator indexes and CP-097B.1–2; retain all unresolved reference, URL and lineage exceptions for adjudication. No automatic merge or promotion.
