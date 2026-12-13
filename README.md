@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.2 historical attribution methodology — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.md) and [register](docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json): six source observations; two PDF text rechecks, two successful Eaton page images and one failed ASI screenshot; 1911 journal bibliographic lead indexed but inaccessible; Hansard para18 checked, Pakistan Assembly page limited. Ten reconstructed historical tests plus six new synthetic checks: 16/16 passed, 15/15 metadata checks. Candidate scope/genre/attribution contract; no new primary target artifacts or empirical claims. CP-096C.3 — bounded P3 methodology and source acquisition for A19-05, A19-16, A20-06 in canonical order. 6/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain all 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.1 enforcement denominator methodology — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.md) and [register](docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json): six source observations; three PDF texts, two limited article reads, one direct-open failure; two successful and three failed page-image checks. 2011 UP affidavit as recorded by court, 2024 Gujarat mixed action categories, 2024 INSC866 para91 scope and safeguards rechecked. 12 historical tests rerun plus eight new tests: 20/20 passed (19 synthetic, one arithmetic); 15/15 metadata checks. Proposed unit/stage/eligibility and missingness contract; no actual matched inventories or original affidavits acquired. CP-096C.2 — bounded P3 methodology and source acquisition for A18-05, A18-08, A18-17 in canonical order. 3/69 P3 entries revisited at bounded scope; 69 remain methodology-only. Retain all 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
