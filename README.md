@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096C.3 legal, study and demographic methodology — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.md) and [register](docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json): seven source observations; S.O.1818(E) text recheck, publisher abstract, PEC tables1–4 visually verified; three direct-open failures, one indexed-only listing and one failed screenshot. C45-01 retained; new CP096C3-D01 cross-table total differences open. Ten reconstructed historical and five new checks: 15/15 passed, two historical checks deferred; 16/16 metadata checks passed. No empirical causal conclusions, final commission report or original study replication. CP-096C.4 — bounded P3 methodology and source acquisition for A21-12, A21-16, A22-10 in canonical order. 9/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096C.2 historical attribution methodology — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.md) and [register](docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json): six source observations; two PDF text rechecks, two successful Eaton page images and one failed ASI screenshot; 1911 journal bibliographic lead indexed but inaccessible; Hansard para18 checked, Pakistan Assembly page limited. Ten reconstructed historical tests plus six new synthetic checks: 16/16 passed, 15/15 metadata checks. Candidate scope/genre/attribution contract; no new primary target artifacts or empirical claims. CP-096C.3 — bounded P3 methodology and source acquisition for A19-05, A19-16, A20-06 in canonical order. 6/69 P3 entries revisited at bounded scope; all 69 remain methodology-only. Retain all 59 P2 gaps, both P1 blockers, six unsubmitted requests and P0. No canonical or empirical promotion.
