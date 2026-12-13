@@ -1043,6 +1043,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - [Audit](docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.md) and [register](docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json): 11 observations, four HTML bodies, historical census PDF text (one screenshot failure), six direct-open failures. Nadia administrative directory and drainage context, alternative Sri Lankan remand article and official court allocation route, Guatemala public-information and case lookup routes documented. No authenticated target media or case outcomes. C99C7-01 and new CP096B6-D01 open; all three statuses unchanged. 14/14 metadata checks passed. CP-096B.7 — bounded P2 acquisition for A33-08, A33-09, A33-10 in canonical order. Retain all 18 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Pursue original archival and inquiry sources; no inference of collective guilt.
 - All acquisition, independent review, original social research and release gates retained.
 
+## CP-096B.7 archival and parliamentary acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.md) and [register](docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json): ten observations, official 24 Sep1965 Lok Sabha and 19 Nov1969 Rajya Sabha extracted texts, exact Badr 14 Oct1965 issue locator (metadata only), authorized NAI routes and additional Reddy 1971 library holdings. Four failed PDF page-image checks; no original MHA facsimile, readable Badr pages, Reddy report body or exhibits. C99C8-01 open; all three statuses unchanged. 15/15 metadata checks passed. CP-096B.8 — bounded P2 acquisition for A33-11, A33-12, A33-14 in canonical order. Retain all 21 prior P2 gaps, both P1 blockers, six earlier unsubmitted request packages and P0. Pursue original inquiries, contemporaneous sources and edition-specific records.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
