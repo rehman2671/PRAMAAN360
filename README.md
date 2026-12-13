@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-096B.1 representation and resolution acquisition — 13 December 2026
+
+- [Audit](docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.md) and [register](docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json): 13 bounded acquisition observations; ECI all-religion IUML3/NC2 party totals recovered in extracted text (two screenshot failures). Same-publisher June6/8 vectors differ but each sums24; D99C2-01/02/03 and C63-01 retained. 2014 English/Hindi indexed reports distinguish literal term omission from topic framing; original party records missing. 17/17 metadata/arithmetic checks passed. A21-15, A21-17, A22-04 remain partial_secondary_support; no source promotion or independent approval. CP-096B.2 — bounded P2 acquisition for A22-07, A22-08, A22-09 in canonical order; retain first three P2 gaps, both P1 blockers, six unsubmitted requests and P0 gate. Reopen prior P2 records only with material source or method access; no repeated identical searches.
+- All acquisition, independent review, original social research and release gates retained.
+
 ## CP-096A.3 historical duration attribution — 13 December 2026
 
 - [Audit](docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.md) and [register](docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json): nine bounded attribution/access records. Earliest explicit indexed lead 14 Jul 2007 (direct open failed); earliest directly retrieved exact-date duration document text in batch 21 Aug 2010 Rajya Sabha debate, dependent repetition retained. 2006 PIB fire legend unspecified duration; three/six-month variants remain unverified, C82-01 retained. Four PDF screenshot failures, no new primary historical passage or independent translation. 10/10 metadata checks passed; both P1 statuses insufficient; all six draft requests unsubmitted. CP-096B.1 — start bounded P2 primary-source acquisition in existing canonical order: A21-15, A21-17, A22-04. Retain both P1 blockers and six unsubmitted request packages; reopen only when material new access or a specific earlier historical locator emerges. P0 remains blocked pending original page list and lawful access.

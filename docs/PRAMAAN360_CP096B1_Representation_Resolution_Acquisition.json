@@ -1,0 +1,451 @@
+{
+  "checkpoint": "CP-096B.1",
+  "date": "2026-12-13",
+  "base_commit": "9f3821e267822ce2c5e07dd890720f81e9b1f788",
+  "status": "bounded_p2_acquisition_candidate_only",
+  "input_pins": {
+    "c": {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "blob": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    "prior": {
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "blob": "118509d49db4c082c8dff7c4f8d41248c846bb86"
+    },
+    "o": {
+      "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "blob": "425a64bd3ef1910c088c2d61526ceadedcb563b0"
+    },
+    "master": {
+      "path": "docs/PRAMAAN360_Master_Source_of_Truth_v9.0.md",
+      "blob": "27b5613c6c7ce543744648161055658d193f1b6f"
+    }
+  },
+  "counts": {
+    "attempt_records": 13,
+    "pdf_screenshots_attempted": 2,
+    "pdf_screenshots_successful": 0,
+    "answers_revisited": 3,
+    "metadata_arithmetic_checks": 17,
+    "passed": 17,
+    "canonical_promotions": 0
+  },
+  "attempt_records": [
+    {
+      "id": "L096B1-01",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/18-Party-Wise-Seat-Won-%26-Valid-Votes-Polled-in-Each-State20241225122255.pdf#page=2",
+      "locator": "GE 2024 report 18, extracted lines124–128 and 210–215; screenshots indices3,6 failed",
+      "access": "official_pdf_extracted_text_only",
+      "finding": "All-religion party totals: IUML Kerala2 + Tamil Nadu1 =3, Jammu & Kashmir National Conference2. No religious classification in these rows. Party totals bound but do not identify religion of winners; both reported vectors remain possible under these totals alone.",
+      "lineage": "Official election outcome source; complementary to S99C2-01/02, not a religion tally",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-02",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://indianexpress.com/article/india/far-fewer-contested-but-muslim-mp-tally-almost-same-this-time-9374865/",
+      "locator": "First published 6 Jun 2024 02:14 IST, updated 07:02; indexed body, direct open failed",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reported 24; party vector Congress7 TMC5 SP4 IUML3 NC2 AIMIM1 independents2; 78 major-party candidates, 4.41% printed. Same newspaper as June8 report but different byline and vector. Preserve discrepancy; no correction notice verified.",
+      "lineage": "Related reporting within same publisher; matches Quint/ABP aggregate vector, independence not established",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-03",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/",
+      "locator": "8 Jun 2024, lines8–21,25 onward",
+      "access": "html_body_read",
+      "finding": "Reported 24; Congress9 TMC5 SP4 IUML2 NC1 AIMIM1 independents2. Full variant of same article S63-04/S21-14/S99C2-05; not another count.",
+      "lineage": "Same article as prior lite URL",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-04",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+      "locator": "8 Jun 2024, lines30–46,72,78",
+      "access": "html_body_read",
+      "finding": "Reports 24, with Congress7 TMC5 SP4 IUML3; describes two NC wins in its narrative. 78 candidates reported; state/UT count phrasing in text is not a substitute for harmonized scope. No independent classification method verified.",
+      "lineage": "News Minute article with Newslaundry attribution; shared upstream sources unknown",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-05",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://journals.sagepub.com/doi/full/10.1177/23210230241296356",
+      "locator": "Jaffrelot and Ahmed, 2024, lines34–40",
+      "access": "academic_html_body_read",
+      "finding": "Reports rounded 4.4% 2024 representation; does not independently establish individual classification or party distribution in inspected passage. Survey sample findings are different from elected-seat census.",
+      "lineage": "Secondary scholarly context, not primary religion-wise roster",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-06",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://muslimdata.in/m/ls-share/",
+      "locator": "HTML lines39–48,53; displayed last updated 29 Jul 2026 (search publication metadata differs)",
+      "access": "html_body_read",
+      "finding": "Reports 24/543; describes hand compilation of affidavit-linked journalist/researcher classifications and named secondary sources. Underlying classification records, asserted checksums and raw artifacts not verified; no individual religion inference. Date metadata variance preserved, no current membership assertion.",
+      "lineage": "Derivative compilation explicitly cites prior reporting including India Forum",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-07",
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+      "locator": "11 Jun 2024, lines22–27,49–52",
+      "access": "html_body_recheck",
+      "finding": "Records viral 110 claim and rejects using 24. Archive pointers visible; no original archive or comments opened. No raw social data or personal IDs retained.",
+      "lineage": "Exact S21-16/S63-05/S99C2-06; no new independent work",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-08",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+      "locator": "First published 24 Aug 2014 19:34 IST; updated 25 Aug 09:14; indexed text",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reports omission of literal term and related discussion; attributed party president denies agenda inclusion. Original resolution, agenda and minutes not available. No factual endorsement of allegations.",
+      "lineage": "Exact S61-06/S99C2-12",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-09",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+      "locator": "PTI 24 Aug 2014 19:46 IST; indexed article text",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reports final resolution omission and prior speech; reported party chief denies agenda status. No original signed text.",
+      "lineage": "Exact S22-08/S99C2-13",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-10",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://www.aajtak.in/india/uttar-pradesh/story/up-bjp-removes-love-jehad-word-from-its-agenda-218979-2014-08-24",
+      "locator": "24 Aug 2014 17:47 IST, indexed Hindi report",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reports term absent from final resolution, underlying issue described indirectly, and prior press note reportedly included it. Original press note and adopted text not obtained; allegation not fact.",
+      "lineage": "Contemporary Hindi report; independence and source chain unknown",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-11",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://www.amarujala.com/amp/news-archives/india-news-archives/up-bjp-removes-love-jehad-word-on-his-agenda-hindi-news-rs",
+      "locator": "25 Aug 2014 03:31 IST indexed Hindi report",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Distinguishes literal phrase omission and reported underlying discussion. No original resolution acquired.",
+      "lineage": "Contemporary Hindi report; underlying source lineage unknown",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-12",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://www.ndtv.com/india-news/no-official-mention-but-love-jihad-finds-a-place-in-bjps-up-agenda-653067",
+      "locator": "25 Aug 2014 indexed report",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reports absence of exact term while interpreting resolution as addressing issue. Related to 24 Aug NDTV article S99C2-16; no independent source confirmation.",
+      "lineage": "Potential updated/related publisher report, not presumed separate work",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    },
+    {
+      "id": "L096B1-13",
+      "answer_ids": [
+        "A22-04"
+      ],
+      "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+      "locator": "25 Aug 2014 indexed article text",
+      "access": "indexed_article_text_direct_open_failed",
+      "finding": "Reports literal omission, paraphrases related resolution language and conflicting agenda claims. No original text; likely same Indian Express lineage.",
+      "lineage": "Exact S99C2-18; derivative candidate",
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false,
+      "promote": false,
+      "merge_allowed": false
+    }
+  ],
+  "observations": {
+    "seat_denominator": 543,
+    "reported_count": 24,
+    "viral_claim_count": 110,
+    "reported_share_pct": 4.41988950276243,
+    "viral_share_pct": 20.257826887661142,
+    "party_order": [
+      "INC",
+      "TMC",
+      "SP",
+      "IUML",
+      "NC",
+      "AIMIM",
+      "Independent"
+    ],
+    "indian_express_6_june": [
+      7,
+      5,
+      4,
+      3,
+      2,
+      1,
+      2
+    ],
+    "indian_express_8_june": [
+      9,
+      5,
+      4,
+      2,
+      1,
+      1,
+      2
+    ],
+    "eci_all_religion_party_seats": {
+      "IUML": 3,
+      "NC": 2
+    },
+    "official_religion_count": null,
+    "independent_classification_method_verified": false,
+    "original_viral_archive_accessed": false,
+    "original_2014_resolution_acquired": false,
+    "prior_discrepancies": [
+      "D99C2-01",
+      "D99C2-02",
+      "D99C2-03",
+      "C63-01"
+    ],
+    "disposition": "no discrepancy resolved; additional same-publisher reporting variance retained"
+  },
+  "answer_revisits": [
+    {
+      "answer_id": "A21-15",
+      "status": "partial_secondary_support",
+      "attempt_ids": [
+        "L096B1-01",
+        "L096B1-02",
+        "L096B1-03",
+        "L096B1-04",
+        "L096B1-05",
+        "L096B1-06",
+        "L096B1-07"
+      ],
+      "prior_required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A21-17",
+      "status": "partial_secondary_support",
+      "attempt_ids": [
+        "L096B1-01",
+        "L096B1-02",
+        "L096B1-03",
+        "L096B1-04",
+        "L096B1-05",
+        "L096B1-06",
+        "L096B1-07"
+      ],
+      "prior_required_next": "Use Gazette to verify constituency/party for source-attributed roster without name-based religion classification; obtain classification method and independent review, reconcile party vectors, candidate denominators and election date. A21-17 additionally requires lawful archived claim review without retaining raw corpus.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "answer_id": "A22-04",
+      "status": "partial_secondary_support",
+      "attempt_ids": [
+        "L096B1-08",
+        "L096B1-09",
+        "L096B1-10",
+        "L096B1-11",
+        "L096B1-12",
+        "L096B1-13"
+      ],
+      "prior_required_next": "Acquire original dated agenda, adopted resolution, meeting minutes or official full text; distinguish premeeting discussion, first-day speeches, final wording and reported issue framing.",
+      "promote": false,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "executed_checks": [
+    {
+      "name": "canonical_pin",
+      "passed": true
+    },
+    {
+      "name": "previous_pin",
+      "passed": true
+    },
+    {
+      "name": "c2_pin",
+      "passed": true
+    },
+    {
+      "name": "canonical_queue_order",
+      "passed": true
+    },
+    {
+      "name": "status/A21-15",
+      "passed": true
+    },
+    {
+      "name": "status/A21-17",
+      "passed": true
+    },
+    {
+      "name": "status/A22-04",
+      "passed": true
+    },
+    {
+      "name": "all_attempt_ids_unique",
+      "passed": true
+    },
+    {
+      "name": "all_attempt_endpoints",
+      "passed": true
+    },
+    {
+      "name": "all_denials",
+      "passed": true
+    },
+    {
+      "name": "both_vectors_sum",
+      "passed": true
+    },
+    {
+      "name": "three_vector_differences",
+      "passed": true
+    },
+    {
+      "name": "party_seat_upper_bounds",
+      "passed": true
+    },
+    {
+      "name": "arithmetic_share",
+      "passed": true
+    },
+    {
+      "name": "prior_discrepancies_preserved",
+      "passed": true
+    },
+    {
+      "name": "exact_recheck_links",
+      "passed": true
+    },
+    {
+      "name": "gates",
+      "passed": true
+    }
+  ],
+  "social": {
+    "state": "blocked_incomplete",
+    "actual_pages": 0,
+    "actual_complete_threads": 0,
+    "original_target_list": "not located in examined canonical master and source register; no claim of exhaustive repository search",
+    "approved_research_account_verified": false,
+    "access_application_submitted": false,
+    "scope_change": false,
+    "required": "Owner-provided original page locator list and permitted research access; verify actual accessible threads and reply coverage without storing raw corpus."
+  },
+  "prior_request_schedule": {
+    "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+    "blob": "4605b7daa4e7f19a4abbd1000ce090584ef55003",
+    "count": 6,
+    "submitted": 0
+  },
+  "limitations": [
+    "Bounded searches in English and Hindi, not exhaustive official party/archive search. ECI party-seat PDF extracted text read; two screenshot requests failed. Seven newspaper direct opens failed for the six 2014 rows and June6 Indian Express; indexed text only. No original signed resolution, press note, minutes or archived viral post obtained.",
+    "No religion classification inferred from names, party labels or affiliations; no individual religion roster stored. Official party totals alone do not reconcile classifications. Secondary data compilation methodology is source-reported; original coding and checksums not audited. No independent review or source-content hashes.",
+    "Thirteen attempt records are not thirteen independent works. Prior C.2 discrepancies and canonical C63-01 remain open. No exhaustive corpus/lineage scan or full inherited master reread. No new original Facebook research, P1 requests or gate changes. Next batch size is assistant-selected within canonical order."
+  ],
+  "canonical_open_needs": 130,
+  "unresolved_legacy_leads": 15,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "facebook_pages": 0,
+  "facebook_threads": 0,
+  "implementation_status": "not_started",
+  "next": "CP-096B.2 — bounded P2 acquisition for A22-07, A22-08, A22-09 in canonical order; retain first three P2 gaps, both P1 blockers, six unsubmitted requests and P0 gate. Reopen prior P2 records only with material source or method access; no repeated identical searches."
+}
