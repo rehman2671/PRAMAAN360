@@ -1,5 +1,11 @@
 # PRAMAAN360
 
+## CP-097B.8 expanded relationship and nested reference inventory — 14 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B8_Expanded_Reference_Inventory.md) and [register](docs/PRAMAAN360_CP097B8_Expanded_Reference_Inventory.json): eight A.1–3/B.1–5 original pins matched; 80 source entries, 188 structured occurrences, all 164 prior selected occurrences accounted for (153 exact-key matches, 11 scope-enriched discrepancy keys), 24 additional field occurrences, 42 full-ID prose occurrences and 2 shorthand candidates. Zero unresolved structured or local scope exceptions; 8/9 checks passed including follow-up reconciliation, original exact-key failure preserved. Two request schedule pointers verified; six requests remain draft. Original counts, source declarations and any failed checks retained; no source verification or promotion. CP-097B.9 — apply expanded source relationship and nested reference inventory to CP-096B.6–13; preserve prior selected counts, raw shorthand and unresolved fields. Continue remaining groups before semantic adjudication of 516 locator candidate pairs, discrepancies and actual test evidence. No automatic merge or promotion.
+- All 130 needs and gates retained.
+
+
 ## CP-097B.7 compound reference and explicit lineage adjudication — 14 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097B7_Reference_Lineage_Adjudication.md) and [register](docs/PRAMAAN360_CP097B7_Reference_Lineage_Adjudication.json): both known compound strings resolved as four existing canonical component links in candidate overlay; original failed B.5 check and raw values retained. 1207 original selected reference occurrences, 1209 normalized occurrences; zero remaining known compound exceptions. Two C.17 same-publisher citation edges verified as distinct work links; five publisher HTML bodies rechecked. 7/7 structural checks passed. No independent corroboration or promotion inferred. Remaining explicit relationship inventory, 516 locator candidate pairs, discrepancies and historical test reconciliation open. CP-097B.8 — inventory remaining explicit source relationship declarations and nested source reference fields across CP-096A/B/C in bounded groups, beginning with A.1–3 and B.1–5 (CP-097B.1 lacks a field inventory); then adjudicate 516 locator candidate pairs, discrepancies and actual test evidence. No automatic merge or promotion.
