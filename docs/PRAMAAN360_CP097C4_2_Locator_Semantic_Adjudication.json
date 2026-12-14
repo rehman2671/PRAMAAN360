@@ -1,0 +1,1439 @@
+{
+  "checkpoint": "CP-097C.4.2",
+  "date": "2026-12-15",
+  "base_commit": "675a04b8a2acaa0d3c606ab01faca2c0d90b3eca",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_1_Locator_Semantic_Adjudication.json",
+      "sha": "53f07885c92a7fd08f4971d52dbdd3ff8ccdf5ad"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B1_Source_Integrity.json",
+      "sha": "7d163fa1882b08971d6f25797b9bc3c842296a74"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+      "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "sha": "a62031e497400e0980d0e17a60222a76234fb570"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "sha": "18cb84452b1edd480b67b077202e6bfc6c610798"
+    }
+  ],
+  "summary": {
+    "reviewed": 22,
+    "relationship_classified": 22,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 33,
+    "exact": 21,
+    "broader_only": 1,
+    "counts": {
+      "same_dataset_same_table": 2,
+      "same_unreadable_table_locator": 1,
+      "same_table_fragment_locator": 1,
+      "same_unreadable_report_locator": 1,
+      "same_methodology_locator": 1,
+      "same_publication": 2,
+      "same_publication_overlapping_passages": 2,
+      "same_report": 10,
+      "same_report_cross_batch": 1,
+      "same_mutable_index": 1
+    },
+    "cumulative_reviewed": 158,
+    "cumulative_relationship_classified": 157,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 358,
+    "b4_reviewed": 45,
+    "b4_remaining": 72,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P137",
+      "baseline_ordinal": 24,
+      "raw_pair": {
+        "source": "CP096C4-R01",
+        "other": "S42-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R01",
+          "answer_id": "A21-12",
+          "prior_id": "S99C25-02",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+          "locator": "Table 2.11C, printed p67, lines3487–3538; image index106 failed",
+          "access": "official_pdf_text",
+          "finding": "National total 368883; category totals sum to 337360; Maharashtra total 31523 with no breakup. Same dataset as standalone S42-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S42-02",
+          "title": "NCRB, Prison Statistics India 2024, September 2026 file version",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+          "locator": "Indexed Table 2.11C printed p67; full PDF direct access and screenshot failed; totals agree with standalone table S42-01",
+          "access": "indexed",
+          "work_lineage": "psi2024_revision_sept2026",
+          "version": "4.2",
+          "path": "docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.json",
+          "blob_sha": "6e1f26be3a7f1555ce0dfc0409fe0f47953ce454"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_dataset_same_table",
+      "reason": "Same revised September 2026 full PSI 2024 report, Table 2.11C page107; earlier indexed and newer text. National total includes missing Maharashtra religion breakup; standalone table not independent dataset.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P138",
+      "baseline_ordinal": 25,
+      "raw_pair": {
+        "source": "CP096C4-R01",
+        "other": "S99C25-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R01",
+          "answer_id": "A21-12",
+          "prior_id": "S99C25-02",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+          "locator": "Table 2.11C, printed p67, lines3487–3538; image index106 failed",
+          "access": "official_pdf_text",
+          "finding": "National total 368883; category totals sum to 337360; Maharashtra total 31523 with no breakup. Same dataset as standalone S42-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-02",
+          "answer_id": "A21-12",
+          "title": "NCRB revised PSI 2024 full report",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024Ason15092026.pdf#page=107",
+          "locator": "Table2.11C indexed national row; lines398–399 undertrial stock; screenshot index106 failed",
+          "access": "official_index_and_text",
+          "finding": "Indexed national row agrees with standalone table; full PDF text includes national undertrial stock. Same NCRB dataset; no independent dataset or current crime rate inferred.",
+          "canonical_exact_url_matches": [
+            "S42-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S42-02"
+          ],
+          "canonical_base_document_candidates": [
+            "S42-02"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_dataset_same_table",
+      "reason": "Same revised report and indexed national row, prior stock scope and screenshot failure retained; no group crime rate inferred.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P139",
+      "baseline_ordinal": 26,
+      "raw_pair": {
+        "source": "CP096C4-R02",
+        "other": "S42-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R02",
+          "answer_id": "A21-12",
+          "prior_id": "S99C25-01",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf",
+          "locator": "Direct open failed",
+          "access": "direct_open_failed",
+          "finding": "Prior image review not repeated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S42-01",
+          "title": "NCRB, Religion of Undertrial Prisoners as on 31 December 2024, revised standalone Table 2.11C",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf",
+          "locator": "PDF page 1 image verified; all-India row, Maharashtra footnote, West Bengal row",
+          "access": "primary_image_checked",
+          "work_lineage": "psi2024_revision_sept2026",
+          "version": "4.2",
+          "path": "docs/PRAMAAN360_v4.2_Socioeconomic_Evidence_Audit.json",
+          "blob_sha": "6e1f26be3a7f1555ce0dfc0409fe0f47953ce454"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_table_locator",
+      "reason": "Same revised standalone Table 2.11C. Newer open failed; prior page1 image check not repeated or invalidated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P140",
+      "baseline_ordinal": 27,
+      "raw_pair": {
+        "source": "CP096C4-R02",
+        "other": "S99C25-01",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R02",
+          "answer_id": "A21-12",
+          "prior_id": "S99C25-01",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf",
+          "locator": "Direct open failed",
+          "access": "direct_open_failed",
+          "finding": "Prior image review not repeated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-01",
+          "answer_id": "A21-12",
+          "title": "NCRB revised standalone Table 2.11C",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/TABLE211C-2024.pdf#page=1",
+          "locator": "Lines69–77 national row and footnote; screenshot index0 failed; unfragmented direct open failed, indexed URL recovered",
+          "access": "official_text_only",
+          "finding": "All-India 368883; Hindu 238881, Muslim 68648, Sikh 17911, Christian 8862, other 3058. Maharashtra did not provide breakup. Same work as S42-01; prior image review not claimed anew.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [
+            "S42-01"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_table_fragment_locator",
+      "reason": "Same standalone revised Table 2.11C base vs page1 fragment, earlier text national row and footnote; direct access failure and unknown byte identity retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P141",
+      "baseline_ordinal": 28,
+      "raw_pair": {
+        "source": "CP096C4-R03",
+        "other": "S21-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason260220261.pdf",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason260220261.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R03",
+          "answer_id": "A21-12",
+          "prior_id": "S21-08",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason260220261.pdf",
+          "locator": "Direct open failed",
+          "access": "direct_open_failed",
+          "finding": "Earlier edition not freshly compared.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S21-08",
+          "title": "NCRB Prison Statistics India 2024",
+          "url": "https://www.ncrb.mha.gov.in/uploads/files/PSI-2024ason260220261.pdf",
+          "version": "2.1",
+          "path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+          "blob_sha": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+          "access_note": "Tables 2.10C and 2.11C printed pp63,67 and executive summary; extracted table text reviewed; screenshot failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_report_locator",
+      "reason": "Same earlier PSI 2024 edition locator; prior extracted tables retained; no fresh edition comparison, not same edition as September revision.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P142",
+      "baseline_ordinal": 29,
+      "raw_pair": {
+        "source": "CP096C4-R04",
+        "other": "S99C25-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://dataunodc.un.org/sites/dataunodc.un.org/files/metadata_prisons_and_prisoners.pdf#page=3",
+        "other_url": "https://dataunodc.un.org/sites/dataunodc.un.org/files/metadata_prisons_and_prisoners.pdf#page=3"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R04",
+          "answer_id": "A21-12",
+          "prior_id": "S99C25-03",
+          "url": "https://dataunodc.un.org/sites/dataunodc.un.org/files/metadata_prisons_and_prisoners.pdf#page=3",
+          "locator": "Direct open failed",
+          "access": "direct_open_failed",
+          "finding": "Prior stock/flow definition retained, no new text read.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-03",
+          "answer_id": "A21-12",
+          "title": "UNODC Prisons and Prisoners metadata",
+          "url": "https://dataunodc.un.org/sites/dataunodc.un.org/files/metadata_prisons_and_prisoners.pdf#page=3",
+          "locator": "Printed p3 lines90–100,143–144; screenshot index2 failed",
+          "access": "methodology_text_only",
+          "finding": "Persons held stock at cut-off date, new entrants flow over year; person unit, not offenses. No inference of group crime propensity.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_methodology_locator",
+      "reason": "Same UNODC metadata p3 fragment; earlier text distinction between stock and flow preserved; new access failed, not a crime propensity measure.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P143",
+      "baseline_ordinal": 30,
+      "raw_pair": {
+        "source": "CP096C4-R05",
+        "other": "S21-13",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+        "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R05",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-04",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28,36–39; image index1 failed",
+          "access": "secondary_pdf_text",
+          "finding": "Reports 23 (2014), 26 (2019); 24 of 545 and 94 candidates in 2024. Preserve C63-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S21-13",
+          "title": "The India Forum, historical Muslim MP representation, 2024",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "version": "2.1",
+          "path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+          "blob_sha": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+          "access_note": "p2 table image reviewed; secondary coding; internal prose/table scope discrepancy"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publication",
+      "reason": "Same India Forum article and p2 historical series; prior image review retained, internal prose/table denominator and scope discrepancy unresolved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P144",
+      "baseline_ordinal": 31,
+      "raw_pair": {
+        "source": "CP096C4-R05",
+        "other": "S63-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+        "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R05",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-04",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28,36–39; image index1 failed",
+          "access": "secondary_pdf_text",
+          "finding": "Reports 23 (2014), 26 (2019); 24 of 545 and 94 candidates in 2024. Preserve C63-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S63-06",
+          "title": "The India Forum, September 2024 representation article",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed page 2, PDF index1, table and prose",
+          "access": "secondary_pdf_image_checked",
+          "version": "6.3",
+          "path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+          "blob_sha": "97484e6a47d131892149e7ae0b1201e6714ca115"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publication",
+      "reason": "Same India Forum p2 table and prose; C63-01 retained, no member-level roster verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P145",
+      "baseline_ordinal": 32,
+      "raw_pair": {
+        "source": "CP096C4-R05",
+        "other": "S99C2-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+        "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R05",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-04",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28,36–39; image index1 failed",
+          "access": "secondary_pdf_text",
+          "finding": "Reports 23 (2014), 26 (2019); 24 of 545 and 94 candidates in 2024. Preserve C63-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C2-10",
+          "title": "The India Forum Sept2 2024",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines25–39; screenshot index1 failed",
+          "access": "PDF text; repeat",
+          "finding": "Prose 24/545 and 94 nominated candidates; preserve denominator and scope difference, no replacement of ECI 543 or historical series.",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "canonical_exact_url_matches": [
+            "S21-13",
+            "S63-06"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+        "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publication_overlapping_passages",
+      "reason": "Same p2 prose and candidate counts; 545 and 94 are source-reported scopes, not substituted for ECI 543 or historical series.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P146",
+      "baseline_ordinal": 33,
+      "raw_pair": {
+        "source": "CP096C4-R05",
+        "other": "S99C25-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+        "other_url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R05",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-04",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28,36–39; image index1 failed",
+          "access": "secondary_pdf_text",
+          "finding": "Reports 23 (2014), 26 (2019); 24 of 545 and 94 candidates in 2024. Preserve C63-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-04",
+          "answer_id": "A21-16",
+          "title": "India Forum 2 Sep 2024 historical series",
+          "url": "https://www.theindiaforum.in/sites/default/files/article_pdf/2024/09/04/1640-1725431188.pdf",
+          "locator": "Printed p2 lines21–28; screenshot index1 failed",
+          "access": "secondary_text_only",
+          "finding": "23 for 2014–19, 26 in 2019; separate 115 candidate subset. Author cites ECI reports but full religion coding/roster not available. Same work S21-13/S63-06.",
+          "canonical_exact_url_matches": [
+            "S21-13",
+            "S63-06"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S21-13",
+            "S63-06"
+          ],
+          "canonical_base_document_candidates": [
+            "S21-13",
+            "S63-06"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C2-10"
+          ],
+          "prior_overlay_normalized_url_candidates": [
+            "S99C2-10"
+          ],
+          "prior_overlay_base_document_candidates": [
+            "S99C2-10"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publication_overlapping_passages",
+      "reason": "Same p2 historical series; separate 115-candidate subset versus 94 nominated candidates and other coverage; no harmonized coding or reconciliation claimed.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P147",
+      "baseline_ordinal": 34,
+      "raw_pair": {
+        "source": "CP096C4-R06",
+        "other": "S63-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+        "other_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R06",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-05",
+          "url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+          "locator": "HTML71–105",
+          "access": "secondary_body",
+          "finding": "Contemporary report gives 22; not verified member-level coding.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S63-07",
+          "title": "Indian Express, Only 22 Muslims in 16th Lok Sabha, May 2014",
+          "url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+          "locator": "Opening count",
+          "access": "secondary_search_extract_reviewed",
+          "version": "6.3",
+          "path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+          "blob_sha": "97484e6a47d131892149e7ae0b1201e6714ca115"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same May 2014 Indian Express report gives 22; earlier indexed excerpt vs newer body, not independently coded roster.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P148",
+      "baseline_ordinal": 35,
+      "raw_pair": {
+        "source": "CP096C4-R06",
+        "other": "S99C25-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+        "other_url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R06",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-05",
+          "url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+          "locator": "HTML71–105",
+          "access": "secondary_body",
+          "finding": "Contemporary report gives 22; not verified member-level coding.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-05",
+          "answer_id": "A21-16",
+          "title": "Indian Express 17 May 2014",
+          "url": "https://indianexpress.com/article/political-pulse/only-22-muslims-in-16th-lok-sabha/",
+          "locator": "HTML71–105",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 22. Not independent validation of individual faith; article percentage/denominator not adopted.",
+          "canonical_exact_url_matches": [
+            "S63-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S63-07"
+          ],
+          "canonical_base_document_candidates": [
+            "S63-07"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same report and opening count; percentage/denominator not adopted; faith classification not independently verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P149",
+      "baseline_ordinal": 36,
+      "raw_pair": {
+        "source": "CP096C4-R07",
+        "other": "S21-15",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+        "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R07",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-07",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body",
+          "finding": "Reports 22/27 in 2014/2019, 78 candidates in 2024; candidate scope disagreement with India Forum remains.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S21-15",
+          "title": "The News Minute, Muslim representation in 2024 elections",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "version": "2.1",
+          "path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+          "blob_sha": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+          "access_note": "indexed alternative 2014 and 2019 counts; reconciliation pending"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same News Minute 2024 article, alternative historical counts; no resolution of 2014/2019 count disagreement.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P150",
+      "baseline_ordinal": 37,
+      "raw_pair": {
+        "source": "CP096C4-R07",
+        "other": "S99C25-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+        "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R07",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-07",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body",
+          "finding": "Reports 22/27 in 2014/2019, 78 candidates in 2024; candidate scope disagreement with India Forum remains.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-07",
+          "answer_id": "A21-16",
+          "title": "The News Minute 8 June 2024",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 22 in 2014 and 27 in 2019. Later article, not authoritative roster.",
+          "canonical_exact_url_matches": [
+            "S21-15"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S21-15"
+          ],
+          "canonical_base_document_candidates": [
+            "S21-15"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same News Minute June8 article and lines30–46; not authoritative roster; candidate scope differences remain.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P151",
+      "baseline_ordinal": 38,
+      "raw_pair": {
+        "source": "CP096C4-R07",
+        "other": "L096B1-04",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+        "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R07",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-07",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body",
+          "finding": "Reports 22/27 in 2014/2019, 78 candidates in 2024; candidate scope disagreement with India Forum remains.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "L096B1-04",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "8 Jun 2024, lines30–46,72,78",
+          "access": "html_body_read",
+          "finding": "Reports 24, with Congress7 TMC5 SP4 IUML3; describes two NC wins in its narrative. 78 candidates reported; state/UT count phrasing in text is not a substitute for harmonized scope. No independent classification method verified.",
+          "lineage": "News Minute article with Newslaundry attribution; shared upstream sources unknown",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "classification": "same_report_cross_batch",
+      "reason": "Same News Minute June8 article and overlapping lines30–46; CP-096B.1 also records 2024 winners and 78 candidates. Newslaundry attribution retained, upstream independence unknown; no independent classification method.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P152",
+      "baseline_ordinal": 39,
+      "raw_pair": {
+        "source": "CP096C4-R08",
+        "other": "S99C25-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.eci.gov.in/statistical-reports/",
+        "other_url": "https://www.eci.gov.in/statistical-reports/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R08",
+          "answer_id": "A21-16",
+          "prior_id": "S99C25-08",
+          "url": "https://www.eci.gov.in/statistical-reports/",
+          "locator": "Indexed headings; direct open one line",
+          "access": "indexed_limited",
+          "finding": "2019 including/excluding Vellore scopes; cannot assign cause of discrepancy.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-08",
+          "answer_id": "A21-16",
+          "title": "ECI statistical reports index",
+          "url": "https://www.eci.gov.in/statistical-reports/",
+          "locator": "Indexed headings 2014, 2019 including/excluding Vellore; direct open returned one line",
+          "access": "official_index_only",
+          "finding": "Separate 2019 report scopes identified; underlying files not acquired; not evidence this explains faith count discrepancy.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_index",
+      "reason": "Same ECI statistical reports index and Vellore inclusion/exclusion headings; underlying files and historical snapshot not acquired; cannot infer cause of count discrepancy.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P153",
+      "baseline_ordinal": 40,
+      "raw_pair": {
+        "source": "CP096C4-R10",
+        "other": "S22-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R10",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-10",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML55–78",
+          "access": "secondary_body",
+          "finding": "Reports February16 event and April3 FIR, older footage per police; original record and intent not independently established.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S22-09",
+          "title": "Alt News, Raisen fruit vendor, 4 Apr 2020",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "version": "2.2",
+          "path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+          "blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_note": "text reviewed; reported FIR and police statement; underlying originals not independently acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same Alt News April4 Raisen fact-check; older footage and reported FIR/police statement are attributed; original case record and intent not verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P154",
+      "baseline_ordinal": 41,
+      "raw_pair": {
+        "source": "CP096C4-R10",
+        "other": "S99C3-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R10",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-10",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML55–78",
+          "access": "secondary_body",
+          "finding": "Reports February16 event and April3 FIR, older footage per police; original record and intent not independently established.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C3-01",
+          "answer_id": "A22-07",
+          "title": "Alt News, April 4 2020 Raisen verification",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML lines55,64–78",
+          "access": "body_recheck",
+          "finding": "Reports Feb16 2020 filming, Apr3 FIR, IPC269/270, police statement, family account explicitly unverified. Embedded FIR image and police video not independently inspected. Reuse S22-09.",
+          "canonical_exact_url_matches": [
+            "S22-09"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+        "sha": "18cb84452b1edd480b67b077202e6bfc6c610798",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same report and overlapping lines55–78; embedded FIR image and police video not independently inspected; family account remains unverified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P155",
+      "baseline_ordinal": 42,
+      "raw_pair": {
+        "source": "CP096C4-R10",
+        "other": "S99C25-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R10",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-10",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML55–78",
+          "access": "secondary_body",
+          "finding": "Reports February16 event and April3 FIR, older footage per police; original record and intent not independently established.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-10",
+          "answer_id": "A22-10",
+          "title": "Alt News 4 Apr 2020 Raisen vendor",
+          "url": "https://www.altnews.in/viral-video-of-muslim-vendor-licking-fruits-is-from-mps-raisen-falsely-linked-with-spreading-coronavirus/",
+          "locator": "HTML55–76",
+          "access": "secondary_body_recheck",
+          "finding": "Reports incident dated 16 Feb and FIR dated 3 Apr; police attributed older video. No original case record or media authentication; individual hygiene concern not evidence of group intent.",
+          "canonical_exact_url_matches": [
+            "S22-09"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S22-09"
+          ],
+          "canonical_base_document_candidates": [
+            "S22-09"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C3-01"
+          ],
+          "prior_overlay_normalized_url_candidates": [
+            "S99C3-01"
+          ],
+          "prior_overlay_base_document_candidates": [
+            "S99C3-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same report and attributed chronology; individual hygiene concern not group intent, no media authentication or original case record.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P156",
+      "baseline_ordinal": 43,
+      "raw_pair": {
+        "source": "CP096C4-R11",
+        "other": "S22-10",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R11",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-09",
+          "url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+          "locator": "HTML45–62",
+          "access": "secondary_body",
+          "finding": "Describes boycott appeal and attributed police denial; links Raisen fact-check; no audio authentication or actual boycott prevalence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S22-10",
+          "title": "Alt News, Surat vendor audio, 7 Apr 2020",
+          "url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+          "version": "2.2",
+          "path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+          "blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_note": "text reviewed; published fact-check; links back to Raisen example"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same Alt News April7 Surat audio article and link to Raisen example; no raw audio authentication or boycott prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P157",
+      "baseline_ordinal": 44,
+      "raw_pair": {
+        "source": "CP096C4-R11",
+        "other": "S99C25-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+        "other_url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R11",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-09",
+          "url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+          "locator": "HTML45–62",
+          "access": "secondary_body",
+          "finding": "Describes boycott appeal and attributed police denial; links Raisen fact-check; no audio authentication or actual boycott prevalence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-09",
+          "answer_id": "A22-10",
+          "title": "Alt News 7 Apr 2020 Surat audio",
+          "url": "https://www.altnews.in/viral-audio-falsely-claims-muslim-vendors-have-sprung-up-in-surat-to-spread-coronavirus/",
+          "locator": "HTML45–62",
+          "access": "secondary_body_recheck",
+          "finding": "Reports unsupported group allegation; police response attributed via reporting. No raw audio playback, authentication, or proof of boycott incidence.",
+          "canonical_exact_url_matches": [
+            "S22-10"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S22-10"
+          ],
+          "canonical_base_document_candidates": [
+            "S22-10"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same report and police-attributed response; unsupported group allegation not proof of actual boycott incidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P158",
+      "baseline_ordinal": 45,
+      "raw_pair": {
+        "source": "CP096C4-R12",
+        "other": "S99C25-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/tablighi-jamaat-congregation-covid-19-hotspot-social-boycott-hate-messages-6346529/",
+        "other_url": "https://indianexpress.com/article/india/tablighi-jamaat-congregation-covid-19-hotspot-social-boycott-hate-messages-6346529/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C4-R12",
+          "answer_id": "A22-10",
+          "prior_id": "S99C25-11",
+          "url": "https://indianexpress.com/article/india/tablighi-jamaat-congregation-covid-19-hotspot-social-boycott-hate-messages-6346529/",
+          "locator": "HTML68–73,98–122",
+          "access": "secondary_body",
+          "finding": "Reports seven arrested, three further bookings; distinct message, not demonstrated same Surat audio; no conviction or harm estimate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C4_Prison_Representation_Boycott_Methodology.json",
+        "sha": "9e81d18d1d12e421c2cd179521e3debf04bb007d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-11",
+          "answer_id": "A22-10",
+          "title": "Indian Express 4 Apr 2020 Gujarat arrests",
+          "url": "https://indianexpress.com/article/india/tablighi-jamaat-congregation-covid-19-hotspot-social-boycott-hate-messages-6346529/",
+          "locator": "HTML68–73,98–122",
+          "access": "secondary_body_read",
+          "finding": "Reports 7 arrests and 3 additional bookings over a message referring to a gathering; not established same audio as Surat. Alt News links this work; shared lineage, no conviction or implementation proof.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same Indian Express April4 arrests report and overlapping lines68–73,98–122; distinct message not proven same Surat audio, no conviction or implementation proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "B4 and canonical pins",
+      "passed": true
+    },
+    {
+      "name": "current and previous acquisition pins",
+      "passed": true
+    },
+    {
+      "name": "baseline pair order and fields",
+      "passed": true
+    },
+    {
+      "name": "endpoint identity and unique resolution",
+      "passed": true
+    },
+    {
+      "name": "decisions complete, contiguous, disjoint from prior subgroup",
+      "passed": true
+    },
+    {
+      "name": "cross-batch P151 resolved with original record",
+      "passed": true
+    },
+    {
+      "name": "all deny flags",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Record-based only; no fresh external body, PDF image, video/audio, redirect or content-hash verification. Canonical underlying version files not reopened; earlier access outcomes retained.",
+    "Missing Maharashtra religious breakup, stock/flow distinction, earlier edition comparison, C63-01, 2014/2019 representation count and candidate scope discrepancies, unverified member-level coding, original FIR/audio and actual boycott incidence remain open. Same locator is not byte identity or independent evidence.",
+    "All 130 needs, earlier C-series gaps, 495 unknown acquisition content hashes, historical failed checks and social research/release gates unchanged."
+  ],
+  "next_batch": "CP-097C.4.3 — continue B4 pairs P159–P176 (CP-096C.5), then P177–P230; no automatic merge or promotion.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}
