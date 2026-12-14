@@ -1349,6 +1349,12 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - All 130 needs and gates retained.
 
 
+## CP-097B.14 cross-batch expanded inventory reconciliation — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.md) and [register](docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json): 46/46 original Git tree pins and linked manifest paths matched; 495 unique source/access IDs, all 1207 original selected occurrences reconciled (1191 exact-key, 16 scope-enriched), 190 additional field occurrences, 1397 raw and 1399 normalized structured occurrences. 117 full-ID prose occurrences, 12 shorthand candidates; 629 heterogeneous relationship declaration rows (not unique relationships). Two compound encodings and two explicit edges retain B7 decisions; three historical B-series failed checks preserved. 516 locator candidate pair occurrences indexed with stable queue IDs; 516 unique unordered pair keys, no semantic adjudication. All 495 content hashes unknown; 30 default-deny rows, 12 absent source independent flags, nine absent empirical flags, two unscoped access-policy records retained. 13/13 executed structural checks passed. CP-097C.1 — begin semantic adjudication of B1's 25 locator candidate pairs; then remaining groups, discrepancies and actual historical test evidence. No canonical promotion or release.
+- All 130 needs and gates retained.
+
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
