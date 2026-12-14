@@ -1,0 +1,1788 @@
+{
+  "checkpoint": "CP-097C.5.5",
+  "date": "2026-12-15",
+  "base_commit": "1f3e5f5754819970f07b2c99ed38094f82210e29",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C5_4_Locator_Semantic_Adjudication.json",
+      "sha": "ccdcbe669210c98984630777fd18c78a77705e14"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+      "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B19_Historical_Pamphlet_Media_Acquisition.json",
+      "sha": "28da59cc30d76cfb7af88ed5ff05fa3b20b07dae"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+      "sha": "894a1aa9c98749114171446376e3380b45f8b2b4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+      "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 22,
+    "relationship_classified": 22,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 30,
+    "exact": 20,
+    "broader_only": 2,
+    "counts": {
+      "same_official_accord_page": 2,
+      "same_unreadable_official_summary": 1,
+      "same_accord_reproduction_fragment": 1,
+      "same_judicial_order_fragment": 2,
+      "same_report_chapter": 4,
+      "same_report_chapter_distinct_passages": 1,
+      "same_report_chapter_distinct_notes": 3,
+      "same_cross_batch_report_chapter": 1,
+      "same_followup_report_chapter": 4,
+      "same_unreadable_contemporary_report": 2,
+      "same_unreadable_mobile_report": 1
+    },
+    "cumulative_reviewed": 323,
+    "cumulative_relationship_classified": 322,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 193,
+    "b5_reviewed": 93,
+    "b5_remaining": 69,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P302",
+      "baseline_ordinal": 72,
+      "raw_pair": {
+        "source": "CP096C13-R01",
+        "other": "S34-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+        "other_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R01",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S34-01",
+          "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+          "access": "official_html",
+          "locator": "clauses 5.1–5.9, action 5.3–5.4, 5.8, clause 6; lines39–87",
+          "finding": "Arrival periods and procedural requirements; 2016 historical split, different cohort and registration figures, and tribunal-order year discrepancy retained.",
+          "work_lineage": "assam_accord_1985",
+          "canonical_exact_url_matches": [
+            "S34-01"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-01"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S34-01",
+          "title": "Government of Assam, Assam Accord clauses",
+          "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+          "locator": "Indexed official text, clause 5; direct open failed",
+          "work_lineage": "assam_accord_1985",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_accord_page",
+      "reason": "Same Assam government Accord clauses; prior indexed access differs from later body recovery; historical implementation figures not current or individual citizenship evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P303",
+      "baseline_ordinal": 73,
+      "raw_pair": {
+        "source": "CP096C13-R01",
+        "other": "S99C34-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+        "other_url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R01",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S34-01",
+          "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+          "access": "official_html",
+          "locator": "clauses 5.1–5.9, action 5.3–5.4, 5.8, clause 6; lines39–87",
+          "finding": "Arrival periods and procedural requirements; 2016 historical split, different cohort and registration figures, and tribunal-order year discrepancy retained.",
+          "work_lineage": "assam_accord_1985",
+          "canonical_exact_url_matches": [
+            "S34-01"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-01"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-01",
+          "answer_id": "A34-02",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "title": "Assam Government, Accord clauses",
+          "url": "https://assamaccord.assam.gov.in/information-services/assam-accord-and-its-clauses",
+          "locator": "HTML lines39–54,55–82,83–87",
+          "access": "official_body_read",
+          "finding": "Clause 5 specifies arrival dates and detection/registration procedures; clause 6 cultural safeguards distinct. Historical implementation figures at lines61–62 differ in cohort counts without clear reconciliation; not current counts. Clause5.3 names 1964 tribunal order while action-taken line71 says 1946, preserve discrepancy.",
+          "canonical_exact_url_matches": [
+            "S34-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S34-01"
+          ],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_accord_page",
+      "reason": "Same official text and overlapping clauses 5 and 6. Preserve differing historical cohort/registration figures and clause5.3 1964 versus action-taken 1946 tribunal-order discrepancy; no silent correction.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P304",
+      "baseline_ordinal": 74,
+      "raw_pair": {
+        "source": "CP096C13-R02",
+        "other": "S34-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.nrcassam.nic.in/assam_accord.html",
+        "other_url": "https://www.nrcassam.nic.in/assam_accord.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R02",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S34-02",
+          "url": "https://www.nrcassam.nic.in/assam_accord.html",
+          "access": "direct_open_failed",
+          "locator": "main URL",
+          "finding": "No fresh body.",
+          "work_lineage": "assam_accord_1985",
+          "canonical_exact_url_matches": [
+            "S34-02"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-02"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S34-02",
+          "title": "NRC Assam, Assam Accord",
+          "url": "https://www.nrcassam.nic.in/assam_accord.html",
+          "locator": "Indexed official summary; direct open failed",
+          "work_lineage": "assam_accord_1985",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_official_summary",
+      "reason": "Same NRC Assam summary locator, both body attempts failed; prior index retained, not new official text acquisition or independent Accord.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P305",
+      "baseline_ordinal": 75,
+      "raw_pair": {
+        "source": "CP096C13-R03",
+        "other": "S56-01",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850815assam20accord.pdf",
+        "other_url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850815assam20accord.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R03",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S56-01",
+          "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850815assam20accord.pdf",
+          "access": "direct_open_failed",
+          "locator": "PDF main URL",
+          "finding": "No fresh text or image; prior read retained.",
+          "work_lineage": "assam_accord_1985",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S56-01"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S56-01",
+          "title": "UN Peacemaker, Assam Accord, 15 August 1985",
+          "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in850815assam20accord.pdf#page=1",
+          "locator": "Clause 5.1–5.9 extracted text; PDF page 0 screenshot attempted, failed",
+          "access": "reproduction_text_reviewed",
+          "related_source_id": "S34-01",
+          "version": "5.6",
+          "path": "docs/PRAMAAN360_v5.6_Historical_Propaganda_Evidence_Audit.json",
+          "blob_sha": "a1654d379eb5c86cec1ed723418f1b9100984e97"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_accord_reproduction_fragment",
+      "reason": "Same UN Peacemaker Accord PDF base and page1 fragment; prior extracted clauses 5.1–5.9 and failed screenshot retained, later direct open failed; no new content identity.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P306",
+      "baseline_ordinal": 76,
+      "raw_pair": {
+        "source": "CP096C13-R04",
+        "other": "S27-06",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+        "other_url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R04",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S99C34-03",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+          "access": "official_pdf_text_image_failed",
+          "locator": "printed pp13–16, para391, separate opinion and disposition; screenshot index14 failed",
+          "finding": "Majority upheld section 6A, distinguishes periods and conditional eligibility; separate opinion not majority; no individual assessment.",
+          "work_lineage": "sci_2024_section6a_order",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S27-06"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S27-06",
+          "title": "Supreme Court Section 6A order 17 October 2024",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf",
+          "version": "2.7",
+          "path": "docs/PRAMAAN360_v2.7_Answer_Supplement.json",
+          "blob_sha": "c5275b909943792ee80446e9c104141c4fbac210",
+          "access_note": "pp13–14 images verified; paras389–391"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_judicial_order_fragment",
+      "reason": "Same 17 October 2024 Section6A order, page14 fragment versus complete PDF; earlier pp13–14 images and later failed screenshot retained separately. Majority and separate opinion distinguished; no individual status determination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P307",
+      "baseline_ordinal": 77,
+      "raw_pair": {
+        "source": "CP096C13-R04",
+        "other": "S99C34-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+        "other_url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R04",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "prior_id": "S99C34-03",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+          "access": "official_pdf_text_image_failed",
+          "locator": "printed pp13–16, para391, separate opinion and disposition; screenshot index14 failed",
+          "finding": "Majority upheld section 6A, distinguishes periods and conditional eligibility; separate opinion not majority; no individual assessment.",
+          "work_lineage": "sci_2024_section6a_order",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S27-06"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-03",
+          "answer_id": "A34-02",
+          "answer_ids": [
+            "A34-02"
+          ],
+          "title": "Supreme Court Section6A order",
+          "url": "https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Order_17-Oct-2024.pdf#page=14",
+          "locator": "Extracted lines450–457,463–469; screenshot index13 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Majority directions distinguish pre-1966, 1966–24 March1971 and later entrants within Section6A scope; conditional eligibility and statutory machinery. Do not generalize to every citizenship route or infer status from identity.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S27-06"
+          ],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_judicial_order_fragment",
+      "reason": "Same page14 order locator, overlapping majority directions and distinct image failures; conditional eligibility and statutory procedure not universal citizenship rule; separate opinion not majority.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P308",
+      "baseline_ordinal": 78,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S018",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S018",
+          "title": "HRW: Economic Boycotts and Hate Propaganda, Gujarat",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "version": "1.3",
+          "path": "docs/Evidence_India_v1.3_Answer_Bank.json",
+          "blob_sha": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1",
+          "access_note": "Economic boycott pamphlets, discussion and references"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter",
+      "reason": "Same HRW 2002 economic boycott chapter; reported circulation and disputed authorship not authenticated original pamphlet or financial evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P309",
+      "baseline_ordinal": 79,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S23-18",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-18",
+          "title": "Human Rights Watch, Gujarat hate campaign, April 2002",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "text reviewed; references 1999 and 2002 pamphlets; original artifacts pending"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter_distinct_passages",
+      "reason": "Same chapter, earlier references to 1999 and 2002 pamphlets versus current note206; preserve temporal distinctions and absent original artifacts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P310",
+      "baseline_ordinal": 80,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S34-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S34-08",
+          "title": "HRW, Gujarat 2002, Economic Boycotts and Hate Propaganda",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML chapter; pamphlet attribution disputed, origin untraced; same work as S018/S23-18",
+          "work_lineage": "hrw_gujarat_2002",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter",
+      "reason": "Same chapter and disputed origin/authorship; source attributes allegations, does not establish their truth.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P311",
+      "baseline_ordinal": 81,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S39-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-07",
+          "title": "HRW, Economic Boycotts and Hate Propaganda, 2002",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "Notes 202–203: 1998 fact-finding report and 3 Sep 1999 newspaper account; same as S018/S34-08",
+          "access": "reviewed",
+          "work_lineage": "hrw_gujarat_2002",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter_distinct_notes",
+      "reason": "Same work, prior notes202–203 and earlier references versus current note206; different cited works and dates not equivalent evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P312",
+      "baseline_ordinal": 82,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S64-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S64-04",
+          "title": "HRW, Gujarat 2002, context of violence",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "Economic boycott section, pamphlet and authorship denial",
+          "access": "original_report_html_reviewed",
+          "prior_source_id": "S34-08",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter",
+      "reason": "Same boycott chapter and overlapping authorship denial; no original artifact, financial transactions or coordinated conduct verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P313",
+      "baseline_ordinal": 83,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S72-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S72-05",
+          "prior_source_id": "S39-07",
+          "title": "HRW, Gujarat report 2002, chapter VI",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "Notes 202–203, lines 70–72",
+          "access": "report_text_reviewed",
+          "version": "7.2",
+          "path": "docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json",
+          "blob_sha": "1a30a29480b06da38d6157c14d3c404bf8ead7d3"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_chapter_distinct_notes",
+      "reason": "Same report, prior notes202–203 lines70–72 versus current note206; cited newspaper and fact-finding report distinct from contemporary PTI account.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P314",
+      "baseline_ordinal": 84,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S99C20-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C20-03",
+          "answer_id": "A39-06",
+          "title": "HRW 2002 context chapter",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML3,39,70–72; notes202–203",
+          "access": "body_recheck",
+          "finding": "Explicitly reuses 1999 report and same underlying references; no independent corroboration of particular pamphlets from repetition.",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c20_Evidence_Strengthening_Register.json",
+        "sha": "894a1aa9c98749114171446376e3380b45f8b2b4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report_chapter_distinct_notes",
+      "reason": "Same HRW chapter, C20 reuses 1999 report and notes202–203; current pamphlet discussion and PTI citation distinct, not independent corroboration.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P315",
+      "baseline_ordinal": 85,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "S99C34-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-05",
+          "answer_id": "A34-10",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "title": "HRW 2002 Gujarat report chapter VI",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML lines45–47,74, notes206–208",
+          "access": "publisher_body_read",
+          "finding": "Reports circulation of a boycott pamphlet containing financial and relationship allegations, unresolved origin and VHP authorship denial. Note206 cites PTI/Rediff. Not transactions or proof of coordination.",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report_chapter",
+      "reason": "Same chapter and overlapping lines44–48 and note206; financial and relationship allegations remain attributed, origin unresolved and authorship denied; no transaction or coordination proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P316",
+      "baseline_ordinal": 86,
+      "raw_pair": {
+        "source": "CP096C13-R06",
+        "other": "CP096B19-R05",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "other_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R06",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-08/S64-04",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "access": "publisher_html",
+          "locator": "chapter VI, economic boycotts, lines44–48 and note206",
+          "finding": "Report attributes disputed pamphlet, origin untraced, denial of authorship; PTI cited. Allegations not proof of transactions or organized conduct.",
+          "work_lineage": "hrw_gujarat_2002",
+          "canonical_exact_url_matches": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S018",
+            "S23-18",
+            "S34-08",
+            "S39-07",
+            "S64-04",
+            "S72-05"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B19-R05",
+          "answer_id": "A39-06",
+          "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "locator": "HTML lines69–73, notes202–203",
+          "access": "secondary_body_recheck",
+          "finding": "Identifies CPDR/APCLC October1998 p7, NAWO p45 and September3 1999 TOI issue; original CPDR/APCLC and newspaper still missing. Existing S99C20-03.",
+          "primary_target_acquired": false,
+          "partial_target_work_reproduction_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B19_Historical_Pamphlet_Media_Acquisition.json",
+        "sha": "28da59cc30d76cfb7af88ed5ff05fa3b20b07dae",
+        "kind": "previous_acquisition"
+      },
+      "classification": "same_cross_batch_report_chapter",
+      "reason": "Same HRW chapter across B19 and C13; previous notes202–203 identify missing archival sources, current note206 cites PTI. Preserve both scopes and missing originals.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P317",
+      "baseline_ordinal": 87,
+      "raw_pair": {
+        "source": "CP096C13-R08",
+        "other": "S34-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R08",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-09/S64-05",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "access": "publisher_html",
+          "locator": "chapter X, lines16–24, note258",
+          "finding": "Explicitly references earlier report for pamphlet; separate attributed boycott effects, not independent allegation validation.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S34-09",
+          "title": "HRW, Gujarat 2003, economic boycotts and ghettoization",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "HTML chapter, follows 2002 pamphlet and reports employment, housing and business effects; estimates attributed to NGOs, no replication",
+          "work_lineage": "hrw_gujarat_2003",
+          "version": "3.4",
+          "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+          "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_followup_report_chapter",
+      "reason": "Same HRW 2003 economic boycott chapter; refers to 2002 pamphlet and separately describes attributed economic effects; no replicated NGO estimates or independent validation of allegations.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P318",
+      "baseline_ordinal": 88,
+      "raw_pair": {
+        "source": "CP096C13-R08",
+        "other": "S64-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R08",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-09/S64-05",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "access": "publisher_html",
+          "locator": "chapter X, lines16–24, note258",
+          "finding": "Explicitly references earlier report for pamphlet; separate attributed boycott effects, not independent allegation validation.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S64-05",
+          "title": "HRW, Gujarat 2003, economic marginalization",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "Chapter X; economic effects, attribution to NGOs",
+          "access": "original_report_html_reviewed",
+          "prior_source_id": "S34-09",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_followup_report_chapter",
+      "reason": "Same 2003 chapter X; attributed employment/housing/business effects distinct from proof of pamphlet claims, no new empirical verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P319",
+      "baseline_ordinal": 89,
+      "raw_pair": {
+        "source": "CP096C13-R08",
+        "other": "S77-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R08",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-09/S64-05",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "access": "publisher_html",
+          "locator": "chapter X, lines16–24, note258",
+          "finding": "Explicitly references earlier report for pamphlet; separate attributed boycott effects, not independent allegation validation.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S77-09",
+          "title": "HRW Gujarat report 2003, economic boycotts chapter",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "Lines16–21 and note258; refers to April 2002 HRW report",
+          "access": "report_text_reviewed",
+          "version": "7.7",
+          "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+          "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_followup_report_chapter",
+      "reason": "Same follow-up and explicit reference note258 to April 2002 report; shared allegation lineage, no independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P320",
+      "baseline_ordinal": 90,
+      "raw_pair": {
+        "source": "CP096C13-R08",
+        "other": "S99C34-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R08",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "prior_id": "S34-09/S64-05",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "access": "publisher_html",
+          "locator": "chapter X, lines16–24, note258",
+          "finding": "Explicitly references earlier report for pamphlet; separate attributed boycott effects, not independent allegation validation.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-07",
+          "answer_id": "A34-10",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "title": "HRW 2003 chapter X",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "locator": "HTML lines17–22, notes258–260",
+          "access": "publisher_body_read",
+          "finding": "Follow-up refers back to earlier HRW report and documents attributed boycott effects. Same allegation lineage, not independent confirmation of pamphlet claims.",
+          "canonical_exact_url_matches": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S34-09",
+            "S64-05",
+            "S77-09"
+          ],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_followup_report_chapter",
+      "reason": "Same 2003 chapter and overlapping lines16–24; earlier source reliance retained, separate reported effects do not prove underlying allegations.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P321",
+      "baseline_ordinal": 91,
+      "raw_pair": {
+        "source": "CP096C13-R09",
+        "other": "S54-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+        "other_url": "https://www.rediff.com/news/2002/mar/12train4.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R09",
+          "answer_ids": [
+            "A34-10"
+          ],
+          "prior_id": "S54-01",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "access": "direct_open_failed",
+          "locator": "article URL",
+          "finding": "Prior contemporary report cited by HRW; no fresh body.",
+          "work_lineage": "pti_2002_03_12",
+          "canonical_exact_url_matches": [
+            "S54-01"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S54-01"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S54-01",
+          "title": "PTI via Rediff, Pamphlet calling for boycott of Muslims causing concern in Ahmedabad, 12 March 2002",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Dated article paragraphs 1–2; cited by HRW 2002 note206",
+          "access": "contemporary_secondary_text_reviewed",
+          "related_source_id": "S018",
+          "relationship": "underlying_cited_report_not_independent_confirmation",
+          "version": "5.4",
+          "path": "docs/PRAMAAN360_v5.4_Economic_Evidence_Audit.json",
+          "blob_sha": "2ee2ae091d40565d07bb1dff0a99661f314267cf"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_contemporary_report",
+      "reason": "Same desktop PTI/Rediff 12 March 2002 article, previously reviewed and cited by HRW note206; current body unavailable; original pamphlet not authenticated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P322",
+      "baseline_ordinal": 92,
+      "raw_pair": {
+        "source": "CP096C13-R09",
+        "other": "S99C34-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+        "other_url": "https://www.rediff.com/news/2002/mar/12train4.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R09",
+          "answer_ids": [
+            "A34-10"
+          ],
+          "prior_id": "S54-01",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "access": "direct_open_failed",
+          "locator": "article URL",
+          "finding": "Prior contemporary report cited by HRW; no fresh body.",
+          "work_lineage": "pti_2002_03_12",
+          "canonical_exact_url_matches": [
+            "S54-01"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S54-01"
+          ],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-08",
+          "answer_id": "A34-10",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "title": "PTI Rediff prior locator",
+          "url": "https://www.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Direct open failed; HRW note206 citation retained",
+          "access": "prior_locator_unreadable",
+          "finding": "No current body read; prior review retained.",
+          "canonical_exact_url_matches": [
+            "S54-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S54-01"
+          ],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_contemporary_report",
+      "reason": "Same desktop locator and failed direct opens; prior contemporary report retained; no new body or independent corroboration.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P323",
+      "baseline_ordinal": 93,
+      "raw_pair": {
+        "source": "CP096C13-R10",
+        "other": "S99C34-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://m.rediff.com/news/2002/mar/12train4.htm",
+        "other_url": "https://m.rediff.com/news/2002/mar/12train4.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C13-R10",
+          "answer_ids": [
+            "A34-10"
+          ],
+          "prior_id": "S99C34-09",
+          "url": "https://m.rediff.com/news/2002/mar/12train4.htm",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "search result title and PTI attribution",
+          "finding": "Same article as desktop; no fresh body.",
+          "work_lineage": "pti_2002_03_12",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "empirical_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json",
+        "sha": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C34-09",
+          "answer_id": "A34-10",
+          "answer_ids": [
+            "A34-10",
+            "A34-11"
+          ],
+          "title": "PTI Rediff mobile alternate",
+          "url": "https://m.rediff.com/news/2002/mar/12train4.htm",
+          "locator": "Indexed title dated 12 March 2002; direct open failed",
+          "access": "indexed_only",
+          "finding": "Same article as desktop locator, not independent corroboration.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c33_normalized_url_candidates": [],
+          "prior_c1_c32_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c34_Evidence_Strengthening_Register.json",
+        "sha": "ef11e7022d4f812bc2c856159ba837d58f2d37dd",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_mobile_report",
+      "reason": "Same mobile Rediff indexed article and failed direct open; recorded same PTI article lineage as desktop, no separate corroboration or verified host/content equivalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "compound_reference_resolution": [
+    {
+      "source_id": "CP096C13-R06",
+      "original": "S34-08/S64-04",
+      "endpoints": [
+        {
+          "record": {
+            "id": "S34-08",
+            "title": "HRW, Gujarat 2002, Economic Boycotts and Hate Propaganda",
+            "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+            "locator": "HTML chapter; pamphlet attribution disputed, origin untraced; same work as S018/S23-18",
+            "work_lineage": "hrw_gujarat_2002",
+            "version": "3.4",
+            "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+            "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+          },
+          "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+          "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+          "kind": "canonical_index"
+        },
+        {
+          "record": {
+            "id": "S64-04",
+            "title": "HRW, Gujarat 2002, context of violence",
+            "url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+            "locator": "Economic boycott section, pamphlet and authorship denial",
+            "access": "original_report_html_reviewed",
+            "prior_source_id": "S34-08",
+            "version": "6.4",
+            "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+            "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+          },
+          "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+          "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+          "kind": "canonical_index"
+        }
+      ],
+      "treatment": "split for reference resolution only; original string retained, no source merge or independent credit"
+    },
+    {
+      "source_id": "CP096C13-R08",
+      "original": "S34-09/S64-05",
+      "endpoints": [
+        {
+          "record": {
+            "id": "S34-09",
+            "title": "HRW, Gujarat 2003, economic boycotts and ghettoization",
+            "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+            "locator": "HTML chapter, follows 2002 pamphlet and reports employment, housing and business effects; estimates attributed to NGOs, no replication",
+            "work_lineage": "hrw_gujarat_2003",
+            "version": "3.4",
+            "path": "docs/PRAMAAN360_v3.4_Answer_Supplement.json",
+            "blob_sha": "a166891313cbc8d40a8040e4e12e8ea03c859d9d"
+          },
+          "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+          "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+          "kind": "canonical_index"
+        },
+        {
+          "record": {
+            "id": "S64-05",
+            "title": "HRW, Gujarat 2003, economic marginalization",
+            "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+            "locator": "Chapter X; economic effects, attribution to NGOs",
+            "access": "original_report_html_reviewed",
+            "prior_source_id": "S34-09",
+            "version": "6.4",
+            "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+            "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+          },
+          "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+          "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+          "kind": "canonical_index"
+        }
+      ],
+      "treatment": "split for reference resolution only; original string retained, no source merge or independent credit"
+    }
+  ],
+  "checks": [
+    {
+      "name": "22 sequential queue IDs and expected checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and both acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "endpoint IDs and scopes resolved",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs match original queue",
+      "passed": true
+    },
+    {
+      "name": "20 exact and two distinct fragment matches",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no previous subgroup overlap",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity",
+      "passed": true
+    },
+    {
+      "name": "compound references resolve without rewriting original",
+      "passed": true
+    },
+    {
+      "name": "cross-batch endpoint retained",
+      "passed": true
+    },
+    {
+      "name": "default deny",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository record comparison only. No fresh external bodies, PDF images, content hashes, individual citizenship records, original pamphlets, original SAHMAT report or financial records acquired.",
+    "Historical Assam cohort counts and 1964/1946 tribunal-order discrepancy retained; majority versus separate opinion and legal period scopes retained. No current comprehensive legal audit.",
+    "HRW shared work and underlying PTI reporting preserved; disputed authorship and unverified allegations remain attributed. Compound references resolved structurally only; no canonical source merge. All 130 open needs and independent-review/release gates retained."
+  ],
+  "next_batch": "CP-097C.5.6 — adjudicate B5 pairs P324–P345 (22, CP-096C.14); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
