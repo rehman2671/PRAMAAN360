@@ -1,0 +1,1057 @@
+{
+  "checkpoint": "CP-097C.6.6",
+  "date": "2026-12-15",
+  "base_commit": "bbcbe95b660a2ac94367b0669fcebbd3d7deca21",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C6_5_Locator_Semantic_Adjudication.json": "be2b6c54a8db59f505edce95fe70364bb8a6351b",
+    "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+    "PROJECT_TRACKER.md": "f9af43f07e4f1999a0b2723988981ef3ee9d9815",
+    "README.md": "6cbeb4cf98afae632f6f3aa19648223112875356"
+  },
+  "summary": {
+    "reviewed": 13,
+    "relationship_classified": 13,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 21,
+    "exact": 12,
+    "broader_only": 1,
+    "counts": {
+      "same_scholarly_work_distinct_fragment": 1,
+      "same_contemporaneous_case_report": 3,
+      "same_reported_chargesheet_filing": 1,
+      "same_reported_investigative_hypothesis": 1,
+      "same_trader_complaint_report": 3,
+      "same_access_limited_field_report": 2,
+      "same_statutory_fragment": 1,
+      "same_regulatory_fragment": 1
+    },
+    "cumulative_reviewed": 501,
+    "cumulative_relationship_classified": 500,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 15,
+    "b6_reviewed": 109,
+    "b6_remaining": 15,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P489",
+      "baseline_ordinal": 97,
+      "raw_pair": {
+        "source": "CP096C22-R02",
+        "other": "S99C43-02",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=7",
+        "other_url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=6"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R02",
+          "answer_id": "A39-11",
+          "prior_id": "S99C43-02",
+          "url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=7",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p7 Table1 lines115–144; initial #page=6 failed, indexed #page=7 opened; screenshot index6 failed",
+          "finding": "Historical Google News exact-phrase frequency analysis; 2021 ends Sep10. Growing online and international coverage noted by author. No unique-story counts, representative attitudes, incident counts or coordination evidence.",
+          "work_lineage": "religions_2021_sound_biting",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-02",
+          "answer_id": "A39-11",
+          "answer_ids": [
+            "A39-11"
+          ],
+          "title": "Frøystad, Religions 2021 12(12) 1064 publisher PDF",
+          "url": "https://www.mdpi.com/2077-1444/12/12/1064/pdf?version=1640241174#page=6",
+          "locator": "Extracted pp6–7 lines113–144, Table 1; screenshot index6 failed",
+          "access": "research_pdf_text_image_failed",
+          "finding": "Author studies narrative circulation; Google News phrase-hit counts 2010:112, 2013:435, 2016:1450, 2019:7350, 2020:7620, 2021 through Sep10:14300. Author cautions growing online news coverage and international coverage influence results. Not verified offence counts, unique articles, prevalence or coordination evidence.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [
+            "S99C43-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_scholarly_work_distinct_fragment",
+      "reason": "Same publisher PDF version query and overlapping Table 1 text, #page=7 versus #page=6. Direct failure followed by indexed recovery; image failed. Author-reported phrase-hit series with partial 2021 window and coverage caveats, not independent replication, incident counts or coordination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P490",
+      "baseline_ordinal": 98,
+      "raw_pair": {
+        "source": "CP096C22-R04",
+        "other": "S39-13",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+        "other_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R04",
+          "answer_id": "A39-12",
+          "prior_id": "S99C43-03",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "access": "html_body",
+          "locator": "7 Dec2017 lines48–60; text only",
+          "finding": "Reports violence, police attribution and stated justification. Underlying allegation not established. No video or graphic imagery accessed or retained.",
+          "work_lineage": "aj_rajsamand_2017",
+          "canonical_exact_url_matches": [
+            "S39-13",
+            "S73-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-13",
+            "S73-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-13",
+          "title": "Al Jazeera, Rajsamand case, 7 Dec 2017",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "locator": "Indexed reporting on recorded attack and police arrest; no graphic media or operational details retained",
+          "access": "indexed",
+          "work_lineage": "aj_rajsamand_2017",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_contemporaneous_case_report",
+      "reason": "Same dated article, earlier indexed and later recorded text-only review. Attributed justification and police investigation do not validate underlying allegation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P491",
+      "baseline_ordinal": 99,
+      "raw_pair": {
+        "source": "CP096C22-R04",
+        "other": "S73-11",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+        "other_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R04",
+          "answer_id": "A39-12",
+          "prior_id": "S99C43-03",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "access": "html_body",
+          "locator": "7 Dec2017 lines48–60; text only",
+          "finding": "Reports violence, police attribution and stated justification. Underlying allegation not established. No video or graphic imagery accessed or retained.",
+          "work_lineage": "aj_rajsamand_2017",
+          "canonical_exact_url_matches": [
+            "S39-13",
+            "S73-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-13",
+            "S73-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S73-11",
+          "prior_source_id": "S39-13",
+          "title": "Al Jazeera, Rajsamand case, 7 Dec 2017",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "locator": "7 December 2017, attributed justification and police investigation, lines 74–79 and 92–105",
+          "access": "article_text_reviewed",
+          "version": "7.3",
+          "path": "docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.json",
+          "blob_sha": "14d410951ec210847205b212093d7ab3073377ab"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_contemporaneous_case_report",
+      "reason": "S73-11 explicitly derives from S39-13; recorded passage anchors differ, same publication and attribution. No original dossier or judgment acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P492",
+      "baseline_ordinal": 100,
+      "raw_pair": {
+        "source": "CP096C22-R04",
+        "other": "S99C43-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+        "other_url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R04",
+          "answer_id": "A39-12",
+          "prior_id": "S99C43-03",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "access": "html_body",
+          "locator": "7 Dec2017 lines48–60; text only",
+          "finding": "Reports violence, police attribution and stated justification. Underlying allegation not established. No video or graphic imagery accessed or retained.",
+          "work_lineage": "aj_rajsamand_2017",
+          "canonical_exact_url_matches": [
+            "S39-13",
+            "S73-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-13",
+            "S73-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-03",
+          "answer_id": "A39-12",
+          "answer_ids": [
+            "A39-12"
+          ],
+          "title": "Al Jazeera, Rajsamand case 7 December 2017",
+          "url": "https://www.aljazeera.com/news/2017/12/7/hate-crime-in-india-muslim-man-hacked-burned-to-death",
+          "locator": "HTML lines48–55,60,65–66,83,92–94; text only",
+          "access": "publisher_body_read",
+          "finding": "Contemporaneous report attributes communal justification and police arrest/investigation. Statement does not verify underlying allegation. No graphic media accessed or retained.",
+          "canonical_exact_url_matches": [
+            "S39-13",
+            "S73-11"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-13",
+            "S73-11"
+          ],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_contemporaneous_case_report",
+      "reason": "Overlapping recorded passages of same report; reported justification remains attributed, not verified underlying conduct. No graphic media acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P493",
+      "baseline_ordinal": 101,
+      "raw_pair": {
+        "source": "CP096C22-R05",
+        "other": "S99C43-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+        "other_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R05",
+          "answer_id": "A39-12",
+          "prior_id": "S99C43-04",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+          "access": "html_body",
+          "locator": "13 Jan2018 lines69–75",
+          "finding": "Police officer reports filing on Friday 12 Jan. Original chargesheet not acquired; not judgment.",
+          "work_lineage": "rajsamand_chargesheet_2018",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-04",
+          "answer_id": "A39-12",
+          "answer_ids": [
+            "A39-12"
+          ],
+          "title": "Indian Express, Rajsamand chargesheet filing 13 January 2018",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-enmity-between-groups-among-charges-5022485/",
+          "locator": "HTML lines69–75,97–105",
+          "access": "publisher_body_read",
+          "finding": "Police officers report chargesheet filed on Friday 12 January 2018, with additional charges including promoting enmity. Police submissions not adjudicated findings; original chargesheet not acquired.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [
+            "S99C43-05"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_chargesheet_filing",
+      "reason": "Same 13 January 2018 article and reported filing on 12 January; police submission not judicial finding. Original chargesheet missing.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P494",
+      "baseline_ordinal": 102,
+      "raw_pair": {
+        "source": "CP096C22-R06",
+        "other": "S99C43-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+        "other_url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R06",
+          "answer_id": "A39-12",
+          "prior_id": "S99C43-05",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+          "access": "html_body",
+          "locator": "15 Jan2018 lines15–24,45–46",
+          "finding": "Reports police theory of alternative personal motive and possible pretext. Same chargesheet lineage, not adjudicated finding.",
+          "work_lineage": "rajsamand_chargesheet_2018",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-05",
+          "answer_id": "A39-12",
+          "answer_ids": [
+            "A39-12"
+          ],
+          "title": "Indian Express, Rajsamand chargesheet alternative motive report 15 January 2018",
+          "url": "https://indianexpress.com/article/india/rajsamand-chargesheet-afrazul-khan-murder-love-jihad-cover-for-regar-ties-with-hindu-sister-5024853/",
+          "locator": "HTML lines15–24,45–46",
+          "access": "publisher_body_read",
+          "finding": "Report attributes alternative personal motive theory and possible pretext to police chargesheet. Preserve qualifier and distinguish allegation from judicial determination. Same chargesheet lineage as Jan13 report.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [
+            "S99C43-04"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_investigative_hypothesis",
+      "reason": "Same 15 January article and recorded passage; alternative motive and possible pretext attributed to police. Shared chargesheet lineage with R05, distinct report, not independent underlying verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P495",
+      "baseline_ordinal": 103,
+      "raw_pair": {
+        "source": "CP096C22-R07",
+        "other": "S39-20",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R07",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-06",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "access": "html_body",
+          "locator": "20 Sep2024 lines144–162",
+          "finding": "Reports complaints concerning matching birth-date entries and police investigation. Not verified fraud count or nationality determination; no personal records collected.",
+          "work_lineage": "toi_hp_2024",
+          "canonical_exact_url_matches": [
+            "S39-20",
+            "S68-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-20",
+            "S68-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-20",
+          "title": "TOI, Himachal trader identification dispute, 20 Sep 2024",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "locator": "Indexed complaints and response; not actual fraud finding",
+          "access": "indexed",
+          "work_lineage": "toi_hp_2024",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_trader_complaint_report",
+      "reason": "Same 20 September 2024 article, earlier indexed and later recorded body; complaints and inquiry not authenticated fraud or nationality finding.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P496",
+      "baseline_ordinal": 104,
+      "raw_pair": {
+        "source": "CP096C22-R07",
+        "other": "S68-16",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R07",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-06",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "access": "html_body",
+          "locator": "20 Sep2024 lines144–162",
+          "finding": "Reports complaints concerning matching birth-date entries and police investigation. Not verified fraud count or nationality determination; no personal records collected.",
+          "work_lineage": "toi_hp_2024",
+          "canonical_exact_url_matches": [
+            "S39-20",
+            "S68-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-20",
+            "S68-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-16",
+          "prior_source_id": "S39-20",
+          "title": "TOI, Himachal trader identification dispute, 20 Sep 2024",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "locator": "20 Sep 2024; complaints and police inquiry",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_trader_complaint_report",
+      "reason": "S68-16 explicitly derives from S39-20; same dated complaints and police inquiry. No final inquiry or individual authentication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P497",
+      "baseline_ordinal": 105,
+      "raw_pair": {
+        "source": "CP096C22-R07",
+        "other": "S99C43-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R07",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-06",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "access": "html_body",
+          "locator": "20 Sep2024 lines144–162",
+          "finding": "Reports complaints concerning matching birth-date entries and police investigation. Not verified fraud count or nationality determination; no personal records collected.",
+          "work_lineage": "toi_hp_2024",
+          "canonical_exact_url_matches": [
+            "S39-20",
+            "S68-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-20",
+            "S68-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-06",
+          "answer_id": "A39-16",
+          "answer_ids": [
+            "A39-16"
+          ],
+          "title": "Times of India, Himachal trader complaints 20 September 2024",
+          "url": "https://timesofindia.indiatimes.com/city/shimla/hp-bodies-go-to-cops-over-aadhaar-of-muslim-traders/articleshow/113505526.cms",
+          "locator": "HTML lines144–162",
+          "access": "publisher_body_read",
+          "finding": "Reports complaints about matching Jan1 birth dates for at least 46 traders and police inquiry. Neither independent document authentication nor final finding of fraud or foreign nationality.",
+          "canonical_exact_url_matches": [
+            "S39-20",
+            "S68-16"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-20",
+            "S68-16"
+          ],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_trader_complaint_report",
+      "reason": "Same recorded passages; earlier reported complaint minimum is not verified fraud count; no inference of citizenship from birth-date entries.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P498",
+      "baseline_ordinal": 106,
+      "raw_pair": {
+        "source": "CP096C22-R08",
+        "other": "S39-19",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://scroll.in/article/1074061/",
+        "other_url": "https://scroll.in/article/1074061/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R08",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-07",
+          "url": "https://scroll.in/article/1074061/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "work_lineage": "scroll_hp_2024",
+          "canonical_exact_url_matches": [
+            "S39-19"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-19"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-19",
+          "title": "Scroll, Himachal trader exclusion, September 2024",
+          "url": "https://scroll.in/article/1074061/",
+          "locator": "Indexed field reporting; direct open failed; specific exclusion and economic resentment",
+          "access": "indexed",
+          "work_lineage": "scroll_hp_2024",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_field_report",
+      "reason": "Canonical index and current failed direct open refer to same article. No newly reviewed body, verified fraud count or representative prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P499",
+      "baseline_ordinal": 107,
+      "raw_pair": {
+        "source": "CP096C22-R08",
+        "other": "S99C43-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://scroll.in/article/1074061/",
+        "other_url": "https://scroll.in/article/1074061/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R08",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-07",
+          "url": "https://scroll.in/article/1074061/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "work_lineage": "scroll_hp_2024",
+          "canonical_exact_url_matches": [
+            "S39-19"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-19"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-07",
+          "answer_id": "A39-16",
+          "answer_ids": [
+            "A39-16"
+          ],
+          "title": "Scroll, Himachal field report",
+          "url": "https://scroll.in/article/1074061/",
+          "locator": "Search index only; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports local trade-related tensions and exclusion concerns; not a verified fraud count or representative prevalence.",
+          "canonical_exact_url_matches": [
+            "S39-19"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-19"
+          ],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_field_report",
+      "reason": "Earlier indexed-only and current failed direct open; repeated locator supplies no fresh body or independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P500",
+      "baseline_ordinal": 108,
+      "raw_pair": {
+        "source": "CP096C22-R09",
+        "other": "S99C43-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf#page=9",
+        "other_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf#page=9"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R09",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-08",
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf#page=9",
+          "access": "pdf_text_image_failed",
+          "locator": "indexed result reopened after direct failure, lines280–287 printed p9; screenshot index8 failed",
+          "finding": "Section9: Aadhaar number/authentication alone is not proof of citizenship or domicile. Section8A(4) includes restrictions on collecting/storing Aadhaar numbers or biometrics by offline verification-seeking entities. No case-specific findings.",
+          "work_lineage": "aadhaar_act_2016",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-08",
+          "answer_id": "A39-16",
+          "answer_ids": [
+            "A39-16"
+          ],
+          "title": "India Code Aadhaar Act 2016 section 9",
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2160/1/engaadhaar.pdf#page=9",
+          "locator": "Printed p9, extracted lines280–287; screenshot index8 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Aadhaar number or authentication alone does not prove citizenship or domicile; separate document authenticity, identity and citizenship. No individual data collected.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_statutory_fragment",
+      "reason": "Same India Code PDF fragment and section 9 text; recorded index recovery and failed screenshot retained. Current acquisition additionally notes section 8A(4); do not equate identity with citizenship or treat historical text as complete current legal audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P501",
+      "baseline_ordinal": 109,
+      "raw_pair": {
+        "source": "CP096C22-R10",
+        "other": "S99C43-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://uidai.gov.in/images/The_Aadhaar_Enrolment_and_Update_Amendment_Regulations_2024_published_on_16_1_2024.pdf#page=47",
+        "other_url": "https://uidai.gov.in/images/The_Aadhaar_Enrolment_and_Update_Amendment_Regulations_2024_published_on_16_1_2024.pdf#page=47"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C22-R10",
+          "answer_id": "A39-16",
+          "prior_id": "S99C43-09",
+          "url": "https://uidai.gov.in/images/The_Aadhaar_Enrolment_and_Update_Amendment_Regulations_2024_published_on_16_1_2024.pdf#page=47",
+          "access": "pdf_text_image_failed",
+          "locator": "initial direct redirect to homepage; indexed PDF opened, lines2833–2834,3089; screenshot index46 failed",
+          "finding": "Forms distinguish verified, declared and approximate DOB/age; specified instructions print birth year only when proof absent. Does not explain individual entries or historic issuance.",
+          "work_lineage": "uidai_regulations_2024",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C22_Narrative_Justification_Identity_Methodology.json",
+        "sha": "aab9a1aaf10bf06e713d3fc19851257051f38552",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C43-09",
+          "answer_id": "A39-16",
+          "answer_ids": [
+            "A39-16"
+          ],
+          "title": "UIDAI Aadhaar enrolment and update amendment regulations, published 16 January 2024",
+          "url": "https://uidai.gov.in/images/The_Aadhaar_Enrolment_and_Update_Amendment_Regulations_2024_published_on_16_1_2024.pdf#page=47",
+          "locator": "Extracted lines2833–2834,3089; screenshot index46 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Forms distinguish verified DOB supported by proof, declared DOB and approximate age; absent proof, only birth year printed under specified form instructions. Does not explain Jan1 entries for reported traders or establish how their cards were originally issued.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c42_normalized_url_candidates": [],
+          "prior_c1_c41_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c43_Evidence_Strengthening_Register.json",
+        "sha": "298a2e3dc91773ddbf96e0152a25b5d893cc4cb1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_regulatory_fragment",
+      "reason": "Same January 2024 regulation PDF fragment and recorded text anchors; direct redirect and image failure retained. Form categories and specified year-only instructions do not explain individual historic entries or prove fraud.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_scope_refinements": [
+    {
+      "id": "CP096C22-S01",
+      "issue": "Later UIDAI clarification expressly separates identity, citizenship/domicile and conclusive DOB evidence. It postdates the 2024 complaint; no retrospective explanation or fraud finding inferred.",
+      "status": "open"
+    },
+    {
+      "id": "CP096C22-S02",
+      "issue": "Publisher PDF and reproduction share one scholarly work; two news articles share one chargesheet lineage. Neither adds independent underlying empirical verification.",
+      "status": "open"
+    }
+  ],
+  "carried_discrepancies": [],
+  "historical_discrepancy_note": "No new discrepancy adjudication in this subgroup; earlier unresolved discrepancy inventory and historical failed checks retained.",
+  "unqueued_attempts": [
+    {
+      "id": "CP096C22-R01",
+      "answer_id": "A39-11",
+      "prior_id": "S99C43-01",
+      "url": "https://www.mdpi.com/2077-1444/12/12/1064",
+      "access": "indexed_body_failed",
+      "locator": "publisher abstract index; direct open failed",
+      "finding": "DOI work identified, no full HTML.",
+      "work_lineage": "religions_2021_sound_biting",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C22-R03",
+      "answer_id": "A39-11",
+      "prior_id": null,
+      "url": "https://www.academia.edu/62861327/Sound_Biting_Conspiracy_From_India_with_Love_Jihad_",
+      "access": "html_body",
+      "locator": "line72 Table1 text",
+      "finding": "Same work reproduction matches table series; not independent replication.",
+      "work_lineage": "religions_2021_sound_biting",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C22-R11",
+      "answer_id": "A39-16",
+      "prior_id": null,
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1763965979_generalcircular_00011.pdf#page=7",
+      "access": "pdf_text_image_failed",
+      "locator": "ICMR circular 11 Nov2025 reproduces UIDAI letter 6 Oct2025 paras2–5, lines389–431; screenshot index6 failed",
+      "finding": "Later official clarification: Aadhaar identity verification is distinct from citizenship, domicile and conclusive DOB proof. Not a finding about 2024 complaints or an independent statute. No contact data retained.",
+      "work_lineage": "uidai_clarification_2025",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C22-R12",
+      "answer_id": "A39-16",
+      "prior_id": null,
+      "url": "https://uidai.gov.in/en/aadhaar-act",
+      "access": "indexed_body_failed",
+      "locator": "index heading section9; direct body failed",
+      "finding": "Same statutory lineage as India Code PDF, no fresh body.",
+      "work_lineage": "aadhaar_act_2016",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "13 sequential queued IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolve and raw URLs match",
+      "passed": true
+    },
+    {
+      "name": "12 exact and one fragment-only match with query retained",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no preceding queue overlap",
+      "passed": true
+    },
+    {
+      "name": "pinned input blobs verified",
+      "passed": true
+    },
+    {
+      "name": "canonical statuses unchanged and 130 needs retained",
+      "passed": true
+    },
+    {
+      "name": "all decisions classified without promotion or independent credit",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic and next checkpoint",
+      "passed": true
+    },
+    {
+      "name": "selected historical frequency values and partial-year cutoff consistent",
+      "passed": true
+    },
+    {
+      "name": "unknown empirical outcomes remain null",
+      "passed": true
+    },
+    {
+      "name": "unqueued attempts and two open scope refinements retained",
+      "passed": true
+    },
+    {
+      "name": "shared chargesheet lineage and later clarification chronology",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, PDF images or content hashes; no new empirical acquisition, independent evidence, merge or canonical promotion.",
+    "Four unqueued attempts CP096C22-R01/R03/R11/R12 retained separately: publisher HTML failed, same-work reproduction, later UIDAI clarification and indexed statutory heading. No new pair coverage claimed; earlier DOI locator S99C43-01 remains distinct from publisher HTML.",
+    "No raw search export or independent replication, original chargesheet or complete case docket, final trader inquiry, individual identity documents, or complete historical/current statutory reconstruction. All four prior PDF screenshot failures retained. No graphic media or personal identifiers collected.",
+    "Canonical master authority and relevant canonical index entries inspected; inherited master text not exhaustively reread. Checks are isolated structural and scope consistency checks, not application tests. All 130 needs, original social research and release gates remain open."
+  ],
+  "next_batch": "CP-097C.6.7 — final B6 pairs P502–P516 (15, CP-096C.23); then reconcile complete pair adjudication inventory, deferred decisions, discrepancies and historical failed checks before any consolidation.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
