@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-097C.4.5 locator semantic adjudication (partial B4) — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C4_5_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C4_5_Locator_Semantic_Adjudication.json): 24 B4 pairs P193–P216 (CP-096C.7), 35 unique endpoints, 23 exact and one broader fragment match; 24 bounded classifications, 8/8 structural checks passed. Preserve migration units/selection/attribution, PTI syndication, unavailable bodies and original records, dated export scope and partial notification, BOOM publisher lineage and fact-check output vs prevalence. No fresh source body, content hash, independent credit, merge or promotion. 216/516 reviewed (215 classified, one fully deferred), 300 unreviewed; B4 103/117, 14 remaining. CP-097C.4.6 — adjudicate remaining B4 pairs P217–P230 (CP-096C.8), then proceed to B5; retain discrepancy and historical test reconciliation gaps. All 130 needs and gates retained.
+
+
 ## CP-097C.4.4 locator semantic adjudication (partial B4) — 15 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097C4_4_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C4_4_Locator_Semantic_Adjudication.json): 16 B4 pairs P177–P192 (CP-096C.6), 23 unique endpoints, 16 exact matches; 16 bounded classifications, 7/7 structural checks passed. Preserve registered migrant versus religion-specific counts, housing scope, juror attribution, annual report edition/coverage, target overlap, incomplete monitoring and Himachal 29 versus 28 discrepancy. No fresh source body, content hash, independent credit, merge or promotion. 192/516 reviewed (191 classified, one fully deferred), 324 unreviewed; B4 79/117, 38 remaining. CP-097C.4.5 — continue B4 pairs P193–P230 in bounded subgroups; retain all discrepancy, source-version, test and release gaps. All 130 needs and gates retained.

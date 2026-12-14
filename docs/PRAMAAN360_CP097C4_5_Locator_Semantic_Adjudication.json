@@ -1,0 +1,1560 @@
+{
+  "checkpoint": "CP-097C.4.5",
+  "date": "2026-12-15",
+  "base_commit": "085166450ba84846d48fddfea8b3c7f3753fecbc",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_4_Locator_Semantic_Adjudication.json",
+      "sha": "8cd52695d24b570c7a5066461a92f3ed2d454600"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+      "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+      "sha": "ed25eded2b29198f801bc6fb771fb190330d171b"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+      "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 24,
+    "relationship_classified": 24,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 35,
+    "exact": 23,
+    "broader_only": 1,
+    "counts": {
+      "same_official_statement": 3,
+      "same_indexed_article_locator": 3,
+      "same_unreadable_article_locator": 3,
+      "same_syndicated_article": 1,
+      "same_official_answer": 2,
+      "same_document_fragment": 1,
+      "same_official_circular": 2,
+      "same_official_notification_partial_access": 1,
+      "same_official_notification": 1,
+      "same_indexed_report_locator": 3,
+      "same_publisher_newsletter": 1,
+      "same_publisher_report": 3
+    },
+    "cumulative_reviewed": 216,
+    "cumulative_relationship_classified": 215,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 300,
+    "b4_reviewed": 103,
+    "b4_remaining": 14,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P193",
+      "baseline_ordinal": 80,
+      "raw_pair": {
+        "source": "CP096C7-R01",
+        "other": "S26-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+        "other_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R01",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-01",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "access": "official_html_recheck",
+          "locator": "lines53–64,82–94",
+          "finding": "Mixed 346 families/persons list; three localities, at least six selected and at least four telephone verifications. Overlap unknown. Findings record witness views on crime and insecurity, missing requested police records and eight-week action-taken direction; not universal causal evidence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-03",
+          "title": "NHRC, Kairana investigation findings, 21 September 2016",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "official statement including recommendations and witness accounts; not complete household microdata"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_statement",
+      "reason": "Same NHRC statement dated 21 Sep 2016; mixed family/person list is not a household microdata census.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P194",
+      "baseline_ordinal": 81,
+      "raw_pair": {
+        "source": "CP096C7-R01",
+        "other": "S68-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+        "other_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R01",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-01",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "access": "official_html_recheck",
+          "locator": "lines53–64,82–94",
+          "finding": "Mixed 346 families/persons list; three localities, at least six selected and at least four telephone verifications. Overlap unknown. Findings record witness views on crime and insecurity, missing requested police records and eight-week action-taken direction; not universal causal evidence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-07",
+          "prior_source_id": "S26-03",
+          "title": "NHRC, Kairana investigation findings, 21 September 2016",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "locator": "21 Sep 2016; selection method, findings 18–20 and recommendations",
+          "access": "official_html_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_statement",
+      "reason": "Same NHRC findings and recommendations; selected verification and telephone groups may overlap; missing police records retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P195",
+      "baseline_ordinal": 82,
+      "raw_pair": {
+        "source": "CP096C7-R01",
+        "other": "S99C28-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+        "other_url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R01",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-01",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "access": "official_html_recheck",
+          "locator": "lines53–64,82–94",
+          "finding": "Mixed 346 families/persons list; three localities, at least six selected and at least four telephone verifications. Overlap unknown. Findings record witness views on crime and insecurity, missing requested police records and eight-week action-taken direction; not universal causal evidence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-01",
+          "answer_id": "A26-08",
+          "title": "NHRC Kairana proceedings, 21 Sep 2016",
+          "url": "https://nhrc.nic.in/media/press-release/nhrc-calls-for-action-taken-report-from-the-government-uttar-pradesh-over-the-findings-recommendations-its-investigation-team-about-exodus-families-from-kairana-area-21-09-2016",
+          "locator": "HTML lines55–64,76–94; findings12–20 and recommendations",
+          "access": "official_body_recheck",
+          "finding": "List described as 346 families/persons; three selected localities, at least six selected for verification and at least four telephone verifications. Do not sum as unique without overlap proof. Witnesses and records report insecurity and extortion; findings18–19 include attributed views about resettlement, not independent causal proof or collective blame. Finding20 requested police records not provided. Action taken report requested within eight weeks, not obtained.",
+          "canonical_exact_url_matches": [
+            "S26-03",
+            "S68-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-03",
+            "S68-07"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-03",
+            "S68-07"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_statement",
+      "reason": "Same statement, overlapping findings; attributed witness views and missing action-taken report cannot establish universal cause or collective responsibility.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P196",
+      "baseline_ordinal": 83,
+      "raw_pair": {
+        "source": "CP096C7-R02",
+        "other": "S26-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R02",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-02",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "access": "indexed_direct_open_failed",
+          "locator": "indexed title and extract, 17 June 2016; direct open failed",
+          "finding": "District committee reportedly found three extortion-related relocations; original report and full body not retrieved.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-04",
+          "title": "Indian Express, district inquiry, 17 June 2016",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "district magistrate statements and inquiry findings as reported; original report pending"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_indexed_article_locator",
+      "reason": "Same district inquiry article; original district report absent, current body failed, retain reported rather than verified relocation causes.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P197",
+      "baseline_ordinal": 84,
+      "raw_pair": {
+        "source": "CP096C7-R02",
+        "other": "S68-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R02",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-02",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "access": "indexed_direct_open_failed",
+          "locator": "indexed title and extract, 17 June 2016; direct open failed",
+          "finding": "District committee reportedly found three extortion-related relocations; original report and full body not retrieved.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-08",
+          "prior_source_id": "S26-04",
+          "title": "Indian Express, district inquiry, 17 June 2016",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "locator": "17 Jun 2016; district magistrate statement and committee report",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_indexed_article_locator",
+      "reason": "Same article previously read as text, current access failed; prior access does not establish current body or complete household distribution.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P198",
+      "baseline_ordinal": 85,
+      "raw_pair": {
+        "source": "CP096C7-R02",
+        "other": "S99C28-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R02",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-02",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "access": "indexed_direct_open_failed",
+          "locator": "indexed title and extract, 17 June 2016; direct open failed",
+          "finding": "District committee reportedly found three extortion-related relocations; original report and full body not retrieved.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-02",
+          "answer_id": "A26-08",
+          "title": "Indian Express 17 Jun 2016 district inquiry",
+          "url": "https://indianexpress.com/article/india/india-news-india/kairana-hindu-exodus-bjp-hukum-singh-kairana-probe-2857688/",
+          "locator": "Indexed title and extract; direct opens failed",
+          "access": "secondary_index_recheck",
+          "finding": "Headline reports three extortion-related relocations; extract says 67 people moved around ten years earlier, 73 in preceding three years for jobs, health or education. Do not sum mixed units or infer complete distribution. Prior review reports 27 listed people still present; not freshly verified from full body. Original district report absent.",
+          "canonical_exact_url_matches": [
+            "S26-04",
+            "S68-08"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-04",
+            "S68-08"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-04",
+            "S68-08"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_article_locator",
+      "reason": "Same indexed article and headline; mixed person/family counts and previously reported numbers not freshly verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P199",
+      "baseline_ordinal": 86,
+      "raw_pair": {
+        "source": "CP096C7-R03",
+        "other": "S26-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R03",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-03",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "access": "direct_open_failed",
+          "locator": "18 Oct 2016 article direct open failed",
+          "finding": "Prior PTI lineage retained, no fresh body access.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-05",
+          "title": "PTI/Indian Express, minority commission members' criticism, 18 October 2016",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "two members' reported statements; not a full official commission report"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_article_locator",
+      "reason": "Same Indian Express/PTI report of two NCM members, not complete commission report; current body unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P200",
+      "baseline_ordinal": 87,
+      "raw_pair": {
+        "source": "CP096C7-R03",
+        "other": "S68-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R03",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-03",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "access": "direct_open_failed",
+          "locator": "18 Oct 2016 article direct open failed",
+          "finding": "Prior PTI lineage retained, no fresh body access.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-09",
+          "prior_source_id": "S26-05",
+          "title": "PTI/Indian Express, minority commission members' criticism, 18 October 2016",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "locator": "18 Oct 2016; two NCM members' reported criticism",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_article_locator",
+      "reason": "Same PTI report, prior text access retained separately; current direct open failed.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P201",
+      "baseline_ordinal": 88,
+      "raw_pair": {
+        "source": "CP096C7-R03",
+        "other": "S99C28-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+        "other_url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R03",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-03",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "access": "direct_open_failed",
+          "locator": "18 Oct 2016 article direct open failed",
+          "finding": "Prior PTI lineage retained, no fresh body access.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-03",
+          "answer_id": "A26-08",
+          "title": "Indian Express/PTI 18 Oct 2016 NCM members' statements",
+          "url": "https://indianexpress.com/article/india/india-news-india/minority-panel-criticises-nhrc-report-on-kairana-migration-3089492/",
+          "locator": "Search extract; direct open failed",
+          "access": "secondary_index_recheck",
+          "finding": "Reports business-related migration for both religious communities. Same PTI story as next source, not independent confirmation.",
+          "canonical_exact_url_matches": [
+            "S26-05",
+            "S68-09"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-05",
+            "S68-09"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-05",
+            "S68-09"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_article_locator",
+      "reason": "Same PTI article and prior indexed account; NDTV syndication is not independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P202",
+      "baseline_ordinal": 89,
+      "raw_pair": {
+        "source": "CP096C7-R04",
+        "other": "S99C28-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.ndtv.com/india-news/minority-panel-criticises-rights-panel-report-on-kairana-migration-1475832",
+        "other_url": "https://www.ndtv.com/india-news/minority-panel-criticises-rights-panel-report-on-kairana-migration-1475832"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R04",
+          "answer_id": "A26-08",
+          "prior_id": "S99C28-04",
+          "url": "https://www.ndtv.com/india-news/minority-panel-criticises-rights-panel-report-on-kairana-migration-1475832",
+          "access": "secondary_html_recheck",
+          "locator": "lines262–299",
+          "finding": "Two NCM members reported business-related migration among both communities and disputed communal interpretation. Same PTI story as S99C28-03; not full NCM report.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-04",
+          "answer_id": "A26-08",
+          "title": "NDTV/PTI 18 Oct 2016 NCM members' statements",
+          "url": "https://www.ndtv.com/india-news/minority-panel-criticises-rights-panel-report-on-kairana-migration-1475832",
+          "locator": "HTML lines262–299, especially285–299",
+          "access": "secondary_body_read",
+          "finding": "Two members dispute NHRC communal interpretation and report business opportunities as reason. Not complete commission report or evidence that every relocation was voluntary.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "related_source_ids": [
+            "S99C28-03",
+            "S26-05",
+            "S68-09"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_syndicated_article",
+      "reason": "Same NDTV/PTI article; both outlets carry same story according to acquisition records; members' statements do not establish that all relocations were voluntary.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P203",
+      "baseline_ordinal": 90,
+      "raw_pair": {
+        "source": "CP096C7-R05",
+        "other": "S26-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R05",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-05",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "official_pdf_text",
+          "locator": "printed p2, lines28–43; screenshot index1 failed",
+          "finding": "Q308 17 Dec 2024 defines conformity and specified meat exports; not a transaction audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-07",
+          "title": "Lok Sabha starred question 308, 17 December 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "statement parts a–b and e; extracted text reviewed; screenshot failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Lok Sabha starred question 308, dated 17 Dec 2024; text-only, page image failed; not transaction audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P204",
+      "baseline_ordinal": 91,
+      "raw_pair": {
+        "source": "CP096C7-R05",
+        "other": "S99C28-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R05",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-05",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "official_pdf_text",
+          "locator": "printed p2, lines28–43; screenshot index1 failed",
+          "finding": "Q308 17 Dec 2024 defines conformity and specified meat exports; not a transaction audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-05",
+          "answer_id": "A26-11",
+          "title": "Commerce Ministry Lok Sabha starred Q308, 17 Dec 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "locator": "Printed p2, PDF index1, lines28–43; screenshot failed",
+          "access": "official_text_recheck",
+          "finding": "i-CAS Halal conformity to standards and Islamic requirements for specified meat exports to specified importing countries. Trade conformity scope, not transaction audit.",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-07"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-07"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same answer, export-specific conformity and covered products/destinations; no financial end-use finding.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P205",
+      "baseline_ordinal": 92,
+      "raw_pair": {
+        "source": "CP096C7-R05",
+        "other": "S99C37-10",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R05",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-05",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "official_pdf_text",
+          "locator": "printed p2, lines28–43; screenshot index1 failed",
+          "finding": "Q308 17 Dec 2024 defines conformity and specified meat exports; not a transaction audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-10",
+          "answer_id": "A36-19",
+          "answer_ids": [
+            "A36-19"
+          ],
+          "title": "Ministry of Commerce, Lok Sabha starred question 308, 17 December 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf#page=2",
+          "locator": "Extracted lines61–70,95–98; screenshot index1 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Defines certificate of conformity and export-specific mandatory scheme for specified products/destinations plus importing-country requirements. Dated scope; not present exhaustive export-country list, domestic certification rule or proof of financial end use.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S26-07"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_document_fragment",
+      "reason": "Same dated Q308 PDF with page-2 fragment on earlier overlay; page scopes retained, both screenshot checks failed; no byte identity or exhaustive current rules inferred.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P206",
+      "baseline_ordinal": 93,
+      "raw_pair": {
+        "source": "CP096C7-R06",
+        "other": "S26-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+        "other_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R06",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-06",
+          "url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+          "access": "official_pdf_image",
+          "locator": "single page index0 screenshot successful",
+          "finding": "28 Jan 2026 i-CAS circular restricts scheme to specified exports; domestic market excluded, no blanket ruling on other domestic schemes.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-08",
+          "title": "QCI/NABCB circular, 28 January 2026",
+          "url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "single original page visually verified"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_circular",
+      "reason": "Same QCI/NABCB circular dated 28 Jan 2026; prior single-page image access recorded; scope restricted to specified export scheme.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P207",
+      "baseline_ordinal": 94,
+      "raw_pair": {
+        "source": "CP096C7-R06",
+        "other": "S99C28-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+        "other_url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R06",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-06",
+          "url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+          "access": "official_pdf_image",
+          "locator": "single page index0 screenshot successful",
+          "finding": "28 Jan 2026 i-CAS circular restricts scheme to specified exports; domestic market excluded, no blanket ruling on other domestic schemes.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-06",
+          "answer_id": "A26-11",
+          "title": "NABCB/QCI circular 28 Jan 2026",
+          "url": "https://nabcb.qci.org.in/wp-content/uploads/2026/01/Circular-i-CAS-Halal.pdf",
+          "locator": "Single page, PDF index0 image checked",
+          "access": "official_image_recheck",
+          "finding": "i-CAS scheme only for specified meat exports to specified countries, does not apply to domestic market; read with DGFT34/2024-25. Not a statement that all domestic certification is illegal or permissible.",
+          "canonical_exact_url_matches": [
+            "S26-08"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-08"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-08"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_circular",
+      "reason": "Same circular and page; domestic market excluded from this scheme, not blanket determination of other domestic certification arrangements.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P208",
+      "baseline_ordinal": 95,
+      "raw_pair": {
+        "source": "CP096C7-R07",
+        "other": "S99C28-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_No_01_10_2024.pdf",
+        "other_url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_No_01_10_2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R07",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-07",
+          "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_No_01_10_2024.pdf",
+          "access": "official_pdf_images_partial",
+          "locator": "indexes0,1,2 successful; index3 failed; para1(i)–(v), para2 product rows",
+          "finding": "DGFT34/2024-25 effective16 Oct 2024; 15 countries, non-halal policy unchanged by instrument. Newly checked page index2 contains 9 sheep/goat codes and 8 edible offal codes; final page remains unread. 19 eight-digit codes visible across indexes1–2, not exhaustive.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-07",
+          "answer_id": "A26-11",
+          "title": "DGFT Notification34/2024-25, 1 Oct 2024, APEDA copy",
+          "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_No_01_10_2024.pdf",
+          "locator": "PDF indexes0–1 visually checked; para1(i)–(v), list I–XV; remaining product code pages not inspected",
+          "access": "official_images_partial",
+          "finding": "Effective16 Oct 2024; specified halal exports to 15 listed countries require i-CAS facility certification, accredited bodies and importing-country requirements. Non-halal export policy unchanged by this instrument. No financial audit.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_notification_partial_access",
+      "reason": "Same DGFT34/2024-25 notification; 15 destinations and unchanged non-halal policy under that instrument; final page unread and 19 visible codes not exhaustive.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P209",
+      "baseline_ordinal": 96,
+      "raw_pair": {
+        "source": "CP096C7-R08",
+        "other": "S99C28-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_59.pdf#page=1",
+        "other_url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_59.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R08",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-08",
+          "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_59.pdf#page=1",
+          "access": "official_pdf_image",
+          "locator": "index0 screenshot successful",
+          "finding": "DGFT59/2025-26 adds 20 countries, two-week transition except Egypt six months; other conditions retained. No exhaustive subsequent amendment review.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-08",
+          "answer_id": "A26-11",
+          "title": "DGFT Notification59/2025-26, 9 Feb 2026, APEDA copy",
+          "url": "https://apeda.gov.in/sites/default/files/dgft_notifications/Notification_59.pdf#page=1",
+          "locator": "PDF index0 image checked; paras2–4; extracted lines8–29",
+          "access": "official_image_checked",
+          "finding": "Adds 20 countries; two-week transition except Egypt six months; other conditions unchanged. Dated amendment, not exhaustive current law audit.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_notification",
+      "reason": "Same DGFT59/2025-26 amendment and page fragment; 20 added destinations, Egypt transition exception; not exhaustive subsequent amendment review.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P210",
+      "baseline_ordinal": 97,
+      "raw_pair": {
+        "source": "CP096C7-R09",
+        "other": "S26-14",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+        "other_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R09",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-09",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "access": "indexed_direct_open_failed",
+          "locator": "2025 annual report indexed extract; direct open failed",
+          "finding": "97,108,219 reported AI-related fact-checks for 2023–25. Newsletter corroborates publisher's own 2025 output, not independent.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-14",
+          "title": "BOOM Annual Report 2025",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "indexed report, selected fact-check output not prevalence; original individual corpus not audited"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_indexed_report_locator",
+      "reason": "Same BOOM 2025 annual report, current body failed; publisher-selected fact-check output not prevalence; individual corpus absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P211",
+      "baseline_ordinal": 98,
+      "raw_pair": {
+        "source": "CP096C7-R09",
+        "other": "S67-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+        "other_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R09",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-09",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "access": "indexed_direct_open_failed",
+          "locator": "2025 annual report indexed extract; direct open failed",
+          "finding": "97,108,219 reported AI-related fact-checks for 2023–25. Newsletter corroborates publisher's own 2025 output, not independent.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-05",
+          "title": "BOOM annual report 2025",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "locator": "AI section, annual fact-check counts",
+          "access": "publisher_html_reviewed",
+          "prior_source_ids": [
+            "S26-14"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_indexed_report_locator",
+      "reason": "Same BOOM report previously read as HTML; current indexed access does not restore full body or common coding denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P212",
+      "baseline_ordinal": 99,
+      "raw_pair": {
+        "source": "CP096C7-R09",
+        "other": "S99C28-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+        "other_url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R09",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-09",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "access": "indexed_direct_open_failed",
+          "locator": "2025 annual report indexed extract; direct open failed",
+          "finding": "97,108,219 reported AI-related fact-checks for 2023–25. Newsletter corroborates publisher's own 2025 output, not independent.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-09",
+          "answer_id": "A26-14",
+          "title": "BOOM annual report 2025",
+          "url": "https://www.boomlive.in/boom-research/ai-deepfakes-disinformation-2025-annual-report-maha-kumbh-bangladesh-islamophobia-slop-30567",
+          "locator": "Search extract AI section; direct open failed",
+          "access": "publisher_index_recheck",
+          "finding": "97,108,219 annual AI-related fact-check counts for 2023–25; publisher states 20.5% in 2025 vs 8.35% in 2024. Do not infer common coding denominator across years.",
+          "canonical_exact_url_matches": [
+            "S26-14",
+            "S67-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-14",
+            "S67-05"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-14",
+            "S67-05"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report_locator",
+      "reason": "Same annual report counts 97,108,219 as attributed; newsletter same publisher, not independent evidence; denominators across years unresolved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P213",
+      "baseline_ordinal": 100,
+      "raw_pair": {
+        "source": "CP096C7-R10",
+        "other": "S99C28-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://verifiedbyboom.boomlive.in/p/the-year-ai-disinformation-scaled",
+        "other_url": "https://verifiedbyboom.boomlive.in/p/the-year-ai-disinformation-scaled"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R10",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-10",
+          "url": "https://verifiedbyboom.boomlive.in/p/the-year-ai-disinformation-scaled",
+          "access": "publisher_html_recheck",
+          "locator": "lines7–10,27–35",
+          "finding": "31 Jan 2026 newsletter reports 1067 fact-checks in 2025, 219 AI-generated debunked content, 20.5%; 8.35% in 2024. Same publisher.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-10",
+          "answer_id": "A26-14",
+          "title": "Verified by BOOM newsletter, 31 Jan 2026",
+          "url": "https://verifiedbyboom.boomlive.in/p/the-year-ai-disinformation-scaled",
+          "locator": "HTML lines7–10,27–35",
+          "access": "publisher_body_read",
+          "finding": "1067 fact-checks published in 2025, 219 AI-generated debunked content; 20.5% as reported. Same publisher/report lineage, not independent replication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "related_source_ids": [
+            "S99C28-09",
+            "S26-14",
+            "S67-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publisher_newsletter",
+      "reason": "Same BOOM newsletter; distinct work from annual report but same publisher and output lineage, not independent replication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P214",
+      "baseline_ordinal": 101,
+      "raw_pair": {
+        "source": "CP096C7-R11",
+        "other": "S26-15",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+        "other_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R11",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-11",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "access": "publisher_html_recheck",
+          "locator": "lines43–52",
+          "finding": "Alt News reports seven AI images/videos in 2024 and 39 in 2025; ten amplified by politicians, parties or media. Rounded 457% output increase; no prevalence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-15",
+          "title": "Alt News year in review 2025",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "indexed summary of 39 AI-generated items fact-checked; original individual corpus not audited"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publisher_report",
+      "reason": "Same Alt News 2025 review; 39 AI images/videos reported, individual corpus unaudited.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P215",
+      "baseline_ordinal": 102,
+      "raw_pair": {
+        "source": "CP096C7-R11",
+        "other": "S67-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+        "other_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R11",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-11",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "access": "publisher_html_recheck",
+          "locator": "lines43–52",
+          "finding": "Alt News reports seven AI images/videos in 2024 and 39 in 2025; ten amplified by politicians, parties or media. Rounded 457% output increase; no prevalence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-06",
+          "title": "Alt News 2025 year in review, 1 January 2026",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "locator": "Opening paragraph with annual AI image/video fact-check counts",
+          "access": "publisher_html_reviewed",
+          "prior_source_ids": [
+            "S26-15"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publisher_report",
+      "reason": "Same Alt News review and overlapping opening paragraph; counts editorial output, not platform-wide prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P216",
+      "baseline_ordinal": 103,
+      "raw_pair": {
+        "source": "CP096C7-R11",
+        "other": "S99C28-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+        "other_url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C7-R11",
+          "answer_id": "A26-14",
+          "prior_id": "S99C28-11",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "access": "publisher_html_recheck",
+          "locator": "lines43–52",
+          "finding": "Alt News reports seven AI images/videos in 2024 and 39 in 2025; ten amplified by politicians, parties or media. Rounded 457% output increase; no prevalence.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-11",
+          "answer_id": "A26-14",
+          "title": "Alt News year in review, 1 Jan 2026",
+          "url": "https://www.altnews.in/year-in-review-deepfakes-and-ai-supercharged-disinformation-propaganda-in-2025-like-never-before/",
+          "locator": "HTML lines43–52",
+          "access": "publisher_body_recheck",
+          "finding": "7 AI-generated images/videos checked in 2024,39 in 2025; 10 of 39 reported amplified by parties, politicians or media. 457% increase rounded by publisher. 2023 count missing. Editorial output not online prevalence.",
+          "canonical_exact_url_matches": [
+            "S26-15",
+            "S67-06"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-15",
+            "S67-06"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-15",
+            "S67-06"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publisher_report",
+      "reason": "Same year-in-review; 7 and 39 reported counts and rounded increase; 2023 missing; no inferred prevalence or cross-publisher comparability.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "24 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved with proper record scope",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs match original queue",
+      "passed": true
+    },
+    {
+      "name": "23 exact pairs and one distinct fragment",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with prior batch",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository record comparison only, no fresh external bodies, PDF images, byte identity, original household or event records, transaction audit or independent review.",
+    "Earlier and current access scopes preserved. PTI syndication and BOOM same-publisher lineage retained; no independent credit.",
+    "Prior open discrepancy and historical test evidence queues unchanged; no canonical merge."
+  ],
+  "next_batch": "CP-097C.4.6 — adjudicate remaining B4 pairs P217–P230 (CP-096C.8), then proceed to B5; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
