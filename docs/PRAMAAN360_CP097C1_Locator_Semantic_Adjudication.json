@@ -1,0 +1,1629 @@
+{
+  "checkpoint": "CP-097C.1",
+  "date": "2026-12-15",
+  "base_commit": "2d05ca02306d8e1614024171253740bd6df4f6da",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B1_Source_Integrity.json",
+      "sha": "7d163fa1882b08971d6f25797b9bc3c842296a74"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "sha": "4605b7daa4e7f19a4abbd1000ce090584ef55003"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "sha": "118509d49db4c082c8dff7c4f8d41248c846bb86"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "sha": "8267ced3d6584ddad63973e75bf3857e4258acc1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "sha": "c7b1931e4c175afba8bbcf5fa10770b91d007470"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+      "sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+      "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+      "sha": "18cb84452b1edd480b67b077202e6bfc6c610798"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+      "sha": "cf615541c30af57a123486a9efe92f922e373239"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+      "sha": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+      "sha": "a62031e497400e0980d0e17a60222a76234fb570"
+    }
+  ],
+  "summary": {
+    "reviewed": 25,
+    "relationship_classified": 24,
+    "fully_deferred": 1,
+    "classified_with_snapshot_uncertainty": 1,
+    "remaining_unreviewed": 491,
+    "remaining_full_alias_deferred": 1,
+    "counts": {
+      "same_catalogue_record": 5,
+      "same_indexed_report": 7,
+      "same_translation_locator_retry": 1,
+      "same_report": 8,
+      "same_mutable_series_snapshot_unresolved": 1,
+      "shared_search_service_distinct_targets": 1,
+      "unresolved_host_alias_catalogue_candidate": 1,
+      "same_partial_report": 1
+    },
+    "unique_endpoint_records": 42,
+    "exact": 23,
+    "strict_normalized": 2,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P001",
+      "baseline_ordinal": 1,
+      "raw_pair": {
+        "source": "L096A1-07",
+        "other": "S46-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://zenodo.org/records/1213643",
+        "other_url": "https://zenodo.org/records/1213643"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A1-07",
+          "scope": "A18-09",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "HTML lines10–39,124–130; linked PDF download failed",
+          "access": "catalogue_body_read_file_failed",
+          "finding": "1959 edition catalogue and repository CC BY 4.0 notice observed; file MD5 reported by host, not independently measured. Target pp90–94 not read.",
+          "lineage": "Exact S75-02/S46-01/S99C1-08; no new source identity",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+        "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S46-01",
+          "title": "Zenodo catalogue, Biography of Dharmasvamin, 1959",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "Catalogue metadata and file listing; file download failed",
+          "access": "catalogue_only",
+          "related_source_id": "S18-08",
+          "work_lineage": "dharmasvamin_roerich_1959",
+          "version": "4.6",
+          "path": "docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.json",
+          "blob_sha": "0d00c4364026d7bea2bb0e528673c61696a9f69f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v4.6_Historical_Evidence_Audit.json",
+        "underlying_blob": "0d00c4364026d7bea2bb0e528673c61696a9f69f"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "1959 Roerich edition, Zenodo catalogue and file listing; both report failed file access. Bibliographic identity only, target pages uninspected.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P002",
+      "baseline_ordinal": 2,
+      "raw_pair": {
+        "source": "L096A1-07",
+        "other": "S75-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://zenodo.org/records/1213643",
+        "other_url": "https://zenodo.org/records/1213643"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A1-07",
+          "scope": "A18-09",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "HTML lines10–39,124–130; linked PDF download failed",
+          "access": "catalogue_body_read_file_failed",
+          "finding": "1959 edition catalogue and repository CC BY 4.0 notice observed; file MD5 reported by host, not independently measured. Target pp90–94 not read.",
+          "lineage": "Exact S75-02/S46-01/S99C1-08; no new source identity",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+        "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S75-02",
+          "title": "Roerich and Altekar, Biography of Dharmasvamin (1959), Zenodo catalogue",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "Bibliographic description and file listing; file download failed",
+          "access": "catalogue_only",
+          "prior_source_id": "S18-08",
+          "version": "7.5",
+          "path": "docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json",
+          "blob_sha": "98d1db6f87d2fc9d3230f51a8eaea88133cb16ae"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json",
+        "underlying_blob": "98d1db6f87d2fc9d3230f51a8eaea88133cb16ae"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "Same 1959 Roerich/Altekar catalogue and failed file download; no new edition or textual confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P003",
+      "baseline_ordinal": 3,
+      "raw_pair": {
+        "source": "L096A1-07",
+        "other": "S99C1-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://zenodo.org/records/1213643",
+        "other_url": "https://zenodo.org/records/1213643"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A1-07",
+          "scope": "A18-09",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "HTML lines10–39,124–130; linked PDF download failed",
+          "access": "catalogue_body_read_file_failed",
+          "finding": "1959 edition catalogue and repository CC BY 4.0 notice observed; file MD5 reported by host, not independently measured. Target pp90–94 not read.",
+          "lineage": "Exact S75-02/S46-01/S99C1-08; no new source identity",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+        "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C1-08",
+          "answer_id": "A18-09",
+          "title": "Zenodo Roerich 1959 catalogue",
+          "url": "https://zenodo.org/records/1213643",
+          "locator": "HTML lines10–39,120–129; file MD5 12d0e76e4838d6f8526c76984abf557f (repository metadata, not locally verified)",
+          "access": "catalogue_read_file_open_failed",
+          "finding": "Same S75-02, link8 failed; no original pages90–94 acquired.",
+          "canonical_exact_url_matches": [
+            "S46-01",
+            "S75-02"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+        "sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "Earlier overlay names S75-02 and S46-01 and identical catalogue; reported MD5 is host metadata, not verified content.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P004",
+      "baseline_ordinal": 4,
+      "raw_pair": {
+        "source": "L096A1-09",
+        "other": "S82-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+        "other_url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A1-09",
+          "scope": "A18-09",
+          "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+          "locator": "HTML lines12–40",
+          "access": "catalogue_body_read",
+          "finding": "SDSU Humanities Hub identifies 1959 Roerich edition in Lomaland Theosophy Collection, with Altekar introduction. No scan or availability verified. Alternative library enquiry lead only.",
+          "lineage": "Same underlying edition as S99C1-08; no independent textual confirmation",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+        "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S82-04",
+          "title": "San Diego State University Humanities Hub, Biography of Dharmasvamin catalogue",
+          "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+          "locator": "Dublin Core metadata, 1959, Roerich and Altekar",
+          "access": "catalogue_only",
+          "work_lineage": "dharmasvamin_roerich_1959",
+          "related_source_id": "S18-08",
+          "finding": "Bibliographic corroboration only; no translation pages accessible.",
+          "version": "8.2",
+          "path": "docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.json",
+          "blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.json",
+        "underlying_blob": "93aacc511a47bd659925e71d3c5b0fea5732618d"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "Same SDSU item 2840, 1959 Roerich/Altekar edition. Library catalogue corroborates bibliographic description only; no scan.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P005",
+      "baseline_ordinal": 5,
+      "raw_pair": {
+        "source": "L096A2-06",
+        "other": "S99C1-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11",
+        "other_url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A2-06",
+          "scope": "A15-08",
+          "url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11",
+          "locator": "Indexed 11 March 2021 report; report deadline 14 March",
+          "access": "indexed_only",
+          "finding": "Prior S99C1-04 reporting of requested compliance returns, not submitted returns.",
+          "role": "exact existing C.1 URL; no new evidence credit",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+        "sha": "4605b7daa4e7f19a4abbd1000ce090584ef55003",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C1-04",
+          "answer_id": "A15-08",
+          "title": "India Today, 11 March 2021 compliance reports",
+          "url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11",
+          "locator": "Indexed excerpt on reports due March14",
+          "access": "indexed_only",
+          "finding": "Acquisition target for compliance returns; does not prove submitted returns or demolition totals.",
+          "canonical_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+        "sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same 11 March 2021 India Today report and compliance-return deadline; no actual compliance returns.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P006",
+      "baseline_ordinal": 6,
+      "raw_pair": {
+        "source": "L096A2-09",
+        "other": "S99C1-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf",
+        "other_url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A2-09",
+          "scope": "A18-09",
+          "url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf",
+          "locator": "Indexed 1864 scan catalogue; direct open failed",
+          "access": "indexed_only_direct_open_failed",
+          "finding": "Existing Persian scan locator S99C1-11 still not accessible; no pp147–148 inspected.",
+          "role": "exact prior C.1 URL, no new work",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+        "sha": "4605b7daa4e7f19a4abbd1000ce090584ef55003",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C1-11",
+          "answer_id": "A18-09",
+          "title": "Wikimedia Commons 1864 Tabaqat-i-Nasiri scan record",
+          "url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf",
+          "locator": "Indexed 1864 College Press, 474 scan pages; archive.org/download/dli.granth.107639/107639.pdf",
+          "access": "indexed_catalogue_both_open_failed",
+          "finding": "Persian edition scan locator only; no pages147–148 inspected.",
+          "canonical_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c1_Evidence_Strengthening_Register.json",
+        "sha": "22ec1d7f7eb6be371df2b33e10e71b3d53371207",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "Same indexed 1864 Persian scan record; failed opens and target pages uninspected. Not a fresh Persian passage.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P007",
+      "baseline_ordinal": 7,
+      "raw_pair": {
+        "source": "L096A3-09",
+        "other": "S82-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://persian.packhum.org/text/080201012/all",
+        "other_url": "https://persian.packhum.org/text/080201012/all"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096A3-09",
+          "date": null,
+          "url": "https://persian.packhum.org/text/080201012/all",
+          "locator": "Attempted direct open of existing S82-01",
+          "access": "reopen_failed",
+          "duration": null,
+          "role": "prior_translation_access_retry",
+          "finding": "No fresh passage inspection in this batch. Inherited S82-01/S82-02 bounded finding: inspected translations did not support specific duration; no original-language or whole-work negative proof.",
+          "answer_id": "A18-09",
+          "historical_duration_verified": false,
+          "independent_corroboration_established": false,
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false
+        },
+        "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+        "sha": "118509d49db4c082c8dff7c4f8d41248c846bb86",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S82-01",
+          "title": "Elliot and Dowson, The History of India as Told by Its Own Historians, vol II, Tabaqat-i Nasiri extract",
+          "url": "https://persian.packhum.org/text/080201012/all",
+          "locator": "Digital text, section on Muhammad Bakhtiyar, passage on Bihar educational institution, lines 2153–2155 in retrieved representation",
+          "access": "translated_primary_passage_html_reviewed",
+          "work_lineage": "juzjani_tabaqat_i_nasiri",
+          "finding": "Accounts of violence and books found; no explicit Nalanda name or fire duration in the inspected passage. English translation, not a Persian manuscript or independent eyewitness account.",
+          "version": "8.2",
+          "path": "docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.json",
+          "blob_sha": "93aacc511a47bd659925e71d3c5b0fea5732618d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v8.2_Historical_Attribution_Evidence_Audit.json",
+        "underlying_blob": "93aacc511a47bd659925e71d3c5b0fea5732618d"
+      },
+      "classification": "same_translation_locator_retry",
+      "reason": "Explicit retry of S82-01 English translation extract; current open failed. Preserve prior bounded passage inspection, not a Persian manuscript or whole-work negative proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P008",
+      "baseline_ordinal": 8,
+      "raw_pair": {
+        "source": "L096B1-04",
+        "other": "S21-15",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+        "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-04",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "8 Jun 2024, lines30–46,72,78",
+          "access": "html_body_read",
+          "finding": "Reports 24, with Congress7 TMC5 SP4 IUML3; describes two NC wins in its narrative. 78 candidates reported; state/UT count phrasing in text is not a substitute for harmonized scope. No independent classification method verified.",
+          "lineage": "News Minute article with Newslaundry attribution; shared upstream sources unknown",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S21-15",
+          "title": "The News Minute, Muslim representation in 2024 elections",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "version": "2.1",
+          "path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+          "blob_sha": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+          "access_note": "indexed alternative 2014 and 2019 counts; reconciliation pending"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+        "underlying_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca"
+      },
+      "classification": "same_report",
+      "reason": "Same News Minute article, earlier indexed counts versus later body read; Newslaundry attribution and unknown upstream dependencies retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P009",
+      "baseline_ordinal": 9,
+      "raw_pair": {
+        "source": "L096B1-04",
+        "other": "S99C25-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+        "other_url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-04",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "8 Jun 2024, lines30–46,72,78",
+          "access": "html_body_read",
+          "finding": "Reports 24, with Congress7 TMC5 SP4 IUML3; describes two NC wins in its narrative. 78 candidates reported; state/UT count phrasing in text is not a substitute for harmonized scope. No independent classification method verified.",
+          "lineage": "News Minute article with Newslaundry attribution; shared upstream sources unknown",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C25-07",
+          "answer_id": "A21-16",
+          "title": "The News Minute 8 June 2024",
+          "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+          "locator": "HTML30–46",
+          "access": "secondary_body_recheck",
+          "finding": "Reports 22 in 2014 and 27 in 2019. Later article, not authoritative roster.",
+          "canonical_exact_url_matches": [
+            "S21-15"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S21-15"
+          ],
+          "canonical_base_document_candidates": [
+            "S21-15"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c25_Evidence_Strengthening_Register.json",
+        "sha": "a62031e497400e0980d0e17a60222a76234fb570",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same June 8 2024 article with overlapping line locators but different answer scopes (A21-15/17 versus A21-16); no transfer of answer support or independent roster.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P010",
+      "baseline_ordinal": 10,
+      "raw_pair": {
+        "source": "L096B1-06",
+        "other": "S63-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://muslimdata.in/m/ls-share/",
+        "other_url": "https://muslimdata.in/m/ls-share/"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-06",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://muslimdata.in/m/ls-share/",
+          "locator": "HTML lines39–48,53; displayed last updated 29 Jul 2026 (search publication metadata differs)",
+          "access": "html_body_read",
+          "finding": "Reports 24/543; describes hand compilation of affidavit-linked journalist/researcher classifications and named secondary sources. Underlying classification records, asserted checksums and raw artifacts not verified; no individual religion inference. Date metadata variance preserved, no current membership assertion.",
+          "lineage": "Derivative compilation explicitly cites prior reporting including India Forum",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S63-08",
+          "title": "Muslimdata.in, Lok Sabha share series",
+          "url": "https://muslimdata.in/m/ls-share/",
+          "locator": "Search extract 2014 22; 2019 27; 2024 24",
+          "access": "secondary_search_extract_reviewed",
+          "version": "6.3",
+          "path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+          "blob_sha": "97484e6a47d131892149e7ae0b1201e6714ca115"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+        "underlying_blob": "97484e6a47d131892149e7ae0b1201e6714ca115"
+      },
+      "classification": "same_mutable_series_snapshot_unresolved",
+      "reason": "Same Lok Sabha share series; prior indexed extract and later displayed update metadata differ in access/time. Series identity supported, snapshot identity and classification artifacts unverified.",
+      "decision_status": "series_classified_snapshot_unresolved",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P011",
+      "baseline_ordinal": 11,
+      "raw_pair": {
+        "source": "L096B1-07",
+        "other": "S21-16",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+        "other_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-07",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "11 Jun 2024, lines22–27,49–52",
+          "access": "html_body_recheck",
+          "finding": "Records viral 110 claim and rejects using 24. Archive pointers visible; no original archive or comments opened. No raw social data or personal IDs retained.",
+          "lineage": "Exact S21-16/S63-05/S99C2-06; no new independent work",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S21-16",
+          "title": "The Quint, fact-check on 110 Muslim MPs, 2024",
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "version": "2.1",
+          "path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+          "blob_sha": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca",
+          "access_note": "indexed documented viral claim and 24-seat finding; no raw social content retained"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v2.1_Answer_Supplement.json",
+        "underlying_blob": "c8dad5ec9cb89df67baf3f1b27a9b3a2d49eefca"
+      },
+      "classification": "same_report",
+      "reason": "Same Quint fact-check and claim/24-seat reporting; no new raw archive review.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P012",
+      "baseline_ordinal": 12,
+      "raw_pair": {
+        "source": "L096B1-07",
+        "other": "S63-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+        "other_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-07",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "11 Jun 2024, lines22–27,49–52",
+          "access": "html_body_recheck",
+          "finding": "Records viral 110 claim and rejects using 24. Archive pointers visible; no original archive or comments opened. No raw social data or personal IDs retained.",
+          "lineage": "Exact S21-16/S63-05/S99C2-06; no new independent work",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S63-05",
+          "title": "The Quint, WebQoof, 11 June 2024",
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "Claim, verdict, winner-list reporting and denominator",
+          "access": "secondary_html_reviewed",
+          "version": "6.3",
+          "path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+          "blob_sha": "97484e6a47d131892149e7ae0b1201e6714ca115"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+        "underlying_blob": "97484e6a47d131892149e7ae0b1201e6714ca115"
+      },
+      "classification": "same_report",
+      "reason": "Same June 11 WebQoof report, earlier body review versus later recheck; no new independent source.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P013",
+      "baseline_ordinal": 13,
+      "raw_pair": {
+        "source": "L096B1-07",
+        "other": "S99C2-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+        "other_url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-07",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "11 Jun 2024, lines22–27,49–52",
+          "access": "html_body_recheck",
+          "finding": "Records viral 110 claim and rejects using 24. Archive pointers visible; no original archive or comments opened. No raw social data or personal IDs retained.",
+          "lineage": "Exact S21-16/S63-05/S99C2-06; no new independent work",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C2-06",
+          "title": "The Quint fact-check June11 2024",
+          "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+          "locator": "HTML lines49–68, archive links14,15",
+          "access": "body read; repeat",
+          "finding": "Reports 110 claim and rejects using 24; cites own June5 article, Indian Express and ABP; 76 candidates reported, differs from own underlying report. Archive pointers visible, not opened; no raw posts copied.",
+          "answer_ids": [
+            "A21-15",
+            "A21-17"
+          ],
+          "canonical_exact_url_matches": [
+            "S21-16",
+            "S63-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+        "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Earlier overlay explicitly repeats same report, names canonical records; reported candidate-count discrepancy and uninspected archive retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P014",
+      "baseline_ordinal": 14,
+      "raw_pair": {
+        "source": "L096B1-08",
+        "other": "S61-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+        "other_url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-08",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+          "locator": "First published 24 Aug 2014 19:34 IST; updated 25 Aug 09:14; indexed text",
+          "access": "indexed_article_text_direct_open_failed",
+          "finding": "Reports omission of literal term and related discussion; attributed party president denies agenda inclusion. Original resolution, agenda and minutes not available. No factual endorsement of allegations.",
+          "lineage": "Exact S61-06/S99C2-12",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S61-06",
+          "title": "Indian Express, 24 August 2014, final resolution report",
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+          "locator": "Indexed report and attributed post-meeting statement; direct article open failed",
+          "access": "indexed_only",
+          "version": "6.1",
+          "path": "docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.json",
+          "blob_sha": "307be6aec67ddf428838556808046234f3d90c3a"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v6.1_Critical_Foundational_Evidence_Audit.json",
+        "underlying_blob": "307be6aec67ddf428838556808046234f3d90c3a"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same Indian Express 24 August 2014 report and denial; direct access failed, original resolution absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P015",
+      "baseline_ordinal": 15,
+      "raw_pair": {
+        "source": "L096B1-08",
+        "other": "S99C2-12",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+        "other_url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-08",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+          "locator": "First published 24 Aug 2014 19:34 IST; updated 25 Aug 09:14; indexed text",
+          "access": "indexed_article_text_direct_open_failed",
+          "finding": "Reports omission of literal term and related discussion; attributed party president denies agenda inclusion. Original resolution, agenda and minutes not available. No factual endorsement of allegations.",
+          "lineage": "Exact S61-06/S99C2-12",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C2-12",
+          "title": "Indian Express Aug24 2014 postmeeting",
+          "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+          "locator": "Indexed report and attributed state party chief denial",
+          "access": "indexed; direct and lite opens failed",
+          "finding": "Reported final omission and denial of agenda status; original document not acquired.",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "canonical_exact_url_matches": [
+            "S61-06"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+        "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same postmeeting report, explicit prior ID; neither direct nor lite open yielded original document.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P016",
+      "baseline_ordinal": 16,
+      "raw_pair": {
+        "source": "L096B1-09",
+        "other": "S22-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+        "other_url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-09",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+          "locator": "PTI 24 Aug 2014 19:46 IST; indexed article text",
+          "access": "indexed_article_text_direct_open_failed",
+          "finding": "Reports final resolution omission and prior speech; reported party chief denies agenda status. No original signed text.",
+          "lineage": "Exact S22-08/S99C2-13",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S22-08",
+          "title": "PTI, Economic Times, 24 Aug 2014",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+          "version": "2.2",
+          "path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+          "blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_note": "text reviewed; final resolution reportedly omitted term; agenda disputed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+        "underlying_blob": "f445a3ab3d838474848938f78fed1d5b16a06baf"
+      },
+      "classification": "same_report",
+      "reason": "Same PTI report dated 24 August 2014; earlier text reviewed, current indexed only; omission does not establish issue absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P017",
+      "baseline_ordinal": 17,
+      "raw_pair": {
+        "source": "L096B1-09",
+        "other": "S99C2-13",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+        "other_url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-09",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+          "locator": "PTI 24 Aug 2014 19:46 IST; indexed article text",
+          "access": "indexed_article_text_direct_open_failed",
+          "finding": "Reports final resolution omission and prior speech; reported party chief denies agenda status. No original signed text.",
+          "lineage": "Exact S22-08/S99C2-13",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C2-13",
+          "title": "PTI Economic Times Aug24 2014",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+          "locator": "Indexed headline and statement",
+          "access": "indexed; direct open failed",
+          "finding": "Same S22-08 prior reviewed report; phrase omission not proof issue absent.",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "canonical_exact_url_matches": [
+            "S22-08"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+        "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same PTI Economic Times report, prior overlay explicitly names S22-08; original signed text absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P018",
+      "baseline_ordinal": 18,
+      "raw_pair": {
+        "source": "L096B1-13",
+        "other": "S99C2-18",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+        "other_url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/"
+      },
+      "source_record": {
+        "record": {
+          "id": "L096B1-13",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+          "locator": "25 Aug 2014 indexed article text",
+          "access": "indexed_article_text_direct_open_failed",
+          "finding": "Reports literal omission, paraphrases related resolution language and conflicting agenda claims. No original text; likely same Indian Express lineage.",
+          "lineage": "Exact S99C2-18; derivative candidate",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false,
+          "promote": false,
+          "merge_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+        "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C2-18",
+          "title": "Financial Express Aug25 2014",
+          "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+          "locator": "Indexed syndicated report",
+          "access": "indexed; direct open failed",
+          "finding": "Likely same Indian Express report; not independent original text.",
+          "answer_ids": [
+            "A22-04"
+          ],
+          "canonical_exact_url_matches": [],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c2_Evidence_Strengthening_Register.json",
+        "sha": "425a64bd3ef1910c088c2d61526ceadedcb563b0",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same Financial Express 25 August 2014 indexed report. Possible Indian Express syndication remains unverified as a separate cross-work relationship.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P019",
+      "baseline_ordinal": 19,
+      "raw_pair": {
+        "source": "CP096B2-R07",
+        "other": "S99C3-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653",
+        "other_url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B2-R07",
+          "answer_ids": [
+            "A22-08"
+          ],
+          "url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653",
+          "access": "indexed_direct_open_failed",
+          "finding": "Existing S99C3-10; indexed excerpt attributes registration to police; not new source or final adjudication.",
+          "content_sha256": null,
+          "target_primary_acquired": false,
+          "publication_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+        "sha": "8267ced3d6584ddad63973e75bf3857e4258acc1",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C3-10",
+          "answer_id": "A22-08",
+          "title": "Amar Ujala, April 21 2020 Bijnor",
+          "url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653",
+          "locator": "Indexed title/date April21 22:03 IST",
+          "access": "indexed_direct_open_failed",
+          "finding": "Earlier local report describes dirty water; no underlying body or police record acquired.",
+          "canonical_exact_url_matches": [],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c3_Evidence_Strengthening_Register.json",
+        "sha": "18cb84452b1edd480b67b077202e6bfc6c610798",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same Amar Ujala April 2020 indexed locator; underlying article body and police record not acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P020",
+      "baseline_ordinal": 20,
+      "raw_pair": {
+        "source": "CP096B4-R02",
+        "other": "CP096B2-R03",
+        "scope": "within_batch",
+        "type": "strict_normalized",
+        "source_url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus/",
+        "other_url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B4-R02",
+          "answer_id": "A23-07",
+          "url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus/",
+          "locator": "Indexed case status instructions, party/case searches",
+          "access": "official_indexed",
+          "finding": "Search needs court establishment, case details and CAPTCHA. Same service family as S99C5-05; no submission, no bypass.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+        "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B2-R03",
+          "answer_ids": [
+            "A22-07",
+            "A22-08"
+          ],
+          "url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus",
+          "access": "indexed_direct_open_failed",
+          "finding": "FIR search requires police station, FIR number and year; no form submission or docket retrieved.",
+          "content_sha256": null,
+          "target_primary_acquired": false,
+          "publication_allowed": false
+        },
+        "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+        "sha": "8267ced3d6584ddad63973e75bf3857e4258acc1",
+        "kind": "acquisition"
+      },
+      "classification": "shared_search_service_distinct_targets",
+      "reason": "Trailing slash only on eCourts case-status service path; records concern distinct answer scopes and different search inputs. Service-level relation only, no common case or docket, no submission or bypass.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P021",
+      "baseline_ordinal": 21,
+      "raw_pair": {
+        "source": "CP096B4-R03",
+        "other": "S23-11",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B4-R03",
+          "answer_id": "A23-07",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+          "locator": "18 July 2024, HTML lines128–153",
+          "access": "body_read",
+          "finding": "Reports two acquittals and district/sessions court, 19 hearings. Same author/date and substantially overlapping wording as S99C5-03; treat as same-work candidate, not independent corroboration. No identifiers of minor retained.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+        "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-11",
+          "title": "Times of India, Purola acquittal, 18 July 2024",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "indexed corroboration; underlying judgment shared source"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+        "underlying_blob": "726144e900b99c0f6bb761fedcf7c6131d687a31"
+      },
+      "classification": "same_report",
+      "reason": "Same July 18 2024 Times of India Purola acquittal report; underlying judgment not acquired. Preserve prior index versus body access.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P022",
+      "baseline_ordinal": 22,
+      "raw_pair": {
+        "source": "CP096B4-R03",
+        "other": "S68-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B4-R03",
+          "answer_id": "A23-07",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+          "locator": "18 July 2024, HTML lines128–153",
+          "access": "body_read",
+          "finding": "Reports two acquittals and district/sessions court, 19 hearings. Same author/date and substantially overlapping wording as S99C5-03; treat as same-work candidate, not independent corroboration. No identifiers of minor retained.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+        "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-06",
+          "prior_source_id": "S23-11",
+          "title": "Times of India, Purola acquittal, 18 July 2024",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+          "locator": "18 Jul 2024; reported testimony and trial findings",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+        "underlying_blob": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+      },
+      "classification": "same_report",
+      "reason": "Same article/date, S68-06 explicitly points to S23-11; no independent judicial record.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P023",
+      "baseline_ordinal": 23,
+      "raw_pair": {
+        "source": "CP096B4-R10",
+        "other": "S99C5-16",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/",
+        "other_url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B4-R10",
+          "answer_id": "A23-15",
+          "url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/",
+          "locator": "7 May 2024 13:48, indexed event description",
+          "access": "indexed_direct_open_failed",
+          "finding": "Repeat S99C5-16; confirms only reported event metadata at inspected scope, not full recording. No new independent corroboration.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+        "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C5-16",
+          "answer_id": "A23-15",
+          "title": "Akashvani, 7 May 2024",
+          "url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/",
+          "locator": "Indexed report event and date; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Corroborates rally date and location only at inspected scope.",
+          "canonical_exact_url_matches": [],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c5_Evidence_Strengthening_Register.json",
+        "sha": "cf615541c30af57a123486a9efe92f922e373239",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_report",
+      "reason": "Same Akashvani event report May 7 2024; direct open failed, event metadata only, not full speech.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P024",
+      "baseline_ordinal": 24,
+      "raw_pair": {
+        "source": "CP096B5-R01",
+        "other": "S78-09",
+        "scope": "canonical",
+        "type": "strict_normalized",
+        "source_url": "https://www.auditindia.org/en/manifesto-library/",
+        "other_url": "https://auditindia.org/en/manifesto-library/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B5-R01",
+          "answer_id": "A26-09",
+          "url": "https://www.auditindia.org/en/manifesto-library/",
+          "locator": "Indexed Lok Kalyan Sankalp Patra 2017 entry; find failed",
+          "access": "indexed_direct_access_failed",
+          "finding": "Existing catalogue lineage S78-09/S99C6-05; no original clause retrieved; repeat access not independent evidence.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+        "sha": "c7b1931e4c175afba8bbcf5fa10770b91d007470",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S78-09",
+          "title": "Audit India manifesto library, BJP UP 2017 archived PDF locator",
+          "url": "https://auditindia.org/en/manifesto-library/",
+          "locator": "2017 entry lines946–958; Wayback capture 2 June 2017 resolves to wrapper, raw PDF unavailable",
+          "access": "catalogue_locator_only",
+          "version": "7.8",
+          "path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+          "blob_sha": "aca78dc09536b9800eb94e0a63f4a97be85039b4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index",
+        "underlying_path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+        "underlying_blob": "aca78dc09536b9800eb94e0a63f4a97be85039b4"
+      },
+      "classification": "unresolved_host_alias_catalogue_candidate",
+      "reason": "www versus bare-host manifesto library; records describe same catalogue target and explicit lineage, but redirect/content equivalence not established. Original 2017 clause/PDF unavailable; leave alias verification open.",
+      "decision_status": "deferred_alias_verification",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P025",
+      "baseline_ordinal": 25,
+      "raw_pair": {
+        "source": "CP096B5-R07",
+        "other": "S99C6-15",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110",
+        "other_url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096B5-R07",
+          "answer_id": "A27-13",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110",
+          "locator": "7 October 2025 lines186–196",
+          "access": "opening_read_paywalled",
+          "finding": "Existing S99C6-15. Indexed case context and accessible notice report; paywall respected. Not new judgment.",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+        "sha": "c7b1931e4c175afba8bbcf5fa10770b91d007470",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C6-15",
+          "answer_id": "A27-13",
+          "title": "LiveLaw, 7 October 2025",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110",
+          "locator": "HTML lines186–196",
+          "access": "opening_read_paywalled",
+          "finding": "Reports same notice, remainder paywalled; no bypass. Not independent judicial decision.",
+          "canonical_exact_url_matches": [],
+          "prior_overlay_exact_url_matches": [],
+          "related_canonical_sources": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c6_Evidence_Strengthening_Register.json",
+        "sha": "e0abb449ed7c646df9e1b3cd88f48ebc1d4e8cf5",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_partial_report",
+      "reason": "Same LiveLaw October 7 2025 notice report and opening lines; remainder paywalled, no judgment or independent court record.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "baseline and canonical pins match",
+      "passed": true
+    },
+    {
+      "name": "seven relevant original acquisition pins match",
+      "passed": true
+    },
+    {
+      "name": "six earlier overlay pins match recorded tree",
+      "passed": true
+    },
+    {
+      "name": "all 25 queue rows match original baseline pair rows",
+      "passed": true
+    },
+    {
+      "name": "both endpoint records and URLs match every pair",
+      "passed": true
+    },
+    {
+      "name": "25 unique decisions and unchanged queue IDs",
+      "passed": true
+    },
+    {
+      "name": "portal target scopes are disjoint",
+      "passed": true
+    },
+    {
+      "name": "mutable series and alias uncertainty preserved",
+      "passed": true
+    },
+    {
+      "name": "no merge, independent credit or publication",
+      "passed": true
+    }
+  ],
+  "exceptions": [],
+  "limitations": [
+    "Record-based semantic adjudication of the exact 25 B1 pairs using acquisition source records, canonical consolidated source records and earlier overlay source records. Canonical underlying per-version files not reopened in this batch; source provenance pins retained. No fresh external publisher or portal body retrieval, redirect verification or content hashing. Same-work classifications are at recorded work/locator scope, not identical bytes or independent corroboration.",
+    "Indexed-only, paywalled, catalogue-only and failed-access limitations remain as recorded; no claim of original primary document acquisition. Mutable-series snapshot identity and host alias remain open; possible syndication across different publisher URLs is not adjudicated by these pairs. Different answer scopes remain distinct.",
+    "All 130 needs, 15 leads, six unsubmitted requests, 0/30 pages, 0/1500 threads and release/implementation gates remain unchanged."
+  ],
+  "next_batch": "CP-097C.2 — review the next 27 B2 locator pairs (P026–P052) using source-record evidence; carry the alias and snapshot verification gaps and retain no-credit decisions. Continue remaining groups before discrepancy and historical test reconciliation.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}

@@ -1355,6 +1355,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 - All 130 needs and gates retained.
 
 
+## CP-097C.1 locator semantic adjudication — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C1_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C1_Locator_Semantic_Adjudication.json): First 25 B1 candidate pairs (P001–P025) reviewed against seven pinned acquisition registers, canonical source index and six original earlier overlays. 24 bounded relationship classifications, one unresolved host-alias catalogue candidate; one classified mutable series retains unresolved snapshot identity. Shared eCourts portal classified as distinct case targets, not duplicate dockets. All 25 endpoint records/URLs matched; 9/9 structural checks passed. No fresh external source body or content hash verification, independent evidence credit, merge or promotion. 25/516 reviewed; 491 unreviewed, alias/snapshot gaps carried. CP-097C.2 — next 27 B2 pairs P026–P052. All 130 needs and release gates retained.
+
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
