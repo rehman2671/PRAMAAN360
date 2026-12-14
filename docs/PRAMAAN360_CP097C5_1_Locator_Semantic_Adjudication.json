@@ -1,0 +1,1009 @@
+{
+  "checkpoint": "CP-097C.5.1",
+  "date": "2026-12-15",
+  "base_commit": "fc0d7538fe817bf0c996f31f4c946545c72e07ea",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_6_Locator_Semantic_Adjudication.json",
+      "sha": "dd45287fc4bbae3ce71181412ba7379d250edb84"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+      "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+      "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+      "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 14,
+    "relationship_classified": 14,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 21,
+    "exact": 9,
+    "broader_only": 5,
+    "counts": {
+      "same_report_fragment_unreadable": 1,
+      "same_unreadable_report_fragment": 1,
+      "same_indicator_metadata": 1,
+      "same_official_release": 2,
+      "same_report_distinct_indexed_fragments": 1,
+      "same_statute_distinct_passage_scope_unreadable": 1,
+      "same_statute_overlapping_prior_scope_unreadable": 1,
+      "same_unreadable_statute_fragment": 1,
+      "same_statute_unreadable_broader_locator": 1,
+      "same_official_guidance_statement": 1,
+      "same_unreadable_statutory_portal_distinct_passages": 1,
+      "same_unreadable_statutory_portal_overlapping_target": 1,
+      "same_unreadable_statutory_portal": 1
+    },
+    "cumulative_reviewed": 244,
+    "cumulative_relationship_classified": 243,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 272,
+    "b5_reviewed": 14,
+    "b5_remaining": 148,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P231",
+      "baseline_ordinal": 1,
+      "raw_pair": {
+        "source": "CP096C9-R01",
+        "other": "S28-06",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37",
+        "other_url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R01",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "prior_id": "S99C30-01",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37",
+          "access": "indexed_direct_open_failed",
+          "locator": "Direct open failed; indexed Highlights p5 and Chapter Three p30",
+          "finding": "Indexed 66th-round employment survey July 2009–June 2010, household religion Schedule 10. Statement 3.8 numbers not freshly retrieved; prior overlay retained.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S28-06",
+          "title": "NSS Report 552",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf",
+          "version": "2.8",
+          "path": "docs/PRAMAAN360_v2.8_Answer_Supplement.json",
+          "blob_sha": "8211dd203cb166f47064094ae10c560fe9915772",
+          "access_note": "Printed p25 Statement 3.8; extracted table reviewed; screenshot failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report_fragment_unreadable",
+      "reason": "Same NSS report 552, fragment #page=37 versus whole report; earlier printed p25 Statement 3.8 text reviewed, later direct open failed; indexed survey description is not fresh table acquisition. Household religion expenditure means are not poverty headcounts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P232",
+      "baseline_ordinal": 2,
+      "raw_pair": {
+        "source": "CP096C9-R01",
+        "other": "S99C30-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37",
+        "other_url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R01",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "prior_id": "S99C30-01",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37",
+          "access": "indexed_direct_open_failed",
+          "locator": "Direct open failed; indexed Highlights p5 and Chapter Three p30",
+          "finding": "Indexed 66th-round employment survey July 2009–June 2010, household religion Schedule 10. Statement 3.8 numbers not freshly retrieved; prior overlay retained.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-01",
+          "answer_id": "A28-10",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "title": "NSS 552, employment and unemployment among major religious groups",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/nss_report_552.pdf#page=37",
+          "locator": "printed p25, §3.2.5.1, Statement 3.8, extracted lines1008–1028; screenshot index36 failed",
+          "access": "official_text_only",
+          "finding": "Abbreviated expenditure worksheet in employment survey; rural/urban/combined means for household religion, not poverty headcount. Hindu 888/1797/1125; Muslim 833/1272/980; Christian 1296/2053/1543; Sikh 1498/2180/1659; others 880/2074/1402; all incl. n.r. 901/1733/1128.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S28-06"
+          ],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_report_fragment",
+      "reason": "Same #page=37 NSS locator; earlier extracted table and failed screenshot retained, later indexed highlights do not reproduce its values. No religion-specific poverty rate established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P233",
+      "baseline_ordinal": 3,
+      "raw_pair": {
+        "source": "CP096C9-R02",
+        "other": "S99C30-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC",
+        "other_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R02",
+          "answer_ids": [
+            "A28-10"
+          ],
+          "prior_id": "S99C30-02",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC",
+          "access": "official_html",
+          "locator": "lines57–74, SI.POV.NAHC",
+          "finding": "Poverty headcount is population-weighted proportion below national poverty line(s); geographic thresholds, distribution and inflation adjustments matter.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-02",
+          "answer_id": "A28-10",
+          "answer_ids": [
+            "A28-10"
+          ],
+          "title": "World Bank WDI national poverty headcount metadata",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.NAHC",
+          "locator": "lines57–74, indicator SI.POV.NAHC",
+          "access": "official_body_read",
+          "finding": "Population-weighted fraction below defined national poverty line; household survey distribution, geographic thresholds and inflation matter.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indicator_metadata",
+      "reason": "Same WDI SI.POV.NAHC definition and overlapping lines 57–74; population-weighted headcount below defined national thresholds, not a mean expenditure or directly comparable religion-specific estimate; no data series acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P234",
+      "baseline_ordinal": 4,
+      "raw_pair": {
+        "source": "CP096C9-R03",
+        "other": "S62-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+        "other_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R03",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "prior_id": "S99C30-03",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+          "access": "official_html",
+          "locator": "lines24–38 and Table1 lines39–102",
+          "finding": "2023–24 rural/urban nominal MPCE 4122/6996 without welfare imputation, constant 2011–12 prices 2079/3632, imputed nominal 4247/7078. Sample 154357 rural and 107596 urban households, total 261953. 2022–23 nominal 3773/6459, constant 2008/3510.",
+          "canonical_exact_url_matches": [
+            "S62-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S62-07",
+          "title": "MoSPI via PIB, Household Consumption Expenditure Survey 2023–24",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+          "locator": "Table1 current and 2011–12 prices, with/without imputation bullets, Table6",
+          "access": "official_html_reviewed",
+          "related_source_id": "S28-08",
+          "relationship": "official_release_related_to_survey_dashboard",
+          "version": "6.2",
+          "path": "docs/PRAMAAN360_v6.2_Foundational_Evidence_Audit.json",
+          "blob_sha": "3da1191908f6c00562dccc02d2faa3e268976fc0"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_release",
+      "reason": "Same HCES 2023–24 release and overlapping Table 1, with earlier Table 6 scope distinct. Nominal versus 2011–12 constant prices and welfare imputation must remain separate; not religion-specific.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P235",
+      "baseline_ordinal": 5,
+      "raw_pair": {
+        "source": "CP096C9-R03",
+        "other": "S99C30-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+        "other_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R03",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "prior_id": "S99C30-03",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+          "access": "official_html",
+          "locator": "lines24–38 and Table1 lines39–102",
+          "finding": "2023–24 rural/urban nominal MPCE 4122/6996 without welfare imputation, constant 2011–12 prices 2079/3632, imputed nominal 4247/7078. Sample 154357 rural and 107596 urban households, total 261953. 2022–23 nominal 3773/6459, constant 2008/3510.",
+          "canonical_exact_url_matches": [
+            "S62-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-03",
+          "answer_id": "A28-10",
+          "answer_ids": [
+            "A28-10",
+            "A28-12"
+          ],
+          "title": "MoSPI HCES 2023–24 release, 30 Jan 2025",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&lang=1&reg=3",
+          "locator": "lines24–38, Table1 lines39–102",
+          "access": "official_body_read",
+          "finding": "National rural/urban nominal MPCE without welfare imputation 4122/6996; constant 2011–12 prices 2079/3632; with welfare imputation nominal 4247/7078. Sample 261953 households. Not religion-specific.",
+          "canonical_exact_url_matches": [
+            "S62-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S62-07"
+          ],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_release",
+      "reason": "Same dated MoSPI release and overlapping Table 1; 261953 households, rural/urban national means, with and without imputation distinct; no unit data or religion-specific poverty inference.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P236",
+      "baseline_ordinal": 6,
+      "raw_pair": {
+        "source": "CP096C9-R04",
+        "other": "S99C30-04",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf#page=153",
+        "other_url": "https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf#page=22"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R04",
+          "answer_ids": [
+            "A28-12"
+          ],
+          "prior_id": "S99C30-04",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf#page=153",
+          "access": "indexed_only",
+          "locator": "Appendix B indexed excerpt; additional index p28",
+          "finding": "Three questionnaires and multiple visits indexed; PDF body not opened in this batch.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-04",
+          "answer_id": "A28-12",
+          "answer_ids": [
+            "A28-12"
+          ],
+          "title": "MoSPI HCES 2023–24 report 592 methodology locator",
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/Final_Report_HCES_2023-24L.pdf#page=22",
+          "locator": "indexed §1.4.1, PDF direct open failed",
+          "access": "indexed_only",
+          "finding": "Indexed snippet identifies three questionnaires and monthly visits; report body not acquired; no visual check possible.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report_distinct_indexed_fragments",
+      "reason": "Same HCES final report PDF but #page=153 Appendix B and #page=22 section 1.4.1 distinct indexed passages; overlapping three-questionnaire/monthly-visit descriptions not independent corroboration. Neither body acquired; retain both locators.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P237",
+      "baseline_ordinal": 7,
+      "raw_pair": {
+        "source": "CP096C9-R08",
+        "other": "S24-12",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-06",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+          "access": "direct_open_failed",
+          "locator": "India Code invalid URL page",
+          "finding": "Prior printed pp66/85 review retained; no fresh PDF at this locator.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S24-12",
+          "title": "Bharatiya Nyaya Sanhita 2023",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+          "version": "2.4",
+          "path": "docs/PRAMAAN360_v2.4_Answer_Supplement.json",
+          "blob_sha": "282a0df585f22601bb38aaa7d4747af108979539",
+          "access_note": "s103(2), printed p45 image checked; s117(4) extracted text only"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_statute_distinct_passage_scope_unreadable",
+      "reason": "Same BNS Act 45 PDF, #page=66 versus whole file; canonical sections 103(2),117(4) differ from earlier 196/299 review. Current India Code locator invalid, historical images/text not fresh; same work not same statutory test.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P238",
+      "baseline_ordinal": 8,
+      "raw_pair": {
+        "source": "CP096C9-R08",
+        "other": "S29-03",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-06",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+          "access": "direct_open_failed",
+          "locator": "India Code invalid URL page",
+          "finding": "Prior printed pp66/85 review retained; no fresh PDF at this locator.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S29-03",
+          "title": "Bharatiya Nyaya Sanhita 2023",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+          "version": "2.9",
+          "path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+          "blob_sha": "bbb019728b081dcadd738497544049bf0e883a23",
+          "access_note": "Printed pp66 and 85 image verified; sections 196, 197 (part), 298–302"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_statute_overlapping_prior_scope_unreadable",
+      "reason": "Same BNS Act 45 PDF; canonical prior printed pp66/85 and later fragment scope overlap but retain exact pagination and section distinctions. Current open failed, no new image verification or case adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P239",
+      "baseline_ordinal": 9,
+      "raw_pair": {
+        "source": "CP096C9-R08",
+        "other": "S99C30-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-06",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+          "access": "direct_open_failed",
+          "locator": "India Code invalid URL page",
+          "finding": "Prior printed pp66/85 review retained; no fresh PDF at this locator.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-06",
+          "answer_id": "A29-08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "title": "India Code BNS 2023 Act 45",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+          "locator": "printed pp66,85; screenshot indices65,84 visually checked; extracted lines2981–3002,3916–3921",
+          "access": "official_image_and_text",
+          "finding": "196(1)(a) concerns promotion or attempted promotion of intergroup disharmony/enmity etc.; 196(1)(b) harmony and public tranquillity; 299 specifically requires deliberate malicious intention and insult/attempt. Distinct statutory tests; no case outcome.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S24-12",
+            "S29-03"
+          ],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_statute_fragment",
+      "reason": "Same India Code #page=66 locator; earlier images/text for sections 196 and 299 preserved, current direct open failed. Distinct elements and intent requirements; alternate MHA Gazette text not fresh India Code access.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P240",
+      "baseline_ordinal": 10,
+      "raw_pair": {
+        "source": "CP096C9-R08",
+        "other": "S99C31-06",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-06",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=66",
+          "access": "direct_open_failed",
+          "locator": "India Code invalid URL page",
+          "finding": "Prior printed pp66/85 review retained; no fresh PDF at this locator.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-06",
+          "answer_id": "A29-14",
+          "answer_ids": [
+            "A29-14"
+          ],
+          "title": "India Code BNS prior statutory locator",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+          "locator": "direct open returned invalid URL",
+          "access": "prior_locator_unreadable",
+          "finding": "Retain C.30 prior image review of sections196 and299; not freshly verified here.",
+          "canonical_exact_url_matches": [
+            "S24-12",
+            "S29-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S24-12",
+            "S29-03"
+          ],
+          "prior_c30_normalized_url_candidates": [
+            "S99C30-06"
+          ],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_statute_unreadable_broader_locator",
+      "reason": "Same Act 45 PDF base versus #page=66; both acquisition and C31 body attempts failed; C31 expressly relies on C30 image review. No independent corroboration or fresh case outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P241",
+      "baseline_ordinal": 11,
+      "raw_pair": {
+        "source": "CP096C9-R10",
+        "other": "S99C30-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://europe.ohchr.org/index.php/resources/speeches/hate-speech-trends-eastern-europe-statement-birgit-van-hout-regional",
+        "other_url": "https://europe.ohchr.org/index.php/resources/speeches/hate-speech-trends-eastern-europe-statement-birgit-van-hout-regional"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R10",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-07",
+          "url": "https://europe.ohchr.org/index.php/resources/speeches/hate-speech-trends-eastern-europe-statement-birgit-van-hout-regional",
+          "access": "official_html",
+          "locator": "OHCHR 10 Mar 2022 statement lines76–82",
+          "finding": "Rabat guidance considers context, speaker, intent, content, reach and likelihood of harm on a case basis. Not domestic statutory test or court determination.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-07",
+          "answer_id": "A29-08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "title": "OHCHR regional representative statement 10 March 2022",
+          "url": "https://europe.ohchr.org/index.php/resources/speeches/hate-speech-trends-eastern-europe-statement-birgit-van-hout-regional",
+          "locator": "lines76–82,108",
+          "access": "official_body_read",
+          "finding": "Six-factor Rabat threshold guidance: context, speaker, intent, content, dissemination, likelihood. Guidance not Indian criminal verdict or substitute for statutory elements.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_guidance_statement",
+      "reason": "Same OHCHR statement dated 10 March 2022 and overlapping lines 76–82; six Rabat contextual factors retained as guidance, not domestic statutory elements or verdict; original appendix not acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P242",
+      "baseline_ordinal": 12,
+      "raw_pair": {
+        "source": "CP096C9-R11",
+        "other": "S51-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R11",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-08",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "access": "direct_open_failed",
+          "locator": "Direct open and section finds failed",
+          "finding": "No fresh NCRB statutory body; MHA alternate copy above.",
+          "canonical_exact_url_matches": [
+            "S51-02",
+            "S65-01"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S51-02",
+          "title": "NCRB Sankalan portal BNS statutory HTML",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "locator": "ss103(2),117(4)",
+          "access": "official_text_reviewed",
+          "related_source_id": "S24-12",
+          "version": "5.1",
+          "path": "docs/PRAMAAN360_v5.1_Critical_Correction_Audit.json",
+          "blob_sha": "e5cde70bd773fe364f77bbee76a8f90cb9c55833"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_statutory_portal_distinct_passages",
+      "reason": "Same NCRB Sankalan HTML URL; earlier sections 103(2),117(4) differ from current target 196/299; current open and find failed. Historical text retained; mutable portal version identity unknown.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P243",
+      "baseline_ordinal": 13,
+      "raw_pair": {
+        "source": "CP096C9-R11",
+        "other": "S65-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R11",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-08",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "access": "direct_open_failed",
+          "locator": "Direct open and section finds failed",
+          "finding": "No fresh NCRB statutory body; MHA alternate copy above.",
+          "canonical_exact_url_matches": [
+            "S51-02",
+            "S65-01"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S65-01",
+          "title": "NCRB, Bharatiya Nyaya Sanhita 2023 statutory text",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "locator": "Sections 196(1)(a)-(c), 196(2), 299",
+          "access": "official_html_reviewed",
+          "version": "6.5",
+          "path": "docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.json",
+          "blob_sha": "e745b352380a20f55fd2e01fd6d8d13a132e5523"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_statutory_portal_overlapping_target",
+      "reason": "Same NCRB statutory HTML URL; prior sections 196 and 299 align with current target, but current body unavailable. MHA alternate text is a distinct locator; portal snapshot unverified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P244",
+      "baseline_ordinal": 14,
+      "raw_pair": {
+        "source": "CP096C9-R11",
+        "other": "S99C30-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+        "other_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C9-R11",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "prior_id": "S99C30-08",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "access": "direct_open_failed",
+          "locator": "Direct open and section finds failed",
+          "finding": "No fresh NCRB statutory body; MHA alternate copy above.",
+          "canonical_exact_url_matches": [
+            "S51-02",
+            "S65-01"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C9_Poverty_Consumption_Speech_Methodology.json",
+        "sha": "eabb44911d1f605455b75d1b4c6d222f8f38ec06",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C30-08",
+          "answer_id": "A29-08",
+          "answer_ids": [
+            "A29-08"
+          ],
+          "title": "NCRB BNS prior statutory locator",
+          "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+          "locator": "direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior text review preserved; India Code PDF alternate verified.",
+          "canonical_exact_url_matches": [
+            "S51-02",
+            "S65-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S51-02",
+            "S65-01"
+          ],
+          "prior_c29_normalized_url_candidates": [],
+          "prior_c1_c28_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c30_Evidence_Strengthening_Register.json",
+        "sha": "2871620d2ea5399f36580ed08dfee06f8c22b477",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_statutory_portal",
+      "reason": "Same NCRB URL and failed access records; earlier alternate India Code images and newer MHA text retain separate provenance. No portal content equivalence or new legal outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "14 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved with proper scope",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs match original queue",
+      "passed": true
+    },
+    {
+      "name": "nine exact and five broader fragment pairs",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with previous batch",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity and B5 boundary",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository-record comparison only; no fresh external bodies, PDF images, unit-level survey data, harmonized series, case records or content hashes acquired.",
+    "NSS table access failure, distinct HCES indexed passages, separate price/imputation scopes, statutory section and portal distinctions and Rabat guidance limits retained. Historical image checks not rerun.",
+    "All 130 open needs and existing discrepancy, historical test, independent review and release gates retained. No canonical merge."
+  ],
+  "next_batch": "CP-097C.5.2 — adjudicate B5 pairs P245–P262 (18, CP-096C.10); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
