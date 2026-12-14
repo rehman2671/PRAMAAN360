@@ -1,0 +1,876 @@
+{
+  "checkpoint": "CP-097C.6.1",
+  "date": "2026-12-15",
+  "base_commit": "4223a57cdd82427e684d9cb0820818df698f4904",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+    "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C5_8_Locator_Semantic_Adjudication.json": "c9695a6323902d4299c1b3a34d3810e7126aa3c3"
+  },
+  "summary": {
+    "reviewed": 11,
+    "relationship_classified": 11,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 18,
+    "exact": 11,
+    "broader_only": 0,
+    "counts": {
+      "same_local_field_report": 2,
+      "same_local_field_report_overlapping_passages": 1,
+      "same_precaution_report": 1,
+      "same_precaution_report_overlapping_passages": 1,
+      "same_mutable_methodology_page": 2,
+      "same_factcheck_roundup": 1,
+      "same_roundup_overlapping_passages": 1,
+      "same_historical_codebook": 1,
+      "same_unreadable_archive": 1
+    },
+    "cumulative_reviewed": 403,
+    "cumulative_relationship_classified": 402,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 113,
+    "b6_reviewed": 11,
+    "b6_remaining": 113,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P393",
+      "baseline_ordinal": 1,
+      "raw_pair": {
+        "source": "CP096C17-R01",
+        "other": "S36-30",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+        "other_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R01",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "prior_id": "S99C38-01",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "access": "html_body",
+          "locator": "17 Mar2022 lines46–61",
+          "finding": "Three NCR sites (Noida, Pitampura, Laxmi Nagar); varied local reactions; no probability sample, national denominator or causal design.",
+          "work_lineage": "nl_theatres_2022",
+          "canonical_exact_url_matches": [
+            "S36-30",
+            "S73-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-30",
+            "S73-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-30",
+          "title": "Newslaundry, theatre observations, 17 Mar 2022",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "locator": "Indexed field report of three NCR theatres; not representative audience survey",
+          "access": "indexed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_local_field_report",
+      "reason": "Same 17 Mar2022 Newslaundry article, canonical indexed and later body. Three NCR theatres and varied observations; no probability sample, national audience denominator or causal evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P394",
+      "baseline_ordinal": 2,
+      "raw_pair": {
+        "source": "CP096C17-R01",
+        "other": "S73-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+        "other_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R01",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "prior_id": "S99C38-01",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "access": "html_body",
+          "locator": "17 Mar2022 lines46–61",
+          "finding": "Three NCR sites (Noida, Pitampura, Laxmi Nagar); varied local reactions; no probability sample, national denominator or causal design.",
+          "work_lineage": "nl_theatres_2022",
+          "canonical_exact_url_matches": [
+            "S36-30",
+            "S73-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-30",
+            "S73-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S73-03",
+          "prior_source_id": "S36-30",
+          "title": "Newslaundry, theatre observations, 17 Mar 2022",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "locator": "17 March 2022, lines 46–55, three NCR theatres and varied reactions",
+          "access": "article_text_reviewed",
+          "version": "7.3",
+          "path": "docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.json",
+          "blob_sha": "14d410951ec210847205b212093d7ab3073377ab"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_local_field_report_overlapping_passages",
+      "reason": "S73-03 explicitly reuses S36-30; earlier lines46–55 versus later 46–61. Same site observations, no independent survey.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P395",
+      "baseline_ordinal": 3,
+      "raw_pair": {
+        "source": "CP096C17-R01",
+        "other": "S99C38-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+        "other_url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R01",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "prior_id": "S99C38-01",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "access": "html_body",
+          "locator": "17 Mar2022 lines46–61",
+          "finding": "Three NCR sites (Noida, Pitampura, Laxmi Nagar); varied local reactions; no probability sample, national denominator or causal design.",
+          "work_lineage": "nl_theatres_2022",
+          "canonical_exact_url_matches": [
+            "S36-30",
+            "S73-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-30",
+            "S73-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-01",
+          "answer_id": "A36-23",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "title": "Newslaundry field reporting, 17 March 2022",
+          "url": "https://www.newslaundry.com/2022/03/17/slogans-swearing-the-rare-sensible-take-we-watched-kashmir-files-at-three-ncr-theatres",
+          "locator": "HTML lines46–61",
+          "access": "publisher_body_read",
+          "finding": "Report describes screenings in three NCR theatres and varied reactions; no probability sample or national attitude estimate.",
+          "canonical_exact_url_matches": [
+            "S36-30",
+            "S73-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-30",
+            "S73-03"
+          ],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_local_field_report",
+      "reason": "Same lines46–61 and three sites. Preserve local observations and national estimate unknown; no additional sample or independent credit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P396",
+      "baseline_ordinal": 4,
+      "raw_pair": {
+        "source": "CP096C17-R02",
+        "other": "S36-31",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R02",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "prior_id": "S99C38-02",
+          "url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+          "access": "html_body",
+          "locator": "16 Mar2022; updated17 Mar; lines74–80,103–110",
+          "finding": "Reported 14 March precautionary communication; original letter not acquired; preventive action is not observed harm.",
+          "work_lineage": "ie_police_precautions_2022",
+          "canonical_exact_url_matches": [
+            "S36-31"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-31"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-31",
+          "title": "Indian Express, film-related security arrangements, 16 Mar 2022",
+          "url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+          "locator": "Indexed reported official communication; not actual violence count",
+          "access": "indexed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_precaution_report",
+      "reason": "Same 16 Mar2022 report of 14 Mar communication, updated17 Mar. Prior index versus later body; original letter absent, precaution not observed harm.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P397",
+      "baseline_ordinal": 5,
+      "raw_pair": {
+        "source": "CP096C17-R02",
+        "other": "S99C38-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R02",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "prior_id": "S99C38-02",
+          "url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+          "access": "html_body",
+          "locator": "16 Mar2022; updated17 Mar; lines74–80,103–110",
+          "finding": "Reported 14 March precautionary communication; original letter not acquired; preventive action is not observed harm.",
+          "work_lineage": "ie_police_precautions_2022",
+          "canonical_exact_url_matches": [
+            "S36-31"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-31"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-02",
+          "answer_id": "A36-23",
+          "answer_ids": [
+            "A36-23"
+          ],
+          "title": "Indian Express security report, 16 March 2022; updated 17 March",
+          "url": "https://indianexpress.com/article/cities/delhi/kashmir-files-release-delhi-security-arrangement-7821845/",
+          "locator": "HTML lines74–80,103–109",
+          "access": "secondary_body_read",
+          "finding": "Reports precautionary March 14 police communication; not original letter, observed violence count, or validation of historical film narrative.",
+          "canonical_exact_url_matches": [
+            "S36-31"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-31"
+          ],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_precaution_report_overlapping_passages",
+      "reason": "Earlier lines74–80,103–109 versus later 74–80,103–110. Dated precautionary communication, not observed violence or historical film validation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P398",
+      "baseline_ordinal": 6,
+      "raw_pair": {
+        "source": "CP096C17-R03",
+        "other": "S99C38-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+        "other_url": "https://aapor.org/standards-and-ethics/disclosure-standards/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R03",
+          "answer_ids": [
+            "A36-23",
+            "A36-26"
+          ],
+          "prior_id": "S99C38-03",
+          "url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+          "access": "html_body",
+          "locator": "lines129–152",
+          "finding": "Disclose sampling method, frame coverage, collection dates, units, precision and coder reliability; nonprobability precision requires explicit validated model. Methodology only.",
+          "work_lineage": "aapor_disclosure",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-03",
+          "answer_id": "A36-23",
+          "answer_ids": [
+            "A36-23",
+            "A36-26"
+          ],
+          "title": "AAPOR Disclosure Standards",
+          "url": "https://aapor.org/standards-and-ethics/disclosure-standards/",
+          "locator": "HTML lines129–146",
+          "access": "methodology_body_read",
+          "finding": "Disclose target population, sampling selection/coverage, geographical fieldwork, content inclusion rules, dates and justified precision; not an actual survey of this audience.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_methodology_page",
+      "reason": "Same AAPOR standards page, earlier129–146 vs later129–152. Sampling, frame, collection dates, units and justified precision/coder reliability; no representative audience survey. Page version or snapshot equivalence not established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P399",
+      "baseline_ordinal": 7,
+      "raw_pair": {
+        "source": "CP096C17-R04",
+        "other": "S36-32",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+        "other_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R04",
+          "answer_ids": [
+            "A36-24",
+            "A36-26"
+          ],
+          "prior_id": "S99C38-04",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "access": "html_body",
+          "locator": "24 Nov2022 lines53–58,79–86,90–109,115–120",
+          "finding": "Publisher reports at least six misleading visual examples, about 3280 hashtag posts on public Facebook pages/groups over preceding ten days, over 700000 interactions and close to160000 on17 Nov. Raw query and snapshot not acquired. Not all posts necessarily false; not incident or unique person totals.",
+          "work_lineage": "quint_roundup_2022_11_24",
+          "canonical_exact_url_matches": [
+            "S36-32"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-32"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-32",
+          "title": "The Quint, 24 Nov 2022, communal misinformation after murder case",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "locator": "HTML reports six or more examples and CrowdTangle query results; no replication or raw data",
+          "access": "reviewed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck_roundup",
+      "reason": "Same 24 Nov2022 Quint roundup, canonical prior HTML reports at least six examples and query results. Publisher-reported numbers not replicated; post and interaction units separate from persons, incidents or false posts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P400",
+      "baseline_ordinal": 8,
+      "raw_pair": {
+        "source": "CP096C17-R04",
+        "other": "S99C38-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+        "other_url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R04",
+          "answer_ids": [
+            "A36-24",
+            "A36-26"
+          ],
+          "prior_id": "S99C38-04",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "access": "html_body",
+          "locator": "24 Nov2022 lines53–58,79–86,90–109,115–120",
+          "finding": "Publisher reports at least six misleading visual examples, about 3280 hashtag posts on public Facebook pages/groups over preceding ten days, over 700000 interactions and close to160000 on17 Nov. Raw query and snapshot not acquired. Not all posts necessarily false; not incident or unique person totals.",
+          "work_lineage": "quint_roundup_2022_11_24",
+          "canonical_exact_url_matches": [
+            "S36-32"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-32"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-04",
+          "answer_id": "A36-24",
+          "answer_ids": [
+            "A36-24",
+            "A36-26"
+          ],
+          "title": "The Quint WebQoof, 24 November 2022",
+          "url": "https://www.thequint.com/news/webqoof/fake-communal-claims-take-centre-stage-after-shraddha-walkar-murder-case",
+          "locator": "HTML lines53–58,79–95,115–120",
+          "access": "publisher_body_read",
+          "finding": "Publisher reports at least six unrelated visual examples, about 3,280 public Facebook page/group hashtag posts, more than 700,000 interactions over its reported ten-day query, and about 160,000 interactions on 17 November. Raw query, exact boundaries and snapshot not acquired; no independent forensic or case-level confirmation.",
+          "canonical_exact_url_matches": [
+            "S36-32"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-32"
+          ],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_roundup_overlapping_passages",
+      "reason": "Earlier53–58,79–95,115–120 versus later53–58,79–86,90–109,115–120. Preserve approximate 3280 posts, greater than 700000 interactions and approximate160000 on17 Nov; exact query/window/timezone/snapshot unknown. R08/R09 linked earlier same-publisher works not fresh incidents or independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P401",
+      "baseline_ordinal": 9,
+      "raw_pair": {
+        "source": "CP096C17-R05",
+        "other": "S99C38-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://ec.europa.eu/eurostat/web/crime/methodology",
+        "other_url": "https://ec.europa.eu/eurostat/web/crime/methodology"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R05",
+          "answer_ids": [
+            "A36-24",
+            "A36-26"
+          ],
+          "prior_id": "S99C38-05",
+          "url": "https://ec.europa.eu/eurostat/web/crime/methodology",
+          "access": "html_body",
+          "locator": "lines67–102",
+          "finding": "Distinguishes police, prosecution, court and prison data; offences vs persons; one event can include several offences, multiple people can be associated with one offence; person-count rules depend on reporting scope. Not India-specific rates.",
+          "work_lineage": "eurostat_crime_methods",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-05",
+          "answer_id": "A36-24",
+          "answer_ids": [
+            "A36-24",
+            "A36-26"
+          ],
+          "title": "Eurostat crime and criminal justice methodology",
+          "url": "https://ec.europa.eu/eurostat/web/crime/methodology",
+          "locator": "HTML lines67–102",
+          "access": "official_methodology_body_read",
+          "finding": "Different criminal justice stages and counting rules for offences and persons; international methodology example, not India-specific empirical rates.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_methodology_page",
+      "reason": "Same Eurostat methodology lines67–102; police, prosecution, court and prison stages and offence/person rules distinct. Not India-specific rates; snapshot equivalence unknown.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P402",
+      "baseline_ordinal": 10,
+      "raw_pair": {
+        "source": "CP096C17-R06",
+        "other": "S99C38-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://socialscience.one/crowdtangle-codebook",
+        "other_url": "https://socialscience.one/crowdtangle-codebook"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R06",
+          "answer_ids": [
+            "A36-26"
+          ],
+          "prior_id": "S99C38-06",
+          "url": "https://socialscience.one/crowdtangle-codebook",
+          "access": "html_body",
+          "locator": "v1.1 15 Oct2019 lines28–48,95–125",
+          "finding": "Historical public-post coverage rules; reactions/comments/shares distinct from views. Post interaction summaries accumulate from posting to API call; excludes downstream share/comment interactions, top-level comments only. Historical definition not proof of 2022 query configuration.",
+          "work_lineage": "ss1_ct_2019",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-06",
+          "answer_id": "A36-26",
+          "answer_ids": [
+            "A36-26"
+          ],
+          "title": "Social Science One CrowdTangle historical codebook (2019 collaboration)",
+          "url": "https://socialscience.one/crowdtangle-codebook",
+          "locator": "HTML lines30–49,85–99,113–125",
+          "access": "historical_methodology_body_read",
+          "finding": "Public post unit, coverage limitations, post-level interactions and separate views; historical API definitions not proof of exact 2022 query settings. Reactions/comments/shares are not unique people.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_historical_codebook",
+      "reason": "Same Social Science One historical CrowdTangle codebook; earlier30–49,85–99,113–125 versus later28–48,95–125, recorded v1.1 15 Oct2019. Cumulative post interactions to API retrieval, coverage and top-level comment limits; not exact 2022 query behavior, unique people or endorsement.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P403",
+      "baseline_ordinal": 11,
+      "raw_pair": {
+        "source": "CP096C17-R07",
+        "other": "S99C38-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://archive.li/Sg2ZI",
+        "other_url": "https://archive.li/Sg2ZI"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C17-R07",
+          "answer_ids": [
+            "A36-26"
+          ],
+          "prior_id": "S99C38-07",
+          "url": "https://archive.li/Sg2ZI",
+          "access": "direct_open_failed",
+          "locator": "archive locator",
+          "finding": "No fresh body or index checked; prior indexed lead remains historical only.",
+          "work_lineage": "ct_faq_archive",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C17_Audience_Crime_Digital_Units_Methodology.json",
+        "sha": "2a0a2ad63cd84c0adc4d08600633be38da5367d7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C38-07",
+          "answer_id": "A36-26",
+          "answer_ids": [
+            "A36-26"
+          ],
+          "title": "Archived CrowdTangle Posts and Post Analytics FAQ",
+          "url": "https://archive.li/Sg2ZI",
+          "locator": "Search index only; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "No fresh body verification; historical time-window behavior suggested by index, not applied as established to 2022 query.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c37_normalized_url_candidates": [],
+          "prior_c1_c36_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c38_Evidence_Strengthening_Register.json",
+        "sha": "500333a97cc7c7e2a671d497ab8990016a2f1baa",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_archive",
+      "reason": "Same archive FAQ locator. Earlier index only with failed direct open, later failed open without fresh index. Historical lead, no current body, time-window validation or content identity.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_scope_refinements": [
+    {
+      "id": "CP096C17-S01",
+      "issue": "2019 codebook defines cumulative post interaction summaries until API retrieval. Exact 2022 dashboard behavior not verified; store separate post and engagement windows and snapshot.",
+      "status": "open"
+    },
+    {
+      "id": "CP096C17-S02",
+      "issue": "Roundup links 2019 and October2022 fact-checks; recirculation is not a new real-world incident; underlying primary case evidence unavailable.",
+      "status": "open"
+    }
+  ],
+  "carried_lineage_edges": [
+    {
+      "from": "CP096C17-R04",
+      "to": "CP096C17-R08",
+      "relationship": "explicit_link_to_earlier_same_publisher_factcheck"
+    },
+    {
+      "from": "CP096C17-R04",
+      "to": "CP096C17-R09",
+      "relationship": "explicit_link_to_earlier_same_publisher_factcheck"
+    }
+  ],
+  "checks": [
+    {
+      "name": "11 sequential queue IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "acquisition manifest and canonical/overlay pins",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolved",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs and exact queue types match",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no prior queue overlap",
+      "passed": true
+    },
+    {
+      "name": "cumulative continuity and next subgroup",
+      "passed": true
+    },
+    {
+      "name": "default deny and 130 needs",
+      "passed": true
+    },
+    {
+      "name": "source qualifiers and missingness retained",
+      "passed": true
+    },
+    {
+      "name": "linked earlier fact-check edges retained",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, content hashes, independent evidence, empirical acquisition, merge or promotion.",
+    "CP096C17-S01/S02 remain open: historical codebook does not establish actual 2022 query settings; event date, reporting date and recirculation date distinct. R08/R09 not queued pair endpoints; two explicit same-publisher edges preserved, no new independent evidence. Original police letter, primary case records, representative survey, raw query/export and exact temporal boundaries absent.",
+    "Preserve approximate and lower-bound qualifiers, missing unique users/incidents, and unknown all-posts-false status. No raw social content, profiles or comments stored. Scope checks use recorded values, not external verification or application testing. All 130 needs and research/release gates retained."
+  ],
+  "next_batch": "CP-097C.6.2 — B6 pairs P404–P424 (21, CP-096C.18), then remaining P425–P516; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
