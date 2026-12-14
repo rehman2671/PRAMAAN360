@@ -1,0 +1,1136 @@
+{
+  "checkpoint": "CP-097C.4.4",
+  "date": "2026-12-15",
+  "base_commit": "e45aa1c25ea561ee2be6d32e65b84e22ac22321a",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_3_Locator_Semantic_Adjudication.json",
+      "sha": "9e7324bcaece67cc3df0f6695442104afaf356bf"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+      "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+      "sha": "228ab4625186a0053392cf94feced34d76d30d73"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+      "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 16,
+    "relationship_classified": 16,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 23,
+    "exact": 16,
+    "broader_only": 0,
+    "cumulative_reviewed": 192,
+    "cumulative_relationship_classified": 191,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 324,
+    "b4_reviewed": 79,
+    "b4_remaining": 38,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P177",
+      "baseline_ordinal": 64,
+      "raw_pair": {
+        "source": "CP096C6-R01",
+        "other": "S25-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+        "other_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R01",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-01",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+          "access": "official_pdf_text_image_partial",
+          "locator": "p1 lines20–25 and p2 lines30–35; screenshot index0 successful, index1 failed",
+          "finding": "46631 registered migrant families, 157967 persons; security-related migration; not exclusive Pandit count or exhaustive population. P2 reports 880 completed flats of 6000 planned, text only.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S25-02",
+          "title": "MHA Lok Sabha USQ 1485, 12 December 2023",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+          "version": "2.5",
+          "path": "docs/PRAMAAN360_v2.5_Answer_Supplement.json",
+          "blob_sha": "545f19367c7fc8324de55bb897992c4c2ceb8f97",
+          "access_note": "page 1 visually verified; page 2 text; registered migrants, not exclusive religion breakdown"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same dated Lok Sabha answer; registered families and persons are different units, not exclusive Pandit population; page 2 image unavailable in current acquisition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P178",
+      "baseline_ordinal": 65,
+      "raw_pair": {
+        "source": "CP096C6-R01",
+        "other": "S99C27-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+        "other_url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R01",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-01",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+          "access": "official_pdf_text_image_partial",
+          "locator": "p1 lines20–25 and p2 lines30–35; screenshot index0 successful, index1 failed",
+          "finding": "46631 registered migrant families, 157967 persons; security-related migration; not exclusive Pandit count or exhaustive population. P2 reports 880 completed flats of 6000 planned, text only.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-01",
+          "answer_id": "A25-03",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "title": "MHA Lok Sabha USQ1485, 12 Dec 2023",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1485.pdf?source=pqals#page=1",
+          "locator": "p1 lines20–25, PDF index0 visually checked; p2 lines30–35 text",
+          "access": "official_image_checked",
+          "finding": "46631 registered Kashmiri migrant families comprising 157967 persons; security-related movement; not exclusive Pandit count. Other migrant families outside coverage acknowledged.",
+          "canonical_exact_url_matches": [
+            "S25-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S25-02"
+          ],
+          "canonical_base_document_candidates": [
+            "S25-02"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same answer and earlier page-1 visual review; preserve other migrants outside coverage and page-2 text-only housing figures.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P179",
+      "baseline_ordinal": 66,
+      "raw_pair": {
+        "source": "CP096C6-R02",
+        "other": "S25-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+        "other_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R02",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-02",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+          "access": "secondary_body_recheck",
+          "locator": "HTML59–66; 3 Dec 2022",
+          "finding": "Three jurors backed chair's artistic criticism; dissent over personal versus collective capacity. Not an independent historical or scene-level audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S25-03",
+          "title": "Indian Express, foreign IFFI jurors' statement, December 2022",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+          "version": "2.5",
+          "path": "docs/PRAMAAN360_v2.5_Answer_Supplement.json",
+          "blob_sha": "545f19367c7fc8324de55bb897992c4c2ceb8f97",
+          "access_note": "indexed reporting of criticism; original statement not acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_reported_article",
+      "reason": "Same Indian Express report of juror criticism; original statement not acquired, artistic assessment not historical verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P180",
+      "baseline_ordinal": 67,
+      "raw_pair": {
+        "source": "CP096C6-R02",
+        "other": "S99C27-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+        "other_url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R02",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-02",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+          "access": "secondary_body_recheck",
+          "locator": "HTML59–66; 3 Dec 2022",
+          "finding": "Three jurors backed chair's artistic criticism; dissent over personal versus collective capacity. Not an independent historical or scene-level audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-02",
+          "answer_id": "A25-03",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "title": "Indian Express, 3 Dec 2022 IFFI juror reporting",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/kashmir-files-row-nadav-lapid-foreign-jury-members-iffi-support-his-stance-8304131/",
+          "locator": "HTML lines59–73",
+          "access": "secondary_body_read",
+          "finding": "Three jurors support chair's artistic criticism; Indian juror objects to statement while agreeing artistic rejection. Preserve dispute over collective representation; no original statement or full festival transcript acquired.",
+          "canonical_exact_url_matches": [
+            "S25-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S25-03"
+          ],
+          "canonical_base_document_candidates": [
+            "S25-03"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_article",
+      "reason": "Same report of support by three jurors; preserve dispute over personal versus collective representation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P181",
+      "baseline_ordinal": 68,
+      "raw_pair": {
+        "source": "CP096C6-R03",
+        "other": "S99C27-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen",
+        "other_url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R03",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-03",
+          "url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen",
+          "access": "secondary_body_recovered",
+          "locator": "HTML72–85; 29 Nov 2022; alternate path same article 1038544",
+          "finding": "Dissent concerning whether remarks represented panel; full article now accessible. Underlying tweet and festival transcript not authenticated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-03",
+          "answer_id": "A25-03",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "title": "Scroll, 29 Nov 2022 juror dissent",
+          "url": "https://scroll.in/latest/1038544/iffi-jury-chief-remarks-about-the-kashmir-files-his-personal-views-says-panel-member-sudipto-sen",
+          "locator": "Search result body, 29 Nov 2022; canonical short URL https://scroll.in/article/1038544/ direct open failed",
+          "access": "indexed_article_recovery",
+          "finding": "Reports dissent regarding personal vs panel opinion. Same article ID as S25-04/S63-09; alternate path not independent.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "related_canonical_source_ids": [
+            "S25-04",
+            "S63-09"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_article",
+      "reason": "Same Scroll article ID and exact long URL; recovered body improves access but does not authenticate tweet or festival transcript; short URL alias not independently adjudicated here.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P182",
+      "baseline_ordinal": 69,
+      "raw_pair": {
+        "source": "CP096C6-R04",
+        "other": "S63-11",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+        "other_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R04",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-04",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+          "access": "official_body_recheck",
+          "locator": "HTML11–17,34–35; 17 Mar 2021",
+          "finding": "44167 registered migrant families, 39782 registered Hindu migrant families. 1025 constructed dwelling units reported; no matched accommodation inventory or reconciliation with 2023 wording.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S63-11",
+          "title": "PIB, Return of Kashmiri Pandits to Kashmir Valley, March 2021",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+          "locator": "Search extract: registered migrant families since 1990; all groups combined",
+          "access": "official_search_extract_reviewed",
+          "version": "6.3",
+          "path": "docs/PRAMAAN360_v6.3_Media_Representation_Evidence_Audit.json",
+          "blob_sha": "97484e6a47d131892149e7ae0b1201e6714ca115"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same March 2021 PIB answer; distinguish all registered families from registered Hindu families and avoid treating either as exhaustive Pandit count.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P183",
+      "baseline_ordinal": 70,
+      "raw_pair": {
+        "source": "CP096C6-R04",
+        "other": "S99C27-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+        "other_url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R04",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "prior_id": "S99C27-04",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+          "access": "official_body_recheck",
+          "locator": "HTML11–17,34–35; 17 Mar 2021",
+          "finding": "44167 registered migrant families, 39782 registered Hindu migrant families. 1025 constructed dwelling units reported; no matched accommodation inventory or reconciliation with 2023 wording.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-04",
+          "answer_id": "A25-03",
+          "answer_ids": [
+            "A25-03"
+          ],
+          "title": "PIB MHA, 17 Mar 2021 Return of Kashmiri Pandits to Kashmir Valley",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1705569&lang=2&reg=48",
+          "locator": "HTML lines11–17",
+          "access": "official_body_read",
+          "finding": "44167 registered Kashmiri migrant families moved since 1990 over security concerns; 39782 registered Hindu migrant families explicitly reported. Refines prior extract; not identical to exclusive Pandit count or complete displaced population.",
+          "canonical_exact_url_matches": [
+            "S63-11"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S63-11"
+          ],
+          "canonical_base_document_candidates": [
+            "S63-11"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same PIB answer, with housing figure reported in current acquisition; no matched inventory or reconciliation with 2023 wording.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P184",
+      "baseline_ordinal": 71,
+      "raw_pair": {
+        "source": "CP096C6-R05",
+        "other": "S26-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R05",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-05",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes6,11–13,18–20; lines133–148,336–386,413–414,599–677; screenshots indexes9,11,20 failed",
+          "finding": "2025 total 1318; 1156 Muslim-only, 133 both, 29 Christian-only; incomplete detection acknowledged. Figure6 groups 1082 state, 76 Delhi, 6 UT, 154 opposition. Extracted Figure2 shows Himachal 29, prose p18 says 28; image not checked; open discrepancy candidate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-01",
+          "title": "India Hate Lab, Hate Speech Events in India 2025, January 2026",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "printed pp7,14–16 images reviewed; pp8–9 limitations and pp11–13 state data text; figure 9 thematic counts; underlying individual events not audited"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2025 annual monitoring report; different page coverage and earlier visual checks do not resolve current failed images or Himachal 29 versus 28 discrepancy.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P185",
+      "baseline_ordinal": 72,
+      "raw_pair": {
+        "source": "CP096C6-R05",
+        "other": "S67-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R05",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-05",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes6,11–13,18–20; lines133–148,336–386,413–414,599–677; screenshots indexes9,11,20 failed",
+          "finding": "2025 total 1318; 1156 Muslim-only, 133 both, 29 Christian-only; incomplete detection acknowledged. Figure6 groups 1082 state, 76 Delhi, 6 UT, 154 opposition. Extracted Figure2 shows Himachal 29, prose p18 says 28; image not checked; open discrepancy candidate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-01",
+          "title": "IHL Hate Speech Events in India, Report 2025",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks",
+          "access": "publisher_pdf_images_checked",
+          "prior_source_ids": [
+            "S26-01",
+            "S38-02",
+            "S29-06"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2025 report with overlapping page coverage; retain prior image access and current text-only limitation, incomplete detection and geographic category definitions.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P186",
+      "baseline_ordinal": 73,
+      "raw_pair": {
+        "source": "CP096C6-R05",
+        "other": "S99C27-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R05",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-05",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes6,11–13,18–20; lines133–148,336–386,413–414,599–677; screenshots indexes9,11,20 failed",
+          "finding": "2025 total 1318; 1156 Muslim-only, 133 both, 29 Christian-only; incomplete detection acknowledged. Figure6 groups 1082 state, 76 Delhi, 6 UT, 154 opposition. Extracted Figure2 shows Himachal 29, prose p18 says 28; image not checked; open discrepancy candidate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-05",
+          "answer_id": "A26-03",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "title": "IHL 2025 report, Jan 2026",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "Printed pp4,7,9,10,15–16 (PDF indexes6,9,11,12,17–18); lines128–148,247–256,336–362,365–386,554–589; screenshots indexes9,11 failed",
+          "access": "publisher_text_recheck",
+          "finding": "1318 recorded in-person events; 1156 Muslim-only, 29 Christian-only,133 both; 1164 in BJP/coalition-governed or BJP-administered jurisdictions and 154 opposition-governed states. Monitoring selected actors/media/networks, incomplete detection acknowledged. Publisher political interpretations attributed, not independent causal estimates.",
+          "canonical_exact_url_matches": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2025 report; overlapping reported totals and target categories; publisher political interpretation not independent causal estimate; discrepancy remains open.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P187",
+      "baseline_ordinal": 74,
+      "raw_pair": {
+        "source": "CP096C6-R05",
+        "other": "S99C31-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R05",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-05",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes6,11–13,18–20; lines133–148,336–386,413–414,599–677; screenshots indexes9,11,20 failed",
+          "finding": "2025 total 1318; 1156 Muslim-only, 133 both, 29 Christian-only; incomplete detection acknowledged. Figure6 groups 1082 state, 76 Delhi, 6 UT, 154 opposition. Extracted Figure2 shows Himachal 29, prose p18 says 28; image not checked; open discrepancy candidate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-01",
+          "answer_id": "A29-09",
+          "answer_ids": [
+            "A29-09"
+          ],
+          "title": "IHL 2025 report",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "printed pp4,7,10; extracted lines128–129,225–250,365–386; screenshots indices9,12 failed",
+          "access": "publisher_text_only",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Source-specific scope; not national all-religion census.",
+          "canonical_exact_url_matches": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2025 report across A26 and A29 scopes; overlapping target categories are not additive without removing overlap; no national all-religion census.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P188",
+      "baseline_ordinal": 75,
+      "raw_pair": {
+        "source": "CP096C6-R06",
+        "other": "S39-23",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+        "other_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R06",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-06",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes3,5,86–87 lines26–45,101–106,2185–2198; screenshot index6 failed",
+          "finding": "1165 monitored events. Publisher reports 266 speeches by senior BJP leaders streamed across official accounts; among 995 traced to social sources. Not independently verified event-level records.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-23",
+          "title": "IHL, Hate Speech Events in India 2024",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "locator": "Printed p49, PDF index51 image verified; monitored anti-Rohingya and Bangladeshi-infiltration speech categories; prior annual report lineage",
+          "access": "image_checked",
+          "work_lineage": "ihl_2024",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2024 annual report and declared lineage; canonical p49 thematic scope differs from current aggregate and speaker/dissemination passages.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P189",
+      "baseline_ordinal": 76,
+      "raw_pair": {
+        "source": "CP096C6-R06",
+        "other": "S67-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+        "other_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R06",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-06",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes3,5,86–87 lines26–45,101–106,2185–2198; screenshot index6 failed",
+          "finding": "1165 monitored events. Publisher reports 266 speeches by senior BJP leaders streamed across official accounts; among 995 traced to social sources. Not independently verified event-level records.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-02",
+          "title": "IHL Hate Speech Events in India, Report 2024",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "locator": "Printed pp4,46; indexes6,48 images",
+          "access": "publisher_pdf_images_checked",
+          "prior_source_ids": [
+            "S39-23"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2024 report, different page coverage; earlier visual checks do not cure current failed screenshot or verify individual event records.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P190",
+      "baseline_ordinal": 77,
+      "raw_pair": {
+        "source": "CP096C6-R06",
+        "other": "S99C27-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+        "other_url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R06",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-06",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes3,5,86–87 lines26–45,101–106,2185–2198; screenshot index6 failed",
+          "finding": "1165 monitored events. Publisher reports 266 speeches by senior BJP leaders streamed across official accounts; among 995 traced to social sources. Not independently verified event-level records.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-06",
+          "answer_id": "A26-03",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "title": "IHL 2024 report, Feb 2025",
+          "url": "https://www.csohate.org/wp-content/uploads/2025/02/Hate-Speech-Events-in-India_Report_2024.pdf",
+          "locator": "Printed pp1,3,7–8; PDF indexes3,5,9,10; lines26–37,98–106,129–141,160–187; screenshot index6 failed",
+          "access": "publisher_text_recheck",
+          "finding": "1165 events; Muslim and Christian target scope; source reports 266 speeches by senior BJP leaders simultaneously livestreamed on official accounts. This is attributed speaker/dissemination coding, not individual verification or causal inference. Prior 931/234 grouping also repeated in 2025 report.",
+          "canonical_exact_url_matches": [
+            "S39-23",
+            "S67-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-23",
+            "S67-02"
+          ],
+          "canonical_base_document_candidates": [
+            "S39-23",
+            "S67-02"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2024 report; preserve monitored events versus attributed speaker and dissemination counts, not causal evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P191",
+      "baseline_ordinal": 78,
+      "raw_pair": {
+        "source": "CP096C6-R07",
+        "other": "S67-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R07",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-07",
+          "url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+          "access": "publisher_pdf_text_and_image",
+          "locator": "PDF index2, lines25–52; screenshot successful",
+          "finding": "668 events targeting Muslims; 498 in BJP-ruled or centrally administered jurisdiction grouping; 100 events involving BJP leader speakers. Geography and speaker attributes distinct.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-03",
+          "title": "IHL Hate Speech Events in India, Report 2023",
+          "url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+          "locator": "Executive summary, indexes2,3 images",
+          "access": "publisher_pdf_images_checked",
+          "prior_source_ids": [
+            "S37-10"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2023 annual report and overlapping executive summary; geography and speaker attributes distinct, target scope limited to Muslims.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P192",
+      "baseline_ordinal": 79,
+      "raw_pair": {
+        "source": "CP096C6-R07",
+        "other": "S99C27-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C6-R07",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-07",
+          "url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+          "access": "publisher_pdf_text_and_image",
+          "locator": "PDF index2, lines25–52; screenshot successful",
+          "finding": "668 events targeting Muslims; 498 in BJP-ruled or centrally administered jurisdiction grouping; 100 events involving BJP leader speakers. Geography and speaker attributes distinct.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-07",
+          "answer_id": "A26-03",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "title": "IHL 2023 report, Feb 2024",
+          "url": "https://indiahatelab.com/wp-content/uploads/2024/02/India-Hate-Lab-Report-Final-12.pdf",
+          "locator": "Executive summary PDF index2 image checked, lines25–52",
+          "access": "publisher_image_checked",
+          "finding": "668 events targeting Muslims; 498 in BJP-ruled/administered jurisdictions as defined by source, 100 events featured BJP leaders delivering speeches. Geographic and speaker categories distinct, potentially overlapping; not symmetric all-religion monitoring.",
+          "canonical_exact_url_matches": [
+            "S67-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S67-03"
+          ],
+          "canonical_base_document_candidates": [
+            "S67-03"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same 2023 report with overlapping successful executive-summary image access; no independent corroboration or symmetric all-religion monitoring.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "16 sequential queue IDs",
+      "passed": true
+    },
+    {
+      "name": "acquisition and canonical pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved",
+      "passed": true
+    },
+    {
+      "name": "all exact URLs match both records",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys",
+      "passed": true
+    },
+    {
+      "name": "prior checkpoint continuity",
+      "passed": true
+    },
+    {
+      "name": "default deny decisions",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository record comparison only; no fresh external PDF or HTML inspection, byte identity, original event records or independent approval. Historical access records retained.",
+    "Himachal 29 versus 28 discrepancy remains open; registration, housing, artistic criticism and monitoring scope limitations retained. No canonical merge."
+  ],
+  "next_batch": "CP-097C.4.5 — continue B4 pairs P193–P230 in bounded subgroups; retain all discrepancy, source-version, test and release gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
