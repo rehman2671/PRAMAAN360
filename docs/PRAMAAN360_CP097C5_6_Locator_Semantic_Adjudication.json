@@ -1,0 +1,1331 @@
+{
+  "checkpoint": "CP-097C.5.6",
+  "date": "2026-12-15",
+  "base_commit": "3e2278737487ae030ede5aa2c5ca9cda284407c3",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C14_Conversion_Demography_Countercampaign_Methodology.json": "d23ac9749f09fdff9270477757c1d0dd707eb395",
+    "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json": "cf9d149af6acfaa14ace60c96ac9e716ead9b907",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C5_5_Locator_Semantic_Adjudication.json": "2d9281e36ce45fc986b63ababf61f102856af905"
+  },
+  "summary": {
+    "reviewed": 22,
+    "relationship_classified": 22,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 34,
+    "exact": 21,
+    "broader_only": 1,
+    "cumulative_reviewed": 345,
+    "cumulative_relationship_classified": 344,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 171,
+    "b5_reviewed": 115,
+    "b5_remaining": 47,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P324",
+      "raw_pair": {
+        "source": "CP096C14-R01",
+        "other": "S35-01",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+        "other_url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs"
+      },
+      "source_record": {
+        "id": "CP096C14-R01",
+        "answer_id": "A35-02",
+        "prior_id": "S99C35-01",
+        "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+        "access": "direct_open_failed",
+        "locator": "printed p120 prior locator",
+        "finding": "No fresh PDF text or screenshot possible; previous review retained.",
+        "work_lineage": "ls_20141211",
+        "canonical_exact_url_matches": [],
+        "canonical_fragmentless_candidates": [
+          "S35-01"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-01",
+        "title": "Lok Sabha, 11 December 2014",
+        "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs",
+        "locator": "Printed p120 image checked; member's statements, not adjudicated findings",
+        "work_lineage": "ls_20141211",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_debate_fragment",
+      "reason": "Same 11 Dec 2014 PDF p120 vs base; canonical prior image check, earlier extracted text/image failure and current direct failure distinct; member statement not adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P325",
+      "raw_pair": {
+        "source": "CP096C14-R01",
+        "other": "S99C35-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+        "other_url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120"
+      },
+      "source_record": {
+        "id": "CP096C14-R01",
+        "answer_id": "A35-02",
+        "prior_id": "S99C35-01",
+        "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+        "access": "direct_open_failed",
+        "locator": "printed p120 prior locator",
+        "finding": "No fresh PDF text or screenshot possible; previous review retained.",
+        "work_lineage": "ls_20141211",
+        "canonical_exact_url_matches": [],
+        "canonical_fragmentless_candidates": [
+          "S35-01"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-01",
+        "answer_id": "A35-02",
+        "answer_ids": [
+          "A35-02"
+        ],
+        "title": "Lok Sabha debate, 11 December 2014",
+        "url": "https://sansad.in/getFile/debatestextmk/16/III/1112%28UNP%29.pdf?source=loksabhadocs#page=120",
+        "locator": "Printed p120, extracted lines1845–1850; screenshot index119 failed; base locator failed",
+        "access": "official_pdf_text_image_failed",
+        "finding": "Member reports 200 persons at Agra Madhunagar conversion ceremony and alleged inducements. Statement in debate, not judicial finding.",
+        "canonical_exact_url_matches": [],
+        "canonical_normalized_url_candidates": [
+          "S35-01"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_unreadable_debate_fragment",
+      "reason": "Exact p120; earlier extracted lines1845–1850, failed screenshot; current PDF unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P326",
+      "raw_pair": {
+        "source": "CP096C14-R02",
+        "other": "S99C35-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/ls/debates/view-debate?dbslno=2303&ls=16&session=3",
+        "other_url": "https://sansad.in/ls/debates/view-debate?dbslno=2303&ls=16&session=3"
+      },
+      "source_record": {
+        "id": "CP096C14-R02",
+        "answer_id": "A35-02",
+        "prior_id": "S99C35-02",
+        "url": "https://sansad.in/ls/debates/view-debate?dbslno=2303&ls=16&session=3",
+        "access": "indexed_then_direct_open_failed",
+        "locator": "11 Dec 2014 indexed Hindi debate passage",
+        "finding": "Member refers to approximately 200 people of 57 families; not a roster, adjudication or separate incident; body unavailable.",
+        "work_lineage": "ls_20141211",
+        "canonical_exact_url_matches": [],
+        "canonical_fragmentless_candidates": [],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-02",
+        "answer_id": "A35-02",
+        "answer_ids": [
+          "A35-02"
+        ],
+        "title": "Digital Sansad debate 2303",
+        "url": "https://sansad.in/ls/debates/view-debate?dbslno=2303&ls=16&session=3",
+        "locator": "Indexed Hindi passage mentions approximately 200 people from 57 families; direct open failed",
+        "access": "official_indexed_only",
+        "finding": "Explicit same-incident unit linkage in indexed statement; same parliamentary debate lineage, not separate verification.",
+        "canonical_exact_url_matches": [],
+        "canonical_normalized_url_candidates": [],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_indexed_debate",
+      "reason": "Same indexed Hindi debate 2303, both opens failed; 200 people and 57 families same incident, no roster.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P327",
+      "raw_pair": {
+        "source": "CP096C14-R03",
+        "other": "S35-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "other_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/"
+      },
+      "source_record": {
+        "id": "CP096C14-R03",
+        "answer_id": "A35-02",
+        "prior_id": "S35-02",
+        "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "access": "html_body",
+        "locator": "11 Dec 2014 lines17–38",
+        "finding": "57 families reported; campaign aim attributed; organizer denies force and inducement.",
+        "work_lineage": "ie_agra_2014",
+        "canonical_exact_url_matches": [
+          "S35-02"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-02"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-02",
+        "title": "Indian Express, Agra conversion campaign, 11 Dec 2014",
+        "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "locator": "Indexed contemporaneous account, reported 57 families and stated census-related aim",
+        "work_lineage": "ie_agra_2014",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_article",
+      "reason": "Same 11 Dec 2014 article; canonical indexed vs current body, 57 families and attributed aim; organizer denial not consent proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P328",
+      "raw_pair": {
+        "source": "CP096C14-R03",
+        "other": "S99C35-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "other_url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/"
+      },
+      "source_record": {
+        "id": "CP096C14-R03",
+        "answer_id": "A35-02",
+        "prior_id": "S35-02",
+        "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "access": "html_body",
+        "locator": "11 Dec 2014 lines17–38",
+        "finding": "57 families reported; campaign aim attributed; organizer denies force and inducement.",
+        "work_lineage": "ie_agra_2014",
+        "canonical_exact_url_matches": [
+          "S35-02"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-02"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-03",
+        "answer_id": "A35-02",
+        "answer_ids": [
+          "A35-02"
+        ],
+        "title": "Indian Express, 11 December 2014",
+        "url": "https://indianexpress.com/article/india/india-others/agra-a-blip-rss-to-step-up-ghar-wapsi/",
+        "locator": "HTML lines17–38",
+        "access": "secondary_body_read",
+        "finding": "Reports 57 families and stated census-related campaign objective. Organizer rejects coercion/inducement. Not a roster or proof of long-term religious identification.",
+        "canonical_exact_url_matches": [
+          "S35-02"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S35-02"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_article",
+      "reason": "Same lines17–38, family/person distinction and competing accounts retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P329",
+      "raw_pair": {
+        "source": "CP096C14-R04",
+        "other": "S35-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms"
+      },
+      "source_record": {
+        "id": "CP096C14-R04",
+        "answer_id": "A35-02",
+        "prior_id": "S35-03",
+        "url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "access": "html_body",
+        "locator": "10 Dec 2014 lines131–160",
+        "finding": "Around 200 people; contested accounts about inducement and continued religious identification; no matched roster or independent consent assessment.",
+        "work_lineage": "toi_agra_2014",
+        "canonical_exact_url_matches": [
+          "S35-03"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-03"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-03",
+        "title": "Times of India, Agra participants, 10 Dec 2014",
+        "url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "locator": "Indexed reporting, participant accounts of alleged inducement",
+        "work_lineage": "toi_agra_2014",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_article",
+      "reason": "Same 10 Dec 2014 article, canonical indexed vs body; contested inducement not adjudicated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P330",
+      "raw_pair": {
+        "source": "CP096C14-R04",
+        "other": "S99C35-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms"
+      },
+      "source_record": {
+        "id": "CP096C14-R04",
+        "answer_id": "A35-02",
+        "prior_id": "S35-03",
+        "url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "access": "html_body",
+        "locator": "10 Dec 2014 lines131–160",
+        "finding": "Around 200 people; contested accounts about inducement and continued religious identification; no matched roster or independent consent assessment.",
+        "work_lineage": "toi_agra_2014",
+        "canonical_exact_url_matches": [
+          "S35-03"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-03"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-04",
+        "answer_id": "A35-02",
+        "answer_ids": [
+          "A35-02"
+        ],
+        "title": "Times of India, 10 December 2014",
+        "url": "https://timesofindia.indiatimes.com/city/agra/lure-of-ration-cards-led-to-agra-reconversion/articleshow/45443004.cms",
+        "locator": "HTML lines131–156",
+        "access": "secondary_body_read",
+        "finding": "Approximately 200 people; participant accounts of alleged inducements and continued Muslim identification, organizers deny inducements. Preserve contested accounts, not final adjudication.",
+        "canonical_exact_url_matches": [
+          "S35-03"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S35-03"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_article_overlapping_passages",
+      "reason": "Earlier lines131–156 vs current 131–160; approx 200 people, disputed consent and continued identification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P331",
+      "raw_pair": {
+        "source": "CP096C14-R05",
+        "other": "S35-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "other_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48"
+      },
+      "source_record": {
+        "id": "CP096C14-R05",
+        "answer_id": "A35-04",
+        "prior_id": "S35-04",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "access": "html_body",
+        "locator": "25 Aug 2015 lines11–23",
+        "finding": "2011 rounded shares and 2001–2011 growth: national17.7%, Hindu16.8%, Muslim24.6%, Christian15.5%, Sikh8.4%, Buddhist6.1%, Jain5.4%; distinct measures.",
+        "work_lineage": "rgi_census2011_release",
+        "canonical_exact_url_matches": [
+          "S35-04",
+          "S41-07"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-04",
+          "S41-07"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-04",
+        "title": "RGI via PIB, 25 Aug 2015, Census 2011 release",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "locator": "Full HTML population, share and growth paragraphs; same release as S002; original C-01 raw table not acquired",
+        "work_lineage": "rgi_census2011_release",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_official_release",
+      "reason": "Same RGI release, share vs decade growth, original workbook absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P332",
+      "raw_pair": {
+        "source": "CP096C14-R05",
+        "other": "S41-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "other_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48"
+      },
+      "source_record": {
+        "id": "CP096C14-R05",
+        "answer_id": "A35-04",
+        "prior_id": "S35-04",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "access": "html_body",
+        "locator": "25 Aug 2015 lines11–23",
+        "finding": "2011 rounded shares and 2001–2011 growth: national17.7%, Hindu16.8%, Muslim24.6%, Christian15.5%, Sikh8.4%, Buddhist6.1%, Jain5.4%; distinct measures.",
+        "work_lineage": "rgi_census2011_release",
+        "canonical_exact_url_matches": [
+          "S35-04",
+          "S41-07"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-04",
+          "S41-07"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S41-07",
+        "title": "RGI Census 2011 religion release, 25 August 2015",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "locator": "HTML population and growth paragraphs; same release as S002 and S35-04",
+        "access": "reviewed",
+        "work_lineage": "rgi_census2011_release",
+        "version": "4.1",
+        "path": "docs/PRAMAAN360_v4.1_Claim_Evidence_Audit.json",
+        "blob_sha": "d7a750c54bcc76d1b29e691a4490061a9bedcc3c"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_official_release",
+      "reason": "Same release as S35-04 and S002; no separate dataset.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P333",
+      "raw_pair": {
+        "source": "CP096C14-R05",
+        "other": "S99C35-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "other_url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48"
+      },
+      "source_record": {
+        "id": "CP096C14-R05",
+        "answer_id": "A35-04",
+        "prior_id": "S35-04",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "access": "html_body",
+        "locator": "25 Aug 2015 lines11–23",
+        "finding": "2011 rounded shares and 2001–2011 growth: national17.7%, Hindu16.8%, Muslim24.6%, Christian15.5%, Sikh8.4%, Buddhist6.1%, Jain5.4%; distinct measures.",
+        "work_lineage": "rgi_census2011_release",
+        "canonical_exact_url_matches": [
+          "S35-04",
+          "S41-07"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-04",
+          "S41-07"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-05",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "RGI via PIB, 25 August 2015",
+        "url": "https://www.pib.gov.in/Newsite/Printrelease.Aspx?Relid=126326&lang=2&reg=48",
+        "locator": "HTML lines11–23",
+        "access": "official_body_read",
+        "finding": "2011 national shares and 2001–11 growth rates: all India17.7%, Hindu16.8%, Muslim24.6%, Christian15.5%, Sikh8.4%, Buddhist6.1%, Jain5.4%. Shares and growth distinct.",
+        "canonical_exact_url_matches": [
+          "S35-04",
+          "S41-07"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S35-04",
+          "S41-07"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_official_release",
+      "reason": "Same lines11–23, rounded shares and rates distinct; no raw count replication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P334",
+      "raw_pair": {
+        "source": "CP096C14-R06",
+        "other": "S001",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "other_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361"
+      },
+      "source_record": {
+        "id": "CP096C14-R06",
+        "answer_id": "A35-04",
+        "prior_id": "S99C35-06",
+        "url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "access": "direct_open_failed",
+        "locator": "C-01 catalogue",
+        "finding": "Original workbook not acquired.",
+        "work_lineage": "census2011_c01",
+        "canonical_exact_url_matches": [
+          "S001"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S001"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S001",
+        "title": "ORGI: C-01 Population by religious community, India 2011",
+        "url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "version": "1.3",
+        "path": "docs/Evidence_India_v1.3_Answer_Bank.json",
+        "blob_sha": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1",
+        "access_note": "C-01 national table; catalogue only"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_unreadable_catalogue",
+      "reason": "Same C-01 catalogue 11361; catalogue only, current failed; no workbook.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P335",
+      "raw_pair": {
+        "source": "CP096C14-R06",
+        "other": "S99C35-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "other_url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361"
+      },
+      "source_record": {
+        "id": "CP096C14-R06",
+        "answer_id": "A35-04",
+        "prior_id": "S99C35-06",
+        "url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "access": "direct_open_failed",
+        "locator": "C-01 catalogue",
+        "finding": "Original workbook not acquired.",
+        "work_lineage": "census2011_c01",
+        "canonical_exact_url_matches": [
+          "S001"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S001"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-06",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "Census C-01 India 2011 catalogue",
+        "url": "https://www.censusindia.gov.in/nada/index.php/catalog/11361",
+        "locator": "Indexed catalogue title; direct open failed",
+        "access": "official_indexed_only",
+        "finding": "Original table locator identified; workbook not acquired or inspected.",
+        "canonical_exact_url_matches": [
+          "S001"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S001"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_unreadable_catalogue",
+      "reason": "Earlier indexed title and failed access, current failed; alternate host R13/R14 not adjudicated here.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P336",
+      "raw_pair": {
+        "source": "CP096C14-R07",
+        "other": "S87-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "other_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/"
+      },
+      "source_record": {
+        "id": "CP096C14-R07",
+        "answer_id": "A35-04",
+        "prior_id": "S87-04",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "access": "html_body",
+        "locator": "21 Sep 2021 lines101–123",
+        "finding": "Historical population series and possible Christian undercount caveat; not a direct audit of raw data.",
+        "work_lineage": "pew_india_2021",
+        "canonical_exact_url_matches": [
+          "S87-04"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S87-04"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S87-04",
+        "title": "Pew Research Center, Population growth and religious composition, 21 September 2021",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "locator": "Lines139–150, 158–162, 171–173",
+        "access": "publisher_html_reviewed",
+        "work_lineage": "pew_india_2021",
+        "related_source_ids": [
+          "S003",
+          "S20-05"
+        ],
+        "finding": "Census-based 1951–2011 trends: Muslim share rises 4.4 percentage points to 14.2%, Hindu falls 4.3 points to 79.8%. Older 2015 model projected approximately 77% Hindu and 18% Muslim in 2050; retain as distinct historical model.",
+        "version": "8.7",
+        "path": "docs/PRAMAAN360_v8.7_Demographic_Evidence_Audit.json",
+        "blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_report_distinct_passages",
+      "reason": "Pew 2021 chapter, canonical lines139–150,158–162,171–173 vs current 101–123; preserve older projection and undercount caveat.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P337",
+      "raw_pair": {
+        "source": "CP096C14-R07",
+        "other": "S99C35-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "other_url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/"
+      },
+      "source_record": {
+        "id": "CP096C14-R07",
+        "answer_id": "A35-04",
+        "prior_id": "S87-04",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "access": "html_body",
+        "locator": "21 Sep 2021 lines101–123",
+        "finding": "Historical population series and possible Christian undercount caveat; not a direct audit of raw data.",
+        "work_lineage": "pew_india_2021",
+        "canonical_exact_url_matches": [
+          "S87-04"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S87-04"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-07",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "Pew population growth and religious composition, 2021",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+        "locator": "HTML lines101–115,122–123",
+        "access": "publisher_body_read",
+        "finding": "Historical census-based population trends; acknowledges possible Christian undercount. No independent replication of counts.",
+        "canonical_exact_url_matches": [
+          "S87-04"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S87-04"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_report_overlapping_passages",
+      "reason": "Earlier lines101–115,122–123 vs current 101–123; possible undercount not verified correction.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P338",
+      "raw_pair": {
+        "source": "CP096C14-R08",
+        "other": "S99C35-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/",
+        "other_url": "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/"
+      },
+      "source_record": {
+        "id": "CP096C14-R08",
+        "answer_id": "A35-04",
+        "prior_id": "S99C35-08",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/",
+        "access": "html_body",
+        "locator": "21 Sep 2021 lines115–123",
+        "finding": "Fertility main driver in analysis; age distributions and migration/switching matter. Not evidence of collective intent.",
+        "work_lineage": "pew_india_2021",
+        "canonical_exact_url_matches": [],
+        "canonical_fragmentless_candidates": [],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-08",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "Pew causes of religious change, 2021",
+        "url": "https://www.pewresearch.org/religion/2021/09/21/causes-of-religious-change/",
+        "locator": "HTML lines115–130,138–160",
+        "access": "publisher_body_read",
+        "finding": "Fertility main driver; age structure, mortality, migration and switching matter. Mixed-effects model controls selected covariates in cohort of women in their 40s in 2015; residual differences remain; not quantified causal effect of religion or proof of intent.",
+        "canonical_exact_url_matches": [],
+        "canonical_normalized_url_candidates": [],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_report_overlapping_passages",
+      "reason": "Causes chapter earlier 115–130,138–160 vs current 115–123; model cohort/covariates and multiple drivers, no intent inference.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P339",
+      "raw_pair": {
+        "source": "CP096C14-R09",
+        "other": "S35-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "other_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/"
+      },
+      "source_record": {
+        "id": "CP096C14-R09",
+        "answer_id": "A35-04",
+        "prior_id": "S35-08",
+        "url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "access": "html_body",
+        "locator": "7 Sep 2015 lines110–124",
+        "finding": "Reported resolution attributes intent to population growth; 24.6% quoted from census; resolution is attribution, not causal proof.",
+        "work_lineage": "ie_vhp_2015",
+        "canonical_exact_url_matches": [
+          "S35-08"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-08"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-08",
+        "title": "Indian Express, VHP population resolution, 7 Sep 2015",
+        "url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "locator": "Indexed resolution and interview; claims of deliberate growth not evidence",
+        "work_lineage": "ie_vhp_2015",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_attributed_resolution_article",
+      "reason": "Same 7 Sep 2015 article; indexed vs body; census growth cited, organizational interpretation not causal proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P340",
+      "raw_pair": {
+        "source": "CP096C14-R09",
+        "other": "S99C35-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "other_url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/"
+      },
+      "source_record": {
+        "id": "CP096C14-R09",
+        "answer_id": "A35-04",
+        "prior_id": "S35-08",
+        "url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "access": "html_body",
+        "locator": "7 Sep 2015 lines110–124",
+        "finding": "Reported resolution attributes intent to population growth; 24.6% quoted from census; resolution is attribution, not causal proof.",
+        "work_lineage": "ie_vhp_2015",
+        "canonical_exact_url_matches": [
+          "S35-08"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-08"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-09",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "Indian Express, VHP population resolution, 7 September 2015",
+        "url": "https://indianexpress.com/article/india/india-others/undergo-internal-reform-to-control-population-vhp-appeal-to-muslims/",
+        "locator": "HTML lines83–118",
+        "access": "secondary_body_read",
+        "finding": "Reported organizational interpretation of census growth and claims about intentional growth; evidence of attributed rhetoric, not proof of demographic conspiracy.",
+        "canonical_exact_url_matches": [
+          "S35-08"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S35-08"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_attributed_resolution_overlapping_passages",
+      "reason": "Earlier 83–118 vs current 110–124; quoted rate and attributed rhetoric separate.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P341",
+      "raw_pair": {
+        "source": "CP096C14-R10",
+        "other": "S87-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "other_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
+      },
+      "source_record": {
+        "id": "CP096C14-R10",
+        "answer_id": "A35-04",
+        "prior_id": "S87-02",
+        "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "access": "direct_open_failed",
+        "locator": "prior model methodology locator",
+        "finding": "No current body; prior conditional-model findings retained with limits, not refreshed.",
+        "work_lineage": "pew_world_religions_2026",
+        "canonical_exact_url_matches": [
+          "S87-02"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S87-02"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S87-02",
+        "title": "Pew Research Center, 2026 projection methodology",
+        "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "locator": "Q1–Q3, lines129–153, 206–241, 276–284, 306–323",
+        "access": "selected_publisher_html_reviewed",
+        "work_lineage": "pew_world_religions_2026",
+        "finding": "Cohort inputs: age, sex, fertility, mortality, migration, switching. Main scenario assumes within-country fertility convergence by 2100, constant religion-specific outmigration rates and switching rates, UN WPP2024 medium national fertility. Alternate equal-fertility, no-migration, no-switching scenarios. Model does not anticipate all future changes; 2015 and 2026 results not directly comparable.",
+        "version": "8.7",
+        "path": "docs/PRAMAAN360_v8.7_Demographic_Evidence_Audit.json",
+        "blob_sha": "991bb01a359099db4fb3c9dc608297d0300f084b"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_unreadable_model_methodology",
+      "reason": "Canonical selected 2026 methodology passages vs current failed access; conditional scenarios not refreshed or replicated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P342",
+      "raw_pair": {
+        "source": "CP096C14-R10",
+        "other": "S99C35-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "other_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
+      },
+      "source_record": {
+        "id": "CP096C14-R10",
+        "answer_id": "A35-04",
+        "prior_id": "S87-02",
+        "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "access": "direct_open_failed",
+        "locator": "prior model methodology locator",
+        "finding": "No current body; prior conditional-model findings retained with limits, not refreshed.",
+        "work_lineage": "pew_world_religions_2026",
+        "canonical_exact_url_matches": [
+          "S87-02"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S87-02"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-10",
+        "answer_id": "A35-04",
+        "answer_ids": [
+          "A35-04"
+        ],
+        "title": "Pew 2026 methodology prior locator",
+        "url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/",
+        "locator": "Direct open failed",
+        "access": "prior_locator_unreadable",
+        "finding": "Prior v8.7 conditional-model findings retained, not freshly verified.",
+        "canonical_exact_url_matches": [
+          "S87-02"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S87-02"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_unreadable_model_methodology",
+      "reason": "Earlier and current failed; v8.7 findings retained with limits.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P343",
+      "raw_pair": {
+        "source": "CP096C14-R11",
+        "other": "S35-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "other_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/"
+      },
+      "source_record": {
+        "id": "CP096C14-R11",
+        "answer_id": "A35-08",
+        "prior_id": "S35-05",
+        "url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "access": "html_body",
+        "locator": "27 Dec 2014 lines83–120",
+        "finding": "Announcement of intended February 17 campaign; stated opposing allegation lacks independent substantiation in report; not evidence of implementation.",
+        "work_lineage": "ie_bahu_2014",
+        "canonical_exact_url_matches": [
+          "S35-05"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-05"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S35-05",
+        "title": "Indian Express, campaign announcement, 27 Dec 2014",
+        "url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "locator": "HTML organizer statement, campaign planned February 2015, alleged conspiracy not substantiated",
+        "work_lineage": "ie_bahu_2014",
+        "version": "3.5",
+        "path": "docs/PRAMAAN360_v3.5_Answer_Supplement.json",
+        "blob_sha": "9a71dd622d2a820c080d2b94e2890e3df0193d0d"
+      },
+      "other_register": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "classification": "same_campaign_announcement",
+      "reason": "27 Dec 2014 planned February campaign, not implementation or substantiation of opposing allegation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P344",
+      "raw_pair": {
+        "source": "CP096C14-R11",
+        "other": "S99C35-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "other_url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/"
+      },
+      "source_record": {
+        "id": "CP096C14-R11",
+        "answer_id": "A35-08",
+        "prior_id": "S35-05",
+        "url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "access": "html_body",
+        "locator": "27 Dec 2014 lines83–120",
+        "finding": "Announcement of intended February 17 campaign; stated opposing allegation lacks independent substantiation in report; not evidence of implementation.",
+        "work_lineage": "ie_bahu_2014",
+        "canonical_exact_url_matches": [
+          "S35-05"
+        ],
+        "canonical_fragmentless_candidates": [
+          "S35-05"
+        ],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-11",
+        "answer_id": "A35-08",
+        "answer_ids": [
+          "A35-08"
+        ],
+        "title": "Indian Express, campaign announcement, 27 December 2014",
+        "url": "https://indianexpress.com/article/india/india-others/another-idea-from-hindutva-lab-bahu-lao-beti-bachao/",
+        "locator": "HTML lines83–120",
+        "access": "secondary_body_read",
+        "finding": "Organizer states planned February17 campaign and its justification; alleges opposing conspiracy without independent supporting evidence in article. Announcement not proof of implementation.",
+        "canonical_exact_url_matches": [
+          "S35-05"
+        ],
+        "canonical_normalized_url_candidates": [
+          "S35-05"
+        ],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_campaign_announcement",
+      "reason": "Same lines83–120; announced Feb17 activity and justification, not verified conduct.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P345",
+      "raw_pair": {
+        "source": "CP096C14-R12",
+        "other": "S99C35-12",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/india-others/love-jihad-gets-a-bengal-reply-bahu-lao-beti-bachao-purify-muslim-brides/",
+        "other_url": "https://indianexpress.com/article/india/india-others/love-jihad-gets-a-bengal-reply-bahu-lao-beti-bachao-purify-muslim-brides/"
+      },
+      "source_record": {
+        "id": "CP096C14-R12",
+        "answer_id": "A35-08",
+        "prior_id": "S99C35-12",
+        "url": "https://indianexpress.com/article/india/india-others/love-jihad-gets-a-bengal-reply-bahu-lao-beti-bachao-purify-muslim-brides/",
+        "access": "html_body",
+        "locator": "13 Mar 2015 lines18–70",
+        "finding": "Field interviews across five districts and organizer estimate of at least 500 women in prior year; no independently audited total or consent assessment.",
+        "work_lineage": "ie_bahu_2015",
+        "canonical_exact_url_matches": [],
+        "canonical_fragmentless_candidates": [],
+        "empirical_target_acquired": false,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_record": {
+        "id": "S99C35-12",
+        "answer_id": "A35-08",
+        "answer_ids": [
+          "A35-08"
+        ],
+        "title": "Indian Express, Bengal field report, 13 March 2015",
+        "url": "https://indianexpress.com/article/india/india-others/love-jihad-gets-a-bengal-reply-bahu-lao-beti-bachao-purify-muslim-brides/",
+        "locator": "HTML lines18–27,48–70; prior /lite/ locator failed",
+        "access": "secondary_body_read",
+        "finding": "Reports field interviews and attributed organizer estimate of at least 500 women over preceding year. Estimate not audited, no case roster or consent assessment. Campaign evidence not proof of alleged opposing conspiracy.",
+        "canonical_exact_url_matches": [],
+        "canonical_normalized_url_candidates": [],
+        "prior_c34_normalized_url_candidates": [],
+        "prior_c1_c33_screening": "pending",
+        "content_sha256": null,
+        "publication_allowed": false,
+        "independent_approved": false
+      },
+      "other_register": "docs/PRAMAAN360_v9.9c35_Evidence_Strengthening_Register.json",
+      "classification": "same_campaign_field_report",
+      "reason": "13 Mar 2015 earlier 18–27,48–70 vs current 18–70; lite locator failed, five districts, organizer estimate >=500 prior year, no audited count or consent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_discrepancies": [
+    {
+      "id": "CP096C14-D01",
+      "issue": "Approximate 200 versus approximate 200–250 people in same incident; overlapping estimates, not necessarily contradictory; exact roster absent.",
+      "status": "open"
+    },
+    {
+      "id": "CP096C14-D02",
+      "issue": "Participant allegations of inducement and organizer denial retained separately; no adjudication or longitudinal religious status acquired.",
+      "status": "open"
+    }
+  ],
+  "checks": [
+    {
+      "name": "queue range and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "manifest and overlay pins",
+      "passed": true
+    },
+    {
+      "name": "endpoint resolution",
+      "passed": true
+    },
+    {
+      "name": "endpoint URLs",
+      "passed": true
+    },
+    {
+      "name": "21 exact, one broader",
+      "passed": true
+    },
+    {
+      "name": "unique pairs and prior nonoverlap",
+      "passed": true
+    },
+    {
+      "name": "continuity and next group",
+      "passed": true
+    },
+    {
+      "name": "default deny and 130 needs",
+      "passed": true
+    },
+    {
+      "name": "rounded census arithmetic",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository record comparison only; no fresh external source body, page image, content hash, empirical acquisition, independent evidence, merge or promotion.",
+    "CP096C14-D01/D02 open: 57 families, approx 200 versus 200–250 people, disputed inducement and denial, missing roster and consent. R16 secondary US report is attributed, not independent count.",
+    "Alternate census host R13–R14 and methodology R15 unverified, C-01 workbook absent. Conditional models not replicated; historical tests still pending. Arithmetic check uses rounded recorded values. All 130 needs and release gates retained."
+  ],
+  "next_batch": "CP-097C.5.7 — adjudicate B5 pairs P346–P362 (17, CP-096C.15); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
