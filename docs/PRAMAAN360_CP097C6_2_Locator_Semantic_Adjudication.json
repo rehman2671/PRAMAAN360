@@ -1,0 +1,1443 @@
+{
+  "checkpoint": "CP-097C.6.2",
+  "date": "2026-12-15",
+  "base_commit": "12d074e9f162cf2292c4f6a5a913d910a201f409",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json": "287685effc024be672d3fb5216aeb9302c3aec52",
+    "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json": "7b7e74d777aa10532679fae1339771219a20287b",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json": "750e14332d34cdbc4de8fbd94b71b8e84890c484",
+    "docs/PRAMAAN360_CP096B17_Survivor_Police_Noise_Acquisition.json": "165faa123a291fb68cee56a2b5258a67b79e289a",
+    "docs/PRAMAAN360_CP097C6_1_Locator_Semantic_Adjudication.json": "0398c8b24c5becfab4258c0c545c727d9ee45c07"
+  },
+  "summary": {
+    "reviewed": 21,
+    "relationship_classified": 21,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 31,
+    "exact": 21,
+    "broader_only": 0,
+    "counts": {
+      "same_attributed_campaign_report": 2,
+      "same_campaign_report_overlapping_passages": 1,
+      "same_unreadable_campaign_report": 3,
+      "same_statutory_compilation": 1,
+      "same_statute_distinct_passages": 1,
+      "same_statute_overlapping_passages": 1,
+      "same_unreadable_property_report": 3,
+      "same_property_report_overlapping_passages": 1,
+      "same_property_followup_report": 1,
+      "same_mutable_service_portal": 1,
+      "same_advocacy_dispatch": 1,
+      "same_dispatch_distinct_passages": 1,
+      "same_cross_answer_dispatch": 1,
+      "same_dispatch_overlapping_passages": 1,
+      "same_cross_acquisition_dispatch": 1,
+      "same_access_limited_declaration": 1
+    },
+    "cumulative_reviewed": 424,
+    "cumulative_relationship_classified": 423,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 92,
+    "b6_reviewed": 32,
+    "b6_remaining": 92,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P404",
+      "baseline_ordinal": 12,
+      "raw_pair": {
+        "source": "CP096C18-R01",
+        "other": "S37-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+        "other_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R01",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-01",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "access": "html_body",
+          "locator": "lines160–173",
+          "finding": "April21 speech attribution and Congress denial; no individual citizenship evidence.",
+          "canonical_exact_url_matches": [
+            "S37-01",
+            "S69-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S37-01",
+          "title": "Reuters, 23 Apr 2024, election campaign",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "locator": "Indexed report of 21 Apr Banswara speech and BJP responses",
+          "access": "indexed",
+          "version": "3.7",
+          "path": "docs/PRAMAAN360_v3.7_Answer_Supplement.json",
+          "blob_sha": "9390221d7ccc3a506266386bb848fd1798800985"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_attributed_campaign_report",
+      "reason": "Same Reuters 23 Apr2024 article about 21 Apr speech; earlier index versus later body lines160–173. Preserve attribution and Congress denial, not proof of individual citizenship or demographic allegations.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P405",
+      "baseline_ordinal": 13,
+      "raw_pair": {
+        "source": "CP096C18-R01",
+        "other": "S69-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+        "other_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R01",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-01",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "access": "html_body",
+          "locator": "lines160–173",
+          "finding": "April21 speech attribution and Congress denial; no individual citizenship evidence.",
+          "canonical_exact_url_matches": [
+            "S37-01",
+            "S69-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S69-04",
+          "prior_source_id": "S37-01",
+          "title": "Reuters, 23 Apr 2024, election campaign",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "locator": "23 April 2024 report, account of 21 April speech",
+          "access": "secondary_html_reviewed",
+          "version": "6.9",
+          "path": "docs/PRAMAAN360_v6.9_Manifesto_Campaign_Evidence_Audit.json",
+          "blob_sha": "79da9344413eca4fbbc49e1f88fe173e31e42f0f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_attributed_campaign_report",
+      "reason": "S69-04 explicitly refers to S37-01; same 23 Apr report of 21 Apr speech. No new independent report, original recording or individual legal status evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P406",
+      "baseline_ordinal": 14,
+      "raw_pair": {
+        "source": "CP096C18-R01",
+        "other": "S99C39-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+        "other_url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R01",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-01",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "access": "html_body",
+          "locator": "lines160–173",
+          "finding": "April21 speech attribution and Congress denial; no individual citizenship evidence.",
+          "canonical_exact_url_matches": [
+            "S37-01",
+            "S69-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-01",
+          "answer_id": "A37-05",
+          "answer_ids": [
+            "A37-05"
+          ],
+          "title": "Reuters, 23 April 2024 campaign report",
+          "url": "https://www.reuters.com/world/india/indias-modi-calls-rivals-pro-muslim-election-campaign-changes-tack-2024-04-23/",
+          "locator": "HTML lines154–173",
+          "access": "secondary_body_read",
+          "finding": "Reports April21 speech characterization and Congress denial of redistribution allegation; speech attribution, not individual legal status or factual validation of demographic allegations.",
+          "canonical_exact_url_matches": [
+            "S37-01",
+            "S69-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S37-01",
+            "S69-04"
+          ],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_campaign_report_overlapping_passages",
+      "reason": "Earlier lines154–173 versus later160–173; speech attribution and denial remain distinct from proof of the alleged facts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P407",
+      "baseline_ordinal": 15,
+      "raw_pair": {
+        "source": "CP096C18-R02",
+        "other": "S37-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+        "other_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R02",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-02",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-05",
+            "S69-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S37-05",
+          "title": "Indian Express, Tonk speech 23 Apr 2024",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "locator": "Indexed reported reservation/wealth claims",
+          "access": "indexed",
+          "version": "3.7",
+          "path": "docs/PRAMAAN360_v3.7_Answer_Supplement.json",
+          "blob_sha": "9390221d7ccc3a506266386bb848fd1798800985"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_campaign_report",
+      "reason": "Same 23 Apr2024 Tonk article; canonical indexed reservation/wealth claims versus later failed direct open. Do not infer citizenship from rhetoric.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P408",
+      "baseline_ordinal": 16,
+      "raw_pair": {
+        "source": "CP096C18-R02",
+        "other": "S69-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+        "other_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R02",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-02",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-05",
+            "S69-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S69-05",
+          "prior_source_id": "S37-05",
+          "title": "Indian Express, Tonk speech 23 Apr 2024",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "locator": "23 April 2024 Tonk speech, first published 23 April; body",
+          "access": "secondary_html_reviewed",
+          "version": "6.9",
+          "path": "docs/PRAMAAN360_v6.9_Manifesto_Campaign_Evidence_Audit.json",
+          "blob_sha": "79da9344413eca4fbbc49e1f88fe173e31e42f0f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_campaign_report",
+      "reason": "S69-05 links S37-05 and records prior body review; later failed open does not negate prior review or establish current content identity.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P409",
+      "baseline_ordinal": 17,
+      "raw_pair": {
+        "source": "CP096C18-R02",
+        "other": "S99C39-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+        "other_url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R02",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-02",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-05",
+            "S69-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-02",
+          "answer_id": "A37-05",
+          "answer_ids": [
+            "A37-05"
+          ],
+          "title": "Indian Express, Tonk speech prior locator",
+          "url": "https://indianexpress.com/article/india/pm-modi-rajasthan-tonk-speech-congress-muslims-9285772/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior canonical report retained; no fresh body verification.",
+          "canonical_exact_url_matches": [
+            "S37-05",
+            "S69-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S37-05",
+            "S69-05"
+          ],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_campaign_report",
+      "reason": "Earlier and later direct opens failed; preserve prior canonical account without fresh body or original recording.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P410",
+      "baseline_ordinal": 18,
+      "raw_pair": {
+        "source": "CP096C18-R03",
+        "other": "S99C39-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/1522/1/A1955-57Eng.pdf",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/1522/1/A1955-57Eng.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R03",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-03",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1522/1/A1955-57Eng.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed p5 index4; consolidated 15 April2026",
+          "finding": "Section2(1)(b) defines illegal migrant by foreigner status and undocumented entry or overstay; proviso contains multiple conditions, not religion alone. Footnote gives effective date 10 Jan2020.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-03",
+          "answer_id": "A37-05",
+          "answer_ids": [
+            "A37-05"
+          ],
+          "title": "India Code Citizenship Act 1955, consolidated as of 15 April 2026",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/1522/1/A1955-57Eng.pdf",
+          "locator": "Printed p5, PDF index4 visually checked, lines70–85 and footnotes",
+          "access": "official_pdf_image_checked",
+          "finding": "Section2(1)(b) defines illegal migrant by foreign citizenship and entry without requisite documents or overstay. Proviso effective 10 Jan2020 specifies communities, countries, entry cutoff and exemption conditions; religion alone is not sufficient. Consolidated text dated 2026, not full historical statutory reconstruction.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_statutory_compilation",
+      "reason": "Same 1955 Act PDF consolidated 15 Apr2026, p5/index4. Preserve section2(1)(b), proviso conditions and 10 Jan2020 effective-date footnote; no religion-only inference or full reconstruction of law applicable in 2024.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P411",
+      "baseline_ordinal": 19,
+      "raw_pair": {
+        "source": "CP096C18-R04",
+        "other": "S27-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R04",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-04",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed pp5,6,10; indices4,5,9; lines289–293",
+          "finding": "Sections2(f),3 distinguish citizenship and authorized entry/stay; commencement 1 Sep2025; section16 places onus on person for defined questions outside section15. Not general criminal burden or automatic finding from religion. No complete exemption/rules/case-law audit.",
+          "canonical_exact_url_matches": [
+            "S27-09"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S27-09",
+          "title": "Immigration and Foreigners Act 2025",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+          "version": "2.7",
+          "path": "docs/PRAMAAN360_v2.7_Answer_Supplement.json",
+          "blob_sha": "c5275b909943792ee80446e9c104141c4fbac210",
+          "access_note": "printed p5 image verified; s36 extracted text; commencement 1 Sep 2025"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_statute_distinct_passages",
+      "reason": "Same 2025 Act PDF; canonical p5 and extracted s36 versus later pp5,6,10 and s16. Commencement 1 Sep2025 after 2024 speech; no retrospective application or comprehensive rules/exemptions audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P412",
+      "baseline_ordinal": 20,
+      "raw_pair": {
+        "source": "CP096C18-R04",
+        "other": "S99C39-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+        "other_url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R04",
+          "answer_id": "A37-05",
+          "prior_id": "S99C39-04",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed pp5,6,10; indices4,5,9; lines289–293",
+          "finding": "Sections2(f),3 distinguish citizenship and authorized entry/stay; commencement 1 Sep2025; section16 places onus on person for defined questions outside section15. Not general criminal burden or automatic finding from religion. No complete exemption/rules/case-law audit.",
+          "canonical_exact_url_matches": [
+            "S27-09"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-04",
+          "answer_id": "A37-05",
+          "answer_ids": [
+            "A37-05"
+          ],
+          "title": "India Code Immigration and Foreigners Act 2025, as of 10 September 2025",
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/21918/1/A2025-13.pdf",
+          "locator": "Printed pp5–6, PDF indices4–5 visually checked; lines74–103,126–149",
+          "access": "official_pdf_image_checked",
+          "finding": "Sections2(f),3 and commencement footnote: citizenship distinct from visa/entry/stay; applicable exemptions recognized. Commenced 1 September2025, after April2024 rhetoric; no retrospective use.",
+          "canonical_exact_url_matches": [
+            "S27-09"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S27-09"
+          ],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_statute_overlapping_passages",
+      "reason": "Earlier pp5–6 versus later pp5–6,10; section16 onus for defined questions outside s15, not general criminal guilt. Preserve CP096C18-S01 and case-specific validation requirement.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P413",
+      "baseline_ordinal": 21,
+      "raw_pair": {
+        "source": "CP096C18-R05",
+        "other": "S37-12",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R05",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-05",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-12",
+            "S68-12"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S37-12",
+          "title": "Indian Express, Tigra panchayat 11 Aug 2023",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "locator": "Indexed mosque removal and boycott demands; police response",
+          "access": "indexed",
+          "version": "3.7",
+          "path": "docs/PRAMAAN360_v3.7_Answer_Supplement.json",
+          "blob_sha": "9390221d7ccc3a506266386bb848fd1798800985"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_property_report",
+      "reason": "Same 11 Aug2023 Tigra follow-up; indexed removal/ boycott demands and police response, later direct open failed; not title or permission findings.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P414",
+      "baseline_ordinal": 22,
+      "raw_pair": {
+        "source": "CP096C18-R05",
+        "other": "S68-12",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R05",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-05",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-12",
+            "S68-12"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-12",
+          "prior_source_id": "S37-12",
+          "title": "Indian Express, Tigra panchayat 11 Aug 2023",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "locator": "11 Aug 2023; Tigra demands and police press conference",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_property_report",
+      "reason": "S68-12 refers to S37-12, earlier body review of demands and press conference; later failed open. Not additional independent evidence or adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P415",
+      "baseline_ordinal": 23,
+      "raw_pair": {
+        "source": "CP096C18-R05",
+        "other": "S99C39-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R05",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-05",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S37-12",
+            "S68-12"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-05",
+          "answer_id": "A37-11",
+          "answer_ids": [
+            "A37-11"
+          ],
+          "title": "Indian Express 11 August 2023 follow-up",
+          "url": "https://indianexpress.com/article/cities/delhi/will-take-action-when-situation-normal-cops-on-panchayat-in-gurgaon-village-that-called-for-economic-boycott-8886882/",
+          "locator": "Search index opening; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Index reports removal demand and police response; prior full-text review retained, no fresh full body.",
+          "canonical_exact_url_matches": [
+            "S37-12",
+            "S68-12"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S37-12",
+            "S68-12"
+          ],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [
+            "S99C39-06",
+            "S99C39-07"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_property_report",
+      "reason": "Earlier index and failed body, later failed body. Preserve prior review, related meeting reports and no parcel determination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P416",
+      "baseline_ordinal": 24,
+      "raw_pair": {
+        "source": "CP096C18-R06",
+        "other": "S99C39-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R06",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-06",
+          "url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "access": "html_body",
+          "locator": "7 Aug2023 lines49–55",
+          "finding": "Reports removal demand, not parcel title or building approval finding.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-06",
+          "answer_id": "A37-11",
+          "answer_ids": [
+            "A37-11"
+          ],
+          "title": "Indian Express 7 August 2023 Tigra report",
+          "url": "https://indianexpress.com/article/cities/delhi/release-our-innocent-brothers-call-goes-out-at-panchayat-in-gurgaon-village-8879958/",
+          "locator": "HTML lines18–28,49–58",
+          "access": "secondary_body_read",
+          "finding": "Reports Sunday meeting and mosque removal and boycott demands, not ownership or building adjudication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [
+            "S99C39-05",
+            "S99C39-07"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_property_report_overlapping_passages",
+      "reason": "Same 7 Aug2023 article, earlier18–28,49–58 versus later49–55; reported Sunday meeting and removal demands, not ownership or building approval.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P417",
+      "baseline_ordinal": 25,
+      "raw_pair": {
+        "source": "CP096C18-R07",
+        "other": "S99C39-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+        "other_url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R07",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-07",
+          "url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "access": "html_body",
+          "locator": "8 Aug2023 lines164–168",
+          "finding": "Follow-up representation, reported demand and police response; no parcel determination.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-07",
+          "answer_id": "A37-11",
+          "answer_ids": [
+            "A37-11"
+          ],
+          "title": "Hindustan Times 8 August 2023 Tigra committee report",
+          "url": "https://www.hindustantimes.com/cities/gurugram-news/gurugram-committee-demands-release-of-rioters-investigation-into-mosque-attack-and-formation-of-sit-101691435562988.html",
+          "locator": "HTML lines156–170",
+          "access": "secondary_body_read",
+          "finding": "Reports committee meeting and removal demand on the stated basis of neighborhood composition. Not land-title evidence; same event lineage as prior report.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [
+            "S99C39-05",
+            "S99C39-06"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_property_followup_report",
+      "reason": "Same 8 Aug2023 committee article, earlier156–170 versus later164–168; follow-up representation and police response, not land-title evidence. Related meeting lineage, not independent parcel proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P418",
+      "baseline_ordinal": 26,
+      "raw_pair": {
+        "source": "CP096C18-R08",
+        "other": "S99C39-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.ulbharyana.gov.in/Home/RightToService",
+        "other_url": "https://www.ulbharyana.gov.in/Home/RightToService"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R08",
+          "answer_id": "A37-11",
+          "prior_id": "S99C39-08",
+          "url": "https://www.ulbharyana.gov.in/Home/RightToService",
+          "access": "html_body",
+          "locator": "items17–21,25; lines250–264,277–283",
+          "finding": "Lists administrative services for occupation certificates, property authorization objections and building-plan sanctions. No site-specific record.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-08",
+          "answer_id": "A37-11",
+          "answer_ids": [
+            "A37-11"
+          ],
+          "title": "Haryana Urban Local Bodies Right to Service",
+          "url": "https://www.ulbharyana.gov.in/Home/RightToService",
+          "locator": "HTML lines252,281–285",
+          "access": "official_body_read",
+          "finding": "Lists occupation certificates, building-plan sanction and change-of-land-use processes; no site-specific permit, legal jurisdiction determination or historical 2023 record.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_service_portal",
+      "reason": "Same Haryana ULB Right to Service page; earlier252,281–285 vs later250–264,277–283. Administrative services not site-specific title, sanction or historical 2023 permit; snapshot equivalence unverified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P419",
+      "baseline_ordinal": 27,
+      "raw_pair": {
+        "source": "CP096C18-R09",
+        "other": "S38-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+        "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R09",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "access": "html_body",
+          "locator": "lines599–602",
+          "finding": "Reports assistance, condemnation and retaliation concerns; not representative attitudes or individual adjudication. No attack operational details retained.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-01",
+          "title": "HRW, Deadly Attack on Tourists in Jammu and Kashmir, 30 Apr 2025",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "Full HTML paragraphs on victims, retaliation concerns and local assistance",
+          "access": "reviewed",
+          "work_lineage": "hrw_pahalgam_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_advocacy_dispatch",
+      "reason": "Same 30 Apr2025 HRW dispatch, earlier full HTML and later599–602. Local assistance, condemnation and retaliation concerns are reported accounts, not representative attitudes or individual adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P420",
+      "baseline_ordinal": 28,
+      "raw_pair": {
+        "source": "CP096C18-R09",
+        "other": "S70-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+        "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R09",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "access": "html_body",
+          "locator": "lines599–602",
+          "finding": "Reports assistance, condemnation and retaliation concerns; not representative attitudes or individual adjudication. No attack operational details retained.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S70-05",
+          "prior_source_id": "S38-01",
+          "title": "HRW, Deadly Attack on Tourists in Jammu and Kashmir, 30 Apr 2025",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "Local assistance, protests and retaliation concerns, lines494–501",
+          "access": "article_text_reviewed",
+          "version": "7.0",
+          "path": "docs/PRAMAAN360_v7.0_Comparative_Minority_Media_Evidence_Audit.json",
+          "blob_sha": "ba0a0fd4dfc8987310000d5d86355b00ec7ae304"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_dispatch_distinct_passages",
+      "reason": "S70-05 refers to S38-01; earlier494–501 versus later599–602. Preserve distinct recorded locators, no assumed passage equality, representative estimates or collective responsibility.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P421",
+      "baseline_ordinal": 29,
+      "raw_pair": {
+        "source": "CP096C18-R09",
+        "other": "S99C18-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+        "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R09",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "access": "html_body",
+          "locator": "lines599–602",
+          "finding": "Reports assistance, condemnation and retaliation concerns; not representative attitudes or individual adjudication. No attack operational details retained.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C18-01",
+          "answer_id": "A38-01",
+          "title": "HRW April30 2025",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "HTML 600–606",
+          "access": "body_recheck",
+          "finding": "Advocacy dispatch reports protests and survivor-reported local assistance, links to other reporting, and raises rights concerns; no representative survey.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-01",
+            "S70-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c18_Evidence_Strengthening_Register.json",
+        "sha": "750e14332d34cdbc4de8fbd94b71b8e84890c484",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_cross_answer_dispatch",
+      "reason": "A38-01 earlier600–606 versus A38-03 later599–602. Same advocacy dispatch, linked reporting and survivor attribution, not independent survey or adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P422",
+      "baseline_ordinal": 30,
+      "raw_pair": {
+        "source": "CP096C18-R09",
+        "other": "S99C39-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+        "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R09",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "access": "html_body",
+          "locator": "lines599–602",
+          "finding": "Reports assistance, condemnation and retaliation concerns; not representative attitudes or individual adjudication. No attack operational details retained.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-09",
+          "answer_id": "A38-03",
+          "answer_ids": [
+            "A38-03"
+          ],
+          "title": "Human Rights Watch 30 April 2025 dispatch",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "HTML lines581–584,599–606",
+          "access": "publisher_body_read",
+          "finding": "Reports retaliation concerns, local protests and survivor accounts of assistance. Neither this nor an attack establishes collective guilt or representative community attitudes. No individual investigation.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-01",
+            "S70-05"
+          ],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_dispatch_overlapping_passages",
+      "reason": "Earlier581–584,599–606 versus later599–602. Selected reported local assistance and rights concerns, not representative attitudes or collective guilt.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P423",
+      "baseline_ordinal": 31,
+      "raw_pair": {
+        "source": "CP096C18-R09",
+        "other": "CP096B17-R01",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+        "other_url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R09",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-09",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "access": "html_body",
+          "locator": "lines599–602",
+          "finding": "Reports assistance, condemnation and retaliation concerns; not representative attitudes or individual adjudication. No attack operational details retained.",
+          "canonical_exact_url_matches": [
+            "S38-01",
+            "S70-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B17-R01",
+          "answer_id": "A38-01",
+          "url": "https://www.hrw.org/news/2025/04/30/deadly-attack-tourists-jammu-and-kashmir",
+          "locator": "30 Apr 2025, HTML line 601",
+          "access": "secondary_body_recheck",
+          "finding": "HRW attributes local protests and assistance to linked reporting. Existing S99C18-01; not a representative survey.",
+          "primary_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B17_Survivor_Police_Noise_Acquisition.json",
+        "sha": "165faa123a291fb68cee56a2b5258a67b79e289a",
+        "kind": "acquisition"
+      },
+      "classification": "same_cross_acquisition_dispatch",
+      "reason": "B17 A38-01 line601 versus C18 A38-03 lines599–602; same HRW dispatch and linked reporting, no original primary evidence or independent increment.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P424",
+      "baseline_ordinal": 32,
+      "raw_pair": {
+        "source": "CP096C18-R10",
+        "other": "S99C39-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+        "other_url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C18-R10",
+          "answer_id": "A38-03",
+          "prior_id": "S99C39-10",
+          "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "search index Article11 heading; original unavailable",
+          "finding": "No full article body retrieved. Prior general principle retained.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C18_Immigration_Property_Responsibility_Methodology.json",
+        "sha": "287685effc024be672d3fb5216aeb9302c3aec52",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C39-10",
+          "answer_id": "A38-03",
+          "answer_ids": [
+            "A38-03"
+          ],
+          "title": "United Nations Universal Declaration of Human Rights",
+          "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+          "locator": "Indexed Article 11(1) text",
+          "access": "indexed_official_text",
+          "finding": "General presumption of innocence and fair trial principle; not a domestic judgment or case-specific evidence.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c38_normalized_url_candidates": [],
+          "prior_c1_c37_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c39_Evidence_Strengthening_Register.json",
+        "sha": "7b7e74d777aa10532679fae1339771219a20287b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_declaration",
+      "reason": "Same UN declaration URL, earlier indexed Article11(1) versus later indexed heading and failed body. General fair-trial principle, not domestic judgment or individual finding; alternate UN/OHCHR locators remain unverified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_scope_refinements": [
+    {
+      "id": "CP096C18-S01",
+      "issue": "2025 Act section16 burden of proof outside section15; distinguish statute-specific status proceeding from ordinary criminal guilt. Trigger, date, rules, exemptions, case-specific process and jurisprudence need separate validation.",
+      "status": "open"
+    }
+  ],
+  "checks": [
+    {
+      "name": "21 sequential IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "acquisition manifest and canonical/overlay pins",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolved",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs and exact queue types match",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no prior overlap",
+      "passed": true
+    },
+    {
+      "name": "cross-answer and cross-acquisition dispatch retained",
+      "passed": true
+    },
+    {
+      "name": "cumulative continuity and next subgroup",
+      "passed": true
+    },
+    {
+      "name": "default deny and 130 needs",
+      "passed": true
+    },
+    {
+      "name": "statutory chronology and scope refinement retained",
+      "passed": true
+    },
+    {
+      "name": "three alternate declaration/fair-trial locators remain outside queue",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh publisher bodies, PDF images, content hashes, empirical acquisition, independent evidence, merge or promotion.",
+    "CP096C18-S01 retained open: statutory status-specific burden rule outside s15, applicable dates, exceptions, trigger and jurisprudence need validation. 2026 compilation is not reconstruction of 2024 law. No original speech recording, individual nationality file or site-specific permit/title acquired.",
+    "Preserve related Tigra reporting and distinct service portal scope; HRW assistance and condemnation accounts remain attributed, not representative. No attack operational detail retained in new findings. R11–R13 alternate declaration/fair-trial locators unverified, outside pair queue.",
+    "Chronology/scope checks use recorded values, not fresh legal verification or production tests. All 130 needs and research/release gates retained."
+  ],
+  "next_batch": "CP-097C.6.3 — B6 pairs P425–P442 (18, CP-096C.19), then remaining P443–P516; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
