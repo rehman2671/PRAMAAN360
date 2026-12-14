@@ -1,0 +1,2105 @@
+{
+  "checkpoint": "CP-097C.5.8",
+  "date": "2026-12-15",
+  "base_commit": "2854bb061e3fdc02f6eb31328408846761483eee",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json": "2e93bb8443673f1c316c928100ba9cd313e79474",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+    "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+    "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+    "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json": "ed25eded2b29198f801bc6fb771fb190330d171b",
+    "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+    "docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.json": "1f200104cfefc20d08900eaadfe361254ddced5e",
+    "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+    "docs/PRAMAAN360_CP097C5_7_Locator_Semantic_Adjudication.json": "7377ab406aedbac26731524b12e014cf2ab6481f"
+  },
+  "summary": {
+    "reviewed": 30,
+    "relationship_classified": 30,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 42,
+    "exact": 27,
+    "broader_only": 3,
+    "counts": {
+      "same_factcheck_article": 2,
+      "same_factcheck_overlapping_passages": 1,
+      "same_order_fragment": 2,
+      "same_unreadable_order_fragment": 1,
+      "same_unreadable_registry_report": 1,
+      "same_partial_legal_report": 1,
+      "same_general_bail_judgment": 1,
+      "same_cross_answer_judgment": 1,
+      "same_cross_acquisition_judgment": 1,
+      "same_fir_report": 2,
+      "same_acquittal_report": 2,
+      "same_cross_answer_acquittal_report": 1,
+      "same_acquittal_report_overlapping_passages": 1,
+      "same_cross_acquisition_acquittal_report": 1,
+      "same_access_limited_multicase_report": 1,
+      "same_pti_attribution_article": 2,
+      "same_pti_overlapping_passages": 1,
+      "same_unreadable_lite_article": 3,
+      "same_mutable_certification_portal": 1,
+      "same_parliamentary_answer": 1,
+      "same_cross_answer_parliamentary_answer": 1,
+      "same_parliamentary_answer_fragment": 1,
+      "same_cross_acquisition_parliamentary_answer": 1
+    },
+    "cumulative_reviewed": 392,
+    "cumulative_relationship_classified": 391,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 124,
+    "b5_reviewed": 162,
+    "b5_remaining": 0,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P363",
+      "baseline_ordinal": 133,
+      "raw_pair": {
+        "source": "CP096C16-R01",
+        "other": "S22-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+        "other_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R01",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-01",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "access": "html_body",
+          "locator": "22 Sep 2020 lines 99–111",
+          "finding": "Coaching comparator and NGO attributed statements; mock interview not official interview. No audited funds or security finding.",
+          "work_lineage": "altnews_upsc_2020",
+          "canonical_exact_url_matches": [
+            "S22-03",
+            "S36-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S22-03",
+            "S36-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S22-03",
+          "title": "Alt News, UPSC show, September 2020",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "version": "2.2",
+          "path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+          "blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_note": "indexed fact-check; not independent replay"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck_article",
+      "reason": "Same Alt News fact-check, canonical indexed vs prior body lines99–111. Coaching comparator and NGO statements attributed, not independent replay, audited accounts or security findings.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P364",
+      "baseline_ordinal": 134,
+      "raw_pair": {
+        "source": "CP096C16-R01",
+        "other": "S36-16",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+        "other_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R01",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-01",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "access": "html_body",
+          "locator": "22 Sep 2020 lines 99–111",
+          "finding": "Coaching comparator and NGO attributed statements; mock interview not official interview. No audited funds or security finding.",
+          "work_lineage": "altnews_upsc_2020",
+          "canonical_exact_url_matches": [
+            "S22-03",
+            "S36-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S22-03",
+            "S36-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-16",
+          "title": "Alt News, UPSC show, Sep 2020",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "locator": "HTML coaching and mock interview sections; same work S22-03",
+          "access": "partial",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck_article",
+      "reason": "S36-16 explicitly same work as S22-03; coaching and mock interview passage, not official interview or funding adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P365",
+      "baseline_ordinal": 135,
+      "raw_pair": {
+        "source": "CP096C16-R01",
+        "other": "S99C37-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+        "other_url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R01",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-01",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "access": "html_body",
+          "locator": "22 Sep 2020 lines 99–111",
+          "finding": "Coaching comparator and NGO attributed statements; mock interview not official interview. No audited funds or security finding.",
+          "work_lineage": "altnews_upsc_2020",
+          "canonical_exact_url_matches": [
+            "S22-03",
+            "S36-16"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S22-03",
+            "S36-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-01",
+          "answer_id": "A36-11",
+          "answer_ids": [
+            "A36-11"
+          ],
+          "title": "Alt News, UPSC broadcast fact-check, 22 September 2020",
+          "url": "https://www.altnews.in/sudarshan-news-show-upsc-jihad-riddled-with-false-claims/",
+          "locator": "HTML lines45–50,101–103",
+          "access": "publisher_body_read",
+          "finding": "Reports coaching support and NGO's own court submission that candidates of different faiths were supported; comparator coaching institution mentioned. Attributed NGO statements not audited accounts or security findings.",
+          "canonical_exact_url_matches": [
+            "S22-03",
+            "S36-16"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S22-03",
+            "S36-16"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_factcheck_overlapping_passages",
+      "reason": "Earlier lines45–50,101–103 versus later 99–111. NGO court-submission claims and comparator retain attribution, not financial audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P366",
+      "baseline_ordinal": 136,
+      "raw_pair": {
+        "source": "CP096C16-R02",
+        "other": "S22-01",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+        "other_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R02",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-02",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "access": "direct_open_failed",
+          "locator": "base and fragment attempts failed",
+          "finding": "Prior order text not freshly acquired.",
+          "work_lineage": "sc_956_2020_09_15",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S22-01",
+            "S65-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S22-01",
+          "title": "Supreme Court, Firoz Iqbal Khan v Union of India, 15 Sep 2020",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf",
+          "version": "2.2",
+          "path": "docs/PRAMAAN360_v2.2_Answer_Supplement.json",
+          "blob_sha": "f445a3ab3d838474848938f78fed1d5b16a06baf",
+          "access_note": "pp3–9; images pp4,6,7 reviewed; interim order; copy hosted by CJP"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_order_fragment",
+      "reason": "CJP reproduction of 15 Sep 2020 interim order, fragment vs base. Canonical pp3–9 with some page images; later failed direct open. No fresh order text or final merits.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P367",
+      "baseline_ordinal": 137,
+      "raw_pair": {
+        "source": "CP096C16-R02",
+        "other": "S65-03",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+        "other_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R02",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-02",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "access": "direct_open_failed",
+          "locator": "base and fragment attempts failed",
+          "finding": "Prior order text not freshly acquired.",
+          "work_lineage": "sc_956_2020_09_15",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S22-01",
+            "S65-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S65-03",
+          "title": "Supreme Court, Sudarshan News order, 15 September 2020, CJP-hosted copy",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf",
+          "locator": "Printed pp7 and 9, indexes6 and8 images; submissions extracted from pp4–6",
+          "access": "court_order_reproduction_image_checked",
+          "version": "6.5",
+          "path": "docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.json",
+          "blob_sha": "e745b352380a20f55fd2e01fd6d8d13a132e5523"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_order_fragment",
+      "reason": "Same CJP-hosted reproduction; prior pp7/9 images and pp4–6 submissions retained; fragment is not proof of inspected page. Interim restraint distinct from final financial adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P368",
+      "baseline_ordinal": 138,
+      "raw_pair": {
+        "source": "CP096C16-R02",
+        "other": "S99C37-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+        "other_url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R02",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-02",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "access": "direct_open_failed",
+          "locator": "base and fragment attempts failed",
+          "finding": "Prior order text not freshly acquired.",
+          "work_lineage": "sc_956_2020_09_15",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S22-01",
+            "S65-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-02",
+          "answer_id": "A36-11",
+          "answer_ids": [
+            "A36-11"
+          ],
+          "title": "Supreme Court, Firoz Iqbal Khan WP(C)956/2020, 15 September 2020 order reproduction",
+          "url": "https://cjp.org.in/wp-content/uploads/2020/09/sudarshan-news-SC_Order_15-Sep-2020.pdf#page=2",
+          "locator": "Printed pp6–9; extracted lines98–118; screenshots indices6,8 failed",
+          "access": "reproduced_pdf_text_image_failed",
+          "finding": "Channel counsel submitted national security and foreign funding arguments; court expressed prima facie concern about vilification and erroneous claims regarding religion-specific age limits and attempts, and imposed interim restraint. No final NGO funding adjudication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S22-01",
+            "S65-03"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [
+            "S99C37-03"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_order_fragment",
+      "reason": "Exact fragment; earlier extracted pp6–9 with failed screenshots; later failed direct open. Counsel allegations versus prima facie judicial concern and interim restraint.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P369",
+      "baseline_ordinal": 139,
+      "raw_pair": {
+        "source": "CP096C16-R03",
+        "other": "S99C37-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+        "other_url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R03",
+          "answer_id": "A36-11",
+          "prior_id": "S99C37-03",
+          "url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+          "access": "direct_open_failed",
+          "locator": "base and fragment attempts failed",
+          "finding": "Prior registry reproduction not freshly acquired.",
+          "work_lineage": "sc_956_2020_09_15",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-03",
+          "answer_id": "A36-11",
+          "answer_ids": [
+            "A36-11"
+          ],
+          "title": "SCI revised office report for 17 September 2020, WP(C)956/2020",
+          "url": "https://api.sci.gov.in/officereport/2020/18235/18235_2020_2020-09-17.pdf#page=1",
+          "locator": "Lines26–37,44–49; screenshot index0 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Official registry reproduction of interim order of 15 September; confirms restraint pending further orders, distinct from initial 28 August decision. Same order lineage as CJP reproduction.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [
+            "S99C37-02"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_registry_report",
+      "reason": "Same SCI revised office report for 17 Sep, earlier extracted order reproduction with failed screenshot; later failed open. Same underlying 15 Sep order lineage, distinct document; not independent merits finding.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P370",
+      "baseline_ordinal": 140,
+      "raw_pair": {
+        "source": "CP096C16-R04",
+        "other": "S36-17",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/top-stories/breaking-you-cannot-target-one-community-and-brand-them-in-a-particular-manner-sc-restrains-sudarshan-tv-from-telecasting-upsc-jihad-show-162971",
+        "other_url": "https://www.livelaw.in/top-stories/breaking-you-cannot-target-one-community-and-brand-them-in-a-particular-manner-sc-restrains-sudarshan-tv-from-telecasting-upsc-jihad-show-162971"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R04",
+          "answer_id": "A36-11",
+          "prior_id": "S36-17",
+          "url": "https://www.livelaw.in/top-stories/breaking-you-cannot-target-one-community-and-brand-them-in-a-particular-manner-sc-restrains-sudarshan-tv-from-telecasting-upsc-jihad-show-162971",
+          "access": "partial_html",
+          "locator": "15 Sep 2020 lines200–225",
+          "finding": "Paywalled body; accessible lead reports interim restraint and prima facie observation, not final merits or financial adjudication.",
+          "work_lineage": "sc_956_2020_09_15",
+          "canonical_exact_url_matches": [
+            "S36-17"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-17"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-17",
+          "title": "LiveLaw, Supreme Court interim restraint, 15 Sep 2020",
+          "url": "https://www.livelaw.in/top-stories/breaking-you-cannot-target-one-community-and-brand-them-in-a-particular-manner-sc-restrains-sudarshan-tv-from-telecasting-upsc-jihad-show-162971",
+          "locator": "HTML report of interim order and channel counsel response; original order not inspected",
+          "access": "reviewed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_partial_legal_report",
+      "reason": "Same LiveLaw article; later accessible lead and paywall versus prior body; interim restraint and counsel submissions, not final funding adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P371",
+      "baseline_ordinal": 141,
+      "raw_pair": {
+        "source": "CP096C16-R08",
+        "other": "S65-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R08",
+          "answer_id": "A36-15",
+          "prior_id": "S65-02",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed p10 paras12–14, lines288–323; index9 successful",
+          "finding": "Presumption of innocence and prosecution burden in bail judgment; general principle, not Haridwar decision.",
+          "work_lineage": "sc_antil_2022",
+          "canonical_exact_url_matches": [
+            "S65-02"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S65-02"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S65-02",
+          "title": "Supreme Court, Satender Kumar Antil v CBI, 11 July 2022",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "locator": "Printed p10, index9 image, paras 12–14; para 67 extracted",
+          "access": "official_pdf_image_checked",
+          "version": "6.5",
+          "path": "docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.json",
+          "blob_sha": "e745b352380a20f55fd2e01fd6d8d13a132e5523"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_general_bail_judgment",
+      "reason": "Same 11 Jul 2022 Antil judgment and p10 paras12–14; canonical additional para67 preserved. General bail principle not Haridwar trial decision.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P372",
+      "baseline_ordinal": 142,
+      "raw_pair": {
+        "source": "CP096C16-R08",
+        "other": "S99C31-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R08",
+          "answer_id": "A36-15",
+          "prior_id": "S65-02",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed p10 paras12–14, lines288–323; index9 successful",
+          "finding": "Presumption of innocence and prosecution burden in bail judgment; general principle, not Haridwar decision.",
+          "work_lineage": "sc_antil_2022",
+          "canonical_exact_url_matches": [
+            "S65-02"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S65-02"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-11",
+          "answer_id": "A29-15",
+          "answer_ids": [
+            "A29-15"
+          ],
+          "title": "Supreme Court Satender Kumar Antil",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "locator": "printed p10 paragraphs12–14; index9 visually checked",
+          "access": "official_image_and_text",
+          "finding": "Presumption of innocence and prosecution burden in bail context; not specific quash order or trial disposition.",
+          "canonical_exact_url_matches": [
+            "S65-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S65-02"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_cross_answer_judgment",
+      "reason": "A29-15 prior p10 image and A36-15 p10 image recorded; presumption of innocence and burden in bail context, not case-specific quash or trial disposition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P373",
+      "baseline_ordinal": 143,
+      "raw_pair": {
+        "source": "CP096C16-R08",
+        "other": "CP096C10-R09",
+        "scope": "within_batch",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R08",
+          "answer_id": "A36-15",
+          "prior_id": "S65-02",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "printed p10 paras12–14, lines288–323; index9 successful",
+          "finding": "Presumption of innocence and prosecution burden in bail judgment; general principle, not Haridwar decision.",
+          "work_lineage": "sc_antil_2022",
+          "canonical_exact_url_matches": [
+            "S65-02"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S65-02"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C10-R09",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-11",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "official_pdf_text_and_image",
+          "locator": "printed p10 index9 screenshot success; lines288–323,386–391",
+          "finding": "Supreme Court presumption of innocence and prosecution burden in bail context; not case-specific quash order.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "classification": "same_cross_acquisition_judgment",
+      "reason": "C10 A29-15 and C16 A36-15 reuse judgment and overlapping lines288–323; C10 additional lines386–391. No independent court decision or new incident.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P374",
+      "baseline_ordinal": 144,
+      "raw_pair": {
+        "source": "CP096C16-R09",
+        "other": "S36-21",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+        "other_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R09",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-04",
+          "url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+          "access": "html_body",
+          "locator": "3 Jan2022 lines69–75,98–107",
+          "finding": "Second FIR on2 Jan under IPC153A/298; first FIR distinct, added295A; police report SIT. No original FIR.",
+          "work_lineage": "ie_haridwar_fir_2022",
+          "canonical_exact_url_matches": [
+            "S36-21"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-21"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-21",
+          "title": "Indian Express, second FIR and SIT, Jan 2022",
+          "url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+          "locator": "Indexed dated investigation report",
+          "access": "indexed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_fir_report",
+      "reason": "Same Jan3 2022 article; prior indexed investigation vs later body. Second FIR Jan2 under 153A/298 distinct from first FIR and added 295A; no original FIR.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P375",
+      "baseline_ordinal": 145,
+      "raw_pair": {
+        "source": "CP096C16-R09",
+        "other": "S99C37-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+        "other_url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R09",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-04",
+          "url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+          "access": "html_body",
+          "locator": "3 Jan2022 lines69–75,98–107",
+          "finding": "Second FIR on2 Jan under IPC153A/298; first FIR distinct, added295A; police report SIT. No original FIR.",
+          "work_lineage": "ie_haridwar_fir_2022",
+          "canonical_exact_url_matches": [
+            "S36-21"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-21"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-04",
+          "answer_id": "A36-15",
+          "answer_ids": [
+            "A36-15"
+          ],
+          "title": "Indian Express, second Haridwar FIR, 3 January 2022",
+          "url": "https://indianexpress.com/article/india/haridwar-hate-speech-fir-yati-narsinghanand-7703337/",
+          "locator": "HTML lines69–75,98–107",
+          "access": "secondary_body_read",
+          "finding": "Reports second FIR registered 2 January 2022 under IPC153A and298, first FIR and added section295A distinct; SIT formed per police. Allegations and investigation only.",
+          "canonical_exact_url_matches": [
+            "S36-21"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-21"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_fir_report",
+      "reason": "Same lines69–75,98–107. Police-reported SIT and allegations, not adjudicated findings; FIR identity preserved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P376",
+      "baseline_ordinal": 146,
+      "raw_pair": {
+        "source": "CP096C16-R10",
+        "other": "S36-22",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R10",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "access": "html_body",
+          "locator": "21 Apr2025 lines97–106",
+          "finding": "Reports16 Apr acquittal associated with second FIR; May2022 charges; original electronic source unavailable and eyewitnesses not examined per reported order. No original order or appeal status.",
+          "work_lineage": "haridwar_2025_acquittal",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-22",
+          "title": "Indian Express, 21 Apr 2025, Haridwar acquittal",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML account of 16 Apr order, IPC 153A/298, electronic provenance and missing eyewitnesses; original order and appeal pending",
+          "access": "reviewed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_acquittal_report",
+      "reason": "Same Apr21 2025 report of Apr16 order; reported missing original electronic source and eyewitnesses. No authenticated trial order or appeal status.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P377",
+      "baseline_ordinal": 147,
+      "raw_pair": {
+        "source": "CP096C16-R10",
+        "other": "S71-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R10",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "access": "html_body",
+          "locator": "21 Apr2025 lines97–106",
+          "finding": "Reports16 Apr acquittal associated with second FIR; May2022 charges; original electronic source unavailable and eyewitnesses not examined per reported order. No original order or appeal status.",
+          "work_lineage": "haridwar_2025_acquittal",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-03",
+          "prior_source_id": "S36-22",
+          "title": "Indian Express, 21 Apr 2025, Haridwar acquittal",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "21 April 2025, paragraphs reporting 16 April trial order",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_acquittal_report",
+      "reason": "S71-03 explicitly refers to S36-22; same reported order, case-specific outcome, no independent judgment acquisition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P378",
+      "baseline_ordinal": 148,
+      "raw_pair": {
+        "source": "CP096C16-R10",
+        "other": "S99C15-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R10",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "access": "html_body",
+          "locator": "21 Apr2025 lines97–106",
+          "finding": "Reports16 Apr acquittal associated with second FIR; May2022 charges; original electronic source unavailable and eyewitnesses not examined per reported order. No original order or appeal status.",
+          "work_lineage": "haridwar_2025_acquittal",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C15-01",
+          "answer_id": "A36-16",
+          "title": "Indian Express 21 April 2025",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML 97–106",
+          "access": "body_recheck",
+          "finding": "Quotes April16 CJM order about untraced original recording, possible tampering (not a finding of actual tampering), absence of eyewitness testimony; reports January2 FIR and May2022 charges. Case-specific.",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c15_Evidence_Strengthening_Register.json",
+        "sha": "7adf0d246eb50b23b16f25f7fe8a978e3564367a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_cross_answer_acquittal_report",
+      "reason": "A36-16 prior lines97–106 versus A36-15 same lines. Possible tampering is not finding of actual tampering; preserve case identity and no appeal inference.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P379",
+      "baseline_ordinal": 149,
+      "raw_pair": {
+        "source": "CP096C16-R10",
+        "other": "S99C37-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R10",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "access": "html_body",
+          "locator": "21 Apr2025 lines97–106",
+          "finding": "Reports16 Apr acquittal associated with second FIR; May2022 charges; original electronic source unavailable and eyewitnesses not examined per reported order. No original order or appeal status.",
+          "work_lineage": "haridwar_2025_acquittal",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-05",
+          "answer_id": "A36-15",
+          "answer_ids": [
+            "A36-15"
+          ],
+          "title": "Indian Express, Haridwar acquittal, 21 April 2025",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "HTML lines69–77,97–106",
+          "access": "secondary_body_read",
+          "finding": "Reports acquittal of Jitendra Tyagi on 16 April 2025 in case associated with 2 January 2022 FIR, charges framed May2022. Court reportedly noted original electronic source unavailable, no event eyewitness examined and statutory element issues. Not original order or full docket; do not generalize outcome.",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [
+            "S99C37-06"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_acquittal_report_overlapping_passages",
+      "reason": "Earlier lines69–77,97–106 vs later 97–106; reported second FIR, charges and procedural limitations, not outcome of all proceedings.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P380",
+      "baseline_ordinal": 150,
+      "raw_pair": {
+        "source": "CP096C16-R10",
+        "other": "CP096B14-R02",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+        "other_url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R10",
+          "answer_id": "A36-15",
+          "prior_id": "S99C37-05",
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "access": "html_body",
+          "locator": "21 Apr2025 lines97–106",
+          "finding": "Reports16 Apr acquittal associated with second FIR; May2022 charges; original electronic source unavailable and eyewitnesses not examined per reported order. No original order or appeal status.",
+          "work_lineage": "haridwar_2025_acquittal",
+          "canonical_exact_url_matches": [
+            "S36-22",
+            "S71-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-22",
+            "S71-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B14-R02",
+          "answer_ids": [
+            "A36-16"
+          ],
+          "url": "https://indianexpress.com/article/india/2021-hate-speech-case-uttarakhand-court-acquits-jitendra-tyagi-9955674/",
+          "locator": "21 Apr 2025 indexed excerpt; S99C15-01",
+          "access": "indexed_recheck",
+          "finding": "Existing report of April16 order. No new trial order, exact linked FIR or appeal docket retrieved; prior body review preserved.",
+          "primary_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.json",
+        "sha": "1f200104cfefc20d08900eaadfe361254ddced5e",
+        "kind": "acquisition"
+      },
+      "classification": "same_cross_acquisition_acquittal_report",
+      "reason": "B14 A36-16 indexed recheck versus C16 A36-15 body. Earlier exact linked FIR was not acquired; later link reported, not authenticated docket.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P381",
+      "baseline_ordinal": 151,
+      "raw_pair": {
+        "source": "CP096C16-R11",
+        "other": "CP096B14-R03",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/amp/top-stories/supreme-court-refuses-to-stay-criminal-proceedings-against-jitendra-tyagi-agrees-to-consider-plea-to-club-hate-speech-cases-287857",
+        "other_url": "https://www.livelaw.in/amp/top-stories/supreme-court-refuses-to-stay-criminal-proceedings-against-jitendra-tyagi-agrees-to-consider-plea-to-club-hate-speech-cases-287857"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R11",
+          "answer_id": "A36-15",
+          "prior_id": null,
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-refuses-to-stay-criminal-proceedings-against-jitendra-tyagi-agrees-to-consider-plea-to-club-hate-speech-cases-287857",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "indexed report separate proceedings",
+          "finding": "Lead on multiple cases, no fresh body or original docket. Do not transfer acquittal to other cases.",
+          "work_lineage": "haridwar_clubbing_lead",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B14-R03",
+          "answer_ids": [
+            "A36-16"
+          ],
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-refuses-to-stay-criminal-proceedings-against-jitendra-tyagi-agrees-to-consider-plea-to-club-hate-speech-cases-287857",
+          "locator": "28 Mar 2025 indexed excerpt, alternate AMP of S99C15-05",
+          "access": "indexed_direct_open_failed",
+          "finding": "Pre-acquittal multi-case proceedings, not proof of appeal from subsequent acquittal.",
+          "primary_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B14_Judicial_Election_Record_Acquisition.json",
+        "sha": "1f200104cfefc20d08900eaadfe361254ddced5e",
+        "kind": "acquisition"
+      },
+      "classification": "same_access_limited_multicase_report",
+      "reason": "B14 indexed AMP lead dated Mar28 2025 precedes Apr16 acquittal; C16 indexed failure. Not proof of appeal from later order or disposition of other cases.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P382",
+      "baseline_ordinal": 152,
+      "raw_pair": {
+        "source": "CP096C16-R12",
+        "other": "S36-25",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+        "other_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R12",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-07",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "access": "html_body",
+          "locator": "29 Mar2022 lines76–105",
+          "finding": "Political allegation and boycott context; no financial transaction or unlawful end use.",
+          "work_lineage": "pti_halal_2022",
+          "canonical_exact_url_matches": [
+            "S36-25",
+            "S71-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-25",
+            "S71-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-25",
+          "title": "Indian Express/PTI, halal and economic allegation, 29 Mar 2022",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "locator": "Indexed attributed statement; allegation not proof",
+          "access": "indexed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_pti_attribution_article",
+      "reason": "Same Mar29 2022 Indian Express/PTI story; indexed vs body. Political claim and boycott context not transaction or unlawful end-use evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P383",
+      "baseline_ordinal": 153,
+      "raw_pair": {
+        "source": "CP096C16-R12",
+        "other": "S71-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+        "other_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R12",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-07",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "access": "html_body",
+          "locator": "29 Mar2022 lines76–105",
+          "finding": "Political allegation and boycott context; no financial transaction or unlawful end use.",
+          "work_lineage": "pti_halal_2022",
+          "canonical_exact_url_matches": [
+            "S36-25",
+            "S71-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-25",
+            "S71-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-04",
+          "prior_source_id": "S36-25",
+          "title": "Indian Express/PTI, halal and economic allegation, 29 Mar 2022",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "locator": "29 March 2022, attributed political statement and response",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_pti_attribution_article",
+      "reason": "S71-04 explicitly refers to S36-25; same attributed statement and response, no extra independent financial proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P384",
+      "baseline_ordinal": 154,
+      "raw_pair": {
+        "source": "CP096C16-R12",
+        "other": "S99C37-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+        "other_url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R12",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-07",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "access": "html_body",
+          "locator": "29 Mar2022 lines76–105",
+          "finding": "Political allegation and boycott context; no financial transaction or unlawful end use.",
+          "work_lineage": "pti_halal_2022",
+          "canonical_exact_url_matches": [
+            "S36-25",
+            "S71-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-25",
+            "S71-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-07",
+          "answer_id": "A36-19",
+          "answer_ids": [
+            "A36-19"
+          ],
+          "title": "Indian Express/PTI, political allegation about halal, 29 March 2022",
+          "url": "https://indianexpress.com/article/india/halal-food-economic-jehad-bjp-gen-secy-ct-ravi-7843169/",
+          "locator": "HTML lines76–98",
+          "access": "secondary_body_read",
+          "finding": "Attributed political allegation and boycott context, not evidence of transaction, recipient or unlawful end use.",
+          "canonical_exact_url_matches": [
+            "S36-25",
+            "S71-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-25",
+            "S71-04"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_pti_overlapping_passages",
+      "reason": "Earlier lines76–98 vs later 76–105; political attribution separate from substantiated transaction, recipient and end use.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P385",
+      "baseline_ordinal": 155,
+      "raw_pair": {
+        "source": "CP096C16-R13",
+        "other": "S36-26",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+        "other_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R13",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-08",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "access": "direct_open_failed",
+          "locator": "prior lite locator",
+          "finding": "No fresh text.",
+          "work_lineage": "ie_karnataka_boycott_2022",
+          "canonical_exact_url_matches": [
+            "S36-26",
+            "S71-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-26",
+            "S71-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S36-26",
+          "title": "Indian Express, Karnataka boycott and arrests, 1 Apr 2022",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "locator": "Indexed local police account; arrests not conviction or statewide business impact",
+          "access": "indexed",
+          "version": "3.6",
+          "path": "docs/PRAMAAN360_v3.6_Answer_Supplement.json",
+          "blob_sha": "9152c762e668910ad6d6f62caab81a14d6b6b152"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_lite_article",
+      "reason": "Same lite locator; canonical indexed police account, later direct failure. Arrests not conviction or statewide business impact; full R14 alternate not a queued pair.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P386",
+      "baseline_ordinal": 156,
+      "raw_pair": {
+        "source": "CP096C16-R13",
+        "other": "S71-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+        "other_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R13",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-08",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "access": "direct_open_failed",
+          "locator": "prior lite locator",
+          "finding": "No fresh text.",
+          "work_lineage": "ie_karnataka_boycott_2022",
+          "canonical_exact_url_matches": [
+            "S36-26",
+            "S71-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-26",
+            "S71-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-05",
+          "prior_source_id": "S36-26",
+          "title": "Indian Express, Karnataka boycott and arrests, 1 Apr 2022",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "locator": "1 April 2022, police account of alleged assaults and arrests",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_lite_article",
+      "reason": "S71-05 prior body and link to S36-26; later lite access failed. Preserve prior police attribution; not fresh same-URL body.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P387",
+      "baseline_ordinal": 157,
+      "raw_pair": {
+        "source": "CP096C16-R13",
+        "other": "S99C37-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+        "other_url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R13",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-08",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "access": "direct_open_failed",
+          "locator": "prior lite locator",
+          "finding": "No fresh text.",
+          "work_lineage": "ie_karnataka_boycott_2022",
+          "canonical_exact_url_matches": [
+            "S36-26",
+            "S71-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S36-26",
+            "S71-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-08",
+          "answer_id": "A36-19",
+          "answer_ids": [
+            "A36-19"
+          ],
+          "title": "Indian Express, Karnataka boycott prior locator",
+          "url": "https://indianexpress.com/article/cities/bangalore/hijab-temple-bans-halal-boycott-campaign-karnataka-7847914/lite/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior S71-05 police account retained; not newly verified.",
+          "canonical_exact_url_matches": [
+            "S36-26",
+            "S71-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S36-26",
+            "S71-05"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_lite_article",
+      "reason": "Earlier and later lite direct failures; full article R14 recorded as same-work candidate only, no binary equivalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P388",
+      "baseline_ordinal": 158,
+      "raw_pair": {
+        "source": "CP096C16-R15",
+        "other": "S99C37-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://i-cas-halal.qcin.org/",
+        "other_url": "https://i-cas-halal.qcin.org/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R15",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-09",
+          "url": "https://i-cas-halal.qcin.org/",
+          "access": "html_body",
+          "locator": "lines10–22",
+          "finding": "Export-specific certification portal, NABCB accreditation and APEDA-registered exporter facility and consignment workflow. No audit of transaction end use.",
+          "work_lineage": "qci_icas_export",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-09",
+          "answer_id": "A36-19",
+          "answer_ids": [
+            "A36-19"
+          ],
+          "title": "QCI official i-CAS halal portal",
+          "url": "https://i-cas-halal.qcin.org/",
+          "locator": "HTML lines11–18",
+          "access": "official_body_read",
+          "finding": "Export scheme for meat/meat products, NABCB accredited certification bodies, APEDA registered facility/consignment certification workflow. Not a financial audit of all certifiers or domestic products.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_certification_portal",
+      "reason": "Same QCI portal; earlier lines11–18 vs later 10–22. Export workflow and accreditation; dated snapshots/content identity unresolved. No domestic blanket rule or transaction audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P389",
+      "baseline_ordinal": 159,
+      "raw_pair": {
+        "source": "CP096C16-R16",
+        "other": "S26-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R16",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-10",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p2 lines28–43; index1 failed",
+          "finding": "17 Dec2024 parliamentary answer describes conformity certification mandatory for specified meat products and destinations in addition to destination rules. Dated and not exhaustive current scope.",
+          "work_lineage": "ls_sq308_2024",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S26-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-07",
+          "title": "Lok Sabha starred question 308, 17 December 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "statement parts a–b and e; extracted text reviewed; screenshot failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_parliamentary_answer",
+      "reason": "Same 17 Dec2024 starred Q308 base; earlier parts a–b/e extracted text with failed screenshot, later p2 lines28–43 failed image. Dated specified products/destinations, not exhaustive current rule.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P390",
+      "baseline_ordinal": 160,
+      "raw_pair": {
+        "source": "CP096C16-R16",
+        "other": "S99C28-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R16",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-10",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p2 lines28–43; index1 failed",
+          "finding": "17 Dec2024 parliamentary answer describes conformity certification mandatory for specified meat products and destinations in addition to destination rules. Dated and not exhaustive current scope.",
+          "work_lineage": "ls_sq308_2024",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S26-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C28-05",
+          "answer_id": "A26-11",
+          "title": "Commerce Ministry Lok Sabha starred Q308, 17 Dec 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "locator": "Printed p2, PDF index1, lines28–43; screenshot failed",
+          "access": "official_text_recheck",
+          "finding": "i-CAS Halal conformity to standards and Islamic requirements for specified meat exports to specified importing countries. Trade conformity scope, not transaction audit.",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-07"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-07"
+          ],
+          "related_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c28_Evidence_Strengthening_Register.json",
+        "sha": "ed25eded2b29198f801bc6fb771fb190330d171b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_cross_answer_parliamentary_answer",
+      "reason": "A26-11 and A36-19 p2 lines28–43 and failed index1 image; same trade conformity answer, not independent transaction audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P391",
+      "baseline_ordinal": 161,
+      "raw_pair": {
+        "source": "CP096C16-R16",
+        "other": "S99C37-10",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R16",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-10",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p2 lines28–43; index1 failed",
+          "finding": "17 Dec2024 parliamentary answer describes conformity certification mandatory for specified meat products and destinations in addition to destination rules. Dated and not exhaustive current scope.",
+          "work_lineage": "ls_sq308_2024",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S26-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C37-10",
+          "answer_id": "A36-19",
+          "answer_ids": [
+            "A36-19"
+          ],
+          "title": "Ministry of Commerce, Lok Sabha starred question 308, 17 December 2024",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf#page=2",
+          "locator": "Extracted lines61–70,95–98; screenshot index1 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Defines certificate of conformity and export-specific mandatory scheme for specified products/destinations plus importing-country requirements. Dated scope; not present exhaustive export-country list, domestic certification rule or proof of financial end use.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S26-07"
+          ],
+          "prior_c36_normalized_url_candidates": [],
+          "prior_c1_c35_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c37_Evidence_Strengthening_Register.json",
+        "sha": "5a948d7c065531ed14fce325a363eaf2992c7b5a",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_parliamentary_answer_fragment",
+      "reason": "Base versus p2 fragment; earlier lines61–70,95–98 vs later 28–43; failed screenshots retained, no binary or exact passage equivalence asserted.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P392",
+      "baseline_ordinal": 162,
+      "raw_pair": {
+        "source": "CP096C16-R16",
+        "other": "CP096C7-R05",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+        "other_url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C16-R16",
+          "answer_id": "A36-19",
+          "prior_id": "S99C37-10",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p2 lines28–43; index1 failed",
+          "finding": "17 Dec2024 parliamentary answer describes conformity certification mandatory for specified meat products and destinations in addition to destination rules. Dated and not exhaustive current scope.",
+          "work_lineage": "ls_sq308_2024",
+          "canonical_exact_url_matches": [
+            "S26-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S26-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C16_Coaching_Procedure_Financial_Methodology.json",
+        "sha": "2e93bb8443673f1c316c928100ba9cd313e79474",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C7-R05",
+          "answer_id": "A26-11",
+          "prior_id": "S99C28-05",
+          "url": "https://commerce.gov.in/wp-content/uploads/2024/12/LS-SQ-No.-308-dt-17.12.2024.pdf",
+          "access": "official_pdf_text",
+          "locator": "printed p2, lines28–43; screenshot index1 failed",
+          "finding": "Q308 17 Dec 2024 defines conformity and specified meat exports; not a transaction audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C7_Migration_Certification_AI_Monitoring_Methodology.json",
+        "sha": "dc1422423abcc2f3e11e736e77adf89ce22ebbb4",
+        "kind": "acquisition"
+      },
+      "classification": "same_cross_acquisition_parliamentary_answer",
+      "reason": "C7 A26-11 vs C16 A36-19 p2 lines28–43, both image failure. Same dated Q308 scope, no independent financial evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "30 sequential IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "four acquisition manifest pins and canonical/overlay pins",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs and queue types match",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no earlier queue overlap",
+      "passed": true
+    },
+    {
+      "name": "four cross-acquisition pairs retained",
+      "passed": true
+    },
+    {
+      "name": "continuity, B5 closure and next group",
+      "passed": true
+    },
+    {
+      "name": "default deny and 130 needs",
+      "passed": true
+    },
+    {
+      "name": "recorded procedural dates strictly ordered",
+      "passed": true
+    },
+    {
+      "name": "unknown substantive outcomes retained",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external source bodies, PDF images or content hashes; no empirical acquisition, independent credit, merge, canonical promotion or publication.",
+    "C16 R05/R06/R07 and R14 are not queued endpoints here; retain alternate docket lead, distinct 23 Sep and 5 Oct procedural orders and full-versus-lite work candidate without claiming binary identity. R15 mutable portal snapshot equivalence unknown.",
+    "Original 15 Sep order not freshly acquired, audited NGO accounts and financial records missing; original Haridwar FIR, trial order and appeal docket missing. Certification scope dated, not exhaustive current export rules. Prior 6A and other discrepancies and historical test reconciliation remain open.",
+    "Chronological and null/scope checks use recorded values, not external verification or production tests. All 130 needs and original research/release gates retained."
+  ],
+  "next_batch": "CP-097C.6.1 — begin B6, pairs P393–P403 (11, CP-096C.17), then remaining B6 P404–P516; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
