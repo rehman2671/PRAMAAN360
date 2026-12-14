@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-097C.5.2 locator semantic adjudication (partial B5) — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C5_2_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C5_2_Locator_Semantic_Adjudication.json): 18 B5 pairs P245–P262 (CP-096C.10), 27 unique endpoints, 18 exact matches; 18 bounded classifications, 9/9 executed checks (eight structural, one arithmetic). Preserve overlapping target categories, IHL Himachal 29/28 and EFI vandalism 25/24 discrepancies, cross-batch P249 same report, publisher-reported corroboration, shared denial lineage candidate, inaccessible order mirror and procedural versus merits distinctions. No fresh source body, content hash, independent credit, merge or promotion. 262/516 reviewed (261 classified, one fully deferred), 254 unreviewed; B5 32/162, 130 remaining. CP-097C.5.3 — adjudicate B5 pairs P263–P275 (13, CP-096C.11); retain discrepancy and historical test reconciliation gaps. All 130 needs and gates retained.
+
+
 ## CP-097C.5.1 locator semantic adjudication (partial B5) — 15 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097C5_1_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C5_1_Locator_Semantic_Adjudication.json): 14 B5 pairs P231–P244 (CP-096C.9), 21 unique endpoints, nine exact and five broader fragment matches; 14 bounded classifications, 8/8 structural checks passed. Preserve NSS table access failure, expenditure versus poverty headcount, HCES indexed passage and price/imputation distinctions, distinct statutory sections, unavailable India Code/NCRB bodies and Rabat guidance limits. No fresh source body, content hash, independent credit, merge or promotion. 244/516 reviewed (243 classified, one fully deferred), 272 unreviewed; B5 14/162, 148 remaining. CP-097C.5.2 — adjudicate B5 pairs P245–P262 (18, CP-096C.10); retain discrepancy and historical test reconciliation gaps. All 130 needs and gates retained.

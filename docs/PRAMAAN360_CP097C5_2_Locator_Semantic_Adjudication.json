@@ -1,0 +1,1205 @@
+{
+  "checkpoint": "CP-097C.5.2",
+  "date": "2026-12-15",
+  "base_commit": "9f051eb8fc53cb2fd151da39174f9fa7b5d04945",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C5_1_Locator_Semantic_Adjudication.json",
+      "sha": "6ba52e69279c1e0ded3b184557681d4d0374f8b6"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+      "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+      "sha": "228ab4625186a0053392cf94feced34d76d30d73"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+      "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+      "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 18,
+    "relationship_classified": 18,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 27,
+    "exact": 18,
+    "broader_only": 0,
+    "counts": {
+      "same_annual_monitoring_report": 4,
+      "same_cross_batch_annual_monitoring_report": 1,
+      "same_publisher_release": 3,
+      "same_annual_report_unresolved_table_narrative": 1,
+      "same_unreadable_factcheck_locator": 2,
+      "same_factcheck_article": 1,
+      "same_secondary_case_report": 3,
+      "same_unreadable_order_mirror": 1,
+      "same_official_judgment": 2
+    },
+    "cumulative_reviewed": 262,
+    "cumulative_relationship_classified": 261,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 254,
+    "b5_reviewed": 32,
+    "b5_remaining": 130,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P245",
+      "baseline_ordinal": 15,
+      "raw_pair": {
+        "source": "CP096C10-R01",
+        "other": "S26-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R01",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-01",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "index12 lines365–386; screenshot failed",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Not an all-religion census.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S26-01",
+          "title": "India Hate Lab, Hate Speech Events in India 2025, January 2026",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "version": "2.6",
+          "path": "docs/PRAMAAN360_v2.6_Answer_Supplement.json",
+          "blob_sha": "0a5eb420c8dabac441c67150e0fa05a70be21ea8",
+          "access_note": "printed pp7,14–16 images reviewed; pp8–9 limitations and pp11–13 state data text; figure 9 thematic counts; underlying individual events not audited"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same IHL 2025 report; canonical image and thematic table scope differs from current extracted target totals and failed image. No roster audit or all-religion census.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P246",
+      "baseline_ordinal": 16,
+      "raw_pair": {
+        "source": "CP096C10-R01",
+        "other": "S67-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R01",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-01",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "index12 lines365–386; screenshot failed",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Not an all-religion census.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-01",
+          "title": "IHL Hate Speech Events in India, Report 2025",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "Printed pp4,7,9,10,11,33; PDF indexes 6,9,11,12,13,35 visual checks",
+          "access": "publisher_pdf_images_checked",
+          "prior_source_ids": [
+            "S26-01",
+            "S38-02",
+            "S29-06"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same IHL edition and overlapping printed p10/index12; prior image review retained, current screenshot failed; overlapping religious-target categories not independent observations.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P247",
+      "baseline_ordinal": 17,
+      "raw_pair": {
+        "source": "CP096C10-R01",
+        "other": "S99C27-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R01",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-01",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "index12 lines365–386; screenshot failed",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Not an all-religion census.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C27-05",
+          "answer_id": "A26-03",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "title": "IHL 2025 report, Jan 2026",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "Printed pp4,7,9,10,15–16 (PDF indexes6,9,11,12,17–18); lines128–148,247–256,336–362,365–386,554–589; screenshots indexes9,11 failed",
+          "access": "publisher_text_recheck",
+          "finding": "1318 recorded in-person events; 1156 Muslim-only, 29 Christian-only,133 both; 1164 in BJP/coalition-governed or BJP-administered jurisdictions and 154 opposition-governed states. Monitoring selected actors/media/networks, incomplete detection acknowledged. Publisher political interpretations attributed, not independent causal estimates.",
+          "canonical_exact_url_matches": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_base_document_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "related_canonical_source_ids": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c27_Evidence_Strengthening_Register.json",
+        "sha": "228ab4625186a0053392cf94feced34d76d30d73",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same report; exclusive counts 1156 and 29 plus 133 both reconcile to 1318; inclusive 1289 and 162 overlap by 133. Publisher monitoring limitations and attributed interpretation preserved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P248",
+      "baseline_ordinal": 18,
+      "raw_pair": {
+        "source": "CP096C10-R01",
+        "other": "S99C31-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R01",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-01",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "index12 lines365–386; screenshot failed",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Not an all-religion census.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-01",
+          "answer_id": "A29-09",
+          "answer_ids": [
+            "A29-09"
+          ],
+          "title": "IHL 2025 report",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "locator": "printed pp4,7,10; extracted lines128–129,225–250,365–386; screenshots indices9,12 failed",
+          "access": "publisher_text_only",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Source-specific scope; not national all-religion census.",
+          "canonical_exact_url_matches": [
+            "S26-01",
+            "S67-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S26-01",
+            "S67-01"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_monitoring_report",
+      "reason": "Same IHL report and index12 passage; both later reviews record failed images. Inclusive target counts are not mutually exclusive, and no national prevalence estimate follows.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P249",
+      "baseline_ordinal": 19,
+      "raw_pair": {
+        "source": "CP096C10-R01",
+        "other": "CP096C6-R05",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+        "other_url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R01",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-01",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "index12 lines365–386; screenshot failed",
+          "finding": "1318 in-person events; 1289 Muslim-targeted,162 Christian-targeted,133 both. Not an all-religion census.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C6-R05",
+          "answer_ids": [
+            "A26-03",
+            "A26-05"
+          ],
+          "prior_id": "S99C27-05",
+          "url": "https://indiahatelab.com/wp-content/uploads/2026/01/Hate-Speech-Events-in-India-2025.pdf",
+          "access": "publisher_pdf_text",
+          "locator": "PDF indexes6,11–13,18–20; lines133–148,336–386,413–414,599–677; screenshots indexes9,11,20 failed",
+          "finding": "2025 total 1318; 1156 Muslim-only, 133 both, 29 Christian-only; incomplete detection acknowledged. Figure6 groups 1082 state, 76 Delhi, 6 UT, 154 opposition. Extracted Figure2 shows Himachal 29, prose p18 says 28; image not checked; open discrepancy candidate.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C6_Displacement_Monitoring_Attribution_Methodology.json",
+        "sha": "451a21c9c11833fdd9b991cf95decfeb1776637f",
+        "kind": "prior_acquisition"
+      },
+      "classification": "same_cross_batch_annual_monitoring_report",
+      "reason": "Same IHL PDF across CP-096C.6 and C.10, differing answer and passage scopes. Earlier Himachal 29 vs 28 discrepancy and geographic grouping retained; no independent evidence increment.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P250",
+      "baseline_ordinal": 20,
+      "raw_pair": {
+        "source": "CP096C10-R02",
+        "other": "S29-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+        "other_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R02",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-02",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "access": "publisher_html",
+          "locator": "lines55–62",
+          "finding": "747 corroborated incidents from over 915 reports as publisher describes; mixed categories and underreporting.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S29-07",
+          "title": "EFI Religious Liberty Commission 2025 report release, 24 March 2026",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "version": "2.9",
+          "path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+          "blob_sha": "bbb019728b081dcadd738497544049bf0e883a23",
+          "access_note": "Indexed publisher release only; mixed incident types"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publisher_release",
+      "reason": "Same EFI release dated 24 March 2026; prior indexed access and later HTML access distinguished; 747 corroborated incidents from over 915 reports as publisher describes, not independently audited.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P251",
+      "baseline_ordinal": 21,
+      "raw_pair": {
+        "source": "CP096C10-R02",
+        "other": "S67-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+        "other_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R02",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-02",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "access": "publisher_html",
+          "locator": "lines55–62",
+          "finding": "747 corroborated incidents from over 915 reports as publisher describes; mixed categories and underreporting.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S67-04",
+          "title": "EFI Religious Liberty Commission 2025 report release, 24 March 2026",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "locator": "Release body, verified subset and incident types",
+          "access": "publisher_html_reviewed",
+          "prior_source_ids": [
+            "S29-07"
+          ],
+          "version": "6.7",
+          "path": "docs/PRAMAAN360_v6.7_Monitoring_Dataset_Evidence_Audit.json",
+          "blob_sha": "42aaef5d7c173f85a92d0990857176fbdc406678"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publisher_release",
+      "reason": "Same EFI release and mixed incident category scope; selected corroborated subset and underreporting retained. Release distinct from linked full report; not directly comparable to IHL event definition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P252",
+      "baseline_ordinal": 22,
+      "raw_pair": {
+        "source": "CP096C10-R02",
+        "other": "S99C31-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+        "other_url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R02",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-02",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "access": "publisher_html",
+          "locator": "lines55–62",
+          "finding": "747 corroborated incidents from over 915 reports as publisher describes; mixed categories and underreporting.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-02",
+          "answer_id": "A29-09",
+          "answer_ids": [
+            "A29-09"
+          ],
+          "title": "EFI 2025 release",
+          "url": "https://efionline.org/2026/03/24/efirlc-documents-747-incidents-affecting-christian-communities-across-india-in-2025/",
+          "locator": "lines55–62",
+          "access": "publisher_body_read",
+          "finding": "747 corroborated cases from over 915 reports, mixed incident categories; acknowledged underreporting.",
+          "canonical_exact_url_matches": [
+            "S29-07",
+            "S67-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S29-07",
+            "S67-04"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publisher_release",
+      "reason": "Same EFI release and lines55–62; reported corroboration is publisher methodology, not independent review; exact total reports unknown beyond over 915.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P253",
+      "baseline_ordinal": 23,
+      "raw_pair": {
+        "source": "CP096C10-R03",
+        "other": "S99C31-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://efionline.org/wp-content/uploads/2026/03/EFIRLC-Yearly-Report-2025.pdf",
+        "other_url": "https://efionline.org/wp-content/uploads/2026/03/EFIRLC-Yearly-Report-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R03",
+          "answer_id": "A29-09",
+          "prior_id": "S99C31-03",
+          "url": "https://efionline.org/wp-content/uploads/2026/03/EFIRLC-Yearly-Report-2025.pdf",
+          "access": "publisher_pdf_text_and_images",
+          "locator": "indexes10,13–15 lines152–174,206–236,253–268; images10,14 succeeded;13,15 failed",
+          "finding": "State and category tables visually verified; month table and narrative extracted text. Category vandalism 25 versus narrative24 remains open. No event roster audit.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-03",
+          "answer_id": "A29-09",
+          "answer_ids": [
+            "A29-09"
+          ],
+          "title": "EFI 2025 full report",
+          "url": "https://efionline.org/wp-content/uploads/2026/03/EFIRLC-Yearly-Report-2025.pdf",
+          "locator": "printed pp6,8,11–13; extracted lines144–174,206–236,253–268; index14 visually checked; indices8,15 failed",
+          "access": "publisher_image_and_text",
+          "finding": "Category table sums 747, including hate campaign 27 and vandalism 25. Narrative says vandalism 24; unresolved. State and month tables extracted; no individual roster audit.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_annual_report_unresolved_table_narrative",
+      "reason": "Same EFI full report; prior and later image checks cover different subsets. Category table vandalism 25 versus narrative 24 unresolved; no individual roster or overlap audit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P254",
+      "baseline_ordinal": 24,
+      "raw_pair": {
+        "source": "CP096C10-R04",
+        "other": "S29-12",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+        "other_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R04",
+          "answer_id": "A29-14",
+          "prior_id": "S99C31-04",
+          "url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+          "access": "direct_open_failed",
+          "locator": "BOOM article body failed",
+          "finding": "Prior source retained; no new content.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S29-12",
+          "title": "BOOM false Jain diksha claim, 17 August 2020",
+          "url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+          "version": "2.9",
+          "path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+          "blob_sha": "bbb019728b081dcadd738497544049bf0e883a23",
+          "access_note": "Article reviewed; reported direct denial; non-hostile misinformation example"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_factcheck_locator",
+      "reason": "Same BOOM 17 August 2020 factcheck; prior article review reports denial, later body unavailable. Preserve falsity example without identity or motive inference.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P255",
+      "baseline_ordinal": 25,
+      "raw_pair": {
+        "source": "CP096C10-R04",
+        "other": "S99C31-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+        "other_url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R04",
+          "answer_id": "A29-14",
+          "prior_id": "S99C31-04",
+          "url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+          "access": "direct_open_failed",
+          "locator": "BOOM article body failed",
+          "finding": "Prior source retained; no new content.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-04",
+          "answer_id": "A29-14",
+          "answer_ids": [
+            "A29-14"
+          ],
+          "title": "BOOM 2020 fact check",
+          "url": "https://www.boomlive.in/fake-news/no-maharani-radhikaraje-gaekwad-of-baroda-has-not-taken-up-diksha-9336",
+          "locator": "indexed snippet; direct open failed",
+          "access": "indexed_only",
+          "finding": "Publisher reports direct denial and statement; original social material not acquired.",
+          "canonical_exact_url_matches": [
+            "S29-12"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S29-12"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_factcheck_locator",
+      "reason": "Same BOOM article and earlier indexed snippet; no current body or original social material; denial lineage candidate with Alt News not independently authenticated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P256",
+      "baseline_ordinal": 26,
+      "raw_pair": {
+        "source": "CP096C10-R05",
+        "other": "S99C31-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/vadodara-queen-radhika-raje-gaekwad-didnt-accept-jain-religion-unrelated-video-shared-with-false-claim/",
+        "other_url": "https://www.altnews.in/vadodara-queen-radhika-raje-gaekwad-didnt-accept-jain-religion-unrelated-video-shared-with-false-claim/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R05",
+          "answer_id": "A29-14",
+          "prior_id": "S99C31-05",
+          "url": "https://www.altnews.in/vadodara-queen-radhika-raje-gaekwad-didnt-accept-jain-religion-unrelated-video-shared-with-false-claim/",
+          "access": "publisher_html",
+          "locator": "lines91–109",
+          "finding": "Alt News reports palace statement denial and earlier video upload 16 June 2018. Original media and denial not independently authenticated; no inference of identity or motive.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-05",
+          "answer_id": "A29-14",
+          "answer_ids": [
+            "A29-14"
+          ],
+          "title": "Alt News 20 August 2020",
+          "url": "https://www.altnews.in/vadodara-queen-radhika-raje-gaekwad-didnt-accept-jain-religion-unrelated-video-shared-with-false-claim/",
+          "locator": "lines45–50,91–109",
+          "access": "publisher_body_read",
+          "finding": "Reports palace denial and older video upload dated 16 June 2018. No identity inference, original post or recording examined; same denial lineage candidate.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_factcheck_article",
+      "reason": "Same Alt News report and overlapping lines91–109; reported palace denial and older upload distinct evidentiary leads, no original media or denial authentication or inferred personal identity. Separate publisher does not establish independent denial lineage.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P257",
+      "baseline_ordinal": 27,
+      "raw_pair": {
+        "source": "CP096C10-R06",
+        "other": "S29-13",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+        "other_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R06",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-07",
+          "url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+          "access": "secondary_html",
+          "locator": "lines49–66",
+          "finding": "Reports FIR 28 Feb2024, IPC charges framed19 Sep2025, revision upheld Jan2026; quash petition dismissed, trial independent. Not conviction.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S29-13",
+          "title": "New Indian Express Chhattisgarh High Court report, 12 July 2026",
+          "url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+          "version": "2.9",
+          "path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+          "blob_sha": "bbb019728b081dcadd738497544049bf0e883a23",
+          "access_note": "Indexed report of refusal to quash; original order and subsequent status not acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_secondary_case_report",
+      "reason": "Same New Indian Express 12 July 2026 reporting; prior indexed access versus later HTML retained. Refusal to quash and trial direction not conviction; original order and subsequent docket unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P258",
+      "baseline_ordinal": 28,
+      "raw_pair": {
+        "source": "CP096C10-R06",
+        "other": "S99C31-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+        "other_url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R06",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-07",
+          "url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+          "access": "secondary_html",
+          "locator": "lines49–66",
+          "finding": "Reports FIR 28 Feb2024, IPC charges framed19 Sep2025, revision upheld Jan2026; quash petition dismissed, trial independent. Not conviction.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-07",
+          "answer_id": "A29-15",
+          "answer_ids": [
+            "A29-15"
+          ],
+          "title": "New Indian Express 12 July 2026",
+          "url": "https://www.newindianexpress.com/india/2026/Jul/12/chhattisgarh-high-court-refuses-to-quash-fir-against-social-activists-over-alleged-anti-hindu-speeches-2",
+          "locator": "lines45–66",
+          "access": "secondary_body_read",
+          "finding": "Reports FIR 28 February 2024, charges 19 September 2025, revision upheld January 2026, trial to proceed independently. IPC offences, not BNS substantive offences for alleged February2024 conduct.",
+          "canonical_exact_url_matches": [
+            "S29-13"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S29-13"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_secondary_case_report",
+      "reason": "Same case article and overlapping lines49–66; reported February2024 FIR, September2025 charges and January2026 revision chronology retained. IPC substantive charges distinct from later procedure; allegations not findings of guilt.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P259",
+      "baseline_ordinal": 29,
+      "raw_pair": {
+        "source": "CP096C10-R07",
+        "other": "S99C31-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://courtbook.in/posts/chhattisgarh-hc-refuses-to-quash-fir-over-alleged-anti-hindu-remarks-at-public-meeting-says-trial-must-proceed",
+        "other_url": "https://courtbook.in/posts/chhattisgarh-hc-refuses-to-quash-fir-over-alleged-anti-hindu-remarks-at-public-meeting-says-trial-must-proceed"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R07",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-08",
+          "url": "https://courtbook.in/posts/chhattisgarh-hc-refuses-to-quash-fir-over-alleged-anti-hindu-remarks-at-public-meeting-says-trial-must-proceed",
+          "access": "secondary_html",
+          "locator": "lines36–73",
+          "finding": "CRMP1532/2026, FIR32/2024, decision17 June2026, report12 July2026; BNSS528 procedural petition; observations limited to quash decision.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-08",
+          "answer_id": "A29-15",
+          "answer_ids": [
+            "A29-15"
+          ],
+          "title": "CourtBook case report",
+          "url": "https://courtbook.in/posts/chhattisgarh-hc-refuses-to-quash-fir-over-alleged-anti-hindu-remarks-at-public-meeting-says-trial-must-proceed",
+          "locator": "lines36–73",
+          "access": "secondary_body_read",
+          "finding": "CRMP1532/2026, FIR32/2024, decision 17 June 2026, BNSS528 procedural application. July publication date distinct from order date.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_secondary_case_report",
+      "reason": "Same CourtBook report for CRMP1532/2026; reported decision 17 June versus publication 12 July; BNSS528 procedural application distinct from substantive charges. No authenticated order.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P260",
+      "baseline_ordinal": 30,
+      "raw_pair": {
+        "source": "CP096C10-R08",
+        "other": "S99C31-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://s3.courtbook.in/2026/07/sunil_kumar_xalxo_and_others_v_state_of_chhattisgarh_and_others.pdf",
+        "other_url": "https://s3.courtbook.in/2026/07/sunil_kumar_xalxo_and_others_v_state_of_chhattisgarh_and_others.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R08",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-09",
+          "url": "https://s3.courtbook.in/2026/07/sunil_kumar_xalxo_and_others_v_state_of_chhattisgarh_and_others.pdf",
+          "access": "direct_open_failed",
+          "locator": "order mirror direct open failed",
+          "finding": "No authenticated order.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-09",
+          "answer_id": "A29-15",
+          "answer_ids": [
+            "A29-15"
+          ],
+          "title": "CourtBook order copy locator",
+          "url": "https://s3.courtbook.in/2026/07/sunil_kumar_xalxo_and_others_v_state_of_chhattisgarh_and_others.pdf",
+          "locator": "download link24 failed",
+          "access": "unreadable_mirror",
+          "finding": "No order PDF acquired or visually checked.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_order_mirror",
+      "reason": "Same CourtBook PDF mirror; both attempts failed, no order text/image acquired. Cannot count mirror as authentic order or independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P261",
+      "baseline_ordinal": 31,
+      "raw_pair": {
+        "source": "CP096C10-R09",
+        "other": "S65-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R09",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-11",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "official_pdf_text_and_image",
+          "locator": "printed p10 index9 screenshot success; lines288–323,386–391",
+          "finding": "Supreme Court presumption of innocence and prosecution burden in bail context; not case-specific quash order.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S65-02",
+          "title": "Supreme Court, Satender Kumar Antil v CBI, 11 July 2022",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "locator": "Printed p10, index9 image, paras 12–14; para 67 extracted",
+          "access": "official_pdf_image_checked",
+          "version": "6.5",
+          "path": "docs/PRAMAAN360_v6.5_Legal_Procedural_Evidence_Audit.json",
+          "blob_sha": "e745b352380a20f55fd2e01fd6d8d13a132e5523"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_judgment",
+      "reason": "Same Supreme Court Satender Kumar Antil judgment dated 11 July 2022; overlapping printed p10/index9 and paragraphs12–14 in bail context, prior para67 retained separately. Not the Chhattisgarh case-specific quash decision.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P262",
+      "baseline_ordinal": 32,
+      "raw_pair": {
+        "source": "CP096C10-R09",
+        "other": "S99C31-11",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C10-R09",
+          "answer_id": "A29-15",
+          "prior_id": "S99C31-11",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "access": "official_pdf_text_and_image",
+          "locator": "printed p10 index9 screenshot success; lines288–323,386–391",
+          "finding": "Supreme Court presumption of innocence and prosecution burden in bail context; not case-specific quash order.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C10_Dataset_Falsity_Procedure_Methodology.json",
+        "sha": "4cd9949b96a2b7f80ba3e0a376a468ff0cd12427",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C31-11",
+          "answer_id": "A29-15",
+          "answer_ids": [
+            "A29-15"
+          ],
+          "title": "Supreme Court Satender Kumar Antil",
+          "url": "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf",
+          "locator": "printed p10 paragraphs12–14; index9 visually checked",
+          "access": "official_image_and_text",
+          "finding": "Presumption of innocence and prosecution burden in bail context; not specific quash order or trial disposition.",
+          "canonical_exact_url_matches": [
+            "S65-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S65-02"
+          ],
+          "prior_c30_normalized_url_candidates": [],
+          "prior_c1_c29_screening": "pending",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c31_Evidence_Strengthening_Register.json",
+        "sha": "62c0313ad30b6c45bce721695b8ee8cb9ec80583",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_judgment",
+      "reason": "Same Supreme Court judgment and overlapping page/paragraph scope; prior visual review retained. General presumption of innocence and prosecution burden not a disposition of the separate case.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "18 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and both acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved with proper scope",
+      "passed": true
+    },
+    {
+      "name": "18 exact URLs match both endpoints",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with previous batch",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity",
+      "passed": true
+    },
+    {
+      "name": "cross-batch target is pinned and classified",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    },
+    {
+      "name": "isolated arithmetic of exclusive and inclusive reported target counts",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository-record comparison only; no fresh external bodies, PDF images, source content hashes, original incident rosters, denial/media records or authenticated High Court order acquired.",
+    "IHL Himachal 29 versus 28 and EFI vandalism 25 versus 24 discrepancies remain open. Reported category arithmetic is an isolated consistency check, not factual verification. No cross-dataset incident comparison or prevalence estimate.",
+    "Historical access and test records, 130 evidence needs, independent review and release gates retained; no canonical merge."
+  ],
+  "next_batch": "CP-097C.5.3 — adjudicate B5 pairs P263–P275 (13, CP-096C.11); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
