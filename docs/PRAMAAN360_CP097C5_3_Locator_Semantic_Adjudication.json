@@ -1,0 +1,873 @@
+{
+  "checkpoint": "CP-097C.5.3",
+  "date": "2026-12-15",
+  "base_commit": "a4c13a97c80e94b0db0f80151ff35e3a2059054d",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C5_2_Locator_Semantic_Adjudication.json",
+      "sha": "a3acea5f3a609f46c960f22f7839c853c19b7e97"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+      "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+      "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 13,
+    "relationship_classified": 13,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 20,
+    "exact": 13,
+    "broader_only": 0,
+    "counts": {
+      "same_secondary_case_report": 2,
+      "same_unreadable_judgment_locator": 2,
+      "same_survey_chapter_distinct_passages": 1,
+      "same_survey_chapter": 2,
+      "same_survey_methodology_appendix": 2,
+      "same_translated_memoir_edition": 2,
+      "same_unreadable_curatorial_locator": 2
+    },
+    "cumulative_reviewed": 275,
+    "cumulative_relationship_classified": 274,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 241,
+    "b5_reviewed": 45,
+    "b5_remaining": 117,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P263",
+      "baseline_ordinal": 33,
+      "raw_pair": {
+        "source": "CP096C11-R01",
+        "other": "S29-14",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+        "other_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R01",
+          "answer_id": "A29-16",
+          "prior_id": "S99C32-01",
+          "url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+          "access": "secondary_body",
+          "locator": "lines15–64",
+          "finding": "Reports 1 June 2026 quash ruling, alleged 9 September 2024 speech, BNS196(1)(a),353(2); court reportedly found missing exact words, contextual material and sanction. No authenticated order or appeal.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S29-14",
+          "title": "Indian Express Madras High Court anti-Islamic speech case report, 2026",
+          "url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+          "version": "2.9",
+          "path": "docs/PRAMAAN360_v2.9_Answer_Supplement.json",
+          "blob_sha": "bbb019728b081dcadd738497544049bf0e883a23",
+          "access_note": "Indexed report of quashing proceedings; original order and appeal status pending"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_secondary_case_report",
+      "reason": "Same Indian Express article about reported Madras High Court quash ruling; canonical indexed access versus subsequent body review preserved. No authenticated order, original speech or appeal docket.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P264",
+      "baseline_ordinal": 34,
+      "raw_pair": {
+        "source": "CP096C11-R01",
+        "other": "S99C32-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+        "other_url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R01",
+          "answer_id": "A29-16",
+          "prior_id": "S99C32-01",
+          "url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+          "access": "secondary_body",
+          "locator": "lines15–64",
+          "finding": "Reports 1 June 2026 quash ruling, alleged 9 September 2024 speech, BNS196(1)(a),353(2); court reportedly found missing exact words, contextual material and sanction. No authenticated order or appeal.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-01",
+          "answer_id": "A29-16",
+          "answer_ids": [
+            "A29-16"
+          ],
+          "title": "Indian Express Madras High Court report",
+          "url": "https://indianexpress.com/article/legal-news/court-anti-islamic-speech-bjp-leader-theatre-political-rivalry-10729788/",
+          "locator": "HTML lines15–24,27–53,56–64; first published 8 Jun, updated 9 Jun 2026; link9 not order PDF",
+          "access": "secondary_body_read",
+          "finding": "Reports order 1 June 2026 quashing proceedings for alleged speech at meeting 9 Sep 2024; BNS196(1)(a),353(2). Report attributes absence of exact words, contextual material and sanction to court. No authenticated order or appeal status.",
+          "canonical_exact_url_matches": [
+            "S29-14"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S29-14"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_secondary_case_report",
+      "reason": "Same article and overlapping lines15–64; reported order 1 June 2026, alleged speech 9 September 2024, publication 8 June and update 9 June distinct. Missing exact words, context and sanction are attributed to court by reporter, not independently verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P265",
+      "baseline_ordinal": 35,
+      "raw_pair": {
+        "source": "CP096C11-R02",
+        "other": "S99C32-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.casemine.com/judgement/in/6a1ef1897f97a377ce071aee/amp",
+        "other_url": "https://www.casemine.com/judgement/in/6a1ef1897f97a377ce071aee/amp"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R02",
+          "answer_id": "A29-16",
+          "prior_id": "S99C32-02",
+          "url": "https://www.casemine.com/judgement/in/6a1ef1897f97a377ce071aee/amp",
+          "access": "direct_open_failed",
+          "locator": "CaseMine amp URL",
+          "finding": "No body acquired; earlier indexed identifiers remain prior-only.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-02",
+          "answer_id": "A29-16",
+          "answer_ids": [
+            "A29-16"
+          ],
+          "title": "CaseMine indexed A Nagarajan v State",
+          "url": "https://www.casemine.com/judgement/in/6a1ef1897f97a377ce071aee/amp",
+          "locator": "indexed disposition; direct open failed",
+          "access": "indexed_only",
+          "finding": "Indexed order identifies S.T.C.1132/2025 and Crime381/2024, proceedings quashed under BNS196(1)(a),353(2). Same order lineage, not authenticated judgment.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_judgment_locator",
+      "reason": "Same CaseMine AMP URL; earlier indexed S.T.C.1132/2025 and Crime381/2024 retained, later direct open failed. Non-AMP locator is separate access attempt to candidate same order; not authenticated judgment. Do not conflate indexed S.T.C.1151/2025 lead.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P266",
+      "baseline_ordinal": 36,
+      "raw_pair": {
+        "source": "CP096C11-R04",
+        "other": "S99C32-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sooperkanoon.com/case/1569587/nagarajan-vs-tamilnadu-inspector",
+        "other_url": "https://sooperkanoon.com/case/1569587/nagarajan-vs-tamilnadu-inspector"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R04",
+          "answer_id": "A29-16",
+          "prior_id": "S99C32-03",
+          "url": "https://sooperkanoon.com/case/1569587/nagarajan-vs-tamilnadu-inspector",
+          "access": "direct_open_failed",
+          "locator": "SooperKanoon URL",
+          "finding": "No body acquired.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-03",
+          "answer_id": "A29-16",
+          "answer_ids": [
+            "A29-16"
+          ],
+          "title": "SooperKanoon indexed judgment",
+          "url": "https://sooperkanoon.com/case/1569587/nagarajan-vs-tamilnadu-inspector",
+          "locator": "indexed decision date 1 June 2026; direct open failed",
+          "access": "indexed_only",
+          "finding": "Matches case identifiers and disposition; same judicial work candidate. Do not count as independent evidence of alleged speech.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_judgment_locator",
+      "reason": "Same SooperKanoon locator, earlier index matches reported case and date, subsequent body unavailable. Candidate same judicial work as other reports, no independent verification of speech or judicial reasoning.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P267",
+      "baseline_ordinal": 37,
+      "raw_pair": {
+        "source": "CP096C11-R06",
+        "other": "S006",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+        "other_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R06",
+          "answer_id": "A32-07",
+          "prior_id": "S99C32-04",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "access": "publisher_html",
+          "locator": "lines126–144",
+          "finding": "45% all same-religion friends,40% most,13% mixed categories nationally; Hindu47% all,39% most; Muslim45% all,88% all/most. South all-adult29%, Hindu31%, Muslim19%. Jain combined72% vs rounded cells28+45. Preserve publisher values.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S006",
+          "title": "Pew: Religious segregation in India",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "version": "1.3",
+          "path": "docs/Evidence_India_v1.3_Answer_Bank.json",
+          "blob_sha": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1",
+          "access_note": "Marriage and neighbours sections"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_survey_chapter_distinct_passages",
+      "reason": "Same Pew religious segregation chapter; canonical marriage/neighbour sections differ from friendship passage. Separate question wording and denominators; common survey work, not independent evidence or direct hatred measurement.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P268",
+      "baseline_ordinal": 38,
+      "raw_pair": {
+        "source": "CP096C11-R06",
+        "other": "S32-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+        "other_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R06",
+          "answer_id": "A32-07",
+          "prior_id": "S99C32-04",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "access": "publisher_html",
+          "locator": "lines126–144",
+          "finding": "45% all same-religion friends,40% most,13% mixed categories nationally; Hindu47% all,39% most; Muslim45% all,88% all/most. South all-adult29%, Hindu31%, Muslim19%. Jain combined72% vs rounded cells28+45. Preserve publisher values.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-04",
+          "title": "Pew, Religious segregation in India, 29 Jun 2021",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "locator": "HTML friendship section; rounded weighted percentages",
+          "work_lineage": "pew_india_2019_2020",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_survey_chapter",
+      "reason": "Same Pew chapter, overlapping friendship questions and rounded weighted estimates. Preserve subgroup and region scope; no inference of individual attitudes or causal mechanism.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P269",
+      "baseline_ordinal": 39,
+      "raw_pair": {
+        "source": "CP096C11-R06",
+        "other": "S99C32-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+        "other_url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R06",
+          "answer_id": "A32-07",
+          "prior_id": "S99C32-04",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "access": "publisher_html",
+          "locator": "lines126–144",
+          "finding": "45% all same-religion friends,40% most,13% mixed categories nationally; Hindu47% all,39% most; Muslim45% all,88% all/most. South all-adult29%, Hindu31%, Muslim19%. Jain combined72% vs rounded cells28+45. Preserve publisher values.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-04",
+          "answer_id": "A32-07",
+          "answer_ids": [
+            "A32-07"
+          ],
+          "title": "Pew Religious segregation",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/religious-segregation/",
+          "locator": "HTML lines126–147, especially 131–139",
+          "access": "publisher_body_read",
+          "finding": "Reported weighted rounded shares: all adults 45% all close friends same religion, 40% most, 13% some/hardly any/none; Hindus 47% all,39% most; Muslims 88% all or most,45% all nationally,19% all in South. Separate neighbor and friendship questions. Not a direct hatred measure. Jain all/most combined reported72% although rounded components28% and45%; do not recompute combined from rounded components.",
+          "canonical_exact_url_matches": [
+            "S006",
+            "S32-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S006",
+            "S32-04"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_survey_chapter",
+      "reason": "Same friendship passage, rounded weighted shares. Jain combined 72% remains publisher value despite components 28% and 45% summing to 73%; not a correction or error finding without unrounded data. Separate responses from hostility.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P270",
+      "baseline_ordinal": 40,
+      "raw_pair": {
+        "source": "CP096C11-R07",
+        "other": "S32-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+        "other_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R07",
+          "answer_id": "A32-07",
+          "prior_id": "S99C32-05",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+          "access": "publisher_html",
+          "locator": "lines124–128,139–146",
+          "finding": "29999 interviews Nov17 2019–Mar23 2020; 26 states and 3 UTs, oversampling and weighting. Sample counts 22975,3336,1782,1011,719,109,67 in published order Hindu,Muslim,Sikh,Christian,Buddhist,Jain,other/unaffiliated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-05",
+          "title": "Pew, India survey methodology, Appendix A",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+          "locator": "HTML methods, sample counts, oversampling, weights and coverage",
+          "work_lineage": "pew_india_2019_2020",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_survey_methodology_appendix",
+      "reason": "Same Pew Appendix A, same survey work as chapter but distinct methodology document. Preserve 2019–20 interview dates, coverage, oversampling, sample counts and design weights; no microdata replication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P271",
+      "baseline_ordinal": 41,
+      "raw_pair": {
+        "source": "CP096C11-R07",
+        "other": "S99C32-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+        "other_url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R07",
+          "answer_id": "A32-07",
+          "prior_id": "S99C32-05",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+          "access": "publisher_html",
+          "locator": "lines124–128,139–146",
+          "finding": "29999 interviews Nov17 2019–Mar23 2020; 26 states and 3 UTs, oversampling and weighting. Sample counts 22975,3336,1782,1011,719,109,67 in published order Hindu,Muslim,Sikh,Christian,Buddhist,Jain,other/unaffiliated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-05",
+          "answer_id": "A32-07",
+          "answer_ids": [
+            "A32-07"
+          ],
+          "title": "Pew Appendix A methodology",
+          "url": "https://www.pewresearch.org/religion/2021/06/29/appendix-a-methodology-12/",
+          "locator": "HTML lines124–144",
+          "access": "publisher_body_read",
+          "finding": "29,999 interviews Nov17 2019–Mar23 2020, age18+ non-institutionalized, 26 states/3 UTs; 22975 Hindu,3336 Muslim,1782 Sikh,1011 Christian,719 Buddhist,109 Jain,67 other/unaffiliated. Oversampling and design weights; 16 translated languages. Same survey work as chapter.",
+          "canonical_exact_url_matches": [
+            "S32-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S32-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_survey_methodology_appendix",
+      "reason": "Same appendix and overlapping lines124–144; 29,999 interviews, 26 states and three UTs, non-institutionalized adults and weighting retained. Unweighted sample composition not population proportions.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P272",
+      "baseline_ordinal": 42,
+      "raw_pair": {
+        "source": "CP096C11-R09",
+        "other": "S32-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+        "other_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R09",
+          "answer_id": "A32-11",
+          "prior_id": "S99C32-06",
+          "url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+          "access": "translated_primary_text",
+          "locator": "preface lines39–55; printed pp72–73 lines622–625",
+          "finding": "Ruler's account states hostility toward Guru Arjan's influence and records his encounter with Khusrau and orders for confiscation and death. Editor describes defective base manuscript and collation. Translation not original Persian witness; stated reasons not comprehensive causal analysis.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-07",
+          "title": "Jahangir memoir, Rogers/Beveridge translation, vol 1",
+          "url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+          "locator": "HTML English translation, pp72–73, search Arjun; Persian witnesses not checked",
+          "work_lineage": "tuzuk_jahangiri_rogers",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_translated_memoir_edition",
+      "reason": "Same Rogers/Beveridge English translation volume 1, printed pp72–73. Ruler's account is a historical attribution, not comprehensive causal proof. Original Persian witnesses not checked; defective base manuscript and collation notes retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P273",
+      "baseline_ordinal": 43,
+      "raw_pair": {
+        "source": "CP096C11-R09",
+        "other": "S99C32-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+        "other_url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R09",
+          "answer_id": "A32-11",
+          "prior_id": "S99C32-06",
+          "url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+          "access": "translated_primary_text",
+          "locator": "preface lines39–55; printed pp72–73 lines622–625",
+          "finding": "Ruler's account states hostility toward Guru Arjan's influence and records his encounter with Khusrau and orders for confiscation and death. Editor describes defective base manuscript and collation. Translation not original Persian witness; stated reasons not comprehensive causal analysis.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-06",
+          "answer_id": "A32-11",
+          "answer_ids": [
+            "A32-11"
+          ],
+          "title": "Rogers/Beveridge English translation Jahangir memoir vol1",
+          "url": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+          "locator": "HTML lines2–13,39–50 (edition and editor),622–625 (printed pp72–73),928 (note142)",
+          "access": "translated_primary_text_read",
+          "finding": "Ruler's first-person account describes hostility to Guru Arjan's influence, his encounter with Khusrau, and orders confiscation and death. Distinguish stated reasons, historical causal interpretation and independently established details. Editor notes defective base manuscript and collation; no Persian witnesses checked.",
+          "canonical_exact_url_matches": [
+            "S32-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S32-07"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_translated_memoir_edition",
+      "reason": "Same English translation and overlapping edition/passage locators; prior note142 and later preface scope retained. Distinguish narrator's stated reasons from independently established facts; no original witness comparison.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P274",
+      "baseline_ordinal": 44,
+      "raw_pair": {
+        "source": "CP096C11-R10",
+        "other": "S32-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+        "other_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R10",
+          "answer_id": "A32-11",
+          "prior_id": "S99C32-07",
+          "url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+          "access": "indexed_direct_open_failed",
+          "locator": "Manchester exhibition indexed caption; body failed",
+          "finding": "Curator attributes 1569 Akbar visit to Guru Amar Das; not contemporary record. No comprehensive period comparison.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-08",
+          "title": "University of Manchester, Sikh Heritage exhibition",
+          "url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+          "locator": "HTML captions for Akbar and Jahangir; secondary curatorial account",
+          "work_lineage": "manchester_sikh_exhibition",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_curatorial_locator",
+      "reason": "Same Manchester Sikh Heritage exhibition page; earlier curatorial captions versus later indexed-only access. Reported 1569 visit attribution is not contemporary evidence or comprehensive period comparison.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P275",
+      "baseline_ordinal": 45,
+      "raw_pair": {
+        "source": "CP096C11-R10",
+        "other": "S99C32-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+        "other_url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C11-R10",
+          "answer_id": "A32-11",
+          "prior_id": "S99C32-07",
+          "url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+          "access": "indexed_direct_open_failed",
+          "locator": "Manchester exhibition indexed caption; body failed",
+          "finding": "Curator attributes 1569 Akbar visit to Guru Amar Das; not contemporary record. No comprehensive period comparison.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C11_Prosecution_Friendship_Historical_Attribution_Methodology.json",
+        "sha": "cccdca34ba85a278b93baf13fe6cc8aa4b8c02ca",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C32-07",
+          "answer_id": "A32-11",
+          "answer_ids": [
+            "A32-11"
+          ],
+          "title": "Manchester Sikh heritage exhibition",
+          "url": "https://www.digitalexhibitions.manchester.ac.uk/s/sikh-heritage/page/visualising-sikh-culture",
+          "locator": "indexed caption; direct open failed",
+          "access": "indexed_only",
+          "finding": "Curatorial account attributes 1569 visit to Guru Amar Das by Akbar; not a contemporary record or exhaustive history. Preserve prior source limitations.",
+          "canonical_exact_url_matches": [
+            "S32-08"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S32-08"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c32_Evidence_Strengthening_Register.json",
+        "sha": "4382a862eee1c23053e350ed918f63eb225cd0c4",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_curatorial_locator",
+      "reason": "Same exhibition locator and indexed caption; both later direct opens failed. Curatorial attribution preserved without promotion; no original contemporary record or content identity established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "13 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved with proper scope",
+      "passed": true
+    },
+    {
+      "name": "13 exact URLs match both endpoints",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with previous batch",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    },
+    {
+      "name": "isolated arithmetic of reported unweighted interview counts",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository-record comparison only; no fresh external bodies, authenticated High Court order, original speech, appeal docket, survey microdata, Persian witness or contemporary visit record acquired.",
+    "Pew combined and rounded component figures retained without correction. Interview-count sum is isolated arithmetic, not survey replication. Distinct survey question and translated edition scopes retained.",
+    "Historical access and test records, 130 evidence needs, independent review and release gates retained; no canonical merge."
+  ],
+  "next_batch": "CP-097C.5.4 — adjudicate B5 pairs P276–P301 (26, CP-096C.12); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
