@@ -1,0 +1,1314 @@
+{
+  "checkpoint": "CP-097C.6.4",
+  "date": "2026-12-15",
+  "base_commit": "3c0265cffa6310b6a3df8075f79ff805977607a0",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+    "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C6_3_Locator_Semantic_Adjudication.json": "61b5b47ee7680b63a16f0839d68b17dd5410f1ed",
+    "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+    "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+    "PROJECT_TRACKER.md": "f51eeb0ae1c96c15dec8e944795747a7bb4d44ab",
+    "README.md": "d2551eeefaa9c86ecfa1ddc779304005fe7b8375"
+  },
+  "summary": {
+    "reviewed": 18,
+    "relationship_classified": 18,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 26,
+    "exact": 15,
+    "broader_only": 3,
+    "counts": {
+      "same_attributed_wire_forecast": 3,
+      "same_report_unresolved_denominator_discrepancy": 1,
+      "same_catalogue_access_limited": 1,
+      "same_reported_roll_objection_article": 3,
+      "same_historical_statutory_fragment": 1,
+      "same_selected_housing_field_report": 3,
+      "same_work_different_locator_access_limited": 1,
+      "same_work_distinct_fragment": 1,
+      "same_work_same_fragment_access_limited": 1,
+      "same_work_distinct_fragment_cross_acquisition": 1,
+      "same_publisher_abstract_cross_answer": 1,
+      "same_publisher_abstract_cross_acquisition": 1
+    },
+    "cumulative_reviewed": 460,
+    "cumulative_relationship_classified": 459,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 56,
+    "b6_reviewed": 68,
+    "b6_remaining": 56,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P443",
+      "baseline_ordinal": 51,
+      "raw_pair": {
+        "source": "CP096C20-R01",
+        "other": "S38-20",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+        "other_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R01",
+          "answer_id": "A38-17",
+          "prior_id": "S99C41-01",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "access": "html_body",
+          "locator": "8 Jan2026 lines30–40",
+          "finding": "Attributed nearly 40% forecast for next census; category not equivalent to verified foreign nationality. No model or individual records.",
+          "work_lineage": "pti_assam_projection_2026",
+          "canonical_exact_url_matches": [
+            "S38-20",
+            "S71-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-20",
+            "S71-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-20",
+          "title": "PTI via The Week, 8 Jan 2026, Assam projection",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "locator": "Indexed reported forecast, not enumerated population",
+          "access": "indexed",
+          "work_lineage": "pti_assam_projection_2026",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_attributed_wire_forecast",
+      "reason": "Same PTI article; indexed forecast and later recorded body are not independent evidence; nearly 40% projection not enumerated legal nationality.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P444",
+      "baseline_ordinal": 52,
+      "raw_pair": {
+        "source": "CP096C20-R01",
+        "other": "S71-11",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+        "other_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R01",
+          "answer_id": "A38-17",
+          "prior_id": "S99C41-01",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "access": "html_body",
+          "locator": "8 Jan2026 lines30–40",
+          "finding": "Attributed nearly 40% forecast for next census; category not equivalent to verified foreign nationality. No model or individual records.",
+          "work_lineage": "pti_assam_projection_2026",
+          "canonical_exact_url_matches": [
+            "S38-20",
+            "S71-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-20",
+            "S71-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-11",
+          "prior_source_id": "S38-20",
+          "title": "PTI via The Week, 8 Jan 2026, Assam projection",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "locator": "8 January 2026, attributed projection and 2011 census comparison",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_attributed_wire_forecast",
+      "reason": "Canonical S71-11 explicitly derives from S38-20; same article and 2011 comparison, no validated forecast model or verified nationality denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P445",
+      "baseline_ordinal": 53,
+      "raw_pair": {
+        "source": "CP096C20-R01",
+        "other": "S99C41-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+        "other_url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R01",
+          "answer_id": "A38-17",
+          "prior_id": "S99C41-01",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "access": "html_body",
+          "locator": "8 Jan2026 lines30–40",
+          "finding": "Attributed nearly 40% forecast for next census; category not equivalent to verified foreign nationality. No model or individual records.",
+          "work_lineage": "pti_assam_projection_2026",
+          "canonical_exact_url_matches": [
+            "S38-20",
+            "S71-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-20",
+            "S71-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-01",
+          "answer_id": "A38-17",
+          "answer_ids": [
+            "A38-17"
+          ],
+          "title": "PTI via The Week, 8 January 2026 Assam forecast",
+          "url": "https://www.theweek.in/wire-updates/national/2026/01/08/%E2%80%98bangladeshi-muslims%E2%80%99-to-touch-40-pc-of-assam-population-in-next-census-himanta.html",
+          "locator": "HTML lines30–47",
+          "access": "publisher_body_read",
+          "finding": "Attributes nearly 40% forecast for next census to chief minister; compares with 2011 religion totals. Wire report does not provide projection model or individually verified foreign nationality denominator. Preserve quoted category distinct from census religion and citizenship.",
+          "canonical_exact_url_matches": [
+            "S38-20",
+            "S71-11"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-20",
+            "S71-11"
+          ],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_attributed_wire_forecast",
+      "reason": "Earlier overlay and current attempt overlap in attributed forecast passage; no independent confirmation or content identity established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P446",
+      "baseline_ordinal": 54,
+      "raw_pair": {
+        "source": "CP096C20-R02",
+        "other": "S99C41-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://minorities.assam.gov.in/sites/default/files/swf_utility_folder/departments/wmd_uneecopscloud_com_oid_3/menu/document/population.pdf#page=39",
+        "other_url": "https://minorities.assam.gov.in/sites/default/files/swf_utility_folder/departments/wmd_uneecopscloud_com_oid_3/menu/document/population.pdf#page=39"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R02",
+          "answer_id": "A38-17",
+          "prior_id": "S99C41-03",
+          "url": "https://minorities.assam.gov.in/sites/default/files/swf_utility_folder/departments/wmd_uneecopscloud_com_oid_3/menu/document/population.pdf#page=39",
+          "access": "pdf_text_image_failed",
+          "locator": "printed p37, index38; current lines2205–2215,2239–2266; screenshot failed",
+          "finding": "Two 2011 totals 31205576 and 31169272; Muslim count10679345 and reported share34.22%. Migration attribution in committee report not validated. Earlier extraction line numbers not stable.",
+          "work_lineage": "assam_committee_population_report",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-03",
+          "answer_id": "A38-17",
+          "answer_ids": [
+            "A38-17"
+          ],
+          "title": "Assam Welfare of Minority and Development government-hosted file WMD-18013/11/2022-WMD-Welfare of Minority & Development",
+          "url": "https://minorities.assam.gov.in/sites/default/files/swf_utility_folder/departments/wmd_uneecopscloud_com_oid_3/menu/document/population.pdf#page=39",
+          "locator": "Printed p37, extracted lines695–707; screenshot index38 failed",
+          "access": "government_hosted_pdf_text_image_failed",
+          "finding": "Document reports 10,679,345 Muslims and 34.22%; two inconsistent 2011 total population figures, 31,205,576 and 31,169,272, on same page. Preserve discrepancy. Document's explanatory migration attribution not independently validated, not individual legal-status evidence.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report_unresolved_denominator_discrepancy",
+      "reason": "Same government-hosted report and printed p37; extraction line numbers differ; image failed. Preserve D99C41-01 and unvalidated migration attribution. DES profile supports first total but not independent census.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P447",
+      "baseline_ordinal": 55,
+      "raw_pair": {
+        "source": "CP096C20-R03",
+        "other": "S99C41-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://censusindia.gov.in/nada/index.php/catalog/11365",
+        "other_url": "https://censusindia.gov.in/nada/index.php/catalog/11365"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R03",
+          "answer_id": "A38-17",
+          "prior_id": "S99C41-02",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/11365",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "C-01 Assam 2011 catalogue title",
+          "finding": "Index identifies religion table; direct open failed; no workbook acquired.",
+          "work_lineage": "census2011_assam_c01",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-02",
+          "answer_id": "A38-17",
+          "answer_ids": [
+            "A38-17"
+          ],
+          "title": "ORGI C-01 Population by religious community, Assam 2011",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/11365",
+          "locator": "Search index title; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Official religion-table catalog identified; original downloadable table not inspected. No citizenship cross-tab established.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_access_limited",
+      "reason": "Same C-01 catalogue; both indexed/direct access failed. No original spreadsheet, citizenship cross-tab or new numerical verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P448",
+      "baseline_ordinal": 56,
+      "raw_pair": {
+        "source": "CP096C20-R05",
+        "other": "S38-21",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+        "other_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R05",
+          "answer_id": "A38-18",
+          "prior_id": "S99C41-04",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "access": "html_body",
+          "locator": "first published28 Jan2026, updated23 Apr2026; lines17–24",
+          "finding": "Reports political statements and controversy over objections. No matched individual decision or roll-change records examined. No voting instructions or personal identifiers retained.",
+          "work_lineage": "ie_assam_revision_2026",
+          "canonical_exact_url_matches": [
+            "S38-21",
+            "S69-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-21",
+            "S69-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-21",
+          "title": "Indian Express, Assam electoral roll rhetoric, first published 28 Jan 2026, updated 23 Apr",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "locator": "Indexed quotes and political explanation; not actual deletion counts",
+          "access": "indexed",
+          "work_lineage": "ie_assam_revision_2026",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_reported_roll_objection_article",
+      "reason": "Same Indian Express article; indexed statements not matched decisions or completed roll changes.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P449",
+      "baseline_ordinal": 57,
+      "raw_pair": {
+        "source": "CP096C20-R05",
+        "other": "S69-11",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+        "other_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R05",
+          "answer_id": "A38-18",
+          "prior_id": "S99C41-04",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "access": "html_body",
+          "locator": "first published28 Jan2026, updated23 Apr2026; lines17–24",
+          "finding": "Reports political statements and controversy over objections. No matched individual decision or roll-change records examined. No voting instructions or personal identifiers retained.",
+          "work_lineage": "ie_assam_revision_2026",
+          "canonical_exact_url_matches": [
+            "S38-21",
+            "S69-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-21",
+            "S69-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S69-11",
+          "prior_source_id": "S38-21",
+          "title": "Indian Express, Assam electoral roll rhetoric, first published 28 Jan 2026, updated 23 Apr",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "locator": "first published 28 Jan 2026; updated 23 Apr 2026; reported statements and objections",
+          "access": "secondary_html_reviewed",
+          "version": "6.9",
+          "path": "docs/PRAMAAN360_v6.9_Manifesto_Campaign_Evidence_Audit.json",
+          "blob_sha": "79da9344413eca4fbbc49e1f88fe173e31e42f0f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_reported_roll_objection_article",
+      "reason": "S69-11 explicitly derives from S38-21; first publication and update dates retained, same political statements, not independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P450",
+      "baseline_ordinal": 58,
+      "raw_pair": {
+        "source": "CP096C20-R05",
+        "other": "S99C41-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+        "other_url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R05",
+          "answer_id": "A38-18",
+          "prior_id": "S99C41-04",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "access": "html_body",
+          "locator": "first published28 Jan2026, updated23 Apr2026; lines17–24",
+          "finding": "Reports political statements and controversy over objections. No matched individual decision or roll-change records examined. No voting instructions or personal identifiers retained.",
+          "work_lineage": "ie_assam_revision_2026",
+          "canonical_exact_url_matches": [
+            "S38-21",
+            "S69-11"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-21",
+            "S69-11"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-04",
+          "answer_id": "A38-18",
+          "answer_ids": [
+            "A38-18"
+          ],
+          "title": "Indian Express, Assam electoral-roll rhetoric",
+          "url": "https://indianexpress.com/article/india/bjp-complaints-against-miyas-practice-politics-of-polarisation-assam-cm-himanta-10498937/",
+          "locator": "HTML lines10–33; first published 28 Jan 2026, updated 23 Apr 2026",
+          "access": "publisher_body_read",
+          "finding": "Reports statements encouraging objections, alleged false grounds and opposition concerns; neither statements nor objections establish completed unlawful deletions for particular persons. No individual files or identifiers collected.",
+          "canonical_exact_url_matches": [
+            "S38-21",
+            "S69-11"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-21",
+            "S69-11"
+          ],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_roll_objection_article",
+      "reason": "Overlapping recorded passages of same updated article; allegations and objections not proof of individual unlawful deletions; no voter identifiers.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P451",
+      "baseline_ordinal": 59,
+      "raw_pair": {
+        "source": "CP096C20-R06",
+        "other": "S99C41-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=100",
+        "other_url": "https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=100"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R06",
+          "answer_id": "A38-18",
+          "prior_id": "S99C41-05",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=100",
+          "access": "pdf_text_image_checked",
+          "locator": "preface as amended to 1 Mar2024; printed p46, screenshot index99",
+          "finding": "Historical statutory compilation distinguishes amendment, transposition, deletion, factual verification and specified hearing requirements; sections23–24 distinct. Not a revision-specific or current legal audit.",
+          "work_lineage": "legislative_election_manual_2024",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-05",
+          "answer_id": "A38-18",
+          "answer_ids": [
+            "A38-18"
+          ],
+          "title": "Legislative Department, Representation of the People Act 1950, s22–24",
+          "url": "https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=100",
+          "locator": "Printed p46; extracted lines3132–3152; screenshot index99 visually checked",
+          "access": "official_pdf_image_checked",
+          "finding": "Section22 distinguishes deletion, amendment and transposition; factual verification and reasonable hearing on specified grounds. Section24 provides appeal framework. General statutory text not a finding about any Assam voter or complete audit of revision-specific rules.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_historical_statutory_fragment",
+      "reason": "Same official compilation printed p46 and page index99, historically amended to 1 Mar2024; prior image-check recorded, no fresh image. Distinct procedural provisions, not current revision-specific law or case outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P452",
+      "baseline_ordinal": 60,
+      "raw_pair": {
+        "source": "CP096C20-R07",
+        "other": "S38-29",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+        "other_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R07",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-06",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "access": "html_body",
+          "locator": "2 Sep2025 lines22–59",
+          "finding": "Field report in Bareilly, Lucknow and Muzaffarnagar. Selected reported cases; no statewide sampling frame, denominator or trend estimate. Original date confirmed; later repost not freshly verified.",
+          "work_lineage": "quint_housing_2025",
+          "canonical_exact_url_matches": [
+            "S38-29",
+            "S68-14"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-29",
+            "S68-14"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-29",
+          "title": "The Quint, housing discrimination, September 2025 original publication",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "locator": "Indexed field reporting, later repost in 2026; no representative sample",
+          "access": "indexed",
+          "work_lineage": "quint_housing_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_selected_housing_field_report",
+      "reason": "Same original September 2025 field report, three cities; later repost not independently reviewed, not new incident evidence or representative prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P453",
+      "baseline_ordinal": 61,
+      "raw_pair": {
+        "source": "CP096C20-R07",
+        "other": "S68-14",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+        "other_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R07",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-06",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "access": "html_body",
+          "locator": "2 Sep2025 lines22–59",
+          "finding": "Field report in Bareilly, Lucknow and Muzaffarnagar. Selected reported cases; no statewide sampling frame, denominator or trend estimate. Original date confirmed; later repost not freshly verified.",
+          "work_lineage": "quint_housing_2025",
+          "canonical_exact_url_matches": [
+            "S38-29",
+            "S68-14"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-29",
+            "S68-14"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-14",
+          "prior_source_id": "S38-29",
+          "title": "The Quint, housing discrimination, September 2025 original publication",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "locator": "original Sep 2025; repost 16 Nov 2026; introduction and Muzaffarnagar case",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_selected_housing_field_report",
+      "reason": "S68-14 explicitly derives from S38-29; overlap including Muzaffarnagar and original/repost chronology; retain selection limits.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P454",
+      "baseline_ordinal": 62,
+      "raw_pair": {
+        "source": "CP096C20-R07",
+        "other": "S99C41-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+        "other_url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R07",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-06",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "access": "html_body",
+          "locator": "2 Sep2025 lines22–59",
+          "finding": "Field report in Bareilly, Lucknow and Muzaffarnagar. Selected reported cases; no statewide sampling frame, denominator or trend estimate. Original date confirmed; later repost not freshly verified.",
+          "work_lineage": "quint_housing_2025",
+          "canonical_exact_url_matches": [
+            "S38-29",
+            "S68-14"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-29",
+            "S68-14"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-06",
+          "answer_id": "A38-23",
+          "answer_ids": [
+            "A38-23"
+          ],
+          "title": "The Quint field reporting on housing discrimination, 2 September 2025",
+          "url": "https://www.thequint.com/news/politics/no-muslims-allowed-how-hindutva-fuels-housing-discrimination-in-uttar-pradesh",
+          "locator": "HTML lines22–75",
+          "access": "publisher_body_read",
+          "finding": "Reports selected cases and interviews in three cities; original publication date confirmed. Publisher claims of broader trend are not a probability sample or statewide prevalence estimate. Purchase/sale and rental outcomes distinct. Prior repost lineage preserved, not independently reverified.",
+          "canonical_exact_url_matches": [
+            "S38-29",
+            "S68-14"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-29",
+            "S68-14"
+          ],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_selected_housing_field_report",
+      "reason": "Overlapping field report passages, selected interviews not statewide sampling or trend; purchase/sale and rental endpoints distinct.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P455",
+      "baseline_ordinal": 63,
+      "raw_pair": {
+        "source": "CP096C20-R08",
+        "other": "S19-15",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R08",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-07",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "indexed abstract; direct open failed",
+          "finding": "No fresh PDF or page image; earlier full-text review not represented as current.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S19-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S19-15",
+          "title": "Datta and Pathania, UNU-WIDER WP2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf",
+          "version": "1.9",
+          "path": "docs/PRAMAAN360_v1.9_Answer_Supplement.json",
+          "blob_sha": "1827ed7189b35b2196d2f6f8ea035519aed65d42",
+          "access_note": "abstract and sections 5–7 text reviewed; image failed; experiment not replicated"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_work_different_locator_access_limited",
+      "reason": "Fragment p2 versus full WP2016/55 locator; older text review and image failure retained; current direct open failed. Preserve C45-01 conflicting prose, not fresh full-text verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P456",
+      "baseline_ordinal": 64,
+      "raw_pair": {
+        "source": "CP096C20-R08",
+        "other": "S99C24-06",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R08",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-07",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "indexed abstract; direct open failed",
+          "finding": "No fresh PDF or page image; earlier full-text review not represented as current.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S19-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-06",
+          "answer_id": "A19-16",
+          "title": "Datta and Pathania WP2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Sections5.1–5.3 lines143–174, section7 lines265–273, table2 lines412–426; screenshot index11 failed",
+          "access": "publisher_pdf_text_only",
+          "finding": "Summer2015 roughly two months; 171 convenience listings; 681 queries, 170 UC/SC/M each and 171 OBC. Introduction says 170 properties; methods clarify 171 with one incomplete block. No matched earlier wave. Different earlier audit techniques acknowledged. Preserve source wording, no replication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [
+            "S19-15"
+          ],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_work_distinct_fragment",
+      "reason": "Same paper, page1 versus page2; earlier methods and table text differ in scope from abstract. Retain 170/171 listing wording, 681 queries, incomplete block and failed images; no replication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P457",
+      "baseline_ordinal": 65,
+      "raw_pair": {
+        "source": "CP096C20-R08",
+        "other": "S99C41-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R08",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-07",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "indexed abstract; direct open failed",
+          "finding": "No fresh PDF or page image; earlier full-text review not represented as current.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S19-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-07",
+          "answer_id": "A38-23",
+          "answer_ids": [
+            "A38-23"
+          ],
+          "title": "Datta and Pathania, UNU-WIDER working paper 2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "locator": "Abstract lines14–16 and introduction70–71; screenshot index1 failed",
+          "access": "research_pdf_text_image_failed",
+          "finding": "Online rental audit experiment Delhi and large suburbs reports callback probabilities .35 upper-caste Hindu and .22 Muslim applicants; authors note imperfect linkage of callbacks to listings. Study-specific estimate, not UP prevalence, completed tenancy rate or proof of statewide temporal trend.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S19-15"
+          ],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [
+            "S99C41-08"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_work_same_fragment_access_limited",
+      "reason": "Same p2 fragment; earlier text-only abstract/introduction, current indexed/direct failed; no fresh full PDF; callback not completed tenancy or UP prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P458",
+      "baseline_ordinal": 66,
+      "raw_pair": {
+        "source": "CP096C20-R08",
+        "other": "CP096C3-R05",
+        "scope": "previous_batch",
+        "type": "broader_only",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R08",
+          "answer_id": "A38-23",
+          "prior_id": "S99C41-07",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "indexed abstract; direct open failed",
+          "finding": "No fresh PDF or page image; earlier full-text review not represented as current.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [
+            "S19-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C3-R05",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Base and fragment direct open failed",
+          "access": "direct_open_failed",
+          "finding": "No full paper freshly reviewed. Prior fieldwork and query counts retained as attributed historical inputs, not newly verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "classification": "same_work_distinct_fragment_cross_acquisition",
+      "reason": "Earlier CP096C3-R05 p1 and current p2 both direct-open failures; shared paper, distinct requested fragments, no independent confirmation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P459",
+      "baseline_ordinal": 67,
+      "raw_pair": {
+        "source": "CP096C20-R09",
+        "other": "S99C24-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+        "other_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R09",
+          "answer_id": "A38-23",
+          "prior_id": null,
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "access": "html_body",
+          "locator": "lines6–10,18–30; working paper 55/2016, DOI10.35188/UNU-WIDER/2016/098-0",
+          "finding": "Publisher abstract gives callback probabilities0.35 upper-caste Hindu and0.22 Muslim applicants in online Delhi and large-suburb rental audit; notes imperfect callback-to-listing matching. Not UP statewide prevalence, completed tenancy or independent replication.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-07",
+          "answer_id": "A19-16",
+          "title": "UNU-WIDER publisher abstract",
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "locator": "HTML lines8–9,22–30",
+          "access": "publisher_body_read",
+          "finding": "Rounded probability 0.35 vs 0.22; 13 percentage-point difference. Same work, not independent replication or trend.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publisher_abstract_cross_answer",
+      "reason": "Same publisher abstract previously linked to A19-16; .35/.22 probabilities and 13-point gap same study, not independent replication or statewide trend.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P460",
+      "baseline_ordinal": 68,
+      "raw_pair": {
+        "source": "CP096C20-R09",
+        "other": "CP096C3-R04",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+        "other_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C20-R09",
+          "answer_id": "A38-23",
+          "prior_id": null,
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "access": "html_body",
+          "locator": "lines6–10,18–30; working paper 55/2016, DOI10.35188/UNU-WIDER/2016/098-0",
+          "finding": "Publisher abstract gives callback probabilities0.35 upper-caste Hindu and0.22 Muslim applicants in online Delhi and large-suburb rental audit; notes imperfect callback-to-listing matching. Not UP statewide prevalence, completed tenancy or independent replication.",
+          "work_lineage": "wider_2016_55",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C20_Demography_Roll_Housing_Methodology.json",
+        "sha": "6aa71448eaa5ad15f10701531be6364527d5d5e6",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C3-R04",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "locator": "Publisher HTML lines8–10,24–30",
+          "access": "publisher_body_recheck",
+          "finding": "Rounded probabilities 0.35 and 0.22; publisher reports no clear SC/OBC callback disadvantage and incomplete callback linkage. Same work S99C24-07. Preserve C45-01 conflicting prose in full paper; no correction claimed.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "classification": "same_publisher_abstract_cross_acquisition",
+      "reason": "CP096C3-R04 and current R09 are rechecks of same publisher abstract; preserve incomplete callback linkage and C45-01 conflict in full paper. No new empirical acquisition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_discrepancies": [
+    {
+      "id": "D99C41-01",
+      "source_ids": [
+        "S99C41-03"
+      ],
+      "field": "2011 Assam population total",
+      "values": [
+        31205576,
+        31169272
+      ],
+      "difference": 36304,
+      "status": "unresolved_original_table_needed",
+      "recheck": "Both figures confirmed in extracted printed p37, index38; screenshot failed. Official DES state profile corroborates first total and sex-count arithmetic. Original C-01 table unavailable; no explanation or canonical correction claimed.",
+      "additional_source_id": "CP096C20-R04"
+    },
+    {
+      "id": "C45-01",
+      "source_ids": [
+        "S19-15"
+      ],
+      "finding": "Result 3 heading and subsequent paragraphs/tables report non-significant SC/OBC differences, but first prose sentence beneath heading asserts significant evidence. Table 4 UC .35, OBC .30, SC .34; Table 5 SC/OBC coefficient significance markers absent. Preserve conflicting sentence as source discrepancy; do not claim publisher correction.",
+      "version": "4.5",
+      "path": "docs/PRAMAAN360_v4.5_Religious_Institutions_Caste_Audit.json",
+      "blob_sha": "179ab3fcb16a2d69913b32f34ae3edf6780d5e25"
+    }
+  ],
+  "checks": [
+    {
+      "name": "18 sequential queued IDs and source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolve and raw URLs preserved",
+      "passed": true
+    },
+    {
+      "name": "exact and fragment-only split",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no preceding queue overlap",
+      "passed": true
+    },
+    {
+      "name": "input pins for queue, canonical, current and earlier registers",
+      "passed": true
+    },
+    {
+      "name": "all three canonical statuses unchanged and 130 needs retained",
+      "passed": true
+    },
+    {
+      "name": "classification and no promotion/independent evidence",
+      "passed": true
+    },
+    {
+      "name": "cumulative counts and next queue",
+      "passed": true
+    },
+    {
+      "name": "recorded denominator difference and rounded shares recomputed",
+      "passed": true
+    },
+    {
+      "name": "callback percentage-point gap recomputed",
+      "passed": true
+    },
+    {
+      "name": "unknown outcomes and discrepancies preserved",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, PDF images or content hashes; no empirical acquisition, independent evidence, merge or canonical promotion.",
+    "CP096C20-R04 DES profile is outside the pair queue; retain as contextual evidence, not an independent census or a resolved discrepancy. DOI S99C41-08 also outside this pair queue.",
+    "No original C-01 workbook, forecast model, verified nationality denominator, original individual roll records, representative UP housing sample or rental microdata. No current legal audit. Historical image failures remain; C45-01 and D99C41-01 unresolved.",
+    "Canonical master authority and relevant canonical index entries inspected; inherited master text not exhaustively reread. Checks are isolated record and arithmetic checks, not application tests. No raw social corpus, release or independent approvals. All 130 needs and original social research gate remain open."
+  ],
+  "next_batch": "CP-097C.6.5 — B6 pairs P461–P488 (28, CP-096C.21), then remaining P489–P516; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
