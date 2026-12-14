@@ -1,0 +1,1161 @@
+{
+  "checkpoint": "CP-097C.4.3",
+  "date": "2026-12-15",
+  "base_commit": "0feac55c94bd4ec54d616992ba7349169093482e",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_2_Locator_Semantic_Adjudication.json",
+      "sha": "b0221bc030fc8bfcbaf3b991e0439460885554b2"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+      "sha": "ab19060dac92940b814955c08519d89524303922"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+      "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b"
+    }
+  ],
+  "summary": {
+    "reviewed": 18,
+    "relationship_classified": 18,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 27,
+    "exact": 17,
+    "broader_only": 1,
+    "counts": {
+      "same_report": 7,
+      "same_official_answer": 3,
+      "same_official_answer_partial_access": 1,
+      "same_factcheck": 3,
+      "same_unreadable_media_locator": 1,
+      "same_unreadable_statement_locator": 1,
+      "same_document_fragment_locator": 1,
+      "same_unreadable_document_locator": 1
+    },
+    "cumulative_reviewed": 176,
+    "cumulative_relationship_classified": 175,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 340,
+    "b4_reviewed": 63,
+    "b4_remaining": 54,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P159",
+      "baseline_ordinal": 46,
+      "raw_pair": {
+        "source": "CP096C5-R01",
+        "other": "S23-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R01",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-01",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 148–157",
+          "finding": "Preliminary counts at least 300 temples/ashrams, over 35 mazaars/mosques, two gurdwaras; Kumaon temples only; fresh format and older/newer distinction reported.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-06",
+          "title": "Times of India, preliminary forest survey, 16 April 2023",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "text reviewed; Kumaon omitted non-temple shrines"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same Times of India April 2023 preliminary forest survey; Kumaon missing categories retained; not a complete eligible-property denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P160",
+      "baseline_ordinal": 47,
+      "raw_pair": {
+        "source": "CP096C5-R01",
+        "other": "S68-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R01",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-01",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 148–157",
+          "finding": "Preliminary counts at least 300 temples/ashrams, over 35 mazaars/mosques, two gurdwaras; Kumaon temples only; fresh format and older/newer distinction reported.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-02",
+          "prior_source_id": "S23-06",
+          "title": "Times of India, preliminary forest survey, 16 April 2023",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "locator": "16 Apr 2023; preliminary survey and missing Kumaon categories",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same dated preliminary survey and incomplete regional reporting; not an independent inventory or matched removal cohort.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P161",
+      "baseline_ordinal": 48,
+      "raw_pair": {
+        "source": "CP096C5-R01",
+        "other": "S99C26-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R01",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-01",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 148–157",
+          "finding": "Preliminary counts at least 300 temples/ashrams, over 35 mazaars/mosques, two gurdwaras; Kumaon temples only; fresh format and older/newer distinction reported.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-01",
+          "answer_id": "A23-04",
+          "title": "Times of India preliminary forest survey, 16 Apr 2023",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/more-illegal-temples-in-uttarakhand-forests-than-mazaars/articleshow/99526677.cms",
+          "locator": "HTML131–157, updated 19 Apr 2023",
+          "access": "secondary_body_recheck",
+          "finding": "At least 300 temples/ashrams, over 35 mazaars/mosques, 2 gurdwaras; Kumaon captures temples only; fresh data collection reported. Forest minister distinguishes older/newer structures. Not a complete eligible-property inventory.",
+          "canonical_exact_url_matches": [
+            "S23-06",
+            "S68-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S23-06",
+            "S68-02"
+          ],
+          "canonical_base_document_candidates": [
+            "S23-06",
+            "S68-02"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same April report and overlapping text; distinction between older/newer structures and fresh data collection retained; no complete denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P162",
+      "baseline_ordinal": 49,
+      "raw_pair": {
+        "source": "CP096C5-R02",
+        "other": "S23-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R02",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-02",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 143–154",
+          "finding": "Statewide approximately 500 mazaars and 50 temples; 3793 locations by May, most on forest land; 5000 acres attributed to CM; not matched April inventory.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-07",
+          "title": "Times of India, reported CM statement, December 2023",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "text reviewed; approximate removals and reported statement; no administrative register"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same December 2023 statewide drive report and attributed CM statement; no administrative register or matched April inventory.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P163",
+      "baseline_ordinal": 50,
+      "raw_pair": {
+        "source": "CP096C5-R02",
+        "other": "S68-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R02",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-02",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 143–154",
+          "finding": "Statewide approximately 500 mazaars and 50 temples; 3793 locations by May, most on forest land; 5000 acres attributed to CM; not matched April inventory.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-03",
+          "prior_source_id": "S23-07",
+          "title": "Times of India, reported CM statement, December 2023",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "locator": "30 Dec 2023; CM statement, government locations and approximate removals",
+          "access": "article_text_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_report",
+      "reason": "Same December article, approximate removal figures and identified locations; area claim attributed, not independently verified registry.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P164",
+      "baseline_ordinal": 51,
+      "raw_pair": {
+        "source": "CP096C5-R02",
+        "other": "S99C26-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R02",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-02",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 143–154",
+          "finding": "Statewide approximately 500 mazaars and 50 temples; 3793 locations by May, most on forest land; 5000 acres attributed to CM; not matched April inventory.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-02",
+          "answer_id": "A23-04",
+          "title": "Times of India 30 Dec 2023 anti-encroachment report",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/5000-acres-grabbed-through-land-jihad-freed-cm-pushkar-singh-dhami/articleshow/106388858.cms",
+          "locator": "HTML129–154",
+          "access": "secondary_body_recheck",
+          "finding": "About 500 mazaars and 50 temples demolished in statewide drive; 3793 locations identified by May, majority forest land. CM's 5000-acre statement is attributed, not independent land registry. Scope differs from preliminary survey.",
+          "canonical_exact_url_matches": [
+            "S23-07",
+            "S68-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S23-07",
+            "S68-03"
+          ],
+          "canonical_base_document_candidates": [
+            "S23-07",
+            "S68-03"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same December report and overlapping passage; statewide scope differs from April preliminary forest survey; no matched comparison.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P165",
+      "baseline_ordinal": 52,
+      "raw_pair": {
+        "source": "CP096C5-R03",
+        "other": "S99C26-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/dehradun/1279-ha-encroached-forest-land-to-be-freed-in-6-mths/articleshow/104619039.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/dehradun/1279-ha-encroached-forest-land-to-be-freed-in-6-mths/articleshow/104619039.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R03",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-03",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/1279-ha-encroached-forest-land-to-be-freed-in-6-mths/articleshow/104619039.cms",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 129–145",
+          "finding": "501 mazaars, 47 temples, two gurdwara encroachments, three madrasas, one mosque; body reports about 1279 ha freed while headline is prospective. Do not add overlapping figures.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-03",
+          "answer_id": "A23-04",
+          "title": "Times of India 22 Oct 2023 forest removal figures",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/1279-ha-encroached-forest-land-to-be-freed-in-6-mths/articleshow/104619039.cms",
+          "locator": "HTML129–151, especially145",
+          "access": "secondary_body_read",
+          "finding": "Reports forest department figures: 501 mazaars, 47 temples, 2 gurdwara encroachments, 3 madrasas, 1 mosque; about 1279 hectares freed according to body. Headline future phrasing differs from body completed phrasing; retain distinction. Underlying registry unacquired; no addition to Dec figures. Allegation and denial regarding Van Gujjars separately attributed.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_report",
+      "reason": "Same October 2023 forest removal report; prospective headline differs from completed phrasing in body; registry absent and December overlap unresolved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P166",
+      "baseline_ordinal": 53,
+      "raw_pair": {
+        "source": "CP096C5-R04",
+        "other": "S23-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+        "other_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R04",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-04",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "access": "official_pdf_text_partial",
+          "locator": "Answer (b),(c), Annex I row28 lines30–33,69; screenshots indexes1,2 failed; subsequent Annex II text open failed",
+          "finding": "State-reported 11814.47 ha under encroachment; Annex II prior reported 1294.92 ha not freshly confirmed. Area not counts.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-08",
+          "title": "MoEFCC Rajya Sabha Q532, 7 Dec 2023",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "Annexures I and II images verified; aggregate forest areas, not religion breakdown"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Rajya Sabha USQ532, 7 Dec 2023; prior Annex I/II image checks vs newer partial text access. Area not structure counts or religion-specific denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P167",
+      "baseline_ordinal": 54,
+      "raw_pair": {
+        "source": "CP096C5-R04",
+        "other": "S68-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+        "other_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R04",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-04",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "access": "official_pdf_text_partial",
+          "locator": "Answer (b),(c), Annex I row28 lines30–33,69; screenshots indexes1,2 failed; subsequent Annex II text open failed",
+          "finding": "State-reported 11814.47 ha under encroachment; Annex II prior reported 1294.92 ha not freshly confirmed. Area not counts.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-04",
+          "prior_source_id": "S23-08",
+          "title": "MoEFCC Rajya Sabha Q532, 7 Dec 2023",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "locator": "7 Dec 2023; answer (a)-(c); Annex I row28 and Annex II row7, PDF indexes1,2 visually checked",
+          "access": "official_pdf_images_checked",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same parliamentary answer and Annex I row28; prior Annex II image review preserved, newer Annex II text retry failed; no new validation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P168",
+      "baseline_ordinal": 55,
+      "raw_pair": {
+        "source": "CP096C5-R04",
+        "other": "S99C26-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+        "other_url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R04",
+          "answer_id": "A23-04",
+          "prior_id": "S99C26-04",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "access": "official_pdf_text_partial",
+          "locator": "Answer (b),(c), Annex I row28 lines30–33,69; screenshots indexes1,2 failed; subsequent Annex II text open failed",
+          "finding": "State-reported 11814.47 ha under encroachment; Annex II prior reported 1294.92 ha not freshly confirmed. Area not counts.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-04",
+          "answer_id": "A23-04",
+          "title": "MoEFCC Rajya Sabha USQ532, 7 Dec 2023",
+          "url": "https://sansad.in/getFile/annex/262/AU532.pdf?source=pqars",
+          "locator": "PDF indexes1–2, Annex I row28 lines69; Annex II row7 lines90; both screenshot attempts failed",
+          "access": "official_text_recheck",
+          "finding": "11814.47 hectares under encroachment and 1294.92 hectares evicted during preceding two years, as state-reported. Area not structure count; no religion-specific denominator. Earlier image verification preserved but not repeated.",
+          "canonical_exact_url_matches": [
+            "S23-08",
+            "S68-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S23-08",
+            "S68-04"
+          ],
+          "canonical_base_document_candidates": [
+            "S23-08",
+            "S68-04"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer_partial_access",
+      "reason": "Same USQ532; prior overlay text includes Annex II, current partial access only reconfirms Annex I as reported. Do not erase prior result or claim fresh Annex II review.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P169",
+      "baseline_ordinal": 56,
+      "raw_pair": {
+        "source": "CP096C5-R05",
+        "other": "S23-17",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+        "other_url": "https://factcheck.afp.com/doc.afp.com.36EV47M"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R05",
+          "answer_id": "A23-12",
+          "prior_id": "S99C26-05",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 19–58",
+          "finding": "AFP attributes national flag image to 2 June 2019 Geo News report; August 2024 recency claim false per AFP; location comparison and PIB response attributed; not independently authenticated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S23-17",
+          "title": "AFP, Kashmir flag photo recirculation, August 2024",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "version": "2.3",
+          "path": "docs/PRAMAAN360_v2.3_Answer_Supplement.json",
+          "blob_sha": "726144e900b99c0f6bb761fedcf7c6131d687a31",
+          "access_note": "text reviewed; genuine flag image from 2019 coverage, falsely dated 2024"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck",
+      "reason": "Same AFP August 2024 photo fact-check; earlier date and location attributed to AFP, not new original media authentication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P170",
+      "baseline_ordinal": 57,
+      "raw_pair": {
+        "source": "CP096C5-R05",
+        "other": "S66-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+        "other_url": "https://factcheck.afp.com/doc.afp.com.36EV47M"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R05",
+          "answer_id": "A23-12",
+          "prior_id": "S99C26-05",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 19–58",
+          "finding": "AFP attributes national flag image to 2 June 2019 Geo News report; August 2024 recency claim false per AFP; location comparison and PIB response attributed; not independently authenticated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S66-05",
+          "prior_source_id": "S23-17",
+          "title": "AFP, Kashmir flag photo recirculation, August 2024",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "locator": "29 Aug 2024; Geo News June 2 2019, location and PIB response",
+          "access": "report_text_reviewed_not_original_media",
+          "version": "6.6",
+          "path": "docs/PRAMAAN360_v6.6_Media_Provenance_Evidence_Audit.json",
+          "blob_sha": "3a116bd3468572303409210a376e8f7bcece079d"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck",
+      "reason": "Same AFP article and attributed June 2019 coverage and PIB response; no independent original photo or broadcast verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P171",
+      "baseline_ordinal": 58,
+      "raw_pair": {
+        "source": "CP096C5-R05",
+        "other": "S99C26-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+        "other_url": "https://factcheck.afp.com/doc.afp.com.36EV47M"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R05",
+          "answer_id": "A23-12",
+          "prior_id": "S99C26-05",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "access": "secondary_body_recheck",
+          "locator": "HTML 19–58",
+          "finding": "AFP attributes national flag image to 2 June 2019 Geo News report; August 2024 recency claim false per AFP; location comparison and PIB response attributed; not independently authenticated.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-05",
+          "answer_id": "A23-12",
+          "title": "AFP 29 Aug 2024 Kashmir photo fact-check",
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV47M",
+          "locator": "HTML19–58, especially40–56",
+          "access": "secondary_body_recheck",
+          "finding": "AFP attributes image to Geo News 2 June 2019 coverage; locates scene near Jamia Masjid and references PIB response. A genuine flag and a false temporal caption can coexist. No independent original photo authentication, reverse image search or playback in this batch.",
+          "canonical_exact_url_matches": [
+            "S23-17",
+            "S66-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S23-17",
+            "S66-05"
+          ],
+          "canonical_base_document_candidates": [
+            "S23-17",
+            "S66-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_factcheck",
+      "reason": "Same AFP article and overlapping text; distinction between authenticity of image and misleading temporal caption retained as source-reported.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P172",
+      "baseline_ordinal": 59,
+      "raw_pair": {
+        "source": "CP096C5-R06",
+        "other": "S99C26-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://web.archive.org/web/20240827084925/https%3A/www.youtube.com/embed/Yrpqc4SzdcE?si=vupC_YW_2o5NiJK3",
+        "other_url": "https://web.archive.org/web/20240827084925/https%3A/www.youtube.com/embed/Yrpqc4SzdcE?si=vupC_YW_2o5NiJK3"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R06",
+          "answer_id": "A23-12",
+          "prior_id": "S99C26-06",
+          "url": "https://web.archive.org/web/20240827084925/https%3A/www.youtube.com/embed/Yrpqc4SzdcE?si=vupC_YW_2o5NiJK3",
+          "access": "linked_locator_failed",
+          "locator": "AFP link12 click failed",
+          "finding": "No original footage obtained.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-06",
+          "answer_id": "A23-12",
+          "title": "Geo News 2019 broadcast archive locator via AFP",
+          "url": "https://web.archive.org/web/20240827084925/https%3A/www.youtube.com/embed/Yrpqc4SzdcE?si=vupC_YW_2o5NiJK3",
+          "locator": "AFP link12; direct archive click failed",
+          "access": "linked_locator_unreadable",
+          "finding": "Original footage not acquired; date and content attributed to AFP only.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_media_locator",
+      "reason": "Same AFP-linked archived broadcast locator; click failed in both records, original footage/date not independently authenticated.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P173",
+      "baseline_ordinal": 60,
+      "raw_pair": {
+        "source": "CP096C5-R07",
+        "other": "S99C26-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://perma.cc/TPS8-NA9S",
+        "other_url": "https://perma.cc/TPS8-NA9S"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R07",
+          "answer_id": "A23-12",
+          "prior_id": "S99C26-07",
+          "url": "https://perma.cc/TPS8-NA9S",
+          "access": "linked_locator_failed",
+          "locator": "AFP link18 click failed",
+          "finding": "No original PIB post obtained.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-07",
+          "answer_id": "A23-12",
+          "title": "PIB statement archive locator via AFP",
+          "url": "https://perma.cc/TPS8-NA9S",
+          "locator": "AFP link18; direct archive click failed",
+          "access": "linked_locator_unreadable",
+          "finding": "Official response described by AFP; original post not independently accessed.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_statement_locator",
+      "reason": "Same AFP-linked archived PIB statement locator; failed access retained, no independent official response verification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P174",
+      "baseline_ordinal": 61,
+      "raw_pair": {
+        "source": "CP096C5-R08",
+        "other": "S24-13",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4",
+        "other_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R08",
+          "answer_id": "A24-11",
+          "prior_id": "S99C26-08",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4",
+          "access": "direct_open_failed",
+          "locator": "Original sansad lsapps URL failed",
+          "finding": "Alternate official locators below recovered same work.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S24-13",
+          "title": "Lok Sabha USQ 2376, 6 August 2024, MHA",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps",
+          "version": "2.4",
+          "path": "docs/PRAMAAN360_v2.4_Answer_Supplement.json",
+          "blob_sha": "282a0df585f22601bb38aaa7d4747af108979539",
+          "access_note": "answer p2, Annexure II p4 image reviewed, national UAPA cases 2014–22"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_document_fragment_locator",
+      "reason": "Same Lok Sabha USQ2376 dated 6 Aug 2024, base vs p4 fragment; prior Annex II image check retained, current route failed. Alternate official locators noted in current register, not independent datasets; no matched case cohort.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P175",
+      "baseline_ordinal": 62,
+      "raw_pair": {
+        "source": "CP096C5-R08",
+        "other": "S99C26-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4",
+        "other_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R08",
+          "answer_id": "A24-11",
+          "prior_id": "S99C26-08",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4",
+          "access": "direct_open_failed",
+          "locator": "Original sansad lsapps URL failed",
+          "finding": "Alternate official locators below recovered same work.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-08",
+          "answer_id": "A24-11",
+          "title": "MHA Lok Sabha USQ2376, 6 Aug 2024, Annexure II",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=lsapps#page=4",
+          "locator": "Answer p2 lines37–42; Annex II p4 lines68–85; base direct open failed, fragment opened; screenshot index3 failed",
+          "access": "official_text_recheck",
+          "finding": "2014–2022 period case flows: 8719 registrations, 567 acquittals, 222 convictions. Part(g) says NCRB does not maintain total accused presently under arrest under UAPA. No case-level linkage; no final cohort rate or pending count. Same document as S24-13.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [
+            "S24-13"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_document_locator",
+      "reason": "Same USQ2376 p4 fragment; earlier text access vs newer failed route; no fresh Annex II verification at this endpoint. Period flows not cohort rates or current custody counts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P176",
+      "baseline_ordinal": 63,
+      "raw_pair": {
+        "source": "CP096C5-R09",
+        "other": "S99C26-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/176/AU3516.pdf?source=pqals#page=2",
+        "other_url": "https://sansad.in/getFile/loksabhaquestions/annex/176/AU3516.pdf?source=pqals#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C5-R09",
+          "answer_id": "A24-11",
+          "prior_id": "S99C26-09",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/176/AU3516.pdf?source=pqals#page=2",
+          "access": "official_pdf_text",
+          "locator": "Answer p2 lines25–44; screenshot index1 failed",
+          "finding": "2017–19 registrations 901/1182/1226, persons arrested 1554/1421/1948, cases charge-sheeted and sent for trial 272/317/485, charge-sheet filed after >1 year 123/62/157. Distinct units and stages.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C5_Demolition_Flag_UAPA_Methodology.json",
+        "sha": "ab19060dac92940b814955c08519d89524303922",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C26-09",
+          "answer_id": "A24-11",
+          "title": "MHA Lok Sabha USQ3516, 10 Aug 2021",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/176/AU3516.pdf?source=pqals#page=2",
+          "locator": "Answer p2 lines31–64; screenshot index1 failed",
+          "access": "official_text_only",
+          "finding": "2017–2019 registrations 901/1182/1226; persons arrested 1554/1421/1948; cases charge-sheeted and sent for trial 272/317/485; cases charge-sheet filed after more than one year 123/62/157. Distinct units and event stages; neither cohort linkage nor actual trial commencement inferred.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c26_Evidence_Strengthening_Register.json",
+        "sha": "3f7a9d7ae46d7601058e17f86782fb3e7bc0097b",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Lok Sabha USQ3516 dated 10 Aug 2021, p2 fragment; registrations, persons arrested, cases charge-sheeted and delayed charge-sheet counts are distinct units/stages. No cohort linkage or actual trial commencement established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "B4 and canonical pins",
+      "passed": true
+    },
+    {
+      "name": "original acquisition pin",
+      "passed": true
+    },
+    {
+      "name": "baseline pair order and fields",
+      "passed": true
+    },
+    {
+      "name": "endpoint identity and unique resolution",
+      "passed": true
+    },
+    {
+      "name": "decisions complete, contiguous, disjoint from prior subgroup",
+      "passed": true
+    },
+    {
+      "name": "all deny flags",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Record-based only; no fresh external publisher body, PDF image, archive playback, original media authentication, redirects or content-hash verification. Canonical underlying version files not reopened; earlier access outcomes retained.",
+    "April preliminary versus later statewide and forest removal scopes not harmonized; missing categories, eligibility denominators, registry absence, October headline/body difference and overlap remain open. Rajya Sabha area statistics not structure counts; Annex II partial access retained. AFP attributions not independent media verification. UAPA case/person units and event stages not matched cohorts or current custody stock.",
+    "All 130 needs, earlier C-series gaps, 495 unknown acquisition content hashes, historical failed checks and social research/release gates unchanged."
+  ],
+  "next_batch": "CP-097C.4.4 — continue B4 pairs P177–P192 (CP-096C.6), then P193–P230; no automatic merge or promotion.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}
