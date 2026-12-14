@@ -1,0 +1,1107 @@
+{
+  "checkpoint": "CP-097C.6.7",
+  "date": "2026-12-15",
+  "base_commit": "9833c2c2efdc05cb6c6f5f51d2359a8ac4d639ac",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C6_6_Locator_Semantic_Adjudication.json": "5451080a7444710626753df17d9a618926c5136b",
+    "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+    "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+    "docs/PRAMAAN360_CP096B20_Court_Manifesto_Acquisition.json": "5a4180aa4c5786f89368cdd30284fc66cb43d0df",
+    "PROJECT_TRACKER.md": "b7456282f7b55e436f8db5a4156650c1aa713953",
+    "README.md": "990a5c681e59795d3652a89a6286f667f833a2f1"
+  },
+  "summary": {
+    "reviewed": 15,
+    "relationship_classified": 15,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 20,
+    "exact": 12,
+    "broader_only": 3,
+    "counts": {
+      "same_access_limited_inquiry_report": 2,
+      "same_indexed_inquiry_report": 2,
+      "same_inquiry_report_cross_answer": 1,
+      "same_order_distinct_fragment": 2,
+      "same_official_order_distinct_fragment": 1,
+      "same_official_order_cross_acquisition": 1,
+      "same_access_limited_inspection_report": 2,
+      "same_indexed_inspection_report": 1,
+      "same_editorial_compilation": 3
+    },
+    "cumulative_reviewed": 516,
+    "cumulative_relationship_classified": 515,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 0,
+    "b6_reviewed": 124,
+    "b6_remaining": 0,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P502",
+      "baseline_ordinal": 110,
+      "raw_pair": {
+        "source": "CP096C23-R01",
+        "other": "S39-22",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+        "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R01",
+          "answer_id": "A39-18",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "access": "indexed_body_failed",
+          "locator": "15 Sep 2024 indexed extracts; two opens failed; reports disputed Centre/state positions and 12 Sep committee direction; not a final determination.",
+          "prior_source_ids": [
+            "S39-22",
+            "S71-12",
+            "S78-05",
+            "S99C44-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-22",
+          "title": "Indian Express, Jharkhand HC fact-finding, 15 Sep 2024",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "HTML 12 Sep order excerpts, Centre/state affidavits, Aadhaar limitation and land cases; original order pending",
+          "access": "reviewed",
+          "work_lineage": "ie_jharkhand_2024",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "Same 15 Sep 2024 article; earlier body review and indexed-only recheck distinct. Reported 12 Sep direction and conflicting submissions not final findings; original order absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P503",
+      "baseline_ordinal": 111,
+      "raw_pair": {
+        "source": "CP096C23-R01",
+        "other": "S71-12",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+        "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R01",
+          "answer_id": "A39-18",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "access": "indexed_body_failed",
+          "locator": "15 Sep 2024 indexed extracts; two opens failed; reports disputed Centre/state positions and 12 Sep committee direction; not a final determination.",
+          "prior_source_ids": [
+            "S39-22",
+            "S71-12",
+            "S78-05",
+            "S99C44-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-12",
+          "prior_source_id": "S39-22",
+          "title": "Indian Express, Jharkhand HC fact-finding, 15 Sep 2024",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "15 September 2024, quoted 12 September HC order, Centre/state affidavits",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "S71-12 derives from S39-22; earlier quoted order/affidavits versus current index. No fresh body, original affidavits or causal decomposition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P504",
+      "baseline_ordinal": 112,
+      "raw_pair": {
+        "source": "CP096C23-R01",
+        "other": "S78-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+        "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R01",
+          "answer_id": "A39-18",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "access": "indexed_body_failed",
+          "locator": "15 Sep 2024 indexed extracts; two opens failed; reports disputed Centre/state positions and 12 Sep committee direction; not a final determination.",
+          "prior_source_ids": [
+            "S39-22",
+            "S71-12",
+            "S78-05",
+            "S99C44-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S78-05",
+          "title": "Indian Express, Jharkhand HC fact-finding, 15 September 2024",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Indexed excerpt quoting 12 Sep order and conflicting positions",
+          "access": "indexed_extract_reviewed",
+          "prior_source_id": "S71-12",
+          "version": "7.8",
+          "path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+          "blob_sha": "aca78dc09536b9800eb94e0a63f4a97be85039b4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_indexed_inquiry_report",
+      "reason": "S78-05 derives from S71-12; indexed excerpts of same article, not independent corroboration or verified committee outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P505",
+      "baseline_ordinal": 113,
+      "raw_pair": {
+        "source": "CP096C23-R01",
+        "other": "S99C21-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+        "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R01",
+          "answer_id": "A39-18",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "access": "indexed_body_failed",
+          "locator": "15 Sep 2024 indexed extracts; two opens failed; reports disputed Centre/state positions and 12 Sep committee direction; not a final determination.",
+          "prior_source_ids": [
+            "S39-22",
+            "S71-12",
+            "S78-05",
+            "S99C44-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C21-01",
+          "answer_id": "A39-17",
+          "title": "Indian Express 15 Sep 2024 earlier source",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior findings retained; no fresh body confirmation.",
+          "canonical_exact_url_matches": [
+            "S39-22",
+            "S71-12",
+            "S78-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-22",
+            "S71-12",
+            "S78-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c21_Evidence_Strengthening_Register.json",
+        "sha": "f26a09ad59057b875237fdee4e71c404949d9f2e",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_inquiry_report_cross_answer",
+      "reason": "S99C21-01 concerns A39-17 and failed direct open; current A39-18 indexed extracts and failed body. Same article, different answer scope.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P506",
+      "baseline_ordinal": 114,
+      "raw_pair": {
+        "source": "CP096C23-R01",
+        "other": "S99C44-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+        "other_url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R01",
+          "answer_id": "A39-18",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "access": "indexed_body_failed",
+          "locator": "15 Sep 2024 indexed extracts; two opens failed; reports disputed Centre/state positions and 12 Sep committee direction; not a final determination.",
+          "prior_source_ids": [
+            "S39-22",
+            "S71-12",
+            "S78-05",
+            "S99C44-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C44-01",
+          "answer_id": "A39-18",
+          "answer_ids": [
+            "A39-18"
+          ],
+          "title": "Indian Express, Jharkhand HC fact-finding report, 15 September 2024",
+          "url": "https://indianexpress.com/article/india/jharkhand-hc-orders-panel-to-look-into-claim-of-bangladeshi-infiltration-into-santhal-pargana-area-9568075/",
+          "locator": "Search indexed extracts; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports 12 September order and conflict between Centre and State; committee intended to ascertain facts. Original September order and affidavits not acquired.",
+          "canonical_exact_url_matches": [
+            "S39-22",
+            "S71-12",
+            "S78-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-22",
+            "S71-12",
+            "S78-05"
+          ],
+          "prior_c43_normalized_url_candidates": [],
+          "prior_c1_c42_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+        "sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_inquiry_report",
+      "reason": "Earlier S99C44-01 and current index extracts overlap; original September order absent, no final determination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P507",
+      "baseline_ordinal": 115,
+      "raw_pair": {
+        "source": "CP096C23-R03",
+        "other": "S78-01",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf#page=2",
+        "other_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R03",
+          "answer_id": "A39-18",
+          "url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf#page=2",
+          "access": "pdf_text_image_failed",
+          "locator": "8 Aug 2024 order, WP(PIL)6547/2022, paras 19–26, printed pp4–5, lines188–236. Shares and causal assertion recorded as counsel submissions; court seeks state response. Screenshot index3 failed. Third-party copy, not September order.",
+          "prior_source_ids": [
+            "S78-01",
+            "S99C44-03"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S78-01",
+          "title": "Jharkhand High Court, W.P. (PIL) 6547/2022, oral order 8 August 2024",
+          "url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf",
+          "locator": "Printed pp1,5 images verified (indexes 0,4); paras19–26 extracted, earlier orders and submissions",
+          "access": "court_order_reproduction_images_checked",
+          "version": "7.8",
+          "path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+          "blob_sha": "aca78dc09536b9800eb94e0a63f4a97be85039b4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_order_distinct_fragment",
+      "reason": "Same third-party copy of 8 Aug 2024 HC order, fragment versus base PDF; earlier images checked on printed pp1,5, current screenshot failed. Counsel submissions not judicial findings; not September order.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P508",
+      "baseline_ordinal": 116,
+      "raw_pair": {
+        "source": "CP096C23-R03",
+        "other": "S99C44-03",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf#page=2",
+        "other_url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R03",
+          "answer_id": "A39-18",
+          "url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf#page=2",
+          "access": "pdf_text_image_failed",
+          "locator": "8 Aug 2024 order, WP(PIL)6547/2022, paras 19–26, printed pp4–5, lines188–236. Shares and causal assertion recorded as counsel submissions; court seeks state response. Screenshot index3 failed. Third-party copy, not September order.",
+          "prior_source_ids": [
+            "S78-01",
+            "S99C44-03"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C44-03",
+          "answer_id": "A39-18",
+          "answer_ids": [
+            "A39-18"
+          ],
+          "title": "Jharkhand HC WP(PIL)6547/2022 order 8 August 2024, third-party hosted copy",
+          "url": "https://www.livelaw.in/pdf_upload/wp-pil-6547-of-2022-554646.pdf",
+          "locator": "PDF pp1,4–5; extracted lines21–30,127–145; screenshot index3 failed",
+          "access": "court_document_third_party_pdf_text_image_failed",
+          "finding": "Paras21–23 distinguish counsel's chart, submitted shares and asserted causal explanation from judicial adjudication. Earlier dated procedural order, not later September order or final current docket.",
+          "canonical_exact_url_matches": [
+            "S78-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S78-01"
+          ],
+          "prior_c43_normalized_url_candidates": [],
+          "prior_c1_c42_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+        "sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_order_distinct_fragment",
+      "reason": "Same third-party copy and overlapping recorded paras21–23 within 19–26; distinct extraction anchors, failed image; preserve share/absolute population distinction D99C44-01.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P509",
+      "baseline_ordinal": 117,
+      "raw_pair": {
+        "source": "CP096C23-R04",
+        "other": "S78-04",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1",
+        "other_url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R04",
+          "answer_id": "A39-18",
+          "url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1",
+          "access": "pdf_text_image_failed",
+          "locator": "Official SC 8 Nov 2024 SLP(C)25485/2024 with 25454/2024, pp1–2, lines9–26,59–65; identifies 20 Sep HC order and issues notice, temporarily permits withholding proposed committee member name until next listing. Not final merits or current docket. Screenshot index1 failed.",
+          "prior_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S78-04",
+          "title": "Supreme Court SLP(C) 25485/2024 with 25454/2024, 8 November 2024",
+          "url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf",
+          "locator": "Page 2 index1 image checked; extracted header on p1",
+          "access": "official_pdf_image_checked",
+          "version": "7.8",
+          "path": "docs/PRAMAAN360_v7.8_Primary_Evidence_Strengthening_Audit.json",
+          "blob_sha": "aca78dc09536b9800eb94e0a63f4a97be85039b4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_order_distinct_fragment",
+      "reason": "Same 8 Nov 2024 SC order in connected SLPs, #page=1 vs base; earlier image verified, current failed. Temporary procedural relief not final merits/current docket.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P510",
+      "baseline_ordinal": 118,
+      "raw_pair": {
+        "source": "CP096C23-R04",
+        "other": "CP096B20-R01",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1",
+        "other_url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R04",
+          "answer_id": "A39-18",
+          "url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1",
+          "access": "pdf_text_image_failed",
+          "locator": "Official SC 8 Nov 2024 SLP(C)25485/2024 with 25454/2024, pp1–2, lines9–26,59–65; identifies 20 Sep HC order and issues notice, temporarily permits withholding proposed committee member name until next listing. Not final merits or current docket. Screenshot index1 failed.",
+          "prior_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B20-R01",
+          "answer_id": "A39-17",
+          "url": "https://api.sci.gov.in/supremecourt/2024/48749/48749_2024_15_66_56999_Order_08-Nov-2024.pdf#page=1",
+          "locator": "8 Nov 2024, extracted lines9–26,53–65; screenshot index1 failed",
+          "access": "official_pdf_text_recheck",
+          "finding": "Both connected SLPs 25485/2024 and 25454/2024 identified; notice returnable 3 Dec 2024 and temporary permission not to nominate committee member until next listing. Court did not then interfere with committee merits. Same order as S78-04, not new independent judgment or final disposition.",
+          "primary_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B20_Court_Manifesto_Acquisition.json",
+        "sha": "5a4180aa4c5786f89368cdd30284fc66cb43d0df",
+        "kind": "acquisition"
+      },
+      "classification": "same_official_order_cross_acquisition",
+      "reason": "CP096B20-R01 and current R04 use identical fragment, same connected proceedings and notice/temporary direction; preserve failed screenshot and no final disposition. Cross-answer A39-17/A39-18.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P511",
+      "baseline_ordinal": 119,
+      "raw_pair": {
+        "source": "CP096C23-R06",
+        "other": "S39-24",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+        "other_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R06",
+          "answer_id": "A39-20",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "access": "indexed_body_failed",
+          "locator": "17 Apr 2026 indexed four-DM directions; two direct opens failed. Same article lineage, not results.",
+          "prior_source_ids": [
+            "S39-24",
+            "S71-13",
+            "S99C44-04",
+            "S99C44-05"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-24",
+          "title": "Indian Express, Uttarakhand madrasa verification drive, 2026",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "locator": "HTML reports government investigation directions following circulated video; no final findings",
+          "access": "reviewed",
+          "work_lineage": "ie_madrasa_2026",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inspection_report",
+      "reason": "Same April 2026 article; prior reviewed text and current indexed/direct failure distinct. Directions are not inspection results.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P512",
+      "baseline_ordinal": 120,
+      "raw_pair": {
+        "source": "CP096C23-R06",
+        "other": "S71-13",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+        "other_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R06",
+          "answer_id": "A39-20",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "access": "indexed_body_failed",
+          "locator": "17 Apr 2026 indexed four-DM directions; two direct opens failed. Same article lineage, not results.",
+          "prior_source_ids": [
+            "S39-24",
+            "S71-13",
+            "S99C44-04",
+            "S99C44-05"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-13",
+          "prior_source_id": "S39-24",
+          "title": "Indian Express, Uttarakhand madrasa verification drive, 2026",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "locator": "17 April 2026, reported directions in four districts, planned inquiry scope",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inspection_report",
+      "reason": "S71-13 derives from S39-24; four-district inquiry scope, no original letter, matched roster or final results.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P513",
+      "baseline_ordinal": 121,
+      "raw_pair": {
+        "source": "CP096C23-R06",
+        "other": "S99C44-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+        "other_url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R06",
+          "answer_id": "A39-20",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "access": "indexed_body_failed",
+          "locator": "17 Apr 2026 indexed four-DM directions; two direct opens failed. Same article lineage, not results.",
+          "prior_source_ids": [
+            "S39-24",
+            "S71-13",
+            "S99C44-04",
+            "S99C44-05"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C44-04",
+          "answer_id": "A39-20",
+          "answer_ids": [
+            "A39-20"
+          ],
+          "title": "Indian Express, Uttarakhand verification drive, 17 April 2026",
+          "url": "https://indianexpress.com/article/india/verification-drive-order-madrasas-uttarakhand-video-children-brought-bihar-10641042/",
+          "locator": "Indexed extracts; direct open failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Original canonical URL retained; alternate lite edition read separately.",
+          "canonical_exact_url_matches": [
+            "S39-24",
+            "S71-13"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-24",
+            "S71-13"
+          ],
+          "prior_c43_normalized_url_candidates": [],
+          "prior_c1_c42_screening": "pending",
+          "related_current_source_ids": [
+            "S99C44-05"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+        "sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_inspection_report",
+      "reason": "Same canonical URL, both indexed/direct failed; earlier lite edition S99C44-05 distinct locator, not newly reviewed body. Preserve related lineage, not new outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P514",
+      "baseline_ordinal": 122,
+      "raw_pair": {
+        "source": "CP096C23-R09",
+        "other": "S40-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+        "other_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R09",
+          "answer_id": "A40-04",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "access": "html_body",
+          "locator": "8 July 2018 lines43–49,56–78,97–103; editorial headline, selected fact-check examples and reported speech/caption mismatch. No underlying recording accessed, no prevalence sampling or independent coordination determination.",
+          "prior_source_ids": [
+            "S40-05",
+            "S64-12",
+            "S99C44-08"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S40-05",
+          "title": "Alt News, Hindu khatre mein hai? 2018 compilation",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "locator": "HTML introduction and selected manipulated-image examples; article heading is editorial framing, not original slogan provenance",
+          "access": "reviewed",
+          "version": "4.0",
+          "path": "docs/PRAMAAN360_v4.0_Answer_Supplement.json",
+          "blob_sha": "0690dc6baec34fa7bccc8850f21b68ebefb11992"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_editorial_compilation",
+      "reason": "Same 2018 editorial and selected examples; headline not direct authentication of a specified speech, examples not prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P515",
+      "baseline_ordinal": 123,
+      "raw_pair": {
+        "source": "CP096C23-R09",
+        "other": "S64-12",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+        "other_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R09",
+          "answer_id": "A40-04",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "access": "html_body",
+          "locator": "8 July 2018 lines43–49,56–78,97–103; editorial headline, selected fact-check examples and reported speech/caption mismatch. No underlying recording accessed, no prevalence sampling or independent coordination determination.",
+          "prior_source_ids": [
+            "S40-05",
+            "S64-12",
+            "S99C44-08"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S64-12",
+          "title": "Alt News, fear-themed misinformation compilation, 8 July 2018",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "locator": "Headline, introduction, numbered examples and linked earlier investigations",
+          "access": "original_reporting_html_reviewed",
+          "prior_source_id": "S40-05",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_editorial_compilation",
+      "reason": "S64-12 derives from S40-05; earlier numbered examples and linked investigations versus current recorded passages; no new independent underlying evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P516",
+      "baseline_ordinal": 124,
+      "raw_pair": {
+        "source": "CP096C23-R09",
+        "other": "S99C44-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+        "other_url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C23-R09",
+          "answer_id": "A40-04",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "access": "html_body",
+          "locator": "8 July 2018 lines43–49,56–78,97–103; editorial headline, selected fact-check examples and reported speech/caption mismatch. No underlying recording accessed, no prevalence sampling or independent coordination determination.",
+          "prior_source_ids": [
+            "S40-05",
+            "S64-12",
+            "S99C44-08"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json",
+        "sha": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C44-08",
+          "answer_id": "A40-04",
+          "answer_ids": [
+            "A40-04"
+          ],
+          "title": "Alt News, editorial fear-themed compilation, 8 July 2018",
+          "url": "https://www.altnews.in/hindu-khatre-mein-hai-how-the-fake-news-ecosystem-targets-minorities-to-create-a-fear-psychosis/",
+          "locator": "HTML lines43–49,56–78,97–103",
+          "access": "publisher_body_read",
+          "finding": "Headline and examples are editorial framing and attributed fact-check accounts, not direct authentication of a specified speaker's slogan. Selected cases are not prevalence evidence; no underlying social posts, profiles or videos acquired.",
+          "canonical_exact_url_matches": [
+            "S40-05",
+            "S64-12"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S40-05",
+            "S64-12"
+          ],
+          "prior_c43_normalized_url_candidates": [],
+          "prior_c1_c42_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json",
+        "sha": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_editorial_compilation",
+      "reason": "Same recorded text anchors as S99C44-08; editorial framing and attributed fact-check examples not authenticated utterance, representative sampling or coordination determination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_discrepancies": [
+    {
+      "id": "D99C44-01",
+      "source_ids": [
+        "S99C44-02",
+        "S99C44-03"
+      ],
+      "field": "measurement interpretation",
+      "reported_headline": "population decline",
+      "reported_measure": "share decline",
+      "status": "candidate clarification; original census counts and harmonized boundaries required"
+    },
+    {
+      "id": "CP096C23-D01",
+      "source_ids": [
+        "CP096C23-R07",
+        "CP096C23-R08"
+      ],
+      "status": "open",
+      "field": "registered institution count",
+      "finding": "452 versus approximately 454; possible rounding, scope or timing difference unknown; official dated roster needed."
+    }
+  ],
+  "unqueued_attempts": [
+    {
+      "id": "CP096C23-R02",
+      "answer_id": "A39-18",
+      "url": "https://www.newindianexpress.com/nation/2024/sep/12/tribal-population-in-santhal-pargana-declined-by-16-per-cent-centre-tells-jharkhand-hc",
+      "access": "indexed_body_failed",
+      "locator": "12 Sep 2024 indexed shares 44.67 and 28.11; direct body failed. Candidate alternate URL for S99C44-02; underlying totals not freshly retrieved.",
+      "prior_source_ids": [
+        "S99C44-02"
+      ],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096C23-R05",
+      "answer_id": "A39-18",
+      "url": "https://indianexpress.com/article/india/chief-secy-directs-home-dept-to-file-affidavit-for-prior-consultation-with-mha-over-panel-9571584/lite/",
+      "access": "indexed_body_failed",
+      "locator": "Indexed September reporting on consultation and conflicting positions; body failed. Not original affidavit.",
+      "prior_source_ids": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096C23-R07",
+      "answer_id": "A39-20",
+      "url": "https://www.newindianexpress.com/india/2026/Apr/17/probe-ordered-into-influx-of-out-of-state-students-in-uttarakhand-madrasas",
+      "access": "html_body",
+      "locator": "17 Apr 2026 lines46–55: four districts, origin/consent and records checks; approx 454 registered institutions, not verified inspection denominator. Earlier closures distinct. Reported planned 1 July transition, not verified implementation.",
+      "prior_source_ids": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    },
+    {
+      "id": "CP096C23-R08",
+      "answer_id": "A39-20",
+      "url": "https://theprint.in/india/probe-ordered-over-children-from-other-states-being-brought-to-ukhand-madrasas/2906991/",
+      "access": "html_body",
+      "locator": "PTI dateline 16 Apr, published 17 Apr 2026 lines114–142: four districts, report to administration planned, 452 registered institutions; action conditional. Syndicated PTI lineage, not independent official roster.",
+      "prior_source_ids": [],
+      "content_sha256": null,
+      "publication_allowed": false,
+      "independent_approved": false
+    }
+  ],
+  "historical_unreconstructed_tests": [
+    "M44-11",
+    "M44-12"
+  ],
+  "checks": [
+    {
+      "name": "15 sequential queued IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolve and raw URLs match",
+      "passed": true
+    },
+    {
+      "name": "12 exact and three fragment-only matches",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no preceding queue overlap",
+      "passed": true
+    },
+    {
+      "name": "pinned input blobs verified",
+      "passed": true
+    },
+    {
+      "name": "canonical statuses unchanged and 130 needs retained",
+      "passed": true
+    },
+    {
+      "name": "all decisions classified without promotion or independent credit",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic",
+      "passed": true
+    },
+    {
+      "name": "reported share change arithmetic",
+      "passed": true
+    },
+    {
+      "name": "unknown empirical outcomes remain null",
+      "passed": true
+    },
+    {
+      "name": "unqueued attempts retained",
+      "passed": true
+    },
+    {
+      "name": "two discrepancies preserved",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, PDF images or content hashes; no new empirical acquisition, independent evidence, merge or canonical promotion.",
+    "Four unqueued attempts R02/R05/R07/R08 retained separately; alternate article, consultation report and two related institutional inquiry reports are not additional pair coverage. Earlier lite edition S99C44-05 not newly reviewed.",
+    "No original census workbook or harmonized boundaries, full affidavits or September HC orders, current SLP docket, government letter, inspection roster, verified violations or original speech records. Both prior screenshot failures retained. No personal or raw social corpus collected.",
+    "C44 M44-11 and M44-12 not reconstructed in CP-096C.23. Earlier historical failed checks and cumulative coverage require separate reconciliation. Canonical master authority and relevant canonical index entries inspected; inherited master text not exhaustively reread.",
+    "Initial validation script stopped before mutation on schema mismatch; corrected acquisition discrepancy and revisit fields and reran all checks.",
+    "All 130 evidence needs, original social research and release gates remain open. Cumulative counts here are arithmetic from pinned prior checkpoint, not yet independent re-enumeration of all 516 records."
+  ],
+  "next_batch": "CP-097C.7 — proposed continuation label for full 516-pair adjudication inventory reconciliation: enumerate all subgroup records against the original queue, reconcile the deferred decision, preserved discrepancies, scope and unqueued-source gaps, and historical failed/unreconstructed checks before any consolidation.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
