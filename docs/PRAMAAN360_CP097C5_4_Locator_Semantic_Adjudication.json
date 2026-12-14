@@ -1,0 +1,1848 @@
+{
+  "checkpoint": "CP-097C.5.4",
+  "date": "2026-12-15",
+  "base_commit": "e77394497652b7280636a2454f8154b136a6d47a",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B5_Source_Integrity.json",
+      "sha": "9524175a437dd29f45a312e6e694f653704cddfa"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C5_3_Locator_Semantic_Adjudication.json",
+      "sha": "2cad81db61cbcbd8eb5bd5dd390b63646e7c0182"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+      "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+      "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json",
+      "sha": "efff61e69b484d18883939171dbb2436db77adb9"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json",
+      "sha": "04a0dbe878869dd42368802d792a0f3c2bcfe966"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+      "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 26,
+    "relationship_classified": 26,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 33,
+    "exact": 24,
+    "strict_normalized": 2,
+    "broader_only": 0,
+    "counts": {
+      "same_catalogue_unreadable": 2,
+      "same_edition_translation": 1,
+      "same_fragment_catalogue": 2,
+      "same_edited_diary_entry": 2,
+      "same_diary_distinct_entry": 2,
+      "same_translated_speech": 2,
+      "same_synthesis_distinct_passages": 8,
+      "same_synthesis_overlapping_topic": 2,
+      "same_synthesis_same_passage": 1,
+      "same_parliamentary_debate_fragment": 1,
+      "same_judgment_locator_currently_unreadable": 1,
+      "same_judicial_work_host_alias_candidate": 2
+    },
+    "cumulative_reviewed": 301,
+    "cumulative_relationship_classified": 300,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 215,
+    "b5_reviewed": 71,
+    "b5_remaining": 91,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P276",
+      "baseline_ordinal": 46,
+      "raw_pair": {
+        "source": "CP096C12-R01",
+        "other": "S32-16",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://geniza.princeton.edu/en/documents/35703/",
+        "other_url": "https://geniza.princeton.edu/en/documents/35703/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R01",
+          "answer_id": "A32-21",
+          "prior_id": "S99C33-01",
+          "url": "https://geniza.princeton.edu/en/documents/35703/",
+          "access": "direct_open_failed",
+          "locator": "Catalogue main URL",
+          "finding": "No fresh body; prior catalogue identification retained as prior-only.",
+          "canonical_exact_url_matches": [
+            "S32-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-16",
+          "title": "Princeton Geniza Project, T-S G1.20",
+          "url": "https://geniza.princeton.edu/en/documents/35703/",
+          "locator": "Catalogue description and translated legal query recto; alternative interpretation noted; manuscript image not inspected",
+          "work_lineage": "geniza_TS_G1_20",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_catalogue_unreadable",
+      "reason": "Same T-S G1.20 main catalogue; prior translated query and alternative interpretation retained; current body failed. No manuscript image.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P277",
+      "baseline_ordinal": 47,
+      "raw_pair": {
+        "source": "CP096C12-R01",
+        "other": "S99C33-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://geniza.princeton.edu/en/documents/35703/",
+        "other_url": "https://geniza.princeton.edu/en/documents/35703/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R01",
+          "answer_id": "A32-21",
+          "prior_id": "S99C33-01",
+          "url": "https://geniza.princeton.edu/en/documents/35703/",
+          "access": "direct_open_failed",
+          "locator": "Catalogue main URL",
+          "finding": "No fresh body; prior catalogue identification retained as prior-only.",
+          "canonical_exact_url_matches": [
+            "S32-16"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-01",
+          "answer_id": "A32-21",
+          "answer_ids": [
+            "A32-21"
+          ],
+          "title": "Princeton Geniza Project, legal query T-S G1.20",
+          "url": "https://geniza.princeton.edu/en/documents/35703/",
+          "locator": "Search-indexed catalogue and translation; direct open failed",
+          "access": "indexed_only",
+          "finding": "Catalogue identifies Muslim and Jewish partners; English translation refers to a non-Jew. Legal query documents a partnership dispute, not a judgment or population-wide pattern.",
+          "canonical_exact_url_matches": [
+            "S32-16"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S32-16"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [
+            "S99C33-02"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_unreadable",
+      "reason": "Same main catalogue and prior indexed description; distinction between catalogue identification as Muslim and translated non-Jew preserved; not a judgment.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P278",
+      "baseline_ordinal": 48,
+      "raw_pair": {
+        "source": "CP096C12-R02",
+        "other": "S99C33-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://geniza.princeton.edu/en/documents/35703/scholarship/",
+        "other_url": "https://geniza.princeton.edu/en/documents/35703/scholarship/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R02",
+          "answer_id": "A32-21",
+          "prior_id": "S99C33-02",
+          "url": "https://geniza.princeton.edu/en/documents/35703/scholarship/",
+          "access": "publisher_edition_html",
+          "locator": "lines41–49,76–111",
+          "finding": "Judaeo-Arabic edition and 2024 translation of legal query; partner described as non-Jew, dispute over money and legal documents; not a judgment. Same manuscript as R01.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-02",
+          "answer_id": "A32-21",
+          "answer_ids": [
+            "A32-21"
+          ],
+          "title": "Princeton Geniza Project, T-S G1.20 scholarship",
+          "url": "https://geniza.princeton.edu/en/documents/35703/scholarship/",
+          "locator": "HTML lines41–49, 76–119; recto translation lines1–11, Athina Pfeiffer 2024",
+          "access": "publisher_edition_and_translation_read",
+          "finding": "Published Judaeo-Arabic transcription and English translation describe a partnership, contested financial obligations and recourse to different legal instruments. Text calls partner non-Jew; catalogue more specifically identifies Muslim. Same manuscript as preceding locator; original image not checked.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [
+            "S99C33-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_edition_translation",
+      "reason": "Same scholarship page and overlapping transcription/2024 translation; disputed financial obligations and legal instruments, not judgment; main catalogue describes same manuscript.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P279",
+      "baseline_ordinal": 49,
+      "raw_pair": {
+        "source": "CP096C12-R03",
+        "other": "S32-17",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://geniza.princeton.edu/en/documents/5449/",
+        "other_url": "https://geniza.princeton.edu/en/documents/5449/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R03",
+          "answer_id": "A32-21",
+          "prior_id": "S99C33-03",
+          "url": "https://geniza.princeton.edu/en/documents/5449/",
+          "access": "publisher_catalogue_html",
+          "locator": "lines19–36,58–80",
+          "finding": "Fragment letter catalogue gives August1199 and unknown sender/recipient, incorporated related description gives1198 and named parties. Describes forced conversion and continuing trade. No manuscript image checked.",
+          "canonical_exact_url_matches": [
+            "S32-17"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S32-17",
+          "title": "Princeton Geniza Project, Moss. IV,7",
+          "url": "https://geniza.princeton.edu/en/documents/5449/",
+          "locator": "Catalogue and English translation recto; fragment, date inferred August 1199, related description 1198; original image not checked",
+          "work_lineage": "geniza_moss_IV_7",
+          "version": "3.2",
+          "path": "docs/PRAMAAN360_v3.2_Answer_Supplement.json",
+          "blob_sha": "ade4482ccd60b9e9c8d17ada75eebb193d727a1f"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_fragment_catalogue",
+      "reason": "Same Moss. IV,7 catalogue and translation; August1199 versus incorporated 1198 dating retained; original image not examined.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P280",
+      "baseline_ordinal": 50,
+      "raw_pair": {
+        "source": "CP096C12-R03",
+        "other": "S99C33-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://geniza.princeton.edu/en/documents/5449/",
+        "other_url": "https://geniza.princeton.edu/en/documents/5449/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R03",
+          "answer_id": "A32-21",
+          "prior_id": "S99C33-03",
+          "url": "https://geniza.princeton.edu/en/documents/5449/",
+          "access": "publisher_catalogue_html",
+          "locator": "lines19–36,58–80",
+          "finding": "Fragment letter catalogue gives August1199 and unknown sender/recipient, incorporated related description gives1198 and named parties. Describes forced conversion and continuing trade. No manuscript image checked.",
+          "canonical_exact_url_matches": [
+            "S32-17"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-03",
+          "answer_id": "A32-21",
+          "answer_ids": [
+            "A32-21"
+          ],
+          "title": "Princeton Geniza Project, Moss. IV,7",
+          "url": "https://geniza.princeton.edu/en/documents/5449/",
+          "locator": "HTML lines19–36,58–80,144–180; translated recto lines1–19",
+          "access": "publisher_catalogue_and_translation_read",
+          "finding": "Fragmentary letter from Aden describes coerced conversions and reports on religious persecution; catalogue also describes continuing trade. Main catalogue dates fragment August 1199, incorporated related description says 1198. Sender/recipient unknown in main description; preserve both descriptions, not separate events. Manuscript image not inspected.",
+          "canonical_exact_url_matches": [
+            "S32-17"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S32-17"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_fragment_catalogue",
+      "reason": "Same fragment and overlapping descriptions, unknown versus named parties retained as catalogue ambiguity, not separate events; coercion and continuing trade attributed.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P281",
+      "baseline_ordinal": 51,
+      "raw_pair": {
+        "source": "CP096C12-R04",
+        "other": "S33-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+        "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R04",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-04",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "access": "edited_primary_html",
+          "locator": "lines40–45,19 September1947",
+          "finding": "Gandhi rejects retaliatory collective expulsion; his reported claims and moral argument are separate.",
+          "canonical_exact_url_matches": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S33-01",
+          "title": "Gandhi, Extracts from Delhi Diary, September 1947",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "locator": "Selected writings reproduction, 19 September entry; firsthand account of reported demand and response, not original manuscript",
+          "kind": "edited_primary_account",
+          "version": "3.3",
+          "path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+          "blob_sha": "62c41befef0babd0c5199dcc56716a8217d063f8"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_edited_diary_entry",
+      "reason": "Same selected Delhi Diary reproduction and 19 September1947 entry; moral argument distinct from reported observations; original manuscript absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P282",
+      "baseline_ordinal": 52,
+      "raw_pair": {
+        "source": "CP096C12-R04",
+        "other": "S39-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+        "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R04",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-04",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "access": "edited_primary_html",
+          "locator": "lines40–45,19 September1947",
+          "finding": "Gandhi rejects retaliatory collective expulsion; his reported claims and moral argument are separate.",
+          "canonical_exact_url_matches": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-02",
+          "title": "Gandhi Delhi Diary, September 1947",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "locator": "Indexed selected writings, 12 September fear of arms; same work S33-01, not exact planned attack rumour",
+          "access": "indexed",
+          "work_lineage": "gandhi_delhi_diary",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_diary_distinct_entry",
+      "reason": "Same collection but 12 September indexed fear-of-arms passage differs from 19 September response to retaliation; no proof of planned attack.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P283",
+      "baseline_ordinal": 53,
+      "raw_pair": {
+        "source": "CP096C12-R04",
+        "other": "S75-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+        "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R04",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-04",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "access": "edited_primary_html",
+          "locator": "lines40–45,19 September1947",
+          "finding": "Gandhi rejects retaliatory collective expulsion; his reported claims and moral argument are separate.",
+          "canonical_exact_url_matches": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S75-05",
+          "title": "Selected Writings of Mahatma Gandhi, Extracts from the Delhi Diary",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "locator": "September 1947 entries including 26 Sep",
+          "access": "digitised_text_reviewed",
+          "version": "7.5",
+          "path": "docs/PRAMAAN360_v7.5_Critical_Evidence_Strengthening_Audit.json",
+          "blob_sha": "98d1db6f87d2fc9d3230f51a8eaea88133cb16ae"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_diary_distinct_entry",
+      "reason": "Same collection with 26 September and other entries in prior review, 19 September current; preserve date and attribution.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P284",
+      "baseline_ordinal": 54,
+      "raw_pair": {
+        "source": "CP096C12-R04",
+        "other": "S99C33-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+        "other_url": "https://www.mkgandhi.org/swmgandhi/chap07.php"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R04",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-04",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "access": "edited_primary_html",
+          "locator": "lines40–45,19 September1947",
+          "finding": "Gandhi rejects retaliatory collective expulsion; his reported claims and moral argument are separate.",
+          "canonical_exact_url_matches": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-04",
+          "answer_id": "A33-02",
+          "answer_ids": [
+            "A33-02"
+          ],
+          "title": "Gandhi, Extracts from the Delhi Diary",
+          "url": "https://www.mkgandhi.org/swmgandhi/chap07.php",
+          "locator": "HTML lines40–45; 19 September 1947 entry",
+          "access": "edited_primary_account_read",
+          "finding": "Reproduced diary records Gandhi rejecting retaliatory expulsion in India in response to reported wrongdoing in Pakistan. Distinguish his reported observations, attributed statements, and normative argument; no independent verification of all allegations.",
+          "canonical_exact_url_matches": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S33-01",
+            "S39-02",
+            "S75-05"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_edited_diary_entry",
+      "reason": "Same 19 September entry and lines40–45; rejection of collective expulsion not verification of every allegation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P285",
+      "baseline_ordinal": 55,
+      "raw_pair": {
+        "source": "CP096C12-R05",
+        "other": "S33-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+        "other_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R05",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-05",
+          "url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+          "access": "edited_primary_html",
+          "locator": "lines46–61,25 September1947",
+          "finding": "Gandhi rejects violence on suspicion and reciprocal wrongdoing by institutions. English reproduction; original speech not authenticated.",
+          "canonical_exact_url_matches": [
+            "S33-02"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S33-02",
+          "title": "Gandhi prayer speech, 25 September 1947",
+          "url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+          "locator": "English reproduction from Hindi, Prarthana Pravachan I pp345–349 and note 1; original Hindi/audio not inspected",
+          "kind": "edited_primary_account",
+          "version": "3.3",
+          "path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+          "blob_sha": "62c41befef0babd0c5199dcc56716a8217d063f8"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_translated_speech",
+      "reason": "Same 25 September1947 prayer speech reproduction; earlier Hindi source and notes distinct from English access; original Hindi/audio not inspected.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P286",
+      "baseline_ordinal": 56,
+      "raw_pair": {
+        "source": "CP096C12-R05",
+        "other": "S99C33-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+        "other_url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R05",
+          "answer_id": "A33-02",
+          "prior_id": "S99C33-05",
+          "url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+          "access": "edited_primary_html",
+          "locator": "lines46–61,25 September1947",
+          "finding": "Gandhi rejects violence on suspicion and reciprocal wrongdoing by institutions. English reproduction; original speech not authenticated.",
+          "canonical_exact_url_matches": [
+            "S33-02"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-05",
+          "answer_id": "A33-02",
+          "answer_ids": [
+            "A33-02"
+          ],
+          "title": "Gandhi Bhavan, post-prayer speech 25 September 1947",
+          "url": "https://gandhibhavan.in/post-prayer-speech-1947-09-25/",
+          "locator": "HTML lines38–49,52–60; translated reproduction",
+          "access": "edited_primary_account_read",
+          "finding": "Speech rejects retaliation and violence based on suspicion, distinguishes wrongdoing and governmental responsibility. Historical moral argument, not a determination of liability or proof of each factual allegation; original Hindi/audio not reviewed.",
+          "canonical_exact_url_matches": [
+            "S33-02"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S33-02"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_translated_speech",
+      "reason": "Same translated speech and overlapping lines; moral and governmental responsibility argument not factual adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P287",
+      "baseline_ordinal": 57,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S017",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S017",
+          "title": "Graff and Galonnier: Hindu-Muslim Communal Riots in India I (1947–1986)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "version": "1.3",
+          "path": "docs/Evidence_India_v1.3_Answer_Bank.json",
+          "blob_sha": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1",
+          "access_note": "1961 Jabalpur; 1970 Bhiwandi/Jalgaon; 1979 Jamshedpur entries"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same Graff/Galonnier work; prior Jabalpur/Bhiwandi/Jamshedpur sections differ from current Meerut land discussion.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P288",
+      "baseline_ordinal": 58,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S24-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S24-06",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986), Sciences Po",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "version": "2.4",
+          "path": "docs/PRAMAAN360_v2.4_Answer_Supplement.json",
+          "blob_sha": "282a0df585f22601bb38aaa7d4747af108979539",
+          "access_note": "Bhiwandi 1970 and Jamshedpur 1979 sections; scholarly synthesis, underlying materials not independently acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same secondary synthesis, prior Bhiwandi/Jamshedpur sections versus current Meerut passage; underlying archival records absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P289",
+      "baseline_ordinal": 59,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S33-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S33-08",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter1 Aligarh 1961, Ahmedabad 1969, Bhiwandi 1970, 1965 context; chapter2 Aligarh 1978, Biharsharif 1981, Pune/Solapur and Meerut 1982; selected sections; same work as S017/S24-06; original press and commissions pending",
+          "kind": "secondary_synthesis",
+          "version": "3.3",
+          "path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+          "blob_sha": "62c41befef0babd0c5199dcc56716a8217d063f8"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_overlapping_topic",
+      "reason": "Same synthesis; prior selected sections include Meerut, current line351 concerns attributed municipal land and competing shrine assertions. Not a title instrument.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P290",
+      "baseline_ordinal": 60,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S39-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-04",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "1979 Jamshedpur and chapter3 1979–80 rumours, Moradabad; same work S33-08",
+          "access": "reviewed",
+          "work_lineage": "graff_galonnier_I",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same work, prior Jamshedpur/rumour/Moradabad scope differs from Meerut title dispute.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P291",
+      "baseline_ordinal": 61,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S64-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S64-02",
+          "title": "Graff and Galonnier, Sciences Po, Hindu-Muslim Communal Riots in India I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "Chapters 1–2, 1961 Aligarh, 1965 context, 1969 Ahmedabad, 1970 Bhiwandi, 1978 Aligarh, 1982 Pune/Solapur and Meerut, 1984 Bombay/Bhiwandi",
+          "access": "secondary_html_reviewed",
+          "prior_source_id": "S33-08",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_overlapping_topic",
+      "reason": "Same synthesis and prior Meerut coverage; land characterization remains authors' account, not parcel deed or adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P292",
+      "baseline_ordinal": 62,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S72-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S72-02",
+          "prior_source_id": "S39-04",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "1979 Jamshedpur and chapter 3 Gulf remittance discussion, lines 328–347",
+          "access": "secondary_synthesis_reviewed",
+          "version": "7.2",
+          "path": "docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json",
+          "blob_sha": "1a30a29480b06da38d6157c14d3c404bf8ead7d3"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same work; earlier Jamshedpur/Gulf remittance discussion differs from current land dispute; no transaction or title evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P293",
+      "baseline_ordinal": 63,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S77-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S77-07",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986), 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "Historical overview and 1970s chronology; national unity exact phrase search no match",
+          "access": "secondary_synthesis_reviewed",
+          "prior_source_id": "S39-04",
+          "version": "7.7",
+          "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+          "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same synthesis; earlier historical overview/phrase search and current Meerut line differ.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P294",
+      "baseline_ordinal": 64,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S99C8-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C8-01",
+          "answer_ids": [
+            "A33-08",
+            "A33-09",
+            "A33-10"
+          ],
+          "title": "Graff and Galonnier, Sciences Po, historical synthesis",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter 1, lines113–139 and 192; indexed 1965 passage",
+          "access": "selected_body_and_index_recheck",
+          "finding": "Existing synthesis, reused once for three claims. No new independent source; earlier reviewed Aligarh rumour, wartime suspicion and Ahmedabad allegations retained.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json",
+        "sha": "efff61e69b484d18883939171dbb2436db77adb9",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same work across earlier C8 Aligarh, wartime and Ahmedabad passages versus current Meerut.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P295",
+      "baseline_ordinal": 65,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S99C9-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C9-01",
+          "answer_ids": [
+            "A33-11",
+            "A33-12",
+            "A33-14"
+          ],
+          "title": "Graff and Galonnier, Sciences Po synthesis, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML lines211–212,260–264,336–342,863",
+          "access": "selected_body_recheck",
+          "finding": "Existing shared work: reports festival participation change, 1978 mobilization and 1982 post-conversion context. Attributed interpretation, not original evidence. Reuse CP-058 S99C8-01.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C8-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json",
+        "sha": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same synthesis, earlier festival/mobilization/post-conversion context versus current land assertions; overlapping period not equivalent passage.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P296",
+      "baseline_ordinal": 66,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S99C33-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-06",
+          "answer_id": "A33-15",
+          "answer_ids": [
+            "A33-15"
+          ],
+          "title": "Graff and Galonnier, Sciences Po 2013 synthesis",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML line351, 1982 Meerut section",
+          "access": "secondary_body_read",
+          "finding": "Describes dispute over land characterized by authors as municipal, competing temple and mazar claims. Neither assertion is a title instrument. Same work as S33-08/S64-02 and other prior locators.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C8-01",
+            "S99C9-01"
+          ],
+          "prior_overlay_normalized_url_candidates": [
+            "S99C8-01",
+            "S99C9-01"
+          ],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_same_passage",
+      "reason": "Same work and Meerut line351; competing former shrine claims not established title. Original deed/inquiry gap retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P297",
+      "baseline_ordinal": 67,
+      "raw_pair": {
+        "source": "CP096C12-R06",
+        "other": "S99C42-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-05",
+          "answer_id": "A39-04",
+          "answer_ids": [
+            "A39-04"
+          ],
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 15 July 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter3 lines277–285",
+          "access": "secondary_synthesis_read",
+          "finding": "Discusses migrant earnings and Gulf-related rumours in historical context; does not supply transaction-level evidence of illicit financing. Original inquiry and cited archival material not acquired.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "Same synthesis, C42 Gulf earnings/rumour discussion versus current land dispute; no transaction-level or title evidence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P298",
+      "baseline_ordinal": 68,
+      "raw_pair": {
+        "source": "CP096C12-R07",
+        "other": "S99C33-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://rsdebate.nic.in/bitstream/123456789/373138/1/PD_124_05101982_2_p228_p303_9.pdf#page=2",
+        "other_url": "https://rsdebate.nic.in/bitstream/123456789/373138/1/PD_124_05101982_2_p228_p303_9.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R07",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-07",
+          "url": "https://rsdebate.nic.in/bitstream/123456789/373138/1/PD_124_05101982_2_p228_p303_9.pdf#page=2",
+          "access": "official_pdf_text",
+          "locator": "PDF index1 lines71–105; screenshot failed",
+          "finding": "Member describes magistrate report dated20 August1982, neither shrine per member, court title determination and section146 attachment suggested. Attributed parliamentary statement, not inquiry report.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-07",
+          "answer_id": "A33-15",
+          "answer_ids": [
+            "A33-15"
+          ],
+          "title": "Rajya Sabha, Calling Attention, Communal riots in Meerut, 5 October 1982",
+          "url": "https://rsdebate.nic.in/bitstream/123456789/373138/1/PD_124_05101982_2_p228_p303_9.pdf#page=2",
+          "locator": "Printed cols229–230, extracted lines82–121; screenshot index1 failed",
+          "access": "official_pdf_text_read_image_failed",
+          "finding": "Member reports magistrate's inquiry said neither shrine, report submitted 20 August, suggested deciding title in court and attachment under section146. Parliamentary speech proves attributed statement, not independent correctness of magistrate report or title. Original inquiry report/order absent.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_parliamentary_debate_fragment",
+      "reason": "Same 5 October1982 debate PDF page2, overlapping extracted text; failed images. Member's account of magistrate report and suggested title process is attribution, not original report/order.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P299",
+      "baseline_ordinal": 69,
+      "raw_pair": {
+        "source": "CP096C12-R08",
+        "other": "S99C33-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+        "other_url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R08",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-08",
+          "url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "access": "direct_open_failed",
+          "locator": "www court-hosted locator",
+          "finding": "Alternate non-www recovered below.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-08",
+          "answer_id": "A33-15",
+          "answer_ids": [
+            "A33-15"
+          ],
+          "title": "Supreme Court Reports, Fazalur Rehman v State, 1999 Supp 2 SCR 654–656",
+          "url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "locator": "Printed pp655–656, extracted lines27–37,51–56; screenshot index1 failed",
+          "access": "court_hosted_pdf_text_read_image_failed",
+          "finding": "Order records 1998 state affidavit, 1988 Parekh Commission report, cabinet decisions including disapproval and consignment to records, and court's concern at delay. Writ disposed of after state decision; not title adjudication or full commission report. Do not infer site identity or current ownership.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_judgment_locator_currently_unreadable",
+      "reason": "Same www court-hosted 1999 judgment fragment; earlier text reviewed, later direct open failed. Administrative commission-report disposition, not title adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P300",
+      "baseline_ordinal": 70,
+      "raw_pair": {
+        "source": "CP096C12-R10",
+        "other": "S99C33-08",
+        "scope": "earlier_overlay",
+        "type": "strict_normalized",
+        "source_url": "https://jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+        "other_url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R10",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-08",
+          "url": "https://jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "access": "court_hosted_pdf_text",
+          "locator": "printed pp655–656, lines38–77,85–115; screenshots indexes1,2 failed",
+          "finding": "16 September1999 order records commission report received November1988, state affidavit filed11 December1998, cabinet disapproval/consignment, court disposes writ and criticizes delay. No title adjudication.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-08",
+          "answer_id": "A33-15",
+          "answer_ids": [
+            "A33-15"
+          ],
+          "title": "Supreme Court Reports, Fazalur Rehman v State, 1999 Supp 2 SCR 654–656",
+          "url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "locator": "Printed pp655–656, extracted lines27–37,51–56; screenshot index1 failed",
+          "access": "court_hosted_pdf_text_read_image_failed",
+          "finding": "Order records 1998 state affidavit, 1988 Parekh Commission report, cabinet decisions including disapproval and consignment to records, and court's concern at delay. Writ disposed of after state decision; not title adjudication or full commission report. Do not infer site identity or current ownership.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_judicial_work_host_alias_candidate",
+      "reason": "Non-www court-hosted text and earlier www fragment identify same 1999 judicial work at pp655–656; same administrative disposition described; www current body unavailable, screenshots failed. Byte and host-alias equivalence unverified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P301",
+      "baseline_ordinal": 71,
+      "raw_pair": {
+        "source": "CP096C12-R10",
+        "other": "CP096C12-R08",
+        "scope": "within_batch",
+        "type": "strict_normalized",
+        "source_url": "https://jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+        "other_url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C12-R10",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-08",
+          "url": "https://jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "access": "court_hosted_pdf_text",
+          "locator": "printed pp655–656, lines38–77,85–115; screenshots indexes1,2 failed",
+          "finding": "16 September1999 order records commission report received November1988, state affidavit filed11 December1998, cabinet disapproval/consignment, court disposes writ and criticizes delay. No title adjudication.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C12-R08",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-08",
+          "url": "https://www.jkhighcourt.nic.in/upload/judgments/2023/sci/S_1999_2_654_656.pdf#page=2",
+          "access": "direct_open_failed",
+          "locator": "www court-hosted locator",
+          "finding": "Alternate non-www recovered below.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "within_acquisition"
+      },
+      "classification": "same_judicial_work_host_alias_candidate",
+      "reason": "Within-batch non-www recovered text versus failed www locator; same path/page and intended judicial work, no proof both hosts serve identical bytes. Preserve both attempts and separate CaseMine reproduction lineage; not title order.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "26 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoints resolved with proper scope",
+      "passed": true
+    },
+    {
+      "name": "all endpoint URLs match original queue",
+      "passed": true
+    },
+    {
+      "name": "24 exact and two normalized host alias candidates",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with previous batch",
+      "passed": true
+    },
+    {
+      "name": "prior cumulative continuity",
+      "passed": true
+    },
+    {
+      "name": "within-batch alias target and failed-access limitations retained",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    }
+  ],
+  "execution_history": [
+    "Initial script stopped before mutation because URL constructor unavailable; rerun uses narrowly scoped literal court hostname substitution, not general URL equivalence."
+  ],
+  "limitations": [
+    "Repository record comparison only. No fresh external bodies, page images, original manuscript, translation validation, original inquiry/commission report or title instruments acquired.",
+    "T-S G1.20 catalogue versus translation and Moss. IV,7 date/party ambiguities retained; www/non-www candidate work relationship classified, actual host equivalence and content hashes unknown.",
+    "Historical access/test evidence and all 130 open needs retained; no independent credit, canonical merge or release."
+  ],
+  "next_batch": "CP-097C.5.5 — adjudicate B5 pairs P302–P323 (22, CP-096C.13); retain compound-reference adjudications, discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
