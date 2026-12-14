@@ -1,0 +1,2216 @@
+{
+  "checkpoint": "CP-097C.6.5",
+  "date": "2026-12-15",
+  "base_commit": "46649a2eb39c871bd437319fbe3749d2cc4682e6",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json": "d625effaf761ca4aac1db1aacbbfeec291297979",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C6_4_Locator_Semantic_Adjudication.json": "f73e7183f7e66b4d0cdff8c3c21453bb9e0730d2",
+    "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json": "efff61e69b484d18883939171dbb2436db77adb9",
+    "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+    "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json": "1c276a20a88fc838ff65705c728d3a99c02da033",
+    "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+    "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+    "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+    "docs/PRAMAAN360_CP096B18_Media_Assembly_Record_Acquisition.json": "60f36d6cc47b59fb7ba694dd1bcb8392f8f4c499",
+    "PROJECT_TRACKER.md": "6fc8e5635bdc07f909dd3cd24059a499ded6cb99",
+    "README.md": "712807e9481fcc6ab4e9619951096d4b6d98da47"
+  },
+  "summary": {
+    "reviewed": 28,
+    "relationship_classified": 28,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 37,
+    "exact": 27,
+    "broader_only": 1,
+    "counts": {
+      "same_vendor_report": 3,
+      "same_reported_interim_relief": 1,
+      "same_reported_application_stage": 1,
+      "same_synthesis_distinct_passages": 5,
+      "same_synthesis_related_passages": 2,
+      "same_synthesis_cross_answer": 3,
+      "same_synthesis_overlapping_passage": 1,
+      "same_synthesis_cross_acquisition": 1,
+      "same_access_limited_inquiry_report": 4,
+      "same_inquiry_article_cross_acquisition": 1,
+      "same_official_survey": 1,
+      "same_historical_investigation_report": 3,
+      "same_distinct_proceeding_access_limited": 1,
+      "same_order_distinct_fragment": 1
+    },
+    "cumulative_reviewed": 488,
+    "cumulative_relationship_classified": 487,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 28,
+    "b6_reviewed": 96,
+    "b6_remaining": 28,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P461",
+      "baseline_ordinal": 69,
+      "raw_pair": {
+        "source": "CP096C21-R01",
+        "other": "S38-30",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R01",
+          "answer_id": "A38-24",
+          "prior_id": "S99C42-01",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "access": "html_body",
+          "locator": "7 Mar2026 lines48–51,96–104",
+          "finding": "Three interviewed vendors report denial; two say they did not seek permission. Administrator reports 1200 stalls and one application rejected; other attributed accounts distinguish local stalls from visiting vendors. No matched permit register or national sample.",
+          "work_lineage": "ie_madhi_2026",
+          "canonical_exact_url_matches": [
+            "S38-30",
+            "S68-15"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-30",
+            "S68-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-30",
+          "title": "Indian Express, temple fair stall denial, 7 Mar 2026",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "locator": "Indexed reported rejection and official response; original HC stay and stall records pending",
+          "access": "indexed",
+          "work_lineage": "ie_madhi_2026",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_vendor_report",
+      "reason": "Same 7 Mar2026 article, indexed then recorded body; selected interviews and official response are not matched permit records.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P462",
+      "baseline_ordinal": 70,
+      "raw_pair": {
+        "source": "CP096C21-R01",
+        "other": "S68-15",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R01",
+          "answer_id": "A38-24",
+          "prior_id": "S99C42-01",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "access": "html_body",
+          "locator": "7 Mar2026 lines48–51,96–104",
+          "finding": "Three interviewed vendors report denial; two say they did not seek permission. Administrator reports 1200 stalls and one application rejected; other attributed accounts distinguish local stalls from visiting vendors. No matched permit register or national sample.",
+          "work_lineage": "ie_madhi_2026",
+          "canonical_exact_url_matches": [
+            "S38-30",
+            "S68-15"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-30",
+            "S68-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S68-15",
+          "prior_source_id": "S38-30",
+          "title": "Indian Express, temple fair stall denial, 7 Mar 2026",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "locator": "7 Mar 2026; visible opening and reported stay",
+          "access": "visible_article_extract_reviewed",
+          "version": "6.8",
+          "path": "docs/PRAMAAN360_v6.8_Exclusion_Migration_Evidence_Audit.json",
+          "blob_sha": "1e1905d1f6b923504e986fe67513357bc6de7c20"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_vendor_report",
+      "reason": "S68-15 explicitly derives from S38-30; extract and later body from one report, no original stay order.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P463",
+      "baseline_ordinal": 71,
+      "raw_pair": {
+        "source": "CP096C21-R01",
+        "other": "S99C42-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+        "other_url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R01",
+          "answer_id": "A38-24",
+          "prior_id": "S99C42-01",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "access": "html_body",
+          "locator": "7 Mar2026 lines48–51,96–104",
+          "finding": "Three interviewed vendors report denial; two say they did not seek permission. Administrator reports 1200 stalls and one application rejected; other attributed accounts distinguish local stalls from visiting vendors. No matched permit register or national sample.",
+          "work_lineage": "ie_madhi_2026",
+          "canonical_exact_url_matches": [
+            "S38-30",
+            "S68-15"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-30",
+            "S68-15"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-01",
+          "answer_id": "A38-24",
+          "answer_ids": [
+            "A38-24"
+          ],
+          "title": "Indian Express, Madhi festival, 7 March 2026",
+          "url": "https://indianexpress.com/article/cities/delhi/despite-high-court-stay-muslim-vendors-again-not-given-stall-permission-at-madhi-festival-10569595/lite/",
+          "locator": "HTML lines48–51,96–104",
+          "access": "publisher_body_read",
+          "finding": "Three interviewed vendors report denial; two report not applying. Administrator reports 1,200 stalls and one accepted application for consideration rejected; local vendor and BDO distinguish local stalls from outside applicants. Statements are not verified permit register totals.",
+          "canonical_exact_url_matches": [
+            "S38-30",
+            "S68-15"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-30",
+            "S68-15"
+          ],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [
+            "S99C42-02",
+            "S99C42-03",
+            "S99C42-04"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_vendor_report",
+      "reason": "Identical recorded passage; three reports of denial and two nonapplications are not one verified applicant cohort; 1200 stalls not a rejection denominator.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P464",
+      "baseline_ordinal": 72,
+      "raw_pair": {
+        "source": "CP096C21-R02",
+        "other": "S99C42-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/aurangabad/hc-grants-interim-stay-on-madhi-gram-panchayats-resolution-banning-stalls-by-muslims-at-kanifnath-yatra/articleshow/118947847.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/aurangabad/hc-grants-interim-stay-on-madhi-gram-panchayats-resolution-banning-stalls-by-muslims-at-kanifnath-yatra/articleshow/118947847.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R02",
+          "answer_id": "A38-24",
+          "prior_id": "S99C42-02",
+          "url": "https://timesofindia.indiatimes.com/city/aurangabad/hc-grants-interim-stay-on-madhi-gram-panchayats-resolution-banning-stalls-by-muslims-at-kanifnath-yatra/articleshow/118947847.cms",
+          "access": "html_body",
+          "locator": "13 Mar2025 lines130–146",
+          "finding": "Reports ad-interim stay of 22 Feb2025 resolution pending petition. No primary order or subsequent docket.",
+          "work_lineage": "toi_madhi_2025",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-02",
+          "answer_id": "A38-24",
+          "answer_ids": [
+            "A38-24"
+          ],
+          "title": "Times of India, reported interim stay, 13 March 2025",
+          "url": "https://timesofindia.indiatimes.com/city/aurangabad/hc-grants-interim-stay-on-madhi-gram-panchayats-resolution-banning-stalls-by-muslims-at-kanifnath-yatra/articleshow/118947847.cms",
+          "locator": "HTML lines145–150",
+          "access": "publisher_body_read",
+          "finding": "Reports ad-interim relief on resolution 3 dated 22 Feb 2025 and prior administrative finding of procedural invalidity. Original order and later docket not acquired.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [
+            "S99C42-01",
+            "S99C42-03",
+            "S99C42-04"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_interim_relief",
+      "reason": "Same 13 Mar2025 article about ad-interim relief on February resolution; procedural reporting not authenticated order or later disposition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P465",
+      "baseline_ordinal": 73,
+      "raw_pair": {
+        "source": "CP096C21-R03",
+        "other": "S99C42-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://timesofindia.indiatimes.com/city/nashik/madhi-gram-panchayat-accused-of-blocking-muslim-traders-at-kanifnath-yatra-by-not-accepting-applications-despite-court-stay/articleshow/128987427.cms",
+        "other_url": "https://timesofindia.indiatimes.com/city/nashik/madhi-gram-panchayat-accused-of-blocking-muslim-traders-at-kanifnath-yatra-by-not-accepting-applications-despite-court-stay/articleshow/128987427.cms"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R03",
+          "answer_id": "A38-24",
+          "prior_id": "S99C42-03",
+          "url": "https://timesofindia.indiatimes.com/city/nashik/madhi-gram-panchayat-accused-of-blocking-muslim-traders-at-kanifnath-yatra-by-not-accepting-applications-despite-court-stay/articleshow/128987427.cms",
+          "access": "html_body",
+          "locator": "4 Mar2026 lines160–171",
+          "finding": "Attributed report of one application accepted but NOC not issued at that date, three not accepted, and officials' differing accounts. No demonstrated applicant matching to 7 March report; no summed counts.",
+          "work_lineage": "toi_madhi_2026",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-03",
+          "answer_id": "A38-24",
+          "answer_ids": [
+            "A38-24"
+          ],
+          "title": "Times of India, NOC applications, 4 March 2026",
+          "url": "https://timesofindia.indiatimes.com/city/nashik/madhi-gram-panchayat-accused-of-blocking-muslim-traders-at-kanifnath-yatra-by-not-accepting-applications-despite-court-stay/articleshow/128987427.cms",
+          "locator": "HTML lines145–161",
+          "access": "publisher_body_read",
+          "finding": "Reports allegations that applications were not accepted; attributed account of one application accepted without NOC at that date and three not accepted. Different observation date and application stages from 7 March report; cannot sum or infer matched cohort.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [
+            "S99C42-01",
+            "S99C42-02",
+            "S99C42-04"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_application_stage",
+      "reason": "Same 4 Mar2026 article with overlapping application-stage accounts; no matching to 7 March cohort, no summed counts.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P466",
+      "baseline_ordinal": 74,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S017",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S017",
+          "title": "Graff and Galonnier: Hindu-Muslim Communal Riots in India I (1947–1986)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "version": "1.3",
+          "path": "docs/Evidence_India_v1.3_Answer_Bank.json",
+          "blob_sha": "f09fb3719f2a6bff6c9a31effa378a5f2f4b4ec1",
+          "access_note": "1961 Jabalpur; 1970 Bhiwandi/Jalgaon; 1979 Jamshedpur entries"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "S017 selected historical entries versus chapter3 migrant earnings and rumours; one synthesis, different scope, no independent archive.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P467",
+      "baseline_ordinal": 75,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S24-06",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S24-06",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986), Sciences Po",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "version": "2.4",
+          "path": "docs/PRAMAAN360_v2.4_Answer_Supplement.json",
+          "blob_sha": "282a0df585f22601bb38aaa7d4747af108979539",
+          "access_note": "Bhiwandi 1970 and Jamshedpur 1979 sections; scholarly synthesis, underlying materials not independently acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "S24-06 Bhiwandi and Jamshedpur sections versus chapter3 remittance discussion; retain claim-specific passages and missing underlying materials.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P468",
+      "baseline_ordinal": 76,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S33-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S33-08",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter1 Aligarh 1961, Ahmedabad 1969, Bhiwandi 1970, 1965 context; chapter2 Aligarh 1978, Biharsharif 1981, Pune/Solapur and Meerut 1982; selected sections; same work as S017/S24-06; original press and commissions pending",
+          "kind": "secondary_synthesis",
+          "version": "3.3",
+          "path": "docs/PRAMAAN360_v3.3_Answer_Supplement.json",
+          "blob_sha": "62c41befef0babd0c5199dcc56716a8217d063f8"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "S33-08 chapters1–2 chronology versus chapter3; no independent source credit or inference from one passage to another.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P469",
+      "baseline_ordinal": 77,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S39-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-04",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "1979 Jamshedpur and chapter3 1979–80 rumours, Moradabad; same work S33-08",
+          "access": "reviewed",
+          "work_lineage": "graff_galonnier_I",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_related_passages",
+      "reason": "S39-04 same chapter3 historical rumours and contextual sections; no transaction-level evidence or original inquiry.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P470",
+      "baseline_ordinal": 78,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S64-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S64-02",
+          "title": "Graff and Galonnier, Sciences Po, Hindu-Muslim Communal Riots in India I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "Chapters 1–2, 1961 Aligarh, 1965 context, 1969 Ahmedabad, 1970 Bhiwandi, 1978 Aligarh, 1982 Pune/Solapur and Meerut, 1984 Bombay/Bhiwandi",
+          "access": "secondary_html_reviewed",
+          "prior_source_id": "S33-08",
+          "version": "6.4",
+          "path": "docs/PRAMAAN360_v6.4_Archival_Claim_Evidence_Audit.json",
+          "blob_sha": "304d8a03f0d8c4bbb9771b1a47804eba1bd39abb"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "S64-02 derives from S33-08 and selects historical sections; not separate work or corroboration of remittance legality.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P471",
+      "baseline_ordinal": 79,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S72-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S72-02",
+          "prior_source_id": "S39-04",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "1979 Jamshedpur and chapter 3 Gulf remittance discussion, lines 328–347",
+          "access": "secondary_synthesis_reviewed",
+          "version": "7.2",
+          "path": "docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json",
+          "blob_sha": "1a30a29480b06da38d6157c14d3c404bf8ead7d3"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_related_passages",
+      "reason": "S72-02 explicitly derives from S39-04; earlier chapter3 locator lines328–347 versus current lines277–285; retain different extraction anchors, no assumed passage identity.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P472",
+      "baseline_ordinal": 80,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S77-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S77-07",
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots in India I (1947–1986), 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "Historical overview and 1970s chronology; national unity exact phrase search no match",
+          "access": "secondary_synthesis_reviewed",
+          "prior_source_id": "S39-04",
+          "version": "7.7",
+          "path": "docs/PRAMAAN360_v7.7_Historical_Contemporary_Lead_Acquisition.json",
+          "blob_sha": "ec1f7bdc6720598781708eb6b7b90f544c0d331b"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_synthesis_distinct_passages",
+      "reason": "S77-07 derives from S39-04 and reviews historical overview and unsuccessful phrase search; separate claim scope and unknown content identity.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P473",
+      "baseline_ordinal": 81,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S99C8-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C8-01",
+          "answer_ids": [
+            "A33-08",
+            "A33-09",
+            "A33-10"
+          ],
+          "title": "Graff and Galonnier, Sciences Po, historical synthesis",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter 1, lines113–139 and 192; indexed 1965 passage",
+          "access": "selected_body_and_index_recheck",
+          "finding": "Existing synthesis, reused once for three claims. No new independent source; earlier reviewed Aligarh rumour, wartime suspicion and Ahmedabad allegations retained.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c8_Evidence_Strengthening_Register.json",
+        "sha": "efff61e69b484d18883939171dbb2436db77adb9",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_cross_answer",
+      "reason": "S99C8-01 reused for three historical claims, chapter1 and indexed 1965 material; same work, not independent evidence for remittance.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P474",
+      "baseline_ordinal": 82,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S99C9-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C9-01",
+          "answer_ids": [
+            "A33-11",
+            "A33-12",
+            "A33-14"
+          ],
+          "title": "Graff and Galonnier, Sciences Po synthesis, 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML lines211–212,260–264,336–342,863",
+          "access": "selected_body_recheck",
+          "finding": "Existing shared work: reports festival participation change, 1978 mobilization and 1982 post-conversion context. Attributed interpretation, not original evidence. Reuse CP-058 S99C8-01.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C8-01"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c9_Evidence_Strengthening_Register.json",
+        "sha": "04a0dbe878869dd42368802d792a0f3c2bcfe966",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_cross_answer",
+      "reason": "S99C9-01 linked to S99C8-01, festival/mobilization and post-conversion passages; one synthesis with different historical scope.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P475",
+      "baseline_ordinal": 83,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S99C33-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C33-06",
+          "answer_id": "A33-15",
+          "answer_ids": [
+            "A33-15"
+          ],
+          "title": "Graff and Galonnier, Sciences Po 2013 synthesis",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML line351, 1982 Meerut section",
+          "access": "secondary_body_read",
+          "finding": "Describes dispute over land characterized by authors as municipal, competing temple and mazar claims. Neither assertion is a title instrument. Same work as S33-08/S64-02 and other prior locators.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_overlay_exact_url_matches": [
+            "S99C8-01",
+            "S99C9-01"
+          ],
+          "prior_overlay_normalized_url_candidates": [
+            "S99C8-01",
+            "S99C9-01"
+          ],
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c33_Evidence_Strengthening_Register.json",
+        "sha": "6fe8b4bfeeeb1cbef0a679a676f768aec7a72e16",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_cross_answer",
+      "reason": "S99C33-06 line351 property dispute versus chapter3 remittance discussion; competing property assertions not title instruments; distinct claim scope.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P476",
+      "baseline_ordinal": 84,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "S99C42-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-05",
+          "answer_id": "A39-04",
+          "answer_ids": [
+            "A39-04"
+          ],
+          "title": "Graff and Galonnier, Hindu-Muslim Communal Riots I, 15 July 2013",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "locator": "HTML chapter3 lines277–285",
+          "access": "secondary_synthesis_read",
+          "finding": "Discusses migrant earnings and Gulf-related rumours in historical context; does not supply transaction-level evidence of illicit financing. Original inquiry and cited archival material not acquired.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_synthesis_overlapping_passage",
+      "reason": "S99C42-05 same chapter3 lines277–285; contextual rumours not verified financing, no archival material acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P477",
+      "baseline_ordinal": 85,
+      "raw_pair": {
+        "source": "CP096C21-R04",
+        "other": "CP096C12-R06",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+        "other_url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R04",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-05",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "html_body",
+          "locator": "15 Jul2013 chapter3 lines277–285",
+          "finding": "Secondary synthesis discusses migrant earnings and rumours about Gulf transactions in historical context. No transaction-level evidence of illicit financing or original inquiry report.",
+          "work_lineage": "graff_galonnier_I",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096C12-R06",
+          "answer_id": "A33-15",
+          "prior_id": "S99C33-06",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/hindu-muslim-communal-riots-india-i-1947-1986.html",
+          "access": "secondary_html",
+          "locator": "line351",
+          "finding": "Authors describe municipal land and competing former temple and mazar assertions. No parcel deed or adjudication.",
+          "canonical_exact_url_matches": [
+            "S017",
+            "S24-06",
+            "S33-08",
+            "S39-04",
+            "S64-02",
+            "S72-02",
+            "S77-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C12_Historical_Relations_Responsibility_Title_Methodology.json",
+        "sha": "b80c169f8d08ea64423aa4d2cd62bff679da982c",
+        "kind": "acquisition"
+      },
+      "classification": "same_synthesis_cross_acquisition",
+      "reason": "CP096C12-R06 line351 property dispute and CP096C21-R04 chapter3 remittance discussion; distinct passages of same work, no independent credit.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P478",
+      "baseline_ordinal": 86,
+      "raw_pair": {
+        "source": "CP096C21-R05",
+        "other": "S39-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+        "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R05",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-06",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh text or inquiry report acquired.",
+          "work_lineage": "ie_moradabad_2023",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-05",
+          "title": "Indian Express, Moradabad inquiry report, 9 Aug 2023",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "Indexed report of inquiry tabled and findings; original report not obtained",
+          "access": "indexed",
+          "work_lineage": "ie_moradabad_2023",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "S39-05 indexed account of inquiry tabling; current direct open failed; original report absent.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P479",
+      "baseline_ordinal": 87,
+      "raw_pair": {
+        "source": "CP096C21-R05",
+        "other": "S72-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+        "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R05",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-06",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh text or inquiry report acquired.",
+          "work_lineage": "ie_moradabad_2023",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S72-03",
+          "prior_source_id": "S39-05",
+          "title": "Indian Express, Moradabad inquiry report, 9 Aug 2023",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "Opening paragraphs, lines 19–30",
+          "access": "article_text_reviewed",
+          "version": "7.2",
+          "path": "docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json",
+          "blob_sha": "1a30a29480b06da38d6157c14d3c404bf8ead7d3"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "S72-03 earlier text review derives from S39-05; current failure not fresh confirmation of findings.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P480",
+      "baseline_ordinal": 88,
+      "raw_pair": {
+        "source": "CP096C21-R05",
+        "other": "S99C19-12",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+        "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R05",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-06",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh text or inquiry report acquired.",
+          "work_lineage": "ie_moradabad_2023",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C19-12",
+          "answer_id": "A39-05",
+          "title": "Indian Express August9 2023",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "Indexed excerpt; direct open failed",
+          "access": "indexed_recheck",
+          "finding": "Reports August8 tabling and November29 1983 submission. Prior full-body review retained, no fresh direct body claim.",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c19_Evidence_Strengthening_Register.json",
+        "sha": "1c276a20a88fc838ff65705c728d3a99c02da033",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "S99C19-12 indexed August tabling and reported submission date; prior body retained, no fresh direct body or authenticated submission date.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P481",
+      "baseline_ordinal": 89,
+      "raw_pair": {
+        "source": "CP096C21-R05",
+        "other": "S99C42-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+        "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R05",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-06",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh text or inquiry report acquired.",
+          "work_lineage": "ie_moradabad_2023",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-06",
+          "answer_id": "A39-04",
+          "answer_ids": [
+            "A39-04"
+          ],
+          "title": "Indian Express, Moradabad inquiry report prior locator",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior canonical review preserved; no fresh body or original commission report.",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_inquiry_report",
+      "reason": "S99C42-06 also direct-open failure; no new evidence from repeated URL.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P482",
+      "baseline_ordinal": 90,
+      "raw_pair": {
+        "source": "CP096C21-R05",
+        "other": "CP096B18-R10",
+        "scope": "previous_batch",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+        "other_url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R05",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-06",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh text or inquiry report acquired.",
+          "work_lineage": "ie_moradabad_2023",
+          "canonical_exact_url_matches": [
+            "S39-05",
+            "S72-03"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-05",
+            "S72-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "CP096B18-R10",
+          "answer_id": "A39-05",
+          "url": "https://indianexpress.com/article/political-pulse/moradabad-riot-report-uttar-pradesh-assembly-rss-8883134/",
+          "locator": "9 August 2023 indexed archived article excerpt",
+          "access": "indexed_only",
+          "finding": "S99C19-12 indexed corroboration of Tuesday tabling; no new direct body review. Original report and exact submission date not established.",
+          "primary_target_acquired": false,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_CP096B18_Media_Assembly_Record_Acquisition.json",
+        "sha": "60f36d6cc47b59fb7ba694dd1bcb8392f8f4c499",
+        "kind": "acquisition"
+      },
+      "classification": "same_inquiry_article_cross_acquisition",
+      "reason": "CP096B18-R10 indexed tabling excerpt for A39-05; CP096C21-R05 failed open for A39-04; retain original report and exact submission-date gap.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P483",
+      "baseline_ordinal": 91,
+      "raw_pair": {
+        "source": "CP096C21-R06",
+        "other": "S99C42-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260",
+        "other_url": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R06",
+          "answer_id": "A39-04",
+          "prior_id": "S99C42-07",
+          "url": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260",
+          "access": "html_body",
+          "locator": "19 Mar2025 lines28–35",
+          "finding": "Sixth survey 2023–24; 30 AD banks covering around99% of reported family maintenance/savings value, two MTOs and two fintechs; national remittances USD55.6bn 2010–11 and USD118.7bn 2023–24. Aggregate modern survey, not historical transaction findings.",
+          "work_lineage": "rbi_remittance_2023_24",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-07",
+          "answer_id": "A39-04",
+          "answer_ids": [
+            "A39-04"
+          ],
+          "title": "RBI Bulletin, sixth inward remittances survey 2023–24",
+          "url": "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23260",
+          "locator": "HTML lines57–58,91–92",
+          "access": "official_body_read",
+          "finding": "30 AD banks covering around 99% of value reported under family maintenance and savings; two major MTOs and two fintechs. Country shares use specified components. Modern aggregate survey not an adjudication of historical or individual transfers.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_survey",
+      "reason": "Same RBI survey with different recorded passages; around 99% refers to reported family maintenance/savings value, not all transfers; modern national aggregates not historical individual legality.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P484",
+      "baseline_ordinal": 92,
+      "raw_pair": {
+        "source": "CP096C21-R07",
+        "other": "S39-10",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R07",
+          "answer_id": "A39-09",
+          "prior_id": "S99C42-08",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "access": "html_body",
+          "locator": "chapter VI lines8,15–16 and note133 reference",
+          "finding": "2003 report records evolving attributed investigative theories and foreign-link allegations. Not subsequent judicial findings; no original cited press records acquired. No operational attack details retained.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S39-10",
+            "S72-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-10",
+            "S72-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S39-10",
+          "title": "HRW, Gujarat report 2003, Godhra investigation",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "locator": "HTML discussion of evolving prosecution theories; footnote 133, March 2002 press references; not current judicial findings",
+          "access": "reviewed",
+          "work_lineage": "hrw_gujarat_2003",
+          "version": "3.9",
+          "path": "docs/PRAMAAN360_v3.9_Answer_Supplement.json",
+          "blob_sha": "3ab3e76da7766e4211a8a9b02d92dd2f7cffc7de"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_historical_investigation_report",
+      "reason": "Same 2003 HRW chapter and note133 reference; changing attributed theories not final adjudication; original cited press missing.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P485",
+      "baseline_ordinal": 93,
+      "raw_pair": {
+        "source": "CP096C21-R07",
+        "other": "S72-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R07",
+          "answer_id": "A39-09",
+          "prior_id": "S99C42-08",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "access": "html_body",
+          "locator": "chapter VI lines8,15–16 and note133 reference",
+          "finding": "2003 report records evolving attributed investigative theories and foreign-link allegations. Not subsequent judicial findings; no original cited press records acquired. No operational attack details retained.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S39-10",
+            "S72-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-10",
+            "S72-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S72-08",
+          "prior_source_id": "S39-10",
+          "title": "HRW, Gujarat report 2003, chapter VI Godhra investigation",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "locator": "Lines 8,15,51 and note133",
+          "access": "report_text_reviewed",
+          "version": "7.2",
+          "path": "docs/PRAMAAN360_v7.2_Historical_Education_Evidence_Audit.json",
+          "blob_sha": "1a30a29480b06da38d6157c14d3c404bf8ead7d3"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_historical_investigation_report",
+      "reason": "S72-08 derives from S39-10; overlapping lines8/15, retain separate historical and judicial stages.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P486",
+      "baseline_ordinal": 94,
+      "raw_pair": {
+        "source": "CP096C21-R07",
+        "other": "S99C42-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+        "other_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R07",
+          "answer_id": "A39-09",
+          "prior_id": "S99C42-08",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "access": "html_body",
+          "locator": "chapter VI lines8,15–16 and note133 reference",
+          "finding": "2003 report records evolving attributed investigative theories and foreign-link allegations. Not subsequent judicial findings; no original cited press records acquired. No operational attack details retained.",
+          "work_lineage": "hrw_gujarat_2003",
+          "canonical_exact_url_matches": [
+            "S39-10",
+            "S72-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S39-10",
+            "S72-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-08",
+          "answer_id": "A39-09",
+          "answer_ids": [
+            "A39-09"
+          ],
+          "title": "Human Rights Watch, 2003 Gujarat report chapter VI",
+          "url": "https://www.hrw.org/reports/2003/india0703/Gujarat-05.htm",
+          "locator": "HTML lines5–9 and note133 reference",
+          "access": "publisher_body_read",
+          "finding": "Documents competing attributed investigation theories and foreign-link speculation at that historical stage. Not a final judicial finding; original cited press records not acquired.",
+          "canonical_exact_url_matches": [
+            "S39-10",
+            "S72-08"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S39-10",
+            "S72-08"
+          ],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_historical_investigation_report",
+      "reason": "S99C42-08 overlapping recorded chapter and note133; no original press or final foreign-link adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P487",
+      "baseline_ordinal": 95,
+      "raw_pair": {
+        "source": "CP096C21-R08",
+        "other": "S99C42-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://webapi.sci.gov.in/supremecourt/2018/34207/34207_2018_3_1502_36189_Judgement_24-Jun-2022.pdf#page=243",
+        "other_url": "https://webapi.sci.gov.in/supremecourt/2018/34207/34207_2018_3_1502_36189_Judgement_24-Jun-2022.pdf#page=243"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R08",
+          "answer_id": "A39-09",
+          "prior_id": "S99C42-09",
+          "url": "https://webapi.sci.gov.in/supremecourt/2018/34207/34207_2018_3_1502_36189_Judgement_24-Jun-2022.pdf#page=243",
+          "access": "direct_open_failed",
+          "locator": "prior distinct-proceeding locator",
+          "finding": "No fresh text or image acquired; earlier review retained with scope limitation.",
+          "work_lineage": "sc_crapp912_2022",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-09",
+          "answer_id": "A39-09",
+          "answer_ids": [
+            "A39-09"
+          ],
+          "title": "Supreme Court 24 June 2022, Criminal Appeal 912/2022 (distinct wider-conspiracy case)",
+          "url": "https://webapi.sci.gov.in/supremecourt/2018/34207/34207_2018_3_1502_36189_Judgement_24-Jun-2022.pdf#page=243",
+          "locator": "Printed p243, extracted lines2289–2291; screenshot index242 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Judgment references prior Godhra trial and High Court decisions in a distinct proceeding. Does not establish final disposal of all Godhra appeals or independently adjudicate every historical foreign-link allegation.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_distinct_proceeding_access_limited",
+      "reason": "Same 2022 distinct-proceeding judgment p243; current direct failure, earlier text/image failure preserved; references prior outcomes, not disposition of all appeals.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P488",
+      "baseline_ordinal": 96,
+      "raw_pair": {
+        "source": "CP096C21-R09",
+        "other": "S99C42-10",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://api.sci.gov.in/supremecourt/2018/8575/8575_2018_6_1_61406_Order_06-May-2025.pdf#page=3",
+        "other_url": "https://api.sci.gov.in/supremecourt/2018/8575/8575_2018_6_1_61406_Order_06-May-2025.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C21-R09",
+          "answer_id": "A39-09",
+          "prior_id": "S99C42-10",
+          "url": "https://api.sci.gov.in/supremecourt/2018/8575/8575_2018_6_1_61406_Order_06-May-2025.pdf#page=3",
+          "access": "pdf_text_image_failed",
+          "locator": "direct base and #page=1 failed; indexed #page=3 opened; pp3–4 paras3–8, lines104–120; index3 screenshot failed",
+          "finding": "Official order in Cr.A.517/2018 and connected appeals records prior trial and High Court sentencing stages, rejects bench-composition objection and lists further arguments on 7 May2025. Not final appeal disposal or comprehensive foreign-link finding.",
+          "work_lineage": "sc_crapp517_2025_05_06",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C21_Vendor_Remittance_Judicial_Methodology.json",
+        "sha": "d625effaf761ca4aac1db1aacbbfeec291297979",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C42-10",
+          "answer_id": "A39-09",
+          "answer_ids": [
+            "A39-09"
+          ],
+          "title": "Supreme Court Criminal Appeal 517/2018 and connected appeals, 6 May 2025",
+          "url": "https://api.sci.gov.in/supremecourt/2018/8575/8575_2018_6_1_61406_Order_06-May-2025.pdf#page=1",
+          "locator": "Printed pp3–4 paras3–8, lines104–120; screenshot indices2,3 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Court records Sessions sentence, High Court commutation and State appeal seeking restoration; arguments continued and further listing ordered for 7 May 2025. Dated procedural order; not final disposal or current complete docket.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c41_normalized_url_candidates": [],
+          "prior_c1_c40_screening": "pending",
+          "related_current_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c42_Evidence_Strengthening_Register.json",
+        "sha": "d7b39fa26a192501750a1db781c5f03c7a13ed45",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_order_distinct_fragment",
+      "reason": "Same 6 May2025 order requested at #page=3 versus #page=1; recorded passages pp3–4 overlap, image failures retained; dated procedural order, not final appeal outcome.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_scope_refinements": [
+    {
+      "id": "CP096C21-S01",
+      "issue": "March4 accepted submission without NOC and March7 reported rejection are distinct dates and stages; applicant linkage not established. Stall count is not matched applicant denominator.",
+      "status": "open"
+    },
+    {
+      "id": "CP096C21-S02",
+      "issue": "April24 and May6 orders are distinct procedural records in same appeal group. Deciding bench composition is not final merits determination; current disposition unknown.",
+      "status": "open"
+    }
+  ],
+  "carried_discrepancies": [],
+  "historical_discrepancy_note": "No new discrepancy adjudication in this subgroup; prior unresolved discrepancy inventory and historical failed checks retained.",
+  "unqueued_attempts": [
+    {
+      "id": "CP096C21-R10",
+      "answer_id": "A39-09",
+      "prior_id": null,
+      "url": "https://api.sci.gov.in/supremecourt/2018/8575/8575_2018_6_101_60914_Order_24-Apr-2025.pdf#page=3",
+      "access": "pdf_text_image_failed",
+      "locator": "printed p3 paras1–3, lines104–109; index2 screenshot failed",
+      "finding": "Official order requests revised submissions and lists connected appeals for hearings on 6 and7 May2025. Distinct dated order in same proceedings, not final judgment.",
+      "work_lineage": "sc_crapp517_2025_04_24",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    },
+    {
+      "id": "CP096C21-R11",
+      "answer_id": "A39-09",
+      "prior_id": null,
+      "url": "https://www.livelaw.in/top-stories/appeals-to-restore-death-penalty-dont-require-3-judge-bench-hearing-supreme-court-rejects-godhra-case-convicts-objections-291428",
+      "access": "partial_html",
+      "locator": "6 May2025 lines186–195",
+      "finding": "Visible headline and opening describe appeals and bench objection; remaining body paywalled. Same underlying May6 proceeding, not independent judicial outcome.",
+      "work_lineage": "livelaw_crapp517_2025_05_06",
+      "canonical_exact_url_matches": [],
+      "canonical_fragmentless_candidates": [],
+      "publication_allowed": false,
+      "independent_approved": false,
+      "empirical_target_acquired": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "28 sequential queued IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolve with original URLs",
+      "passed": true
+    },
+    {
+      "name": "27 exact and one fragment-only match",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no preceding queue overlap",
+      "passed": true
+    },
+    {
+      "name": "pinned input blobs verified",
+      "passed": true
+    },
+    {
+      "name": "canonical statuses unchanged and 130 needs retained",
+      "passed": true
+    },
+    {
+      "name": "all decisions classified without promotion or independent credit",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic and next checkpoint",
+      "passed": true
+    },
+    {
+      "name": "same synthesis 12 edges and one source URL",
+      "passed": true
+    },
+    {
+      "name": "unknown empirical outcomes remain null",
+      "passed": true
+    },
+    {
+      "name": "unqueued attempts preserved without new pair coverage",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, PDF images or content hashes; no new empirical acquisition, independent evidence, merge or canonical promotion.",
+    "CP096C21-R10 (24 April 2025 order) and R11 (partial report) remain outside pair queue; retain distinct procedural date and same underlying May6 proceeding context. Prior S99C42-04 cause-list lead not reopened.",
+    "No original Madhi stay order, matched applicant/permit register, representative national vendor sample, Moradabad inquiry or historical transaction records, original cited press or complete appellate docket. Do not infer present case status.",
+    "Canonical master authority and relevant canonical index entries inspected; inherited master text not exhaustively reread. Earlier overlay filenames initially tried with leading zero returned 404; correct paths resolved from tree before classification. Checks are isolated structural/scope checks, not application tests. All 130 needs, original social research and release gates remain open."
+  ],
+  "next_batch": "CP-097C.6.6 — B6 pairs P489–P501 (13, CP-096C.22), then P502–P516 (15, CP-096C.23); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
