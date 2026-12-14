@@ -1,0 +1,1417 @@
+{
+  "checkpoint": "CP-097C.4.1",
+  "date": "2026-12-15",
+  "base_commit": "3d49d069c8be20a205e81bf1e175f7441495dda3",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C3_Locator_Semantic_Adjudication.json",
+      "sha": "0d8872e61e92cd1304654f9dda1ac924d1e5d0cd"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+      "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+      "sha": "fd695b71c96198480f2124aa322a74056c1e01a2"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+      "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+      "sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+      "sha": "0c88234530b29e15b9f513661b496f9a097c7436"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+      "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+      "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c"
+    }
+  ],
+  "summary": {
+    "reviewed": 23,
+    "relationship_classified": 23,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 36,
+    "exact": 18,
+    "broader_only": 5,
+    "counts": {
+      "same_court_order": 1,
+      "same_document_overlapping_passages": 3,
+      "same_court_copy": 1,
+      "same_partial_report": 4,
+      "same_publication_overlapping_passages": 2,
+      "same_publication_same_passages": 1,
+      "same_catalogue_record": 1,
+      "same_official_transcript": 2,
+      "same_official_transcript_locator": 1,
+      "same_legal_instrument": 1,
+      "same_mutable_listing": 2,
+      "same_publisher_abstract": 1,
+      "same_unreadable_document_locator": 2,
+      "same_document_distinct_locator_scope": 1
+    },
+    "cumulative_reviewed": 136,
+    "cumulative_relationship_classified": 135,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 380,
+    "b4_remaining": 94,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P114",
+      "baseline_ordinal": 1,
+      "raw_pair": {
+        "source": "CP096C1-R01",
+        "other": "S16-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+        "other_url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R01",
+          "answer_id": "KB016",
+          "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+          "locator": "13 Sep 2011, printed pp7–8, extracted lines231–248 (tool page mapping P4–5); screenshot attempts indices6,7 failed",
+          "access": "official_pdf_text_recheck",
+          "finding": "State affidavit dated 5 May 2011 as recorded by court: 45,152 identified, 47 removed, 26 relocated, 27,345 decisions to regularize. Distinguish decisions from completion; no group denominators or original affidavit. Same work S99C22-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S16-08",
+          "title": "Supreme Court SLP 8519/2006 order, 13 September 2011",
+          "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+          "version": "1.6",
+          "path": "docs/PRAMAAN360_v1.6_Answer_Supplement.json",
+          "blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_note": "original court-hosted order records state affidavits; selected PDF pages 5,7,8,9,11,12 visually checked; some other screenshot requests failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_court_order",
+      "reason": "Same 13 Sep 2011 SLP8519/2006 order; prior visual review and newer text-only retry retained. State affidavit figures are attributed, not original affidavit or completed regularisation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P115",
+      "baseline_ordinal": 2,
+      "raw_pair": {
+        "source": "CP096C1-R01",
+        "other": "S99C22-01",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+        "other_url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf#page=5"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R01",
+          "answer_id": "KB016",
+          "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf",
+          "locator": "13 Sep 2011, printed pp7–8, extracted lines231–248 (tool page mapping P4–5); screenshot attempts indices6,7 failed",
+          "access": "official_pdf_text_recheck",
+          "finding": "State affidavit dated 5 May 2011 as recorded by court: 45,152 identified, 47 removed, 26 relocated, 27,345 decisions to regularize. Distinguish decisions from completion; no group denominators or original affidavit. Same work S99C22-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C22-01",
+          "answer_id": "KB016",
+          "title": "SCI 13 Sep 2011 proceedings SLP(C)8519/2006",
+          "url": "https://api.sci.gov.in/jonew/bosir/orderpdfold/1369901.pdf#page=5",
+          "locator": "Header lines4–24; printed p7 lines233–236; p8 lines240–242; screenshot index7 failed",
+          "access": "official_order_text_only",
+          "finding": "Court records state affidavit 5 May 2011: 45,152 identified, 47 removed, 26 relocated, 27,345 decisions to regularise. Original affidavit and religious breakdown not acquired; historical state submissions, not current counts.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_screening": "not performed this batch; candidates only, no canonical addition",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+        "sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_document_overlapping_passages",
+      "reason": "Same 2011 order; base URL versus page5 fragment, overlapping printed pp7–8, tool-page mappings and failed screenshots retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P116",
+      "baseline_ordinal": 3,
+      "raw_pair": {
+        "source": "CP096C1-R03",
+        "other": "S16-02",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+        "other_url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R03",
+          "answer_id": "A16-04",
+          "url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+          "locator": "6 Feb 2024, C/SCA/9686/2006 printed pp2–3 lines40–50; screenshot index2 failed",
+          "access": "court_reproduction_text_recheck",
+          "finding": "Court notes 9 Jan 2023 affidavit column5 mixes contemplated and taken action; 23.33% cannot be coded as completed removal proportion. Same work S99C22-07.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S16-02",
+          "title": "Gujarat HC SCA 9686/2006, 6 February 2024",
+          "url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf",
+          "version": "1.6",
+          "path": "docs/PRAMAAN360_v1.6_Answer_Supplement.json",
+          "blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_note": "pp2–3 image checked; ambiguity in affidavit"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_document_overlapping_passages",
+      "reason": "Same 6 Feb 2024 Gujarat HC order; page2 fragment vs whole document, printed pp2–3. Prior image check and newer failure coexist; mixed action categories prevent completion percentage.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P117",
+      "baseline_ordinal": 4,
+      "raw_pair": {
+        "source": "CP096C1-R03",
+        "other": "S99C22-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+        "other_url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R03",
+          "answer_id": "A16-04",
+          "url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+          "locator": "6 Feb 2024, C/SCA/9686/2006 printed pp2–3 lines40–50; screenshot index2 failed",
+          "access": "court_reproduction_text_recheck",
+          "finding": "Court notes 9 Jan 2023 affidavit column5 mixes contemplated and taken action; 23.33% cannot be coded as completed removal proportion. Same work S99C22-07.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C22-07",
+          "answer_id": "A16-04",
+          "title": "Gujarat HC C/SCA/9686/2006 order 6 Feb 2024, hosted copy",
+          "url": "https://images.assettype.com/barandbench/2024-02/ebe44512-6d9d-4c6c-bdd8-275ef43c081a/__THE_TIMES_OF_INDIA___SUO___MOTU___Versus_THE_STATE_OF_GUJARAT___14_other_s_.pdf#page=2",
+          "locator": "Printed pp2–3, lines40–50; screenshot index2 failed",
+          "access": "court_order_reproduction_text_only",
+          "finding": "Court notes affidavit dated 9 Jan 2023 annexure A mixes actions contemplated and taken in column 5; 23.33% not safe as completed removal percentage. Earlier period, not 2024–25 removal overlap proof.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_screening": "not performed this batch; candidates only, no canonical addition",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+        "sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_court_copy",
+      "reason": "Same hosted order and pp2–3 passage; contemplated vs completed actions not equivalent; no proof of overlap with later period.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P118",
+      "baseline_ordinal": 5,
+      "raw_pair": {
+        "source": "CP096C1-R04",
+        "other": "S16-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+        "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R04",
+          "answer_id": "A16-04",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+          "locator": "13 Feb 2025 headline/lede lines193–196 and indexed excerpt",
+          "access": "limited_body_index_recheck",
+          "finding": "458 notices reported, 11 Feb affidavit and 19 Apr 2024 guidelines in indexed excerpt; paywall/full text unavailable. Notice is not completed removal. S99C22-05.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S16-04",
+          "title": "Gujarat 458 notices, court reporting",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+          "version": "1.6",
+          "path": "docs/PRAMAAN360_v1.6_Answer_Supplement.json",
+          "blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_note": "secondary; reported 2025-02-11"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_partial_report",
+      "reason": "Same LiveLaw notice report; canonical date note says 11 Feb while article record says 13 Feb, indexed affidavit 11 Feb; distinguish document and report dates, full article unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P119",
+      "baseline_ordinal": 6,
+      "raw_pair": {
+        "source": "CP096C1-R04",
+        "other": "S99C22-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+        "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R04",
+          "answer_id": "A16-04",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+          "locator": "13 Feb 2025 headline/lede lines193–196 and indexed excerpt",
+          "access": "limited_body_index_recheck",
+          "finding": "458 notices reported, 11 Feb affidavit and 19 Apr 2024 guidelines in indexed excerpt; paywall/full text unavailable. Notice is not completed removal. S99C22-05.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C22-05",
+          "answer_id": "A16-04",
+          "title": "LiveLaw 13 Feb 2025",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-suo-motu-pil-unauthorized-religious-structures-committee-decision-283783",
+          "locator": "HTML186–196; indexed extract",
+          "access": "headline_lede_and_index_only",
+          "finding": "458 notices; 11 Feb affidavit and 19 Apr 2024 guidelines referenced in index. Notices not removals. Full article paywalled.",
+          "canonical_exact_url_matches": [
+            "S16-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S16-04"
+          ],
+          "prior_overlay_screening": "not performed this batch; candidates only, no canonical addition",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+        "sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_partial_report",
+      "reason": "Same 13 Feb 2025 headline/lede and indexed notice report; notices not removals, full text paywalled.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P120",
+      "baseline_ordinal": 7,
+      "raw_pair": {
+        "source": "CP096C1-R05",
+        "other": "S16-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+        "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R05",
+          "answer_id": "A16-04",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+          "locator": "30 Jul 2025 headline/lede lines186–195; indexed excerpt",
+          "access": "limited_body_index_recheck",
+          "finding": "Reported state submission 261 removed, 28 relocated, 98 regularized. 22 Jul affidavit referenced in search index; original affidavit absent. Full text premium. S99C22-06.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S16-05",
+          "title": "Gujarat removals, relocations, regularisations, court reporting",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+          "version": "1.6",
+          "path": "docs/PRAMAAN360_v1.6_Answer_Supplement.json",
+          "blob_sha": "ba072b45f3dcc859a16b9727d67ad81dd88de2be",
+          "access_note": "secondary; reported 2025-07-30; exact coverage unresolved"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_partial_report",
+      "reason": "Same 30 Jul 2025 court report; counts source-attributed; exact coverage and overlap unresolved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P121",
+      "baseline_ordinal": 8,
+      "raw_pair": {
+        "source": "CP096C1-R05",
+        "other": "S99C22-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+        "other_url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C1-R05",
+          "answer_id": "A16-04",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+          "locator": "30 Jul 2025 headline/lede lines186–195; indexed excerpt",
+          "access": "limited_body_index_recheck",
+          "finding": "Reported state submission 261 removed, 28 relocated, 98 regularized. 22 Jul affidavit referenced in search index; original affidavit absent. Full text premium. S99C22-06.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C1_Enforcement_Denominator_Methodology.json",
+        "sha": "c7be4517ae224ead69ab7384fa28d88d57fef33a",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C22-06",
+          "answer_id": "A16-04",
+          "title": "LiveLaw 30 Jul 2025",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-unauthorized-religious-structures-removes-relocated-regularized-299308",
+          "locator": "HTML186–196; indexed extract references affidavit 22 July 2025",
+          "access": "headline_lede_and_index_only",
+          "finding": "261 removals, 28 relocations, 98 regularisations; full article paywalled, precise coverage and overlap unresolved.",
+          "canonical_exact_url_matches": [
+            "S16-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S16-05"
+          ],
+          "prior_overlay_screening": "not performed this batch; candidates only, no canonical addition",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c22_Evidence_Strengthening_Register.json",
+        "sha": "5463fbf31ca19abdcc0f9cea39d862ad4a9c165c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_partial_report",
+      "reason": "Same July report and indexed affidavit reference; no primary affidavit or full premium body.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P122",
+      "baseline_ordinal": 9,
+      "raw_pair": {
+        "source": "CP096C2-R01",
+        "other": "S17-02",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+        "other_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R01",
+          "answer_id": "A18-05",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "locator": "Frontline 5 Jan 2001 printed pp71,74 PDF indexes1,4 successfully visually checked",
+          "access": "secondary_pdf_text_and_images",
+          "finding": "Eaton reports 1659 Banaras protection and construction restriction and 1669 Banaras/1670 Mathura destruction orders; distinguish orders, implementation and author's explanatory interpretation. Same work S99C23-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S17-02",
+          "title": "Eaton, Temple desecration and Indo-Muslim states, Frontline, 5 Jan 2001",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "version": "1.7",
+          "path": "docs/PRAMAAN360_v1.7_Answer_Supplement.json",
+          "blob_sha": "db99987d74adf9f91a68a556d0de48559e77a0b4",
+          "access_note": "pp70–71 text and images, notes 1 and 9"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publication_overlapping_passages",
+      "reason": "Same Eaton Frontline part II article; prior pp70–71 versus pp71,74; distinguish historical order, implementation and interpretation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P123",
+      "baseline_ordinal": 10,
+      "raw_pair": {
+        "source": "CP096C2-R01",
+        "other": "S18-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+        "other_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R01",
+          "answer_id": "A18-05",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "locator": "Frontline 5 Jan 2001 printed pp71,74 PDF indexes1,4 successfully visually checked",
+          "access": "secondary_pdf_text_and_images",
+          "finding": "Eaton reports 1659 Banaras protection and construction restriction and 1669 Banaras/1670 Mathura destruction orders; distinguish orders, implementation and author's explanatory interpretation. Same work S99C23-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S18-01",
+          "title": "Eaton, Temple desecration and Indo-Muslim states, 2001",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "version": "1.8",
+          "path": "docs/PRAMAAN360_v1.8_Answer_Supplement.json",
+          "blob_sha": "f2ec4511b75c43e1e81eae81c744af18fc6d0e3c",
+          "access_note": "printed pp71,74 images checked; already S17-02"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_publication_same_passages",
+      "reason": "Same Eaton article, printed pp71 and74; canonical duplicate linkage retained, no independent historical original acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P124",
+      "baseline_ordinal": 11,
+      "raw_pair": {
+        "source": "CP096C2-R01",
+        "other": "S99C23-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+        "other_url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R01",
+          "answer_id": "A18-05",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "locator": "Frontline 5 Jan 2001 printed pp71,74 PDF indexes1,4 successfully visually checked",
+          "access": "secondary_pdf_text_and_images",
+          "finding": "Eaton reports 1659 Banaras protection and construction restriction and 1669 Banaras/1670 Mathura destruction orders; distinguish orders, implementation and author's explanatory interpretation. Same work S99C23-01.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C23-01",
+          "answer_id": "A18-05",
+          "title": "Richard Eaton, Frontline 5 Jan 2001 part II",
+          "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+          "locator": "Printed pp70,71,74; PDF indexes0,1,4 visually inspected; p71 n9; p74 nn11–15",
+          "access": "secondary_publication_images_rechecked",
+          "finding": "Reports protection direction and restriction on new construction in Banaras 28 Feb 1659, and destruction orders at Banaras 1669 and Mathura 1670. Distinguish order from implementation, and Eaton's interpretation from established motive. n9 cites JASB 1911 pp689–690; n11–15 cite chronicles/translations and studies, not independently acquired.",
+          "canonical_exact_url_matches": [
+            "S17-02",
+            "S18-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S17-02",
+            "S18-01"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+        "sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publication_overlapping_passages",
+      "reason": "Same Eaton article, earlier pp70,71,74 and current pp71,74; cited chronicles and original translations not independently acquired.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P125",
+      "baseline_ordinal": 12,
+      "raw_pair": {
+        "source": "CP096C2-R02",
+        "other": "S18-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://biostor.org/reference/317685",
+        "other_url": "https://biostor.org/reference/317685"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R02",
+          "answer_id": "A18-05",
+          "url": "https://biostor.org/reference/317685",
+          "locator": "Indexed bibliographic record, Journal and Proceedings of Asiatic Society of Bengal vol7 (1911) pp687–690; direct open failed",
+          "access": "indexed_direct_open_failed",
+          "finding": "Candidate article A Firman of Emperor Aurangzeb; index lists D C Phillott, other catalogue results also list Rajani Ranjan Sen. Exact authorship roles and original translation not checked. Eaton n9 cites pp689–690. Not authenticated original.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S18-03",
+          "title": "Sen and Phillott, A Firman of Emperor Aurangzeb, 1911",
+          "url": "https://biostor.org/reference/317685",
+          "version": "1.8",
+          "path": "docs/PRAMAAN360_v1.8_Answer_Supplement.json",
+          "blob_sha": "f2ec4511b75c43e1e81eae81c744af18fc6d0e3c",
+          "access_note": "vol7 pp687–690; original Persian text and translation not acquired"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_catalogue_record",
+      "reason": "Same BioStor article bibliographic locator; canonical names both authors, index lists Phillott and other results Sen. Roles and original text not checked; no authorship resolution.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P126",
+      "baseline_ordinal": 13,
+      "raw_pair": {
+        "source": "CP096C2-R04",
+        "other": "S99C23-04",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://ignca.gov.in/Asi_data/21747.pdf#page=37",
+        "other_url": "https://ignca.gov.in/Asi_data/21747.pdf#page=8"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R04",
+          "answer_id": "A18-08",
+          "url": "https://ignca.gov.in/Asi_data/21747.pdf#page=37",
+          "locator": "ASI annual report 1921–22 printed p20 extracted lines790–796; screenshot index36 failed",
+          "access": "primary_report_text_recheck",
+          "finding": "Eight levels at Monastery No.1, ash and debris; report interpretation fire/destruction and abandonment/reoccupation. No library identification, actor, duration or exact fire date in passage. Paving dating separate; photo2166 not obtained. Same work S99C23-04; base URL open failed but fragment accessible.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C23-04",
+          "answer_id": "A18-08",
+          "title": "ASI Annual Report 1921–22, IGNCA-hosted scan",
+          "url": "https://ignca.gov.in/Asi_data/21747.pdf#page=8",
+          "locator": "Printed p19–20 extracted lines779–796; fragment is indexed entry, not target page; screenshot index35 failed",
+          "access": "primary_report_text_extracted",
+          "finding": "Page reports eight levels at Monastery No.1 and layers of ash, pottery and brick debris, interpreted as fire, destruction, abandonment and reoccupation. This is a conservation report with incidental excavation. Passage does not identify a library, specific perpetrator, disputed fire date or duration. Photo2166 cited but not obtained; do not date fire from tentative brick-paving date.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+        "sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_document_overlapping_passages",
+      "reason": "Same ASI annual report scan, different page fragments (37 vs 8 indexed entry); extracted printed p20 overlaps. No library, actor, fire date or duration established, photo unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P127",
+      "baseline_ordinal": 14,
+      "raw_pair": {
+        "source": "CP096C2-R05",
+        "other": "S18-13",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+        "other_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R05",
+          "answer_id": "A18-17",
+          "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+          "locator": "16 May1946, HTML lines16–24,60–63, paragraph18",
+          "access": "official_transcript_body_recheck",
+          "finding": "Mission's account of failed negotiations and proposed use of provincial assemblies rather than adult franchise; seats not proportional to populations. Mission assessment not a population survey. Same work S99C23-06.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S18-13",
+          "title": "Cabinet Mission statement, 16 May 1946, UK Hansard",
+          "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+          "version": "1.8",
+          "path": "docs/PRAMAAN360_v1.8_Answer_Supplement.json",
+          "blob_sha": "f2ec4511b75c43e1e81eae81c744af18fc6d0e3c",
+          "access_note": "paras 5–11,15,18–20; official transcript"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_transcript",
+      "reason": "Same Cabinet Mission Hansard statement, overlapping para18 and broader transcript; attribution not representative survey.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P128",
+      "baseline_ordinal": 15,
+      "raw_pair": {
+        "source": "CP096C2-R05",
+        "other": "S99C23-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+        "other_url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R05",
+          "answer_id": "A18-17",
+          "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+          "locator": "16 May1946, HTML lines16–24,60–63, paragraph18",
+          "access": "official_transcript_body_recheck",
+          "finding": "Mission's account of failed negotiations and proposed use of provincial assemblies rather than adult franchise; seats not proportional to populations. Mission assessment not a population survey. Same work S99C23-06.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C23-06",
+          "answer_id": "A18-17",
+          "title": "Cabinet Mission statement 16 May 1946 UK Hansard",
+          "url": "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+          "locator": "HTML16–24,49–70; paras2–6,15,18–19",
+          "access": "official_transcript_rechecked",
+          "finding": "Mission describes failed negotiations, proposes Union and provincial grouping, explicitly distinguishes adult franchise from use of provincial assemblies as electing bodies. Mission's assessment is attributed, not a survey or complete causal history.",
+          "canonical_exact_url_matches": [
+            "S18-13"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S18-13"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+        "sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_transcript",
+      "reason": "Same 16 May 1946 statement, overlapping negotiation and franchise discussion; no population-level inference.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P129",
+      "baseline_ordinal": 16,
+      "raw_pair": {
+        "source": "CP096C2-R06",
+        "other": "S99C23-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://na.gov.pk/en/content.php?id=74",
+        "other_url": "https://na.gov.pk/en/content.php?id=74"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C2-R06",
+          "answer_id": "A18-17",
+          "url": "https://na.gov.pk/en/content.php?id=74",
+          "locator": "Official HTML page opened; output displayed navigation lines0–207, substantive speech not re-inspected in this batch",
+          "access": "limited_page_access",
+          "finding": "Prior official speech record S99C23-07 retained, no fresh substantive verification claimed.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C2_Historical_Attribution_Methodology.json",
+        "sha": "fd695b71c96198480f2124aa322a74056c1e01a2",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C23-07",
+          "answer_id": "A18-17",
+          "title": "Pakistan National Assembly official speech transcript 11 Aug 1947",
+          "url": "https://na.gov.pk/en/content.php?id=74",
+          "locator": "HTML212–234, especially223–233",
+          "access": "official_transcript_body_read",
+          "finding": "Speaker defends division, acknowledges dissent on both sides and sets out equal citizenship and religious freedom. Statement not proof of implementation or collective assent. Same speech as S18-16.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c23_Evidence_Strengthening_Register.json",
+        "sha": "0c88234530b29e15b9f513661b496f9a097c7436",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_transcript_locator",
+      "reason": "Same Pakistan National Assembly transcript locator; prior body review retained; newer navigation-only access not substantive reread.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P130",
+      "baseline_ordinal": 17,
+      "raw_pair": {
+        "source": "CP096C3-R01",
+        "other": "S99C24-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://socialjustice.gov.in/public/ckeditor/upload/98131776232696.pdf#page=2",
+        "other_url": "https://socialjustice.gov.in/public/ckeditor/upload/98131776232696.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R01",
+          "answer_id": "A19-05",
+          "url": "https://socialjustice.gov.in/public/ckeditor/upload/98131776232696.pdf#page=2",
+          "locator": "S.O.1818(E), extracted lines49–59, screenshot index1 failed",
+          "access": "official_pdf_text_recheck",
+          "finding": "Tenure extended 11 April–10 June 2026; deadline not evidence of report submission or legal amendment. Same instrument S99C24-02/03.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-02",
+          "answer_id": "A19-05",
+          "title": "Ministry hosted S.O.1818(E)",
+          "url": "https://socialjustice.gov.in/public/ckeditor/upload/98131776232696.pdf#page=2",
+          "locator": "p2 lines50–59; screenshot index1 failed",
+          "access": "official_text_only",
+          "finding": "Extension 11 Apr–10 Jun 2026. Same instrument as gazette copy.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_legal_instrument",
+      "reason": "Same ministry-hosted S.O.1818(E), p2 and extension interval; neither report submission nor change in legal eligibility established.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P131",
+      "baseline_ordinal": 18,
+      "raw_pair": {
+        "source": "CP096C3-R03",
+        "other": "S19-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://socialjustice.gov.in/common/76750",
+        "other_url": "https://socialjustice.gov.in/common/76750"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R03",
+          "answer_id": "A19-05",
+          "url": "https://socialjustice.gov.in/common/76750",
+          "locator": "Indexed ministry listing",
+          "access": "indexed_only",
+          "finding": "Lists appointment and S.O.1818(E); no final report or later operative instrument verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S19-04",
+          "title": "Social Justice Department SC orders and commission notifications",
+          "url": "https://socialjustice.gov.in/common/76750",
+          "version": "1.9",
+          "path": "docs/PRAMAAN360_v1.9_Answer_Supplement.json",
+          "blob_sha": "1827ed7189b35b2196d2f6f8ea035519aed65d42",
+          "access_note": "indexed listing only, direct open failed; 2022 commission and 2026 extension"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_mutable_listing",
+      "reason": "Same ministry notification listing, indexed only; exact operative later instrument and historical snapshot unresolved.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P132",
+      "baseline_ordinal": 19,
+      "raw_pair": {
+        "source": "CP096C3-R03",
+        "other": "S99C24-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://socialjustice.gov.in/common/76750",
+        "other_url": "https://socialjustice.gov.in/common/76750"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R03",
+          "answer_id": "A19-05",
+          "url": "https://socialjustice.gov.in/common/76750",
+          "locator": "Indexed ministry listing",
+          "access": "indexed_only",
+          "finding": "Lists appointment and S.O.1818(E); no final report or later operative instrument verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-01",
+          "answer_id": "A19-05",
+          "title": "Social Justice Department SC orders listing",
+          "url": "https://socialjustice.gov.in/common/76750",
+          "locator": "Indexed entries S.O.4742(E), 1818(E); direct open failed",
+          "access": "indexed_only",
+          "finding": "Listing corroborates locator, not report or operative eligibility.",
+          "canonical_exact_url_matches": [
+            "S19-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S19-04"
+          ],
+          "canonical_base_document_candidates": [
+            "S19-04"
+          ],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_listing",
+      "reason": "Same indexed notification listing and instrument references; no final report, eligibility or later instrument verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P133",
+      "baseline_ordinal": 20,
+      "raw_pair": {
+        "source": "CP096C3-R04",
+        "other": "S99C24-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+        "other_url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R04",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "locator": "Publisher HTML lines8–10,24–30",
+          "access": "publisher_body_recheck",
+          "finding": "Rounded probabilities 0.35 and 0.22; publisher reports no clear SC/OBC callback disadvantage and incomplete callback linkage. Same work S99C24-07. Preserve C45-01 conflicting prose in full paper; no correction claimed.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-07",
+          "answer_id": "A19-16",
+          "title": "UNU-WIDER publisher abstract",
+          "url": "https://www.wider.unu.edu/publication/whom-does-phone-not-ring",
+          "locator": "HTML lines8–9,22–30",
+          "access": "publisher_body_read",
+          "finding": "Rounded probability 0.35 vs 0.22; 13 percentage-point difference. Same work, not independent replication or trend.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_publisher_abstract",
+      "reason": "Same publisher abstract, rounded probabilities; not independent replication; full paper prose discrepancy C45-01 retained.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P134",
+      "baseline_ordinal": 21,
+      "raw_pair": {
+        "source": "CP096C3-R05",
+        "other": "S19-15",
+        "scope": "canonical",
+        "type": "broader_only",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R05",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Base and fragment direct open failed",
+          "access": "direct_open_failed",
+          "finding": "No full paper freshly reviewed. Prior fieldwork and query counts retained as attributed historical inputs, not newly verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S19-15",
+          "title": "Datta and Pathania, UNU-WIDER WP2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf",
+          "version": "1.9",
+          "path": "docs/PRAMAAN360_v1.9_Answer_Supplement.json",
+          "blob_sha": "1827ed7189b35b2196d2f6f8ea035519aed65d42",
+          "access_note": "abstract and sections 5–7 text reviewed; image failed; experiment not replicated"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_document_locator",
+      "reason": "Same WP2016/55 paper route, base vs page1 fragment; newer base and fragment failed. Earlier text review not invalidated; precise byte/version identity unknown.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P135",
+      "baseline_ordinal": 22,
+      "raw_pair": {
+        "source": "CP096C3-R05",
+        "other": "S99C24-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R05",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Base and fragment direct open failed",
+          "access": "direct_open_failed",
+          "finding": "No full paper freshly reviewed. Prior fieldwork and query counts retained as attributed historical inputs, not newly verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C24-06",
+          "answer_id": "A19-16",
+          "title": "Datta and Pathania WP2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Sections5.1–5.3 lines143–174, section7 lines265–273, table2 lines412–426; screenshot index11 failed",
+          "access": "publisher_pdf_text_only",
+          "finding": "Summer2015 roughly two months; 171 convenience listings; 681 queries, 170 UC/SC/M each and 171 OBC. Introduction says 170 properties; methods clarify 171 with one incomplete block. No matched earlier wave. Different earlier audit techniques acknowledged. Preserve source wording, no replication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [
+            "S19-15"
+          ],
+          "prior_overlay_screening": "deferred; candidate only",
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c24_Evidence_Strengthening_Register.json",
+        "sha": "6e140df77856ed9aeffe48094ba4b40b77c7ae22",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_document_locator",
+      "reason": "Same WP2016/55 page1 locator; prior methods/table text retained but no fresh full paper or experiment replication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P136",
+      "baseline_ordinal": 23,
+      "raw_pair": {
+        "source": "CP096C3-R05",
+        "other": "S99C41-07",
+        "scope": "earlier_overlay",
+        "type": "broader_only",
+        "source_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+        "other_url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C3-R05",
+          "answer_id": "A19-16",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=1",
+          "locator": "Base and fragment direct open failed",
+          "access": "direct_open_failed",
+          "finding": "No full paper freshly reviewed. Prior fieldwork and query counts retained as attributed historical inputs, not newly verified.",
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C3_Legal_Study_Demographic_Methodology.json",
+        "sha": "1ac6db4547aed6782c2c6e42ca2219d40acf00fb",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C41-07",
+          "answer_id": "A38-23",
+          "answer_ids": [
+            "A38-23"
+          ],
+          "title": "Datta and Pathania, UNU-WIDER working paper 2016/55",
+          "url": "https://www.wider.unu.edu/sites/default/files/wp2016-55.pdf#page=2",
+          "locator": "Abstract lines14–16 and introduction70–71; screenshot index1 failed",
+          "access": "research_pdf_text_image_failed",
+          "finding": "Online rental audit experiment Delhi and large suburbs reports callback probabilities .35 upper-caste Hindu and .22 Muslim applicants; authors note imperfect linkage of callbacks to listings. Study-specific estimate, not UP prevalence, completed tenancy rate or proof of statewide temporal trend.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [
+            "S19-15"
+          ],
+          "prior_c40_normalized_url_candidates": [],
+          "prior_c1_c39_screening": "pending",
+          "related_current_source_ids": [
+            "S99C41-08"
+          ],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c41_Evidence_Strengthening_Register.json",
+        "sha": "0cdb94a0e683c0739a3d2ae1c4be519ce37f121c",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_document_distinct_locator_scope",
+      "reason": "Same WP2016/55 page1 vs page2 fragment; current inaccessible, earlier abstract/introduction text; precise passage and version equality unverified, no statewide prevalence or trend.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "B4 and canonical pins",
+      "passed": true
+    },
+    {
+      "name": "three original acquisition pins",
+      "passed": true
+    },
+    {
+      "name": "baseline pair order and fields",
+      "passed": true
+    },
+    {
+      "name": "endpoint identity and unique resolution",
+      "passed": true
+    },
+    {
+      "name": "decisions complete, contiguous, disjoint from C3",
+      "passed": true
+    },
+    {
+      "name": "all deny flags",
+      "passed": true
+    },
+    {
+      "name": "cumulative queue arithmetic",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Record-based classifications only; no fresh external body, PDF image, redirect or content-hash verification. Canonical underlying version files not reopened; original provenance retained.",
+    "Date distinctions, catalogue authorship uncertainty, ASI page mappings, original affidavits, legal instrument scope and working paper discrepancy C45-01 remain open. Same document/locator not content identity.",
+    "All 130 needs, earlier C-series gaps, 495 unknown content hashes, historical failed checks and social research/release gates remain unchanged."
+  ],
+  "next_batch": "CP-097C.4.2 — continue B4 pairs P137–P158 (CP-096C.4), then P159–P230; no automatic merge or promotion.",
+  "public_release_allowed": false,
+  "canonical_promotions": 0,
+  "independent_approvals": 0
+}
