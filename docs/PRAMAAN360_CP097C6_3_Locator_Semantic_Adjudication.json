@@ -1,0 +1,1320 @@
+{
+  "checkpoint": "CP-097C.6.3",
+  "date": "2026-12-15",
+  "base_commit": "3431fd760bd2e10c8fb37f8431cbd2cddc43456c",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+    "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "docs/PRAMAAN360_CP097C6_2_Locator_Semantic_Adjudication.json": "764abd5cfda76834738dc35b2d32f74cb9b3eb4b"
+  },
+  "summary": {
+    "reviewed": 18,
+    "relationship_classified": 18,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 28,
+    "exact": 18,
+    "broader_only": 0,
+    "counts": {
+      "same_chronology_report_metadata_discrepancy": 1,
+      "same_chronology_report_overlapping_passages": 2,
+      "same_factcheck_chronology_report": 1,
+      "same_factcheck_overlapping_passages": 1,
+      "same_reported_fir_direction": 2,
+      "same_access_limited_order_fragment": 1,
+      "same_indexed_procedure_report": 2,
+      "same_unreadable_return_directions_report": 3,
+      "same_unreadable_worker_report": 1,
+      "same_procedural_nationality_order": 3,
+      "same_access_limited_census_fragment": 1
+    },
+    "cumulative_reviewed": 442,
+    "cumulative_relationship_classified": 441,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 74,
+    "b6_reviewed": 50,
+    "b6_remaining": 74,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P425",
+      "baseline_ordinal": 33,
+      "raw_pair": {
+        "source": "CP096C19-R01",
+        "other": "S38-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+        "other_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R01",
+          "answer_id": "A38-04",
+          "prior_id": "S99C40-01",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "access": "html_body",
+          "locator": "lines8,18–26",
+          "finding": "First published 19 Mar2025; political controversy, competing explanations and rumours; no causal identification.",
+          "canonical_exact_url_matches": [
+            "S38-04",
+            "S73-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-04",
+            "S73-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-04",
+          "title": "Indian Express, Nagpur controversy timeline, 18 Mar 2025",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "locator": "Indexed chronology and competing political views on film",
+          "access": "indexed",
+          "work_lineage": "ie_nagpur_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_chronology_report_metadata_discrepancy",
+      "reason": "Same article ID and URL; canonical title 18 Mar2025 versus recorded publisher first publication 19 Mar2025. Retain D99C40-01 candidate correction without canonical edit; competing claims and chronology do not establish causation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P426",
+      "baseline_ordinal": 34,
+      "raw_pair": {
+        "source": "CP096C19-R01",
+        "other": "S73-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+        "other_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R01",
+          "answer_id": "A38-04",
+          "prior_id": "S99C40-01",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "access": "html_body",
+          "locator": "lines8,18–26",
+          "finding": "First published 19 Mar2025; political controversy, competing explanations and rumours; no causal identification.",
+          "canonical_exact_url_matches": [
+            "S38-04",
+            "S73-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-04",
+            "S73-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S73-04",
+          "prior_source_id": "S38-04",
+          "title": "Indian Express, Nagpur controversy timeline, 18 Mar 2025",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "locator": "19 March 2025, lines 18–29, chronology and competing claims",
+          "access": "article_text_reviewed",
+          "version": "7.3",
+          "path": "docs/PRAMAAN360_v7.3_Final_Initial_Review_Evidence_Audit.json",
+          "blob_sha": "14d410951ec210847205b212093d7ab3073377ab"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_chronology_report_overlapping_passages",
+      "reason": "S73-04 explicitly refers to S38-04; locator already says 19 March despite title saying 18 March. Earlier lines18–29 versus later8,18–26; same report, no independent increment.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P427",
+      "baseline_ordinal": 35,
+      "raw_pair": {
+        "source": "CP096C19-R01",
+        "other": "S99C40-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+        "other_url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R01",
+          "answer_id": "A38-04",
+          "prior_id": "S99C40-01",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "access": "html_body",
+          "locator": "lines8,18–26",
+          "finding": "First published 19 Mar2025; political controversy, competing explanations and rumours; no causal identification.",
+          "canonical_exact_url_matches": [
+            "S38-04",
+            "S73-04"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-04",
+            "S73-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-01",
+          "answer_id": "A38-04",
+          "answer_ids": [
+            "A38-04"
+          ],
+          "title": "Indian Express, Nagpur chronology, 19 March 2025",
+          "url": "https://indianexpress.com/article/political-pulse/nagpur-violence-aurangzeb-tomb-9893759/",
+          "locator": "HTML lines18–29",
+          "access": "secondary_body_read",
+          "finding": "Article first published 19 March, not 18 March as baseline title; reports competing political statements, film controversy, removal demands and rumours. No independent causal identification.",
+          "canonical_exact_url_matches": [
+            "S38-04",
+            "S73-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-04",
+            "S73-04"
+          ],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_chronology_report_overlapping_passages",
+      "reason": "Earlier lines18–29 versus later8,18–26; publication-date evidence agrees with prior candidate correction. Retain competing explanations and no causal identification.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P428",
+      "baseline_ordinal": 36,
+      "raw_pair": {
+        "source": "CP096C19-R02",
+        "other": "S38-05",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+        "other_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R02",
+          "answer_id": "A38-04",
+          "prior_id": "S99C40-02",
+          "url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+          "access": "html_body",
+          "locator": "lines43–49",
+          "finding": "25 Mar2025 report recounts controversy and rumour; no independent causal design.",
+          "canonical_exact_url_matches": [
+            "S38-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-05",
+          "title": "Alt News, Nagpur speech timeline, Mar 2025",
+          "url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+          "locator": "Indexed speech accounts and desecration rumour; recordings not inspected",
+          "access": "indexed",
+          "work_lineage": "alt_nagpur_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_factcheck_chronology_report",
+      "reason": "Same Alt News March2025 report, canonical indexed versus later body lines43–49. Political accounts and rumour are not independent causal verification; original recordings unavailable.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P429",
+      "baseline_ordinal": 37,
+      "raw_pair": {
+        "source": "CP096C19-R02",
+        "other": "S99C40-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+        "other_url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R02",
+          "answer_id": "A38-04",
+          "prior_id": "S99C40-02",
+          "url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+          "access": "html_body",
+          "locator": "lines43–49",
+          "finding": "25 Mar2025 report recounts controversy and rumour; no independent causal design.",
+          "canonical_exact_url_matches": [
+            "S38-05"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-05"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-02",
+          "answer_id": "A38-04",
+          "answer_ids": [
+            "A38-04"
+          ],
+          "title": "Alt News, Nagpur controversy, 25 March 2025",
+          "url": "https://www.altnews.in/nagpur-violence-aurangzeb-tomb-become-controvercy-who-said-what-before-violence-occurs/",
+          "locator": "HTML lines43–50",
+          "access": "publisher_body_read",
+          "finding": "Reports political controversy and circulating desecration allegation; original videos not reviewed and alleged triggers not independently verified.",
+          "canonical_exact_url_matches": [
+            "S38-05"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-05"
+          ],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_factcheck_overlapping_passages",
+      "reason": "Earlier lines43–50 versus later43–49, same 25 Mar2025 report. Preserve allegation attribution and absence of original video or independent causal design.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P430",
+      "baseline_ordinal": 38,
+      "raw_pair": {
+        "source": "CP096C19-R03",
+        "other": "S38-07",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+        "other_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R03",
+          "answer_id": "A38-06",
+          "prior_id": "S99C40-03",
+          "url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+          "access": "html_body",
+          "locator": "lines25,45–51",
+          "finding": "First published 14 May2025, updated15 May; reports FIR and prima facie observations. Not conviction.",
+          "canonical_exact_url_matches": [
+            "S38-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-07",
+          "title": "Indian Express, MP HC FIR direction, 14 May 2025",
+          "url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+          "locator": "Indexed court reporting, prima facie observation, original order pending",
+          "access": "indexed",
+          "work_lineage": "ie_qureshi_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_reported_fir_direction",
+      "reason": "Same 14 May2025 report, updated15 May, prior index versus later body. Reported FIR and prima facie observations are not original FIR or conviction.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P431",
+      "baseline_ordinal": 39,
+      "raw_pair": {
+        "source": "CP096C19-R03",
+        "other": "S99C40-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+        "other_url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R03",
+          "answer_id": "A38-06",
+          "prior_id": "S99C40-03",
+          "url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+          "access": "html_body",
+          "locator": "lines25,45–51",
+          "finding": "First published 14 May2025, updated15 May; reports FIR and prima facie observations. Not conviction.",
+          "canonical_exact_url_matches": [
+            "S38-07"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-07"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-03",
+          "answer_id": "A38-06",
+          "answer_ids": [
+            "A38-06"
+          ],
+          "title": "Indian Express, FIR following MP High Court direction, 14 May 2025",
+          "url": "https://indianexpress.com/article/india/madhya-pradesh-hc-bjp-minister-colonel-sofiya-qureshi-operation-sindoor-10005277/",
+          "locator": "HTML lines25,45–51",
+          "access": "secondary_body_read",
+          "finding": "Reports registration of FIR following High Court order and prima facie observations. Not original FIR or conviction.",
+          "canonical_exact_url_matches": [
+            "S38-07"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-07"
+          ],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [
+            "S99C40-04"
+          ],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_reported_fir_direction",
+      "reason": "Same lines25,45–51 and publication identity. Separate reported judicial direction, registration, investigation and final disposition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P432",
+      "baseline_ordinal": 40,
+      "raw_pair": {
+        "source": "CP096C19-R04",
+        "other": "S99C40-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://mphc.gov.in/upload/jabalpur/MPHCJB/2025/WP/17913/WP_17913_2025_Order_14-05-2025_digi.pdf#page=8",
+        "other_url": "https://mphc.gov.in/upload/jabalpur/MPHCJB/2025/WP/17913/WP_17913_2025_Order_14-05-2025_digi.pdf#page=8"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R04",
+          "answer_id": "A38-06",
+          "prior_id": "S99C40-04",
+          "url": "https://mphc.gov.in/upload/jabalpur/MPHCJB/2025/WP/17913/WP_17913_2025_Order_14-05-2025_digi.pdf#page=8",
+          "access": "direct_open_failed",
+          "locator": "prior original locator; search indexed p7",
+          "finding": "No fresh PDF or image.",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-04",
+          "answer_id": "A38-06",
+          "answer_ids": [
+            "A38-06"
+          ],
+          "title": "MP High Court WP-17913-2025, 14 May 2025",
+          "url": "https://mphc.gov.in/upload/jabalpur/MPHCJB/2025/WP/17913/WP_17913_2025_Order_14-05-2025_digi.pdf#page=8",
+          "locator": "Printed p8 para11; extracted lines245–259; screenshot index7 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "Directs FIR registration under BNS ss152,196(1)(b),197(1)(c). Procedural direction, not final criminal adjudication.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [
+            "S99C40-03"
+          ],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_order_fragment",
+      "reason": "Same official WP17913/2025 order URL fragment. Prior extracted p8 para11 and failed screenshot; later indexed p7 lead and failed direct access. Preserve locator distinction; no fresh original order or final adjudication.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P433",
+      "baseline_ordinal": 41,
+      "raw_pair": {
+        "source": "CP096C19-R07",
+        "other": "S99C40-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.barandbench.com/news/remarks-on-col-sofiya-qureshi-supreme-court-asks-why-sanction-to-prosecute-kunwar-vijay-shah-is-still-pending",
+        "other_url": "https://www.barandbench.com/news/remarks-on-col-sofiya-qureshi-supreme-court-asks-why-sanction-to-prosecute-kunwar-vijay-shah-is-still-pending"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R07",
+          "answer_id": "A38-06",
+          "prior_id": "S99C40-05",
+          "url": "https://www.barandbench.com/news/remarks-on-col-sofiya-qureshi-supreme-court-asks-why-sanction-to-prosecute-kunwar-vijay-shah-is-still-pending",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "31 Aug2026 index",
+          "finding": "Reports SIT completion and pending sanction at that hearing; no full body or original decision.",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-05",
+          "answer_id": "A38-06",
+          "answer_ids": [
+            "A38-06"
+          ],
+          "title": "Bar and Bench, 31 August 2026 reported sanction status",
+          "url": "https://www.barandbench.com/news/remarks-on-col-sofiya-qureshi-supreme-court-asks-why-sanction-to-prosecute-kunwar-vijay-shah-is-still-pending",
+          "locator": "Search index dated 31 August; direct body failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports investigation completion and pending sanction at that hearing; not current status or original SC order.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_procedure_report",
+      "reason": "Same 31 Aug2026 Bar and Bench index; both bodies unavailable. Reported SIT completion and pending sanction dated to that hearing, not verified current status. September denial lead remains separate.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P434",
+      "baseline_ordinal": 42,
+      "raw_pair": {
+        "source": "CP096C19-R09",
+        "other": "S99C40-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.freepressjournal.in/bhopal/no-relief-for-mp-minister-vijay-shah-in-colonel-sofiya-qureshi-remarks-case-supreme-court-defers-hearing-on-plea-to-quash-fir",
+        "other_url": "https://www.freepressjournal.in/bhopal/no-relief-for-mp-minister-vijay-shah-in-colonel-sofiya-qureshi-remarks-case-supreme-court-defers-hearing-on-plea-to-quash-fir"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R09",
+          "answer_id": "A38-06",
+          "prior_id": "S99C40-06",
+          "url": "https://www.freepressjournal.in/bhopal/no-relief-for-mp-minister-vijay-shah-in-colonel-sofiya-qureshi-remarks-case-supreme-court-defers-hearing-on-plea-to-quash-fir",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "28 Nov2026 index",
+          "finding": "Reports deferral; no fresh body, current docket or final finding.",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-06",
+          "answer_id": "A38-06",
+          "answer_ids": [
+            "A38-06"
+          ],
+          "title": "Free Press Journal, 28 November 2026 reported proceedings",
+          "url": "https://www.freepressjournal.in/bhopal/no-relief-for-mp-minister-vijay-shah-in-colonel-sofiya-qureshi-remarks-case-supreme-court-defers-hearing-on-plea-to-quash-fir",
+          "locator": "Search index headline, updated 28 November; body failed",
+          "access": "indexed_only_body_failed",
+          "finding": "Reports hearing deferral and earlier SIT request; no independent latest docket or final disposition.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_indexed_procedure_report",
+      "reason": "Same 28 Nov2026 Free Press Journal index; body unavailable in both. Reported deferral not final ruling; current docket remains unknown.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P435",
+      "baseline_ordinal": 43,
+      "raw_pair": {
+        "source": "CP096C19-R10",
+        "other": "S38-15",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+        "other_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R10",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-07",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body or underlying orders.",
+          "canonical_exact_url_matches": [
+            "S38-15",
+            "S71-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-15",
+            "S71-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-15",
+          "title": "Indian Express, Bangladesh court return directions, 10 Oct 2025",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "locator": "Indexed report of orders regarding two families; underlying orders pending",
+          "access": "indexed",
+          "work_lineage": "ie_bengal_deportation_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_return_directions_report",
+      "reason": "Same 10 Oct2025 report, prior indexed account about two families versus later failed direct access. Underlying orders remain missing; no fresh body or general nationality finding.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P436",
+      "baseline_ordinal": 44,
+      "raw_pair": {
+        "source": "CP096C19-R10",
+        "other": "S71-08",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+        "other_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R10",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-07",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body or underlying orders.",
+          "canonical_exact_url_matches": [
+            "S38-15",
+            "S71-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-15",
+            "S71-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-08",
+          "prior_source_id": "S38-15",
+          "title": "Indian Express, Bangladesh court return directions, 10 Oct 2025",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "locator": "10 October 2025, reported October 3 Bangladesh court order and Calcutta HC direction",
+          "access": "article_text_reviewed",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_return_directions_report",
+      "reason": "S71-08 links S38-15 and records prior body review of reported October3 Bangladesh order and Calcutta HC direction; later failed open. Preserve distinct court proceedings and missing original orders.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P437",
+      "baseline_ordinal": 45,
+      "raw_pair": {
+        "source": "CP096C19-R10",
+        "other": "S99C40-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+        "other_url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R10",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-07",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "access": "direct_open_failed",
+          "locator": "prior locator",
+          "finding": "No fresh body or underlying orders.",
+          "canonical_exact_url_matches": [
+            "S38-15",
+            "S71-08"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-15",
+            "S71-08"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-07",
+          "answer_id": "A38-13",
+          "answer_ids": [
+            "A38-13"
+          ],
+          "title": "Indian Express, 10 October 2025 return directions prior locator",
+          "url": "https://indianexpress.com/article/cities/kolkata/bangladesh-court-indian-pregnant-woman-delhi-dhaka-indian-embassy-10298932/",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Inherited report preserved, no fresh body or underlying orders.",
+          "canonical_exact_url_matches": [
+            "S38-15",
+            "S71-08"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-15",
+            "S71-08"
+          ],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_return_directions_report",
+      "reason": "Both direct opens failed; preserve earlier canonical account without fresh corroboration or underlying court orders.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P438",
+      "baseline_ordinal": 46,
+      "raw_pair": {
+        "source": "CP096C19-R11",
+        "other": "S38-14",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://scroll.in/article/1086410/how-police-drives-against",
+        "other_url": "https://scroll.in/article/1086410/how-police-drives-against"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R11",
+          "answer_id": "A38-13",
+          "prior_id": "S38-14",
+          "url": "https://scroll.in/article/1086410/how-police-drives-against",
+          "access": "direct_open_failed",
+          "locator": "prior article ID",
+          "finding": "No fresh body.",
+          "canonical_exact_url_matches": [
+            "S38-14"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-14"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-14",
+          "title": "Scroll, Bengali-speaking workers deportation investigation, 10 Sep 2025",
+          "url": "https://scroll.in/article/1086410/how-police-drives-against",
+          "locator": "Indexed three reported cases, not nationwide estimate",
+          "access": "indexed",
+          "work_lineage": "scroll_deportation_2025",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_worker_report",
+      "reason": "Same Scroll article ID1086410 and URL, earlier indexed selected cases versus later failed open. Alternate malformed S99C40-08 locator is candidate same work outside queue, not an extra publication or national prevalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P439",
+      "baseline_ordinal": 47,
+      "raw_pair": {
+        "source": "CP096C19-R12",
+        "other": "S38-16",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R12",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-09",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "revised printed pp3–4 lines96–128, index3 successful",
+          "finding": "NSV forms, disputed citizenship and distinct unknown-nationality category after non-Indian declaration; directions on affidavits and legal assistance. No later docket.",
+          "canonical_exact_url_matches": [
+            "S38-16",
+            "S71-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-16",
+            "S71-09"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S38-16",
+          "title": "Supreme Court, WP(Crl) 234/2020, 21 Mar 2025",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "locator": "Printed p4 image checked, pp3–4 extracted; dated procedural directions, no later docket",
+          "access": "primary_image_checked",
+          "work_lineage": "sci_20250321_nationality",
+          "version": "3.8",
+          "path": "docs/PRAMAAN360_v3.8_Answer_Supplement.json",
+          "blob_sha": "b4d66780c49fdbe9d7992984da909bb1d669f08e"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_procedural_nationality_order",
+      "reason": "Same WP(Crl)234/2020 order dated21 Mar2025; prior p4 image and pp3–4 extraction versus later recorded revised pp3–4 and index3 image. Non-Indian declaration distinct from identified foreign nationality; no later docket.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P440",
+      "baseline_ordinal": 48,
+      "raw_pair": {
+        "source": "CP096C19-R12",
+        "other": "S71-09",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R12",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-09",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "revised printed pp3–4 lines96–128, index3 successful",
+          "finding": "NSV forms, disputed citizenship and distinct unknown-nationality category after non-Indian declaration; directions on affidavits and legal assistance. No later docket.",
+          "canonical_exact_url_matches": [
+            "S38-16",
+            "S71-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-16",
+            "S71-09"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S71-09",
+          "prior_source_id": "S38-16",
+          "title": "Supreme Court, WP(Crl) 234/2020, 21 Mar 2025",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "locator": "21 March 2025, printed pp3–4 text and p4 PDF index3 visually checked",
+          "access": "official_pdf_image_checked",
+          "version": "7.1",
+          "path": "docs/PRAMAAN360_v7.1_Citizenship_Adjudication_Evidence_Audit.json",
+          "blob_sha": "a5a5fe9fbbdbcdbae6ee2fa750777c3cc2c3bdb4"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_procedural_nationality_order",
+      "reason": "S71-09 refers to S38-16, prior and later records describe pp3–4 and p4/index3 image. Same dated procedural directions, not independent judicial decision or individual nationality proof.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P441",
+      "baseline_ordinal": 49,
+      "raw_pair": {
+        "source": "CP096C19-R12",
+        "other": "S99C40-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+        "other_url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R12",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-09",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "access": "pdf_text_image_checked",
+          "locator": "revised printed pp3–4 lines96–128, index3 successful",
+          "finding": "NSV forms, disputed citizenship and distinct unknown-nationality category after non-Indian declaration; directions on affidavits and legal assistance. No later docket.",
+          "canonical_exact_url_matches": [
+            "S38-16",
+            "S71-09"
+          ],
+          "canonical_fragmentless_candidates": [
+            "S38-16",
+            "S71-09"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-09",
+          "answer_id": "A38-13",
+          "answer_ids": [
+            "A38-13"
+          ],
+          "title": "Supreme Court WP(Crl)234/2020, 21 March 2025",
+          "url": "https://api.sci.gov.in/supremecourt/2020/10807/10807_2020_4_29_60298_Order_21-Mar-2025.pdf",
+          "locator": "Revised record pp3–4, lines96–128, screenshot index3 successful",
+          "access": "official_pdf_image_checked",
+          "finding": "Court refers to nationality verification formats, disputed citizenship and persons declared non-Indian whose nationality is unknown; directs affidavits and legal assistance. Case-specific procedural directions, not later docket.",
+          "canonical_exact_url_matches": [
+            "S38-16",
+            "S71-09"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S38-16",
+            "S71-09"
+          ],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_procedural_nationality_order",
+      "reason": "Same revised pp3–4 lines96–128, index3 successful in historical records. Nationality verification forms, disputed citizenship and unknown-nationality category distinct; no current docket.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P442",
+      "baseline_ordinal": 50,
+      "raw_pair": {
+        "source": "CP096C19-R13",
+        "other": "S99C40-10",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf#page=17",
+        "other_url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf#page=17"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C19-R13",
+          "answer_id": "A38-13",
+          "prior_id": "S99C40-10",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf#page=17",
+          "access": "indexed_then_direct_open_failed",
+          "locator": "Statement4 indexed row2; statement5 index includes total",
+          "finding": "Indexed Bengali mother-tongue count 97237669 and 8.03%; original PDF open failed; not nationality table.",
+          "canonical_exact_url_matches": [],
+          "canonical_fragmentless_candidates": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C19_Causation_Procedure_Nationality_Methodology.json",
+        "sha": "6c9a614f2002d03dcecb9b062dbdbf195edc6140",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C40-10",
+          "answer_id": "A38-13",
+          "answer_ids": [
+            "A38-13"
+          ],
+          "title": "Census of India 2011, Language paper, Statement 4",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf#page=17",
+          "locator": "Statement4 row2, extracted lines1125–1128; screenshot index16 failed",
+          "access": "official_pdf_text_image_failed",
+          "finding": "97,237,669 Bengali mother-tongue returns, 8.03% of enumerated population; not nationality, migration or legal-status table.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "prior_c39_normalized_url_candidates": [],
+          "prior_c1_c38_screening": "pending",
+          "related_current_source_ids": [],
+          "related_canonical_source_ids": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c40_Evidence_Strengthening_Register.json",
+        "sha": "77c6c08915ed40f66ee5cc5de5a4ee4013e09705",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_access_limited_census_fragment",
+      "reason": "Same Census2011 language paper fragment; earlier extracted Statement4 row2 and failed screenshot versus later indexed results and failed PDF. Preserve 97,237,669 and 8.03% as mother-tongue returns, not nationality; R14 parliamentary reproduction same underlying census, not independent count.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "carried_discrepancies": [
+    {
+      "id": "D99C40-01",
+      "source_ids": [
+        "S38-04",
+        "S73-04",
+        "S99C40-01"
+      ],
+      "field": "publication_date",
+      "prior_title_date": "2025-03-18",
+      "publisher_first_published": "2025-03-19",
+      "status": "candidate_metadata_correction_no_canonical_edit"
+    },
+    {
+      "id": "CP096C19-S01",
+      "issue": "August2026 indexed pending sanction and September2026 indexed reported denial are dated procedural claims, not necessarily contradictions; later disposition and official sanction document unknown.",
+      "status": "open"
+    }
+  ],
+  "checks": [
+    {
+      "name": "18 sequential IDs and checkpoint",
+      "passed": true
+    },
+    {
+      "name": "acquisition manifest and canonical/overlay pins",
+      "passed": true
+    },
+    {
+      "name": "all endpoint records resolved",
+      "passed": true
+    },
+    {
+      "name": "both endpoint URLs and exact queue types match",
+      "passed": true
+    },
+    {
+      "name": "unique keys and no prior overlap",
+      "passed": true
+    },
+    {
+      "name": "continuity and next subgroup",
+      "passed": true
+    },
+    {
+      "name": "default deny and 130 needs",
+      "passed": true
+    },
+    {
+      "name": "publication metadata discrepancy retained",
+      "passed": true
+    },
+    {
+      "name": "procedural chronology and unknown final disposition",
+      "passed": true
+    },
+    {
+      "name": "recorded language share arithmetic and common census scope",
+      "passed": true
+    },
+    {
+      "name": "four unqueued attempts retained outside pair coverage",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Pinned repository record comparison only; no fresh external bodies, PDF images or content hashes; no empirical acquisition, independent evidence, merge or canonical promotion.",
+    "D99C40-01 retained as metadata correction candidate; CP096C19-S01 remains open, dated pending sanction versus reported denial not necessarily contradictory. Current docket, original FIR, sanction document and original underlying orders missing. R05/R06/R08/R14 outside queue; preserve alternate order reproduction, scheduling order, sanction index and parliamentary census reproduction separately.",
+    "Original Census PDF unavailable in C19; prior extracted text and failed screenshot recorded, later parliamentary reproduction same census, indexed denominator not independently verified. Mother tongue not nationality. Alternate malformed Scroll URL remains same-work candidate only.",
+    "Arithmetic and chronology checks use recorded values, not empirical replication, external verification or application tests. All 130 needs and research/release gates retained."
+  ],
+  "next_batch": "CP-097C.6.4 — B6 pairs P443–P460 (18, CP-096C.20), then remaining P461–P516; retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}
