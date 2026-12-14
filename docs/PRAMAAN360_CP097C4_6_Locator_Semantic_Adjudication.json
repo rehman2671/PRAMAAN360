@@ -1,0 +1,1040 @@
+{
+  "checkpoint": "CP-097C.4.6",
+  "date": "2026-12-15",
+  "base_commit": "0ea052ab9d174c064b4ed4a78b488416945d23e2",
+  "status": "bounded_record_based_semantic_adjudication",
+  "input_pins": [
+    {
+      "path": "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json",
+      "sha": "4809733c4f12f6fe693e831f99ef46667f3137b8"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097B4_Source_Integrity.json",
+      "sha": "9690d109acd20b41c312e7ad3ea9e132f08df0c1"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP097C4_5_Locator_Semantic_Adjudication.json",
+      "sha": "427054b937da0e39a87eaaeb50e0dc6371a779bb"
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+      "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+      "sha": "e532fef645e86bc359232f6a49182888d039eda1"
+    },
+    {
+      "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+      "sha": "68b18c86878d1b39c976be67d8500e39b66f7151"
+    }
+  ],
+  "summary": {
+    "reviewed": 14,
+    "relationship_classified": 14,
+    "fully_deferred": 0,
+    "unique_endpoint_records": 23,
+    "exact": 14,
+    "broader_only": 0,
+    "counts": {
+      "same_official_answer": 4,
+      "same_catalogue_metadata": 1,
+      "same_catalogue_metadata_with_unresolved_schema": 1,
+      "same_mutable_index_distinct_reported_snapshots": 1,
+      "same_mutable_index_snapshot_identity_unverified": 1,
+      "same_unreadable_dated_document_locator": 2,
+      "same_dated_registry_document": 1,
+      "same_unreadable_document_fragment": 1,
+      "same_mutable_product_page_distinct_reported_periods": 1,
+      "same_mutable_product_page_snapshot_identity_unverified": 1
+    },
+    "cumulative_reviewed": 230,
+    "cumulative_relationship_classified": 229,
+    "cumulative_fully_deferred": 1,
+    "remaining_unreviewed": 286,
+    "b4_reviewed": 117,
+    "b4_remaining": 0,
+    "independent_evidence_increment": 0
+  },
+  "decisions": [
+    {
+      "queue_id": "CP097B14-P217",
+      "baseline_ordinal": 104,
+      "raw_pair": {
+        "source": "CP096C8-R01",
+        "other": "S27-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+        "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R01",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-01",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+          "access": "official_pdf_text",
+          "locator": "p2 lines36–41; screenshot index1 failed",
+          "finding": "2019 reply says accurate central count and demographic change data unavailable for stated scope/date.",
+          "canonical_exact_url_matches": [
+            "S27-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S27-04",
+          "title": "Lok Sabha Q1744 2 July 2019",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+          "version": "2.7",
+          "path": "docs/PRAMAAN360_v2.7_Answer_Supplement.json",
+          "blob_sha": "c5275b909943792ee80446e9c104141c4fbac210",
+          "access_note": "p2 image verified; accurate central count unavailable"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Lok Sabha Q1744 of 2 July 2019; previous page-2 image verified, later screenshot failed. Accurate counts unavailable for dated scope; not current estimate.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P218",
+      "baseline_ordinal": 105,
+      "raw_pair": {
+        "source": "CP096C8-R01",
+        "other": "S99C29-01",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+        "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R01",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-01",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+          "access": "official_pdf_text",
+          "locator": "p2 lines36–41; screenshot index1 failed",
+          "finding": "2019 reply says accurate central count and demographic change data unavailable for stated scope/date.",
+          "canonical_exact_url_matches": [
+            "S27-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-01",
+          "answer_id": "A27-12",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "title": "MHA Lok Sabha USQ1744, 2 July 2019",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2019-pdfs/ls-02072019/1744.pdf",
+          "locator": "Printed p2 lines36–41; screenshot index1 failed",
+          "access": "official_text_recheck",
+          "finding": "Government states accurate central counts of such irregular immigrants and North-Eastern demographic changes unavailable as of reply. Not current estimate or proof of absence.",
+          "canonical_exact_url_matches": [
+            "S27-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S27-04"
+          ],
+          "canonical_base_document_candidates": [
+            "S27-04"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Q1744 and overlapping text lines; preserve missing central count and demographic change data, not evidence of absence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P219",
+      "baseline_ordinal": 106,
+      "raw_pair": {
+        "source": "CP096C8-R02",
+        "other": "S27-10",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+        "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R02",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-02",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+          "access": "official_pdf_text",
+          "locator": "p1 lines20–24; screenshot index0 failed",
+          "finding": "2018 reply concerning Rohingya migration says accurate number unavailable; not a current estimate.",
+          "canonical_exact_url_matches": [
+            "S27-10"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S27-10",
+          "title": "Rajya Sabha Q883 25 July 2018",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+          "version": "2.7",
+          "path": "docs/PRAMAAN360_v2.7_Answer_Supplement.json",
+          "blob_sha": "c5275b909943792ee80446e9c104141c4fbac210",
+          "access_note": "answer text reviewed; screenshot failed"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Rajya Sabha Q883 of 25 July 2018; text-only and failed image. Distinct from Q1744 in population scope and date.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P220",
+      "baseline_ordinal": 107,
+      "raw_pair": {
+        "source": "CP096C8-R02",
+        "other": "S99C29-02",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+        "other_url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R02",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-02",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+          "access": "official_pdf_text",
+          "locator": "p1 lines20–24; screenshot index0 failed",
+          "finding": "2018 reply concerning Rohingya migration says accurate number unavailable; not a current estimate.",
+          "canonical_exact_url_matches": [
+            "S27-10"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-02",
+          "answer_id": "A27-12",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "title": "MHA Rajya Sabha USQ883, 25 July 2018",
+          "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2018-pdfs/rs-25072018-English/883.pdf",
+          "locator": "p1 lines20–24, p2 lines25–29; screenshot index0 failed",
+          "access": "official_text_recheck",
+          "finding": "Government states accurate numbers unavailable in reply concerning Rohingya migration, and describes identification and legal proceedings. Distinct scope from 2019 reply.",
+          "canonical_exact_url_matches": [
+            "S27-10"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S27-10"
+          ],
+          "canonical_base_document_candidates": [
+            "S27-10"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_official_answer",
+      "reason": "Same Q883, overlapping page-1 text; prior page-2 legal proceedings distinct from current excerpt; no present-day count inferred.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P221",
+      "baseline_ordinal": 108,
+      "raw_pair": {
+        "source": "CP096C8-R03",
+        "other": "S99C29-03",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10675",
+        "other_url": "https://censusindia.gov.in/nada/index.php/catalog/10675"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R03",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-03",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/10675",
+          "access": "official_metadata",
+          "locator": "lines21–69,110–138",
+          "finding": "D-01 person, state/district, place of birth and enumeration; not legal status.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-03",
+          "answer_id": "A27-12",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "title": "ORGI Assam Census 2011 D-01 metadata",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/10675",
+          "locator": "HTML lines21–69,110–138,140–229; workbook link14 failed",
+          "access": "official_metadata_read",
+          "finding": "PC11_D01-18, persons, state/district, birth place and enumeration; country of birth not citizenship or legal status. Actual workbook not acquired.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_metadata",
+      "reason": "Same ORGI D-01 Assam 2011 catalogue, PC11_D01-18; actual workbook missing. Persons, birthplace and enumeration are not legal status or citizenship.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P222",
+      "baseline_ordinal": 109,
+      "raw_pair": {
+        "source": "CP096C8-R04",
+        "other": "S99C29-04",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://censusindia.gov.in/nada/index.php/catalog/11034",
+        "other_url": "https://censusindia.gov.in/nada/index.php/catalog/11034"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R04",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "prior_id": "S99C29-04",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/11034",
+          "access": "official_metadata",
+          "locator": "lines21–69,126–142",
+          "finding": "D-05 title references migration reason, displayed columns refer to education. Underlying workbook needed; existing mismatch retained.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-04",
+          "answer_id": "A27-12",
+          "answer_ids": [
+            "A27-12"
+          ],
+          "title": "ORGI Assam Census 2011 D-05 metadata",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/11034",
+          "locator": "HTML lines21–69,110–174",
+          "access": "official_metadata_read",
+          "finding": "PC11_D05-18 title references reasons and duration; displayed columns include educational categories, not clear reason categories. Preserve metadata inconsistency; underlying workbook needed before analysis. No legal-status counts.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_catalogue_metadata_with_unresolved_schema",
+      "reason": "Same ORGI D-05 Assam 2011 catalogue, PC11_D05-18; reason/duration title versus educational columns mismatch unresolved until workbook acquisition.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P223",
+      "baseline_ordinal": 110,
+      "raw_pair": {
+        "source": "CP096C8-R07",
+        "other": "S28-03",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/List-Abattoirs-meat",
+        "other_url": "https://apeda.gov.in/List-Abattoirs-meat"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R07",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "prior_id": "S99C29-05",
+          "url": "https://apeda.gov.in/List-Abattoirs-meat",
+          "access": "official_html",
+          "locator": "lines133–142",
+          "finding": "Accessible index lists three categories dated 24 July 2026; not latest verified.",
+          "canonical_exact_url_matches": [
+            "S28-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S28-03",
+          "title": "APEDA registered plant lists",
+          "url": "https://apeda.gov.in/List-Abattoirs-meat",
+          "version": "2.8",
+          "path": "docs/PRAMAAN360_v2.8_Answer_Supplement.json",
+          "blob_sha": "8211dd203cb166f47064094ae10c560fe9915772",
+          "access_note": "HTML; three categories dated 2026-11-19"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_mutable_index_distinct_reported_snapshots",
+      "reason": "Same APEDA registered plant index URL, canonical November 19 and later July 24 category dates differ. Preserve both reported snapshots; exact version identity unresolved, no latest claim.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P224",
+      "baseline_ordinal": 111,
+      "raw_pair": {
+        "source": "CP096C8-R07",
+        "other": "S99C29-05",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/List-Abattoirs-meat",
+        "other_url": "https://apeda.gov.in/List-Abattoirs-meat"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R07",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "prior_id": "S99C29-05",
+          "url": "https://apeda.gov.in/List-Abattoirs-meat",
+          "access": "official_html",
+          "locator": "lines133–142",
+          "finding": "Accessible index lists three categories dated 24 July 2026; not latest verified.",
+          "canonical_exact_url_matches": [
+            "S28-03"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-05",
+          "answer_id": "A28-05",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "title": "APEDA registered plant index, retrieved snapshot",
+          "url": "https://apeda.gov.in/List-Abattoirs-meat",
+          "locator": "HTML lines133–142; three links dated 24 July 2026",
+          "access": "official_body_read",
+          "finding": "Integrated, processing and standalone categories dated July2026 in accessible snapshot, not November snapshot in earlier review. No claim of latest registry.",
+          "canonical_exact_url_matches": [
+            "S28-03"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S28-03"
+          ],
+          "canonical_base_document_candidates": [
+            "S28-03"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_index_snapshot_identity_unverified",
+      "reason": "Same APEDA index, both records report three July 24 category links; no captured content hash or complete dated snapshot equivalence, not current latest registry.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P225",
+      "baseline_ordinal": 112,
+      "raw_pair": {
+        "source": "CP096C8-R08",
+        "other": "S28-04",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+        "other_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R08",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "prior_id": "S99C29-06",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+          "access": "direct_open_failed",
+          "locator": "November 19 list",
+          "finding": "No fresh body access; preserve earlier review.",
+          "canonical_exact_url_matches": [
+            "S28-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S28-04",
+          "title": "APEDA integrated plant list 19 November 2026",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+          "version": "2.8",
+          "path": "docs/PRAMAAN360_v2.8_Answer_Supplement.json",
+          "blob_sha": "8211dd203cb166f47064094ae10c560fe9915772",
+          "access_note": "PDF p1 image verified; sample rows only; approval, RCMC, unit, address, contact, product"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_unreadable_dated_document_locator",
+      "reason": "Same November 19 2026 integrated plant list; prior page-1 image and sample rows retained; current direct open failed, not evidence of removal.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P226",
+      "baseline_ordinal": 113,
+      "raw_pair": {
+        "source": "CP096C8-R08",
+        "other": "S99C29-06",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+        "other_url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R08",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "prior_id": "S99C29-06",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+          "access": "direct_open_failed",
+          "locator": "November 19 list",
+          "finding": "No fresh body access; preserve earlier review.",
+          "canonical_exact_url_matches": [
+            "S28-04"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-06",
+          "answer_id": "A28-05",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "title": "APEDA 19 Nov 2026 integrated plant list prior locator",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-11/Integrated__Abattoir_Cum_Meat_Processin_Plant_19_November_2026.pdf",
+          "locator": "Direct open failed",
+          "access": "prior_locator_unreadable",
+          "finding": "Prior visual review remains as recorded; current access failed, not contradiction or proof of removal.",
+          "canonical_exact_url_matches": [
+            "S28-04"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S28-04"
+          ],
+          "canonical_base_document_candidates": [
+            "S28-04"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_dated_document_locator",
+      "reason": "Same November 19 list; both later records document failed access. Earlier visual review not replaced or freshly confirmed.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P227",
+      "baseline_ordinal": 114,
+      "raw_pair": {
+        "source": "CP096C8-R09",
+        "other": "S99C29-07",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/sites/default/files/documents/2026-07/Integrated_Abattoir_Cum_Meat_Processin_Plant__24_July_2026_1.pdf",
+        "other_url": "https://apeda.gov.in/sites/default/files/documents/2026-07/Integrated_Abattoir_Cum_Meat_Processin_Plant__24_July_2026_1.pdf"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R09",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "prior_id": "S99C29-07",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-07/Integrated_Abattoir_Cum_Meat_Processin_Plant__24_July_2026_1.pdf",
+          "access": "official_pdf_text_partial_image",
+          "locator": "text lines0–55,113–171,227–238; index2 screenshot success, index4 failed",
+          "finding": "Registry fields serial, approval, RCMC, unit name/address and product. RCMC 4112 rows22 and29 have distinct approvals; row22 visually checked. Cross-category identifier matches below; no ownership inference.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-07",
+          "answer_id": "A28-05",
+          "answer_ids": [
+            "A28-05",
+            "A28-06"
+          ],
+          "title": "APEDA 24 July 2026 integrated plant list",
+          "url": "https://apeda.gov.in/sites/default/files/documents/2026-07/Integrated_Abattoir_Cum_Meat_Processin_Plant__24_July_2026_1.pdf",
+          "locator": "14 pages; index0 image checked; lines0–55 schema; rows22,73,74,80 at lines167–171,649–665,708–721 extracted",
+          "access": "official_image_and_text",
+          "finding": "Fields serial, approval, RCMC, unit name/address, products; no religion, beneficial owners or shipment values. Four sampled rows have identical RCMC 4112 and different approvals; not a verified entity or beneficial ownership crosswalk. No total audited plant count inferred from serial labels. Separate snapshot.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_dated_registry_document",
+      "reason": "Same July 24 2026 integrated list, different sampled pages/rows and partial image coverage; repeated RCMC 4112 with distinct approvals does not establish entity or beneficial owner equivalence.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P228",
+      "baseline_ordinal": 115,
+      "raw_pair": {
+        "source": "CP096C8-R10",
+        "other": "S99C29-08",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf#page=67",
+        "other_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf#page=67"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R10",
+          "answer_ids": [
+            "A28-05"
+          ],
+          "prior_id": "S99C29-08",
+          "url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf#page=67",
+          "access": "direct_open_failed",
+          "locator": "MCA compilation page67",
+          "finding": "No fresh Companies Act text acquired; earlier sections89–90 review remains prior-only.",
+          "canonical_exact_url_matches": [],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-08",
+          "answer_id": "A28-05",
+          "answer_ids": [
+            "A28-05"
+          ],
+          "title": "MCA Companies Act 2013 compilation sections 89–90",
+          "url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf#page=67",
+          "locator": "Extracted lines2553–2589; screenshot index66 failed",
+          "access": "official_text_only",
+          "finding": "Statutory distinction between registered share holder and beneficial interest, declaration and register. No current threshold or person-specific ownership determination.",
+          "canonical_exact_url_matches": [],
+          "canonical_normalized_url_candidates": [],
+          "canonical_base_document_candidates": [],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_unreadable_document_fragment",
+      "reason": "Same Companies Act compilation page-67 locator; earlier sections 89–90 text-only and image failure, current body unavailable. No current threshold or company-specific determination.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P229",
+      "baseline_ordinal": 116,
+      "raw_pair": {
+        "source": "CP096C8-R11",
+        "other": "S28-01",
+        "scope": "canonical",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/BuffaloMeat",
+        "other_url": "https://apeda.gov.in/BuffaloMeat"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R11",
+          "answer_ids": [
+            "A28-06"
+          ],
+          "prior_id": "S99C29-09",
+          "url": "https://apeda.gov.in/BuffaloMeat",
+          "access": "official_html",
+          "locator": "lines140–145",
+          "finding": "DGCIS-attributed FY25 national buffalo meat exports 1254775.31 MT, USD4060.56 million; period not FY26.",
+          "canonical_exact_url_matches": [
+            "S28-01"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S28-01",
+          "title": "APEDA Buffalo Meat",
+          "url": "https://apeda.gov.in/BuffaloMeat",
+          "version": "2.8",
+          "path": "docs/PRAMAAN360_v2.8_Answer_Supplement.json",
+          "blob_sha": "8211dd203cb166f47064094ae10c560fe9915772",
+          "access_note": "FY26 table; DGCIS attribution; HTML reviewed 2026-12-06"
+        },
+        "path": "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json",
+        "sha": "68b18c86878d1b39c976be67d8500e39b66f7151",
+        "kind": "canonical_index"
+      },
+      "classification": "same_mutable_product_page_distinct_reported_periods",
+      "reason": "Same APEDA Buffalo Meat URL, canonical FY26 and later FY25 data explicitly differ in period; retain DGCIS attribution and both reported versions, not interchangeable or current snapshot verified.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    },
+    {
+      "queue_id": "CP097B14-P230",
+      "baseline_ordinal": 117,
+      "raw_pair": {
+        "source": "CP096C8-R11",
+        "other": "S99C29-09",
+        "scope": "earlier_overlay",
+        "type": "exact",
+        "source_url": "https://apeda.gov.in/BuffaloMeat",
+        "other_url": "https://apeda.gov.in/BuffaloMeat"
+      },
+      "source_record": {
+        "record": {
+          "id": "CP096C8-R11",
+          "answer_ids": [
+            "A28-06"
+          ],
+          "prior_id": "S99C29-09",
+          "url": "https://apeda.gov.in/BuffaloMeat",
+          "access": "official_html",
+          "locator": "lines140–145",
+          "finding": "DGCIS-attributed FY25 national buffalo meat exports 1254775.31 MT, USD4060.56 million; period not FY26.",
+          "canonical_exact_url_matches": [
+            "S28-01"
+          ],
+          "publication_allowed": false,
+          "independent_approved": false,
+          "empirical_target_acquired": false
+        },
+        "path": "docs/PRAMAAN360_CP096C8_Migration_Ownership_Export_Methodology.json",
+        "sha": "77cf334f8ad0e596ee5f17faca5fb906f87516c7",
+        "kind": "acquisition"
+      },
+      "other_record": {
+        "record": {
+          "id": "S99C29-09",
+          "answer_id": "A28-06",
+          "answer_ids": [
+            "A28-06"
+          ],
+          "title": "APEDA Buffalo Meat product page",
+          "url": "https://apeda.gov.in/BuffaloMeat",
+          "locator": "HTML lines140–145; FY2024–25, DGCIS attribution",
+          "access": "official_body_read",
+          "finding": "National FY25 buffalo meat export volume 1254775.31 MT and USD4060.56 million. Accessible version differs from prior FY26 review; no substitution, firm-level market share or livestock-species conflation.",
+          "canonical_exact_url_matches": [
+            "S28-01"
+          ],
+          "canonical_normalized_url_candidates": [
+            "S28-01"
+          ],
+          "canonical_base_document_candidates": [
+            "S28-01"
+          ],
+          "prior_overlay_exact_url_matches": [],
+          "prior_overlay_normalized_url_candidates": [],
+          "prior_overlay_base_document_candidates": [],
+          "content_sha256": null,
+          "publication_allowed": false,
+          "independent_approved": false
+        },
+        "path": "docs/PRAMAAN360_v9.9c29_Evidence_Strengthening_Register.json",
+        "sha": "e532fef645e86bc359232f6a49182888d039eda1",
+        "kind": "earlier_overlay"
+      },
+      "classification": "same_mutable_product_page_snapshot_identity_unverified",
+      "reason": "Same APEDA product page, both report FY25 1254775.31 MT and USD4060.56 million; no hash or exact snapshot identity, firm share or species extrapolation.",
+      "decision_status": "bounded_relationship_classified",
+      "source_content_identity_verified": false,
+      "external_body_reverified": false,
+      "independent_evidence_increment": 0,
+      "merge_allowed": false,
+      "publication_allowed": false,
+      "canonical_promotion": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "14 sequential queue IDs and expected source checkpoint",
+      "passed": true
+    },
+    {
+      "name": "canonical and acquisition manifest pins match",
+      "passed": true
+    },
+    {
+      "name": "all endpoint IDs resolved with proper scope",
+      "passed": true
+    },
+    {
+      "name": "both exact URLs match original queue and endpoints",
+      "passed": true
+    },
+    {
+      "name": "unique pair keys and no overlap with previous batch",
+      "passed": true
+    },
+    {
+      "name": "prior continuity and B4 terminal queue boundary",
+      "passed": true
+    },
+    {
+      "name": "mutable index and product-page version distinctions explicitly retained",
+      "passed": true
+    },
+    {
+      "name": "all decisions default deny",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Repository record comparison only; no fresh external body, PDF image, workbook or underlying ownership or transaction records acquired. No byte identity or independent review.",
+    "D-05 metadata mismatch, mutable registry snapshots and differing export periods retained; unavailable pages not treated as removals. No latest registry assertion.",
+    "All 130 evidence needs, prior discrepancy and historical test reconciliation queues remain open; no canonical merge."
+  ],
+  "next_batch": "CP-097C.5.1 — begin B5 (162 locator pairs P231–P392), first 14 pairs P231–P244 (CP-096C.9); retain discrepancy and historical test reconciliation gaps.",
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false
+}

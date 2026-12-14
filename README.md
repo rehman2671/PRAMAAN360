@@ -1,5 +1,10 @@
 # PRAMAAN360
 
+## CP-097C.4.6 locator semantic adjudication (final B4 subgroup) — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C4_6_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C4_6_Locator_Semantic_Adjudication.json): 14 B4 pairs P217–P230 (CP-096C.8), 23 unique endpoints, 14 exact locator matches; 14 bounded classifications, 8/8 structural checks passed. Preserve dated migration missingness, D-05 metadata mismatch, missing workbooks, July/November plant snapshots, failed body/images, distinct approvals and RCMC identifiers, beneficial ownership limits and FY25/FY26 periods. No fresh source body, content hash, independent credit, merge or promotion. 230/516 reviewed (229 classified, one fully deferred), 286 unreviewed; B4 117/117 at bounded scope. CP-097C.5.1 — begin B5 (162 locator pairs P231–P392), first 14 pairs P231–P244 (CP-096C.9); retain discrepancy and historical test reconciliation gaps. All 130 needs and gates retained.
+
+
 ## CP-097C.4.5 locator semantic adjudication (partial B4) — 15 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097C4_5_Locator_Semantic_Adjudication.md) and [register](docs/PRAMAAN360_CP097C4_5_Locator_Semantic_Adjudication.json): 24 B4 pairs P193–P216 (CP-096C.7), 35 unique endpoints, 23 exact and one broader fragment match; 24 bounded classifications, 8/8 structural checks passed. Preserve migration units/selection/attribution, PTI syndication, unavailable bodies and original records, dated export scope and partial notification, BOOM publisher lineage and fact-check output vs prevalence. No fresh source body, content hash, independent credit, merge or promotion. 216/516 reviewed (215 classified, one fully deferred), 300 unreviewed; B4 103/117, 14 remaining. CP-097C.4.6 — adjudicate remaining B4 pairs P217–P230 (CP-096C.8), then proceed to B5; retain discrepancy and historical test reconciliation gaps. All 130 needs and gates retained.
