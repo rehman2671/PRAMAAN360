@@ -1484,6 +1484,10 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_4_1_Historical_A5_and_Unqueued_P0_P1_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_1_Historical_A5_and_Unqueued_P0_P1_Reconciliation.json): A5's 12 status/12 gate exceptions on same 12 original rows traced to A6's already-documented schema default-deny correction; all 12 original rows and canonical statuses rechecked, raw missing flags retained. A6's 5 metadata and 15 synthetic passes recorded, not rerun. 22/232 unqueued A.1–3 attempts classified at bounded repository scope, 210 remaining; P010/P024 prerequisites retained, no fresh external retrieval. 9/9 executed checks passed. No promotion. CP-097C.7.4.2 — continue unqueued acquisition reason/lineage review with CP-096B.1–9 originals; retain all unverified prior-overlay links and P010/P024 prerequisites. 210 of 232 unqueued records remain for bounded reason/lineage review; no automatic consolidation.
 
+## CP-097C.7.4.2 unqueued B.1–9 lineage reconciliation — 16 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_4_2_Unqueued_B1_B9_Lineage_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_2_Unqueued_B1_B9_Lineage_Reconciliation.json): nine original registers, 93 source rows, 69 unqueued classified, 24 queued excluded; 91/232 cumulative, 141 remaining. 13 selected gap occurrences preserved; 11/11 executed checks passed. No new external retrieval, content hash, independence, merge or promotion. CP-097C.7.4.3 — review unqueued CP-096B.10–20 originals next, retaining unverified prior-overlay links, P010/P024 prerequisites, missing content hashes, A5/A6 history and all gates. 141/232 unqueued records remain; no automatic consolidation.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
