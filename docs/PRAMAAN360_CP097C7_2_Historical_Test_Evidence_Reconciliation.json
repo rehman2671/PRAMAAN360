@@ -1,0 +1,1047 @@
+{
+  "checkpoint": "CP-097C.7.2",
+  "date": "2026-12-15",
+  "base_commit": "82b2ed3cc5678bae77ec2aa1905abc414feb9c9c",
+  "status": "bounded_test_evidence_reconciliation_complete",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B5_Source_Integrity.json": "9524175a437dd29f45a312e6e694f653704cddfa",
+    "docs/PRAMAAN360_CP097B7_Reference_Lineage_Adjudication.json": "44438d0c114a325c3b040aae71bb02719100740f",
+    "docs/PRAMAAN360_CP097B8_Expanded_Reference_Inventory.json": "636942fb5c859fbb4d6e00537f1cf8019dde1600",
+    "docs/PRAMAAN360_CP097B9_Expanded_Reference_Inventory.json": "283510298a36989e3613924fa9fc9a2325060751",
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP097C7_1_Adjudication_Inventory_Reconciliation.json": "f094da6f4195a49a76a0128caee7cf74ab47a2fe",
+    "docs/PRAMAAN360_CP096C13_Citizenship_Funding_Pamphlet_Methodology.json": "5ab2f603083300ef070f238f7ebe8aefd27ca92d",
+    "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+    "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json": "c7b1931e4c175afba8bbcf5fa10770b91d007470",
+    "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json": "2f6c7a1c37d2ac663beea44c63baf6fdb7fd79b0",
+    "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json": "385a1d6e10020b9b95c7e018f0a992fd66803b5f",
+    "docs/PRAMAAN360_v9.9c44_Evidence_Strengthening_Register.json": "2e2867157cbbdc2c3523ae2ac83f06d05675595f",
+    "docs/PRAMAAN360_CP096C23_Demographic_Inquiry_Speech_Methodology.json": "82323b134b8d3be481f145b4d43453ea6928f4f0",
+    "docs/PRAMAAN360_v9.0_Consolidated_Evidence_Register.json": "68b18c86878d1b39c976be67d8500e39b66f7151",
+    "PROJECT_TRACKER.md": "e16c0db7153cc2a997f07de0f19902096ae81e63",
+    "README.md": "70556278568e4197551499d91c9327c8c07ff1d0"
+  },
+  "historical_failed_checks": [
+    {
+      "checkpoint": "CP-097B.5",
+      "name": "selected structured references resolve",
+      "passed": false
+    },
+    {
+      "checkpoint": "CP-097B.8",
+      "name": "initial exact-key match for all 164 prior occurrences",
+      "passed": false
+    },
+    {
+      "checkpoint": "CP-097B.9",
+      "name": "all 173 original references matched exact scope keys",
+      "passed": false
+    }
+  ],
+  "compound_reference_reconciliation": [
+    {
+      "original": {
+        "checkpoint": "CP-096C.13",
+        "from": "CP096C13-R06",
+        "answer_ids": [
+          "A34-10",
+          "A34-11"
+        ],
+        "field": "source.prior_id",
+        "target": "S34-08/S64-04",
+        "local_exists": false,
+        "local_scope_match": null,
+        "target_scope": null,
+        "target_exists": false
+      },
+      "raw_prior_id": "S34-08/S64-04",
+      "raw_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+      "components": [
+        "S34-08",
+        "S64-04"
+      ],
+      "canonical_urls": [
+        "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+        "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+      ],
+      "edge": {
+        "source_id": "S64-04",
+        "related_source_id": "S34-08",
+        "relationship": "prior_source_record_not_independent",
+        "version": "6.4"
+      },
+      "decision_id": "CP097B7-C01",
+      "valid": true
+    },
+    {
+      "original": {
+        "checkpoint": "CP-096C.13",
+        "from": "CP096C13-R08",
+        "answer_ids": [
+          "A34-10",
+          "A34-11"
+        ],
+        "field": "source.prior_id",
+        "target": "S34-09/S64-05",
+        "local_exists": false,
+        "local_scope_match": null,
+        "target_scope": null,
+        "target_exists": false
+      },
+      "raw_prior_id": "S34-09/S64-05",
+      "raw_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+      "components": [
+        "S34-09",
+        "S64-05"
+      ],
+      "canonical_urls": [
+        "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+        "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+      ],
+      "edge": {
+        "source_id": "S64-05",
+        "related_source_id": "S34-09",
+        "relationship": "prior_source_record_not_independent",
+        "version": "6.4"
+      },
+      "decision_id": "CP097B7-C02",
+      "valid": true
+    }
+  ],
+  "scope_key_reconciliation": {
+    "B8": [
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-07"
+        ],
+        "current_path": "/discrepancies/0/source_ids/0",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-07",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-07",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-08"
+        ],
+        "current_path": "/discrepancies/0/source_ids/1",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-08",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-08",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-08"
+        ],
+        "current_path": "/discrepancies/1/source_ids/0",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-08",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-08",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-11"
+        ],
+        "current_path": "/discrepancies/0/source_ids/2",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-11",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-11",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-09"
+        ],
+        "current_path": "/discrepancies/1/source_ids/1",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-09",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-09",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.4",
+          null,
+          "discrepancies.source_ids",
+          "S99C5-10"
+        ],
+        "current_path": "/discrepancies/1/source_ids/2",
+        "current_answer_id": "A23-09",
+        "target": "S99C5-10",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A23-09"
+        ],
+        "actual_target": "S99C5-10",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.5",
+          null,
+          "discrepancies.source_ids",
+          "S99C6-01"
+        ],
+        "current_path": "/discrepancies/0/source_ids/0",
+        "current_answer_id": "A26-09",
+        "target": "S99C6-01",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A26-09"
+        ],
+        "actual_target": "S99C6-01",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.5",
+          null,
+          "discrepancies.source_ids",
+          "S99C6-02"
+        ],
+        "current_path": "/discrepancies/0/source_ids/1",
+        "current_answer_id": "A26-09",
+        "target": "S99C6-02",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A26-09"
+        ],
+        "actual_target": "S99C6-02",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.5",
+          null,
+          "discrepancies.source_ids",
+          "S99C6-03"
+        ],
+        "current_path": "/discrepancies/0/source_ids/2",
+        "current_answer_id": "A26-09",
+        "target": "S99C6-03",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A26-09"
+        ],
+        "actual_target": "S99C6-03",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.5",
+          null,
+          "discrepancies.source_ids",
+          "S99C6-10"
+        ],
+        "current_path": "/discrepancies/1/source_ids/0",
+        "current_answer_id": "A26-12",
+        "target": "S99C6-10",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A26-12"
+        ],
+        "actual_target": "S99C6-10",
+        "valid": true
+      },
+      {
+        "old_key": [
+          "CP-096B.5",
+          null,
+          "discrepancies.source_ids",
+          "S99C6-11"
+        ],
+        "current_path": "/discrepancies/1/source_ids/1",
+        "current_answer_id": "A26-12",
+        "target": "S99C6-11",
+        "decision": "same occurrence with answer scope recovered from original discrepancy record",
+        "original_scope": [
+          "A26-12"
+        ],
+        "actual_target": "S99C6-11",
+        "valid": true
+      }
+    ],
+    "B9": [
+      {
+        "old": {
+          "checkpoint": "CP-096B.6",
+          "discrepancy_id": "C99C7-01",
+          "field": "discrepancies.source_ids",
+          "target": "S99C7-02",
+          "local_exists": false,
+          "local_scope_match": null,
+          "target_exists": true,
+          "target_scope": "earlier_overlay"
+        },
+        "new_path": "/discrepancies/0/source_ids/0",
+        "answer_ids": [
+          "A27-14"
+        ],
+        "mode": "scope_enriched",
+        "original_scope": [
+          "A27-14"
+        ],
+        "actual_target": "S99C7-02",
+        "valid": true
+      },
+      {
+        "old": {
+          "checkpoint": "CP-096B.6",
+          "discrepancy_id": "C99C7-01",
+          "field": "discrepancies.source_ids",
+          "target": "S99C7-04",
+          "local_exists": false,
+          "local_scope_match": null,
+          "target_exists": true,
+          "target_scope": "earlier_overlay"
+        },
+        "new_path": "/discrepancies/0/source_ids/1",
+        "answer_ids": [
+          "A27-14"
+        ],
+        "mode": "scope_enriched",
+        "original_scope": [
+          "A27-14"
+        ],
+        "actual_target": "S99C7-04",
+        "valid": true
+      },
+      {
+        "old": {
+          "checkpoint": "CP-096B.6",
+          "discrepancy_id": "C99C7-01",
+          "field": "discrepancies.source_ids",
+          "target": "S99C7-05",
+          "local_exists": false,
+          "local_scope_match": null,
+          "target_exists": true,
+          "target_scope": "earlier_overlay"
+        },
+        "new_path": "/discrepancies/0/source_ids/2",
+        "answer_ids": [
+          "A27-14"
+        ],
+        "mode": "scope_enriched",
+        "original_scope": [
+          "A27-14"
+        ],
+        "actual_target": "S99C7-05",
+        "valid": true
+      },
+      {
+        "old": {
+          "checkpoint": "CP-096B.7",
+          "discrepancy_id": "C99C8-01",
+          "field": "discrepancies.source_ids",
+          "target": "S99C8-08",
+          "local_exists": false,
+          "local_scope_match": null,
+          "target_exists": true,
+          "target_scope": "earlier_overlay"
+        },
+        "new_path": "/discrepancies/0/source_ids/0",
+        "answer_ids": [
+          "A33-10"
+        ],
+        "mode": "scope_enriched",
+        "original_scope": [
+          "A33-10"
+        ],
+        "actual_target": "S99C8-08",
+        "valid": true
+      },
+      {
+        "old": {
+          "checkpoint": "CP-096B.7",
+          "discrepancy_id": "C99C8-01",
+          "field": "discrepancies.source_ids",
+          "target": "S99C8-09",
+          "local_exists": false,
+          "local_scope_match": null,
+          "target_exists": true,
+          "target_scope": "earlier_overlay"
+        },
+        "new_path": "/discrepancies/0/source_ids/1",
+        "answer_ids": [
+          "A33-10"
+        ],
+        "mode": "scope_enriched",
+        "original_scope": [
+          "A33-10"
+        ],
+        "actual_target": "S99C8-09",
+        "valid": true
+      }
+    ]
+  },
+  "historical_methodology_tests": [
+    {
+      "id": "M44-11",
+      "answer_id": "A40-04",
+      "description": "Transcript without original remains unresolved",
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    },
+    {
+      "id": "M44-12",
+      "answer_id": "A40-04",
+      "description": "All fixture prerequisites still require substantive review",
+      "actual": "requires_substantive_review",
+      "expected": "requires_substantive_review",
+      "passed": true,
+      "synthetic": true,
+      "application_test": false,
+      "observed_incident": false
+    }
+  ],
+  "prior_reconstruction_gap": [
+    "M44-11",
+    "M44-12"
+  ],
+  "new_semantic_fixture_reconstructions": [
+    {
+      "id": "M44-11",
+      "input": {
+        "original": false,
+        "authenticated": false,
+        "speakerKnown": true,
+        "contextKnown": true,
+        "transcriptChecked": true,
+        "translationChecked": true
+      },
+      "actual": "unresolved",
+      "expected": "unresolved",
+      "synthetic": true,
+      "application_test": false,
+      "original_fixture_recovered": false,
+      "passed": true
+    },
+    {
+      "id": "M44-12",
+      "input": {
+        "original": true,
+        "authenticated": true,
+        "speakerKnown": true,
+        "contextKnown": true,
+        "transcriptChecked": true,
+        "translationChecked": true
+      },
+      "actual": "requires_substantive_review",
+      "expected": "requires_substantive_review",
+      "synthetic": true,
+      "application_test": false,
+      "original_fixture_recovered": false,
+      "passed": true
+    }
+  ],
+  "fixture_rule_source": "f=>f.original&&f.authenticated&&f.speakerKnown&&f.contextKnown&&f.transcriptChecked&&f.translationChecked?\"requires_substantive_review\":\"unresolved\"",
+  "additional_negative_fixture_cases": [
+    {
+      "missing": "original",
+      "actual": "unresolved"
+    },
+    {
+      "missing": "authenticated",
+      "actual": "unresolved"
+    },
+    {
+      "missing": "speakerKnown",
+      "actual": "unresolved"
+    },
+    {
+      "missing": "contextKnown",
+      "actual": "unresolved"
+    },
+    {
+      "missing": "transcriptChecked",
+      "actual": "unresolved"
+    },
+    {
+      "missing": "translationChecked",
+      "actual": "unresolved"
+    }
+  ],
+  "executed_checks": [
+    {
+      "name": "All 16 pinned file blobs match base tree",
+      "passed": true,
+      "detail": 16
+    },
+    {
+      "name": "Three historical failures retained in B14 and C7.1",
+      "passed": true,
+      "detail": [
+        {
+          "checkpoint": "CP-097B.5",
+          "name": "selected structured references resolve",
+          "passed": false
+        },
+        {
+          "checkpoint": "CP-097B.8",
+          "name": "initial exact-key match for all 164 prior occurrences",
+          "passed": false
+        },
+        {
+          "checkpoint": "CP-097B.9",
+          "name": "all 173 original references matched exact scope keys",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "name": "B5 compound encodings resolve to canonical IDs and existing lineage, without editing originals",
+      "passed": true,
+      "detail": [
+        {
+          "original": {
+            "checkpoint": "CP-096C.13",
+            "from": "CP096C13-R06",
+            "answer_ids": [
+              "A34-10",
+              "A34-11"
+            ],
+            "field": "source.prior_id",
+            "target": "S34-08/S64-04",
+            "local_exists": false,
+            "local_scope_match": null,
+            "target_scope": null,
+            "target_exists": false
+          },
+          "raw_prior_id": "S34-08/S64-04",
+          "raw_url": "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+          "components": [
+            "S34-08",
+            "S64-04"
+          ],
+          "canonical_urls": [
+            "https://www.hrw.org/reports/2002/india/India0402-05.htm",
+            "https://www.hrw.org/reports/2002/india/India0402-05.htm"
+          ],
+          "edge": {
+            "source_id": "S64-04",
+            "related_source_id": "S34-08",
+            "relationship": "prior_source_record_not_independent",
+            "version": "6.4"
+          },
+          "decision_id": "CP097B7-C01",
+          "valid": true
+        },
+        {
+          "original": {
+            "checkpoint": "CP-096C.13",
+            "from": "CP096C13-R08",
+            "answer_ids": [
+              "A34-10",
+              "A34-11"
+            ],
+            "field": "source.prior_id",
+            "target": "S34-09/S64-05",
+            "local_exists": false,
+            "local_scope_match": null,
+            "target_scope": null,
+            "target_exists": false
+          },
+          "raw_prior_id": "S34-09/S64-05",
+          "raw_url": "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+          "components": [
+            "S34-09",
+            "S64-05"
+          ],
+          "canonical_urls": [
+            "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm",
+            "https://www.hrw.org/reports/2003/india0703/Gujarat-09.htm"
+          ],
+          "edge": {
+            "source_id": "S64-05",
+            "related_source_id": "S34-09",
+            "relationship": "prior_source_record_not_independent",
+            "version": "6.4"
+          },
+          "decision_id": "CP097B7-C02",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "B8 eleven scope enrichments match original pointer values and scopes",
+      "passed": true,
+      "detail": [
+        {
+          "path": "/discrepancies/0/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/1/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/2",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/1/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/1/source_ids/2",
+          "valid": true,
+          "scope": [
+            "A23-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A26-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A26-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/2",
+          "valid": true,
+          "scope": [
+            "A26-09"
+          ]
+        },
+        {
+          "path": "/discrepancies/1/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A26-12"
+          ]
+        },
+        {
+          "path": "/discrepancies/1/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A26-12"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B9 five scope enrichments match original pointer values, discrepancy IDs and scopes",
+      "passed": true,
+      "detail": [
+        {
+          "path": "/discrepancies/0/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A27-14"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A27-14"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/2",
+          "valid": true,
+          "scope": [
+            "A27-14"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/0",
+          "valid": true,
+          "scope": [
+            "A33-10"
+          ]
+        },
+        {
+          "path": "/discrepancies/0/source_ids/1",
+          "valid": true,
+          "scope": [
+            "A33-10"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "B8/B9 counts balance without collapsing repeated occurrences",
+      "passed": true,
+      "detail": {
+        "B8": [
+          153,
+          11,
+          164
+        ],
+        "B9": [
+          168,
+          5,
+          173
+        ]
+      }
+    },
+    {
+      "name": "Historical M44-11/12 recorded pass and absent from C23 reconstruction",
+      "passed": true,
+      "detail": [
+        {
+          "id": "M44-11",
+          "answer_id": "A40-04",
+          "description": "Transcript without original remains unresolved",
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        },
+        {
+          "id": "M44-12",
+          "answer_id": "A40-04",
+          "description": "All fixture prerequisites still require substantive review",
+          "actual": "requires_substantive_review",
+          "expected": "requires_substantive_review",
+          "passed": true,
+          "synthetic": true,
+          "application_test": false,
+          "observed_incident": false
+        }
+      ]
+    },
+    {
+      "name": "New M44-11/12 semantic fixture reconstructions match recorded expected outputs",
+      "passed": true,
+      "detail": [
+        {
+          "id": "M44-11",
+          "input": {
+            "original": false,
+            "authenticated": false,
+            "speakerKnown": true,
+            "contextKnown": true,
+            "transcriptChecked": true,
+            "translationChecked": true
+          },
+          "actual": "unresolved",
+          "expected": "unresolved",
+          "synthetic": true,
+          "application_test": false,
+          "original_fixture_recovered": false,
+          "passed": true
+        },
+        {
+          "id": "M44-12",
+          "input": {
+            "original": true,
+            "authenticated": true,
+            "speakerKnown": true,
+            "contextKnown": true,
+            "transcriptChecked": true,
+            "translationChecked": true
+          },
+          "actual": "requires_substantive_review",
+          "expected": "requires_substantive_review",
+          "synthetic": true,
+          "application_test": false,
+          "original_fixture_recovered": false,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Each missing prerequisite remains unresolved in new synthetic rule",
+      "passed": true,
+      "detail": [
+        {
+          "missing": "original",
+          "actual": "unresolved"
+        },
+        {
+          "missing": "authenticated",
+          "actual": "unresolved"
+        },
+        {
+          "missing": "speakerKnown",
+          "actual": "unresolved"
+        },
+        {
+          "missing": "contextKnown",
+          "actual": "unresolved"
+        },
+        {
+          "missing": "transcriptChecked",
+          "actual": "unresolved"
+        },
+        {
+          "missing": "translationChecked",
+          "actual": "unresolved"
+        }
+      ]
+    },
+    {
+      "name": "No canonical promotion, no independent approval, release remains denied",
+      "passed": true,
+      "detail": {
+        "needs": 130
+      }
+    }
+  ],
+  "limitations": [
+    "Original historical code and exact fixtures not recovered; new semantic fixtures implement the recorded descriptions and C23 methodology contract, not a rerun of original code.",
+    "B5/B8/B9 original failed checks remain false; targeted correction validation does not rerun the original full validators.",
+    "No external sources reopened, no source body or content hash verified, no production tests or independent approval.",
+    "Broader historical failures (including A5 referenced by B14) outside this five-item scope remain open for separate audit."
+  ],
+  "open_pair_decisions": [
+    {
+      "id": "CP097B14-P010",
+      "status": "series_classified_snapshot_unresolved",
+      "reason": "Same Lok Sabha share series; earlier indexed extract and later displayed update metadata differ in time/access. Snapshot and classification artifacts remain unverified.",
+      "next_action": "Acquire exact dated snapshot, metadata and classification artifacts; retain series-only decision."
+    },
+    {
+      "id": "CP097B14-P024",
+      "status": "deferred_alias_verification",
+      "reason": "Audit India www/bare host catalogue redirect and content equivalence not established; original 2017 manifesto clause/PDF unavailable.",
+      "next_action": "Verify host alias with dated direct retrieval and content identity; acquire original manifesto separately."
+    }
+  ],
+  "carried_gap_manifest": [
+    {
+      "checkpoint": "CP-097C.5.6",
+      "register": "docs/PRAMAAN360_CP097C5_6_Locator_Semantic_Adjudication.json",
+      "field": "carried_discrepancies",
+      "ids": [
+        "CP096C14-D01",
+        "CP096C14-D02"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.5.7",
+      "register": "docs/PRAMAAN360_CP097C5_7_Locator_Semantic_Adjudication.json",
+      "field": "carried_discrepancies",
+      "ids": [
+        "D99C36-01",
+        "D99C36-02",
+        "CP096C15-D01"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.1",
+      "register": "docs/PRAMAAN360_CP097C6_1_Locator_Semantic_Adjudication.json",
+      "field": "carried_scope_refinements",
+      "ids": [
+        "CP096C17-S01",
+        "CP096C17-S02"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.1",
+      "register": "docs/PRAMAAN360_CP097C6_1_Locator_Semantic_Adjudication.json",
+      "field": "carried_lineage_edges",
+      "ids": null,
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.2",
+      "register": "docs/PRAMAAN360_CP097C6_2_Locator_Semantic_Adjudication.json",
+      "field": "carried_scope_refinements",
+      "ids": [
+        "CP096C18-S01"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.3",
+      "register": "docs/PRAMAAN360_CP097C6_3_Locator_Semantic_Adjudication.json",
+      "field": "carried_discrepancies",
+      "ids": [
+        "D99C40-01",
+        "CP096C19-S01"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.4",
+      "register": "docs/PRAMAAN360_CP097C6_4_Locator_Semantic_Adjudication.json",
+      "field": "carried_discrepancies",
+      "ids": [
+        "D99C41-01",
+        "C45-01"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.5",
+      "register": "docs/PRAMAAN360_CP097C6_5_Locator_Semantic_Adjudication.json",
+      "field": "carried_scope_refinements",
+      "ids": [
+        "CP096C21-S01",
+        "CP096C21-S02"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.5",
+      "register": "docs/PRAMAAN360_CP097C6_5_Locator_Semantic_Adjudication.json",
+      "field": "unqueued_attempts",
+      "ids": [
+        "CP096C21-R10",
+        "CP096C21-R11"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.6",
+      "register": "docs/PRAMAAN360_CP097C6_6_Locator_Semantic_Adjudication.json",
+      "field": "carried_scope_refinements",
+      "ids": [
+        "CP096C22-S01",
+        "CP096C22-S02"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.6",
+      "register": "docs/PRAMAAN360_CP097C6_6_Locator_Semantic_Adjudication.json",
+      "field": "unqueued_attempts",
+      "ids": [
+        "CP096C22-R01",
+        "CP096C22-R03",
+        "CP096C22-R11",
+        "CP096C22-R12"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.7",
+      "register": "docs/PRAMAAN360_CP097C6_7_Locator_Semantic_Adjudication.json",
+      "field": "carried_discrepancies",
+      "ids": [
+        "D99C44-01",
+        "CP096C23-D01"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.7",
+      "register": "docs/PRAMAAN360_CP097C6_7_Locator_Semantic_Adjudication.json",
+      "field": "unqueued_attempts",
+      "ids": [
+        "CP096C23-R02",
+        "CP096C23-R05",
+        "CP096C23-R07",
+        "CP096C23-R08"
+      ],
+      "disposition": "retained_not_resolved"
+    },
+    {
+      "checkpoint": "CP-097C.6.7",
+      "register": "docs/PRAMAAN360_CP097C6_7_Locator_Semantic_Adjudication.json",
+      "field": "historical_unreconstructed_tests",
+      "ids": [
+        "M44-11",
+        "M44-12"
+      ],
+      "disposition": "retained_not_resolved"
+    }
+  ],
+  "carried_missingness": {
+    "unscoped_access_policy": [
+      {
+        "id": "L096A1-01",
+        "scope": "P0 access policy"
+      },
+      {
+        "id": "L096A1-02",
+        "scope": "P0 access policy"
+      }
+    ],
+    "absent_source_independent_flags": 12,
+    "absent_empirical_flags": [
+      "CP096C23-R01",
+      "CP096C23-R02",
+      "CP096C23-R03",
+      "CP096C23-R04",
+      "CP096C23-R05",
+      "CP096C23-R06",
+      "CP096C23-R07",
+      "CP096C23-R08",
+      "CP096C23-R09"
+    ],
+    "default_deny_answer_rows": 30,
+    "all_content_hashes_unknown": 495,
+    "unsubmitted_request_count": 6
+  },
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "next_batch": "CP-097C.7.3 — reconcile discrepancy, scope, missingness and unqueued-attempt inventory against original acquisition registers; retain P010/P024 unresolved, all 130 needs and release gates."
+}
