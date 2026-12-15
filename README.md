@@ -1,5 +1,9 @@
 # PRAMAAN360
 
+## CP-097C.7.3.2D cumulative acquisition missingness reconciliation — 16 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_3_2D_Cumulative_Acquisition_Missingness_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_3_2D_Cumulative_Acquisition_Missingness_Reconciliation.json): nine earlier originals re-read; cumulative 46/46 groups, 495 unique source IDs, 263 queued/232 unqueued; 120 explicit null and 375 absent hashes; 12 absent independent flags, nine absent C.23 empirical flags and 30 default-deny answer rows reconciled with pinned canonical status. 134 answer flag occurrences (130 unique IDs), 59 selected gap occurrences; 14/14 checks passed. No external evidence verification or promotion. CP-097C.7.4 — trace unresolved historical A5 test failure and review the 232 unqueued acquisition records by reason and candidate lineage, beginning with P0/P1 and unresolved P010/P024 evidence prerequisites; distinguish missing access from new candidate matching. Preserve all unresolved factual gaps and research gates; no automatic consolidation.
+
 ## CP-097C.7.3.2C acquisition missingness audit — 16 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097C7_3_2C_Acquisition_Missingness_Audit.md) and [register](docs/PRAMAAN360_CP097C7_3_2C_Acquisition_Missingness_Audit.json): 12 originals C.3–13/C.16, 133 source rows (103 queued, 30 unqueued), all hash fields absent; 36 answer rows, six missing promote flags retained default-deny, 5 gap occurrences. 10/10 checks passed. Queue coverage 46/46 groups, 495/495 rows (263 queued, 232 unqueued); complete missingness audit 37/46 groups, 392/495 rows. No evidence promotion. CP-097C.7.3.2D — re-read the nine C7.3.1 originals (C.14–15, C.17–23), complete missingness flags and reconcile all 495 unique source IDs, 30 default-deny answer rows and original gap occurrences against A/B/C registers. Preserve A5 and P010/P024, all research gates.
