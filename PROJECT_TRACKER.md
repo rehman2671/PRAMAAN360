@@ -1492,6 +1492,10 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_4_3_Unqueued_B10_B20_Lineage_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_3_Unqueued_B10_B20_Lineage_Reconciliation.json): eleven original registers, 127 source rows, 82 unqueued classified, 45 queued excluded; 173/232 cumulative, 59 remaining. 25 selected gap occurrences retained; 12/12 executed checks passed. No fresh external retrieval, content hash, independent credit, merge or promotion. CP-097C.7.4.4 — review the remaining 59 unqueued CP-096C.1–23 acquisition records in bounded subgroups, reconcile all 232 unique decisions against the inventory, retain P010/P024, A5/A6 history and all gaps. No automatic consolidation.
 
+## CP-097C.7.4.4A unqueued C.1–13 lineage reconciliation — 16 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_4_4A_Unqueued_C1_C13_Lineage_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_4A_Unqueued_C1_C13_Lineage_Reconciliation.json): 13 original registers, 129 source rows, 29 unqueued classified, 100 queued excluded; 202/232 cumulative, 30 remaining. 5 selected gap occurrences retained; 11/11 executed checks passed. No fresh external acquisition, content hash, independent credit, merge or promotion. CP-097C.7.4.4B — review remaining 30 unqueued CP-096C.14–23 records, then reconcile all 232 unique decisions against the cumulative acquisition inventory, perform any deferred exact canonical URL candidate comparisons, retain P010/P024, A5/A6 history and all gates. No automatic consolidation.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
