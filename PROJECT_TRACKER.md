@@ -1464,6 +1464,10 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_3_1_Carried_Gap_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_3_1_Carried_Gap_Reconciliation.json): nine original acquisition registers and two older overlays read; 18 carried discrepancy/scope IDs traced, two explicit lineage edges retained. 103 source rows, 77 queued and 26 unqueued (10 carried, 16 additional to carried manifest). Nine C23 absent empirical flags confirmed; other missingness not freshly enumerated. 8/8 executed checks passed. No source body/image recheck, independent evidence, merge or promotion. CP-097C.7.3.2 — inventory remaining acquisition registers (37 of 46), reconcile missing content hashes, absent independent flags, default-deny answer rows, P0 access scope and six draft requests; retain historical A5 and P010/P024 gaps. No automatic consolidation.
 
+## CP-097C.7.3.2A acquisition missingness audit — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_3_2A_Acquisition_Missingness_Audit.md) and [register](docs/PRAMAAN360_CP097C7_3_2A_Acquisition_Missingness_Audit.json): 12 originals A.1–3/B.1–9, 120 source rows (29 queued, 91 unqueued), 111 explicit null and nine absent B.9 hash fields; 12 absent independent flags confirmed in B.2, two P0 policy records and six unsubmitted draft requests verified. 33 answer flag rows and 13 gap occurrences retained. Initial all-null assumption failed; corrected run 9/9 checks passed. Cumulative queue coverage 21/46 registers, 223/495 rows. No empirical evidence or promotion. CP-097C.7.3.2B — inspect CP-096B.10–20 and CP-096C.1–2; then remaining 12 C registers. Complete cumulative missingness reconciliation, retain P010/P024 and historical A5. No automatic consolidation.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.

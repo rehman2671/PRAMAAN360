@@ -1,0 +1,5529 @@
+{
+  "checkpoint": "CP-097C.7.3.2A",
+  "date": "2026-12-15",
+  "base_commit": "96d01faa25e7bd75ea23f6f2ceab9008b65953df",
+  "status": "bounded_missingness_inventory_complete",
+  "input_pins": {
+    "docs/PRAMAAN360_CP097B14_Expanded_Inventory_Reconciliation.json": "4809733c4f12f6fe693e831f99ef46667f3137b8",
+    "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+    "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json": "4605b7daa4e7f19a4abbd1000ce090584ef55003",
+    "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json": "118509d49db4c082c8dff7c4f8d41248c846bb86",
+    "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+    "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json": "8267ced3d6584ddad63973e75bf3857e4258acc1",
+    "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json": "57dd40accca85bf9fe07c5db83ccb89308010bc6",
+    "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+    "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json": "c7b1931e4c175afba8bbcf5fa10770b91d007470",
+    "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json": "2f6c7a1c37d2ac663beea44c63baf6fdb7fd79b0",
+    "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json": "385a1d6e10020b9b95c7e018f0a992fd66803b5f",
+    "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json": "4f56adc3a1968b321cd3d763ed86426cc8667685",
+    "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json": "f966ffb50b665b1a556ecdadf8285f2eb4df548a",
+    "docs/PRAMAAN360_CP097C7_3_1_Carried_Gap_Reconciliation.json": "5910e79b0910c992cd1f806f7a9cc429e6fb265c",
+    "PROJECT_TRACKER.md": "60bf72595aec05b54532cfcf7cd4e16456aec866",
+    "README.md": "f9784d361775a7a0b7439f17005b07bb98e60c5c"
+  },
+  "summary": {
+    "new_registers": 12,
+    "cumulative_registers": 21,
+    "remaining_registers": 25,
+    "source_rows": 120,
+    "queued": 29,
+    "unqueued": 91,
+    "cumulative_source_rows": 223,
+    "cumulative_queued": 106,
+    "cumulative_unqueued": 117,
+    "explicit_null_content_hashes": 111,
+    "absent_content_hash_fields": 9,
+    "unknown_content_hashes": 120,
+    "absent_source_independent_flags": 12,
+    "unscoped_policy": 2,
+    "draft_requests": 6,
+    "answer_rows": 33,
+    "absent_answer_promote": 0,
+    "gap_occurrences": 13
+  },
+  "coverage": [
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "sha": "195fff5588020c41b4ce788a58d2e44bd334ae8a",
+      "sources": 9,
+      "queued": 2,
+      "unqueued": 7,
+      "explicit_null_hash": 9,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 2,
+      "gap_occurrences": 0
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "sha": "4605b7daa4e7f19a4abbd1000ce090584ef55003",
+      "sources": 9,
+      "queued": 2,
+      "unqueued": 7,
+      "explicit_null_hash": 9,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 2,
+      "gap_occurrences": 0
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "sha": "118509d49db4c082c8dff7c4f8d41248c846bb86",
+      "sources": 9,
+      "queued": 1,
+      "unqueued": 8,
+      "explicit_null_hash": 9,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 2,
+      "gap_occurrences": 0
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "sha": "5f12b1a0080ec6fede48dd6cbc4ff97961bd5547",
+      "sources": 13,
+      "queued": 6,
+      "unqueued": 7,
+      "explicit_null_hash": 13,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 0
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "sha": "8267ced3d6584ddad63973e75bf3857e4258acc1",
+      "sources": 12,
+      "queued": 2,
+      "unqueued": 10,
+      "explicit_null_hash": 12,
+      "absent_hash": 0,
+      "absent_independent": 12,
+      "answer_rows": 3,
+      "gap_occurrences": 1
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "sha": "57dd40accca85bf9fe07c5db83ccb89308010bc6",
+      "sources": 9,
+      "queued": 0,
+      "unqueued": 9,
+      "explicit_null_hash": 9,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 3
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "sha": "c4d21b2887c9b25629def3072f66ae4d9511ee7a",
+      "sources": 10,
+      "queued": 3,
+      "unqueued": 7,
+      "explicit_null_hash": 10,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 2
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "sha": "c7b1931e4c175afba8bbcf5fa10770b91d007470",
+      "sources": 9,
+      "queued": 2,
+      "unqueued": 7,
+      "explicit_null_hash": 9,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 3
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "sha": "2f6c7a1c37d2ac663beea44c63baf6fdb7fd79b0",
+      "sources": 11,
+      "queued": 1,
+      "unqueued": 10,
+      "explicit_null_hash": 11,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 2
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "sha": "385a1d6e10020b9b95c7e018f0a992fd66803b5f",
+      "sources": 10,
+      "queued": 1,
+      "unqueued": 9,
+      "explicit_null_hash": 10,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 1
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "sha": "4f56adc3a1968b321cd3d763ed86426cc8667685",
+      "sources": 10,
+      "queued": 4,
+      "unqueued": 6,
+      "explicit_null_hash": 10,
+      "absent_hash": 0,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 0
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "sha": "f966ffb50b665b1a556ecdadf8285f2eb4df548a",
+      "sources": 9,
+      "queued": 5,
+      "unqueued": 4,
+      "explicit_null_hash": 0,
+      "absent_hash": 9,
+      "absent_independent": 0,
+      "answer_rows": 3,
+      "gap_occurrences": 1
+    }
+  ],
+  "source_rows": [
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/0",
+      "id": "L096A1-01",
+      "url": "https://developers.facebook.com/documentation/meta-content-library/get-access",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Search index updated 16 Nov 2026; direct open failed",
+      "scope": "P0 access policy",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Indexed policy describes qualification requirements for nonprofit scientific/public-interest research institutions; no project eligibility or access verified."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/1",
+      "id": "L096A1-02",
+      "url": "https://developers.facebook.com/documentation/meta-content-library/get-access/mcl-application-guide",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Search index updated 1 Dec 2026; direct open failed",
+      "scope": "P0 access policy",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Indexed guide identifies Research Tools Manager application and CASD eligibility assessment; no application submitted or consent established."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/2",
+      "id": "L096A1-03",
+      "url": "https://dlr.allahabadhighcourt.in/lawreport/ilr_module/pdf_view_ilr_vol.php?file=jun_2016&lang=en&token=4e3ba62ee7936b13695c8a8f3b8fe1d84d1fd4cd03da38307d74064d71fbc830#page=45",
+      "access": "official_host_uncertified_pdf_text_only",
+      "locator": "Indian Law Reports Allahabad Series June 2016 printed pp42–45, paras 2–9; extracted lines 809–877; screenshot indices43,44 both failed",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Lavkush & Ors v State of U.P. & Ors, Misc Bench 13474/2016, 3 June 2016. Para8(ii) orders removal of qualifying road structures raised on/after 1 Jan 2011 and consolidated reports within two months; para8(iii) earlier road structures relocation or removal within six months; para9 compliance report through Chief Secretary by 7 Jan 2017. No completed enforcement numbers. Para2 describes petitioners' grievance concerning a temple; do not treat grievance as adjudicated completed action."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/3",
+      "id": "L096A1-04",
+      "url": "https://www.newindianexpress.com/nation/2021/mar/12/yogi-adityanath-govt-orders-removal-of-all-roadside-shrines-in-up-2275759.html",
+      "access": "secondary_body_read",
+      "locator": "12 Mar 2021, HTML lines 64–73",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reports home department communication to 18 divisional commissioners and 75 district magistrates, with cutoff distinction and six-month relocation/removal. No completed returns or religion-wise counts; common state-release lineage likely, not independent confirmation."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/4",
+      "id": "L096A1-05",
+      "url": "https://www.sci.gov.in/case-status-case-no/",
+      "access": "official_portal_form_read_no_case_query",
+      "locator": "HTML lines 132–165",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Case lookup requires JavaScript and CAPTCHA. No query submitted, no bypass, no March 2014 order obtained."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/5",
+      "id": "L096A1-06",
+      "url": "https://elegalix.allahabadhighcourt.in/elegalix/StartWebSearch.do",
+      "access": "indexed_portal_only",
+      "locator": "Indexed portal description, case number search",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Case-number search route identified; exact October 2013 order not recovered by search; no claim form submitted."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/6",
+      "id": "L096A1-07",
+      "url": "https://zenodo.org/records/1213643",
+      "access": "catalogue_body_read_file_failed",
+      "locator": "HTML lines10–39,124–130; linked PDF download failed",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P001",
+        "CP097B14-P002",
+        "CP097B14-P003"
+      ]
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/7",
+      "id": "L096A1-08",
+      "url": "https://archive.org/download/dli.granth.107639/107639.pdf",
+      "access": "file_open_failed",
+      "locator": "Direct PDF open failed; Commons catalogue indexed, direct open failed",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "1864 Persian edition target pp147–148 not acquired; no passage or translation claim."
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/attempt_records/8",
+      "id": "L096A1-09",
+      "url": "https://humanitieshub.sdsu.edu/omeka/items/show/2840",
+      "access": "catalogue_body_read",
+      "locator": "HTML lines12–40",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P004"
+      ]
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/0",
+      "id": "L096A2-01",
+      "url": "https://www.allahabadhighcourt.in/rules/hcrulespartIchItoVIII_27-03-2023.pdf",
+      "access": "official_pdf_text_and_page_images_read",
+      "locator": "Chapter XL-A rules 1–7; extracted lines 4990–5015; PDF indices 253 and 254 visually checked",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Digitized judicial-copy requests may be made by parties or non-parties to Deputy Registrar (Copying) using prescribed particulars. Availability, stamps and other requirements apply. Where records are not electronic, rule 6 refers to Chapter XL alternative. No application or grant established; later amendments not exhaustively checked."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/1",
+      "id": "L096A2-02",
+      "url": "https://allahabadhighcourt.in/event/event_5678_09-05-2019.pdf",
+      "access": "official_pdf_text_and_page_image_read",
+      "locator": "Registrar General notice dated 8 May 2019, extracted lines 1–14 and 34–76; PDF index 1 visually checked",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Form 235AA for authenticated digitized copies; notice describes single-folio treatment of categorized documents and includes affidavits. Blank form inspected; no applicant particulars or application supplied."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/2",
+      "id": "L096A2-03",
+      "url": "https://www.allahabadhighcourt.in/faq.htm",
+      "access": "official_html_body_read",
+      "locator": "HTML lines 41–49",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Copying Section identified as custodian for certified copies. FAQ distinguishes tentative case information and authentic information. No case-specific copy status established."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/3",
+      "id": "L096A2-04",
+      "url": "https://rtionline.up.gov.in/index.php?lan=E",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Indexed portal instructions; direct open failed",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "UP administrative RTI route located; indexed instructions exclude central/other-state and specified competent authorities including High Court and subordinate courts. Confirm current portal terms and authority before submission."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/4",
+      "id": "L096A2-05",
+      "url": "https://www.casemine.com/judgement/in/5ab484ae4a93260dc098d7b2/amp",
+      "access": "indexed_excerpt_only",
+      "locator": "Indexed paras 219,221,225; no full body newly opened",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Same 2017 judgment lineage S83-02; reproduces earlier orders and affidavit description; does not recover original orders or annexure. 25 Oct and 6 Dec 2013 orders reported stayed 10 Mar 2014; no current effect inferred."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/5",
+      "id": "L096A2-06",
+      "url": "https://www.indiatoday.in/india/story/up-govt-orders-removal-of-all-religious-structures-on-roads-1778312-2021-03-11",
+      "access": "indexed_only",
+      "locator": "Indexed 11 March 2021 report; report deadline 14 March",
+      "scope": "A15-08",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P005"
+      ]
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/6",
+      "id": "L096A2-07",
+      "url": "https://libcat.canterbury.ac.nz/Record/779798",
+      "access": "library_catalogue_body_read",
+      "locator": "HTML lines 68–97 and 107–109",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "1959 Patna K.P. Jayaswal Research Institute edition, De Jong Collection listed. No target pages or current item availability verified; same translation lineage as S99C1-08."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/7",
+      "id": "L096A2-08",
+      "url": "https://openlibrary.org/books/OL14259101M/Biography_of_Dharmasvamin_(Chag_lo_tsaba_Chos-rje-dpal)_a_Tibetan_monk_pilgrim.",
+      "access": "catalogue_body_read_not_in_library",
+      "locator": "HTML lines 286–317,331–372",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "1959 edition, 119 pages, classification DS460 D48 A3, edition marked not in library. No pp90–94 obtained."
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/attempt_records/8",
+      "id": "L096A2-09",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_Tabaqat-I-Nasiri_%28IA_dli.granth.107639%29.pdf",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Indexed 1864 scan catalogue; direct open failed",
+      "scope": "A18-09",
+      "answer_ids": null,
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P006"
+      ]
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/0",
+      "id": "L096A3-01",
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=21778",
+      "access": "html_body_read",
+      "locator": "MHRD backgrounder, release 21778, lines 20–24",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Describes a legend of a destructive library fire without specifying duration; also reports teaching in 1235. Modern official backgrounder not primary medieval evidence."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/1",
+      "id": "L096A3-02",
+      "url": "https://archives.dailynews.lk/2007/07/14/fea02.asp",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Indexed travel account of visit 12 Feb 2007; guide narrative",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Earliest dated explicit duration lead located in this bounded search. Travel narrative associates local guide with history; not authenticated original body or original source of duration."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/2",
+      "id": "L096A3-03",
+      "url": "https://editorialsamarth.blogspot.com/2010/08/editorial-060810.html",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Indexed reproduction labeled Indian Express editorial Spirit of Nalanda",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reproduction attributes months-long fire statement to newspaper editorial; original newspaper publication not recovered."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/3",
+      "id": "L096A3-04",
+      "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/220/F21.08.2010.pdf#page=20",
+      "access": "official_pdf_text_only",
+      "locator": "Printed pp19,21, extracted lines 221,247,262–265; index19 screenshot failed",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Karan Singh states six months; Pramod Kureel explicitly refers to previous speech and repeats approximate duration. One debate, two linked utterances, not two independent historical witnesses. No medieval passage cited for duration."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/4",
+      "id": "L096A3-05",
+      "url": "https://lirneasia.net/wp-content/uploads/2010/09/WSO2_final_gray.pdf#page=29",
+      "access": "pdf_text_only",
+      "locator": "PDF extracted lines229–239, slide 29, screenshot index28 failed",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Presentation places three-month duration alongside a legend; no historical passage for duration in inspected slide. URL date not conclusive publication date."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/5",
+      "id": "L096A3-06",
+      "url": "https://delnet.in/pdf/delnet-pub-newsletter/december2019.pdf#page=12",
+      "access": "pdf_text_only",
+      "locator": "Vol26 nos1–2, printed p12, lines367–380, screenshot index11 failed",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Newsletter reports a speaker's assertion with general reference to Persian and Indian historians but no exact passage in excerpt."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/6",
+      "id": "L096A3-07",
+      "url": "https://www.sophiacollegemumbai.com/upload/Chapter6-Vol2.pdf#page=5",
+      "access": "pdf_text_only",
+      "locator": "Sophia Luminous vol2 issue1, printed pp45,47–48; lines214–231,257–290; screenshot index4 failed",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Duration sentence has footnote marker35; extracted text shows notes30–34 but not note35 text. Bibliography alone cannot assign a source for the duration. Exact note requires image or original."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/7",
+      "id": "L096A3-08",
+      "url": "https://www.ndl.iitkgp.ac.in/ch_document/rbsi/rbsi/articlesessays_196174216674_10151613713996675",
+      "access": "indexed_only_direct_open_failed",
+      "locator": "Indexed description, content provider Rare Book Society of India, organization Wiki; direct open failed",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Similar wording to existing S82-03 editorial; NDLI metadata is not independent confirmation. Exact transfer direction/date unknown. C82-01 retained."
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/attempt_records/8",
+      "id": "L096A3-09",
+      "url": "https://persian.packhum.org/text/080201012/all",
+      "access": "reopen_failed",
+      "locator": "Attempted direct open of existing S82-01",
+      "scope": null,
+      "answer_ids": [
+        "A18-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P007"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/0",
+      "id": "L096B1-01",
+      "url": "https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/18-Party-Wise-Seat-Won-%26-Valid-Votes-Polled-in-Each-State20241225122255.pdf#page=2",
+      "access": "official_pdf_extracted_text_only",
+      "locator": "GE 2024 report 18, extracted lines124–128 and 210–215; screenshots indices3,6 failed",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "All-religion party totals: IUML Kerala2 + Tamil Nadu1 =3, Jammu & Kashmir National Conference2. No religious classification in these rows. Party totals bound but do not identify religion of winners; both reported vectors remain possible under these totals alone."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/1",
+      "id": "L096B1-02",
+      "url": "https://indianexpress.com/article/india/far-fewer-contested-but-muslim-mp-tally-almost-same-this-time-9374865/",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "First published 6 Jun 2024 02:14 IST, updated 07:02; indexed body, direct open failed",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reported 24; party vector Congress7 TMC5 SP4 IUML3 NC2 AIMIM1 independents2; 78 major-party candidates, 4.41% printed. Same newspaper as June8 report but different byline and vector. Preserve discrepancy; no correction notice verified."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/2",
+      "id": "L096B1-03",
+      "url": "https://indianexpress.com/article/explained/explained-politics/muslim-representation-lok-sabha-24-mp-9378860/",
+      "access": "html_body_read",
+      "locator": "8 Jun 2024, lines8–21,25 onward",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reported 24; Congress9 TMC5 SP4 IUML2 NC1 AIMIM1 independents2. Full variant of same article S63-04/S21-14/S99C2-05; not another count."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/3",
+      "id": "L096B1-04",
+      "url": "https://www.thenewsminute.com/news/from-assam-to-kerala-surprise-losses-and-record-wins-for-indias-muslim-representation",
+      "access": "html_body_read",
+      "locator": "8 Jun 2024, lines30–46,72,78",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P008",
+        "CP097B14-P009",
+        "CP097B14-P151"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/4",
+      "id": "L096B1-05",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/23210230241296356",
+      "access": "academic_html_body_read",
+      "locator": "Jaffrelot and Ahmed, 2024, lines34–40",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reports rounded 4.4% 2024 representation; does not independently establish individual classification or party distribution in inspected passage. Survey sample findings are different from elected-seat census."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/5",
+      "id": "L096B1-06",
+      "url": "https://muslimdata.in/m/ls-share/",
+      "access": "html_body_read",
+      "locator": "HTML lines39–48,53; displayed last updated 29 Jul 2026 (search publication metadata differs)",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P010"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/6",
+      "id": "L096B1-07",
+      "url": "https://www.thequint.com/news/webqoof/110-muslim-member-of-parliament-elected-2024-lok-sabha-elections-viral-claim-fact-check",
+      "access": "html_body_recheck",
+      "locator": "11 Jun 2024, lines22–27,49–52",
+      "scope": null,
+      "answer_ids": [
+        "A21-15",
+        "A21-17"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P011",
+        "CP097B14-P012",
+        "CP097B14-P013"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/7",
+      "id": "L096B1-08",
+      "url": "https://indianexpress.com/article/political-pulse/love-jihad-off-bjp-up-agenda-for-2017-polls/",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "First published 24 Aug 2014 19:34 IST; updated 25 Aug 09:14; indexed text",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P014",
+        "CP097B14-P015"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/8",
+      "id": "L096B1-09",
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-drops-mention-of-love-jihad-from-resolution/articleshow/40859628.cms",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "PTI 24 Aug 2014 19:46 IST; indexed article text",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P016",
+        "CP097B14-P017"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/9",
+      "id": "L096B1-10",
+      "url": "https://www.aajtak.in/india/uttar-pradesh/story/up-bjp-removes-love-jehad-word-from-its-agenda-218979-2014-08-24",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "24 Aug 2014 17:47 IST, indexed Hindi report",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reports term absent from final resolution, underlying issue described indirectly, and prior press note reportedly included it. Original press note and adopted text not obtained; allegation not fact."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/10",
+      "id": "L096B1-11",
+      "url": "https://www.amarujala.com/amp/news-archives/india-news-archives/up-bjp-removes-love-jehad-word-on-his-agenda-hindi-news-rs",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "25 Aug 2014 03:31 IST indexed Hindi report",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Distinguishes literal phrase omission and reported underlying discussion. No original resolution acquired."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/11",
+      "id": "L096B1-12",
+      "url": "https://www.ndtv.com/india-news/no-official-mention-but-love-jihad-finds-a-place-in-bjps-up-agenda-653067",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "25 Aug 2014 indexed report",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [],
+      "finding": "Reports absence of exact term while interpreting resolution as addressing issue. Related to 24 Aug NDTV article S99C2-16; no independent source confirmation."
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/attempt_records/12",
+      "id": "L096B1-13",
+      "url": "https://www.financialexpress.com/archive/love-jihad-off-bjp-up-agenda-for-2017-polls/1282262/",
+      "access": "indexed_article_text_direct_open_failed",
+      "locator": "25 Aug 2014 indexed article text",
+      "scope": null,
+      "answer_ids": [
+        "A22-04"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "merge_allowed": {
+        "present": true,
+        "value": false
+      },
+      "queue_ids": [
+        "CP097B14-P018"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B2-R01",
+      "url": "https://raisen.dcourts.gov.in/",
+      "access": "indexed_direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official district court index lists FIR search; direct page failed; no case result."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B2-R02",
+      "url": "https://bijnor.dcourts.gov.in/",
+      "access": "indexed_direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official district court index lists FIR search; direct page failed; no case result."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B2-R03",
+      "url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus",
+      "access": "indexed_direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-07",
+        "A22-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P020"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B2-R04",
+      "url": "https://scrb.mppolice.gov.in/services",
+      "access": "indexed_only",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official SCRB index describes Online View FIR citizen service; no target FIR retrieved."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B2-R05",
+      "url": "https://bhopal.mppolice.gov.in/fir-status/",
+      "access": "indexed_only",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official page points to state citizen portal; access route only."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B2-R06",
+      "url": "https://web.umang.gov.in/landing/flipbook/index.html",
+      "access": "indexed_only",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "UMANG index lists UP COP view/download FIR service; no login or request submitted."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B2-R07",
+      "url": "https://www.amarujala.com/uttar-pradesh/bijnor/the-seller-caught-by-spraying-dirty-water-on-bananas-bijnor-news-mrt478655653",
+      "access": "indexed_direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P019"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B2-R08",
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbbZiJ-CCfMs&format=json",
+      "access": "direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternate metadata endpoint for S99C3-17, no metadata."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B2-R09",
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Df--FP-scVxY&format=json",
+      "access": "direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternate metadata endpoint for S99C3-18, no metadata."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/9",
+      "id": "CP096B2-R10",
+      "url": "https://dai.ly/x2q97i7",
+      "access": "direct_open_failed",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Short locator for S99C3-16/S52-07; no playback or timestamp."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/10",
+      "id": "CP096B2-R11",
+      "url": "https://faq.dailymotion.com/hc/en-us/articles/4407233803282-Drive-more-traffic-to-your-website-with-video-SEO",
+      "access": "body_search_result",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Platform documentation says embed SEO metadata may expose ISO 8601 uploadDate if activated; no target uploadDate recovered."
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/attempts/11",
+      "id": "CP096B2-R12",
+      "url": "https://developers.dailymotion.com/v0/docs/embed-with-oembed",
+      "access": "body_search_result",
+      "locator": null,
+      "scope": null,
+      "answer_ids": [
+        "A22-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": false,
+        "value": null
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Documented embed requires video URL and player ID; no target embed request or upload timestamp; no guessed configuration."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B3-R01",
+      "url": "https://puclkarnataka.org/wp-content/uploads/2022/03/PUCL-letter-1.pdf",
+      "access": "publisher_pdf_text_image_failed",
+      "locator": "28 March 2022, extracted lines 11,26–29,35–41",
+      "scope": null,
+      "answer_ids": [
+        "A22-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Original advocacy representation recovered; refers to media reports and distinguishes immovable-property leases from temporary stall licences. Primary for PUCL position, not primary stall allocations or binding law. One screenshot failure."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B3-R02",
+      "url": "https://api.sci.gov.in/supremecourt/2021/14969/14969_2021_33_19_28389_Order_12-Jul-2021.pdf",
+      "access": "official_pdf_text_images_failed",
+      "locator": "WP(C)727/2021, 12 July 2021, pp1–2 lines43–58",
+      "scope": null,
+      "answer_ids": [
+        "A22-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Counsel recites 2015 High Court judgment and 2016 stay; court issues notice and directs listing with appeals. Concern is management committee notification, not a merits ruling on Rule31(12) or festival stalls. Two screenshot failures."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B3-R03",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-says-non-hindus-cannot-do-business-around-hindu-institutions-cites-rule",
+      "access": "indexed_extended_excerpt",
+      "locator": "23 March 2022 assembly report, rule and CM response passages",
+      "scope": null,
+      "answer_ids": [
+        "A22-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports minister invoking lease provision and CM promising examination of ground facts; not official assembly transcript or rule text."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B3-R04",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-misapplying-law-keep-muslim-traders-out-temple-festivals-162375",
+      "access": "indexed_extended_excerpt",
+      "locator": "March 2022, A flawed reasoning section",
+      "scope": null,
+      "answer_ids": [
+        "A22-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports contrary legal interpretation distinguishing lease and licence and cites PUCL; dependent on same representation for that point, not a judicial ruling. Assembly date March24 differs from March23 report; no transcript acquired."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B3-R05",
+      "url": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/es_2023-24.pdf#page=117",
+      "access": "indexed_direct_open_failed",
+      "locator": "Economic Survey 2023–24, PDF p117 indexed excerpt",
+      "scope": null,
+      "answer_ids": [
+        "A23-01"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Index describes statewide 2022 breaches and cuts; direct PDF and screenshot attempt failed. No local engineering assessment, causal share or motive inferred."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B3-R06",
+      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/cid-officials-visit-water-resources-department-office-in-silchar-601753",
+      "access": "indexed_direct_open_failed",
+      "locator": "July 2022 indexed report on CID visit",
+      "scope": null,
+      "answer_ids": [
+        "A23-01"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reported CID questioning of engineers regarding embankment works; no official investigation file or outcome."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B3-R07",
+      "url": "https://timesofindia.indiatimes.com/india/cid-probes-dyke-sabotage-that-flooded-silchar-4-held/articleshow/92687570.cms",
+      "access": "indexed_only",
+      "locator": "6 July 2022 indexed report",
+      "scope": null,
+      "answer_ids": [
+        "A23-01"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reported May23 water resources complaint and CID investigation; exact complaint date is a retrieval locator, not authenticated FIR or culpability finding."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B3-R08",
+      "url": "https://www.hindustantimes.com/cities/dehradun-news/trade-associations-shut-shops-in-protest-of-section-144-in-uttarkashi-s-purola-amid-right-wing-mahapanchayat-calls-101686811569325.html",
+      "access": "body_read",
+      "locator": "15 June 2023 lines143,161–171,183–184",
+      "scope": null,
+      "answer_ids": [
+        "A23-06"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Trade association attributed general one-day closure to protest of prohibitory orders. Keep this reported reason separate from earlier targeted closures and avoid summing cohorts."
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B3-R09",
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/wont-allow-mahapanchayat-purola-administration-imposes-section-144/articleshow/101004135.cms",
+      "access": "indexed_only",
+      "locator": "15 June 2023 indexed article",
+      "scope": null,
+      "answer_ids": [
+        "A23-06"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports prohibitory order period June14–19 and proposed June20 reopening by some traders. Planned dates are not actual reopenings; original administrative order absent."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B4-R01",
+      "url": "https://highcourtofuttarakhand.gov.in/ict-development/",
+      "access": "official_body_read",
+      "locator": "HTML lines140–142,152",
+      "scope": null,
+      "answer_ids": [
+        "A23-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "E-True Copy service for litigants/advocates; 2022 rules named. eRTI eligibility Indian citizens. No case-specific copy or appeal result; authorized requester needed."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B4-R02",
+      "url": "https://services.ecourts.gov.in/ecourtindia_v6/casestatus/",
+      "access": "official_indexed",
+      "locator": "Indexed case status instructions, party/case searches",
+      "scope": null,
+      "answer_ids": [
+        "A23-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P020"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B4-R03",
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/year-after-uttarkashi-violence-2-acquitted-in-love-jihad-case/articleshow/111820516.cms",
+      "access": "body_read",
+      "locator": "18 July 2024, HTML lines128–153",
+      "scope": null,
+      "answer_ids": [
+        "A23-07"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P021",
+        "CP097B14-P022"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B4-R04",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/020919/police-admits-msf-students-did-not-waive-pakistani-flags.html",
+      "access": "body_read",
+      "locator": "2 September 2019, lines114–142",
+      "scope": null,
+      "answer_ids": [
+        "A23-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Attributed SHO distinguishes object from both standard flags; about30 booked; reports seized flag submitted to Judicial First Class Magistrate Court, Perambra on Saturday. New exhibit retrieval lead, not authenticated seizure record. Tuesday event wording differs from India Today Thursday; no resolution."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B4-R05",
+      "url": "https://www.indiatoday.in/india/story/kerala-30-students-booked-for-waving-flag-resembling-that-of-pakistan-inside-campus-1593947-2019-08-31",
+      "access": "body_read",
+      "locator": "Published 31 August 2019, updated 3 February 2022, lines159–173,184–186",
+      "scope": null,
+      "answer_ids": [
+        "A23-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports 30 booked and IPC143/147/153/149, attributed organizer account of print proportions. Thursday event wording. No FIR number or original exhibit. Preserve publication/update distinction."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B4-R06",
+      "url": "https://parepjeddah.org/national-flag/",
+      "access": "official_body_read",
+      "locator": "Consulate General of Pakistan, Jeddah, HTML lines30–35",
+      "scope": null,
+      "answer_ids": [
+        "A23-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "National flag reference describes dark green, white vertical stripe, white crescent and five-pointed star; adoption 11 August 1947. Reference specification only; not identification of disputed exhibit."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B4-R07",
+      "url": "https://www.mofa.gov.pk/profiles/ankara-national-symbols-of-pakistan",
+      "access": "indexed_direct_open_failed",
+      "locator": "Indexed national symbols page",
+      "scope": null,
+      "answer_ids": [
+        "A23-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Additional official design reference locator; no body retrieved; do not count as independent object verification."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B4-R08",
+      "url": "https://www.pakchengdu.org/about-us/about-pakistan",
+      "access": "indexed_direct_open_failed",
+      "locator": "Indexed flag proportions 2:3 and stripe one quarter",
+      "scope": null,
+      "answer_ids": [
+        "A23-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "No body retrieved; reference only, no physical flag measurement."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B4-R09",
+      "url": "https://www.youtube.com/watch?v=bhQ9kVy-D4E",
+      "access": "indexed_video_footer_only",
+      "locator": "Indexed title/description, direct page lines0–2 footer only",
+      "scope": null,
+      "answer_ids": [
+        "A23-15"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternate Khargone public meeting recording locator; same event as S99C5-14, no playback, channel authentication, duration, timestamps or transcript alignment."
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/attempts/9",
+      "id": "CP096B4-R10",
+      "url": "https://newsonair.gov.in/pm-senior-bjp-leader-modi-says-india-stands-at-crucial-juncture-in-history/",
+      "access": "indexed_direct_open_failed",
+      "locator": "7 May 2024 13:48, indexed event description",
+      "scope": null,
+      "answer_ids": [
+        "A23-15"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P023"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B5-R01",
+      "url": "https://www.auditindia.org/en/manifesto-library/",
+      "access": "indexed_direct_access_failed",
+      "locator": "Indexed Lok Kalyan Sankalp Patra 2017 entry; find failed",
+      "scope": null,
+      "answer_ids": [
+        "A26-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P024"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B5-R02",
+      "url": "https://information.up.gov.in/cmpress/27.pdf#page=1",
+      "access": "official_pdf_text_only",
+      "locator": "18 September 2017, extracted lines18–27,38–40; page index0 screenshot failed",
+      "scope": null,
+      "answer_ids": [
+        "A26-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official press release announcing broad governance white paper. Scope includes law and order and other policy sectors; not established as migration-specific promised document. No original manifesto or launch recording. Government assertions not independently verified."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B5-R03",
+      "url": "https://www.hindustantimes.com/india-news/special-court-closes-case-against-bjp-mla-sangeet-som-in-muzaffarnagar-riots-101615300986263.html",
+      "access": "body_read",
+      "locator": "9 March 2021, lines142,149–155",
+      "scope": null,
+      "answer_ids": [
+        "A26-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reporter attributes 4 April 2017 closure-report submission to government counsel and describes court acceptance on Saturday. This differs from Monday in other reporting. No order, FIR or revision docket acquired. Not trial acquittal."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B5-R04",
+      "url": "https://www.newindianexpress.com/nation/2021/mar/09/muzaffarnagar-riots-court-accepts-closure-report-of-sit-against-sangeet-som-2274290.html",
+      "access": "indexed_direct_access_failed",
+      "locator": "9 March 2021 indexed excerpt",
+      "scope": null,
+      "answer_ids": [
+        "A26-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports special judge accepted closure on Monday. Related PTI-style coverage; no independent original order or exact date verified."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B5-R05",
+      "url": "https://www.ndtv.com/india-news/muzaffarnagar-riots-court-accepts-closure-report-of-sit-against-mla-sangeet-som-2387019",
+      "access": "indexed_only",
+      "locator": "9 March 2021 indexed excerpt",
+      "scope": null,
+      "answer_ids": [
+        "A26-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Same reported Monday order and absence of objections. Wording overlaps New Indian Express; syndication candidate, not independent judicial source."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B5-R06",
+      "url": "https://api.sci.gov.in/jonew/cl/2025-10-07/M_J_1.pdf#page=84",
+      "access": "official_pdf_text_only",
+      "locator": "7 October 2025 daily cause list, extracted line3233 item3.1; index83 screenshot failed",
+      "scope": null,
+      "answer_ids": [
+        "A27-13"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "WP(C)24/2022 Qurban Ali and another listed connected to WP(C)943/2021. Establishes docket locator and listing only, not exact application order or final outcome."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B5-R07",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-application-seeking-action-against-bjp-assam-video-takeover-of-state-by-muslims-if-party-loses-election-306110",
+      "access": "opening_read_paywalled",
+      "locator": "7 October 2025 lines186–196",
+      "scope": null,
+      "answer_ids": [
+        "A27-13"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P025"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B5-R08",
+      "url": "https://www.bellingcat.com/news/2026/03/31/india-bjp-hate-speech-ai",
+      "access": "indexed_direct_access_failed",
+      "locator": "31 March 2026 indexed excerpt; direct open failed",
+      "scope": null,
+      "answer_ids": [
+        "A27-13"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Separate study of December 2025 posts; not September sample replication. Full methods not read; candidate only."
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B5-R09",
+      "url": "https://www.bellingcat.com/?p=52025",
+      "access": "same_work_indexed_direct_access_failed",
+      "locator": "Same article indexed excerpt; direct open failed",
+      "scope": null,
+      "answer_ids": [
+        "A27-13"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Index attributes 202 Assam and 297 West Bengal posts to study; same article as preceding locator, no additional sample. No exact independent verification or pooling with Alt News."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B6-R01",
+      "url": "https://nadia.gov.in/village-panchayats/",
+      "access": "official_body_read",
+      "locator": "HTML lines96–99,114–115,123–128",
+      "scope": null,
+      "answer_ids": [
+        "A27-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Directory updated 10 August 2026 lists Shikarpur GP under Karimpur I and Murutia GP under Karimpur II. Earlier reporting says Shikarpur village in Karimpur II/Murutia police area. Different administrative units and dates may explain; exact village/ghat jurisdiction unresolved."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B6-R02",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27872/download/31041/DH_19_2001_NAD.pdf#page=59",
+      "access": "official_pdf_text_only",
+      "locator": "2001 district handbook, drainage, extracted lines5640–5650, PDF index58 screenshot failed",
+      "scope": null,
+      "answer_ids": [
+        "A27-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Describes Mathabhanga along Karimpur–Daulatpur boundary and Jalangi along western Karimpur. Historical district-scale geography, no Hili alias or precise event geolocation established."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B6-R03",
+      "url": "https://rumorscanner.com/en/fact-check-en/illegal-bangladeshi-immigrants-going-back-bangladesh-after-sir-fake-claim/179336",
+      "access": "body_read_text_only",
+      "locator": "4 December 2025, HTML lines100–116",
+      "scope": null,
+      "answer_ids": [
+        "A27-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Publisher reports two October30 recordings and reproduces November25 police statement, same police lineage S99C7-03. No direct recordings or police post inspected; not independent confirmation of police statement. No personal names or raw posts retained."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B6-R04",
+      "url": "https://www.dailymirror.lk/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692",
+      "access": "body_read_text_only",
+      "locator": "8 July 2023, lines193,207–211",
+      "scope": null,
+      "answer_ids": [
+        "A29-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternate HTML route for previously indexed S99C7-09; reports eight remanded to July12 and an identification proceeding ordered. No evidence that the later proceeding occurred, no judgment. Same cohort as prior reporting."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B6-R05",
+      "url": "https://www.dailymirror.lk/print/breaking_news/Eight-men-remanded-for-stripping-assaulting-monk-and-two-women/108-262692",
+      "access": "indexed_direct_open_failed",
+      "locator": "8 July 2023 indexed print route",
+      "scope": null,
+      "answer_ids": [
+        "A29-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P026"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B6-R06",
+      "url": "https://dailynews.lk/2023/07/10/lawnorder/22586/eight-remanded-for-alleged-assault-of-monk-two-women/",
+      "access": "indexed_direct_open_failed",
+      "locator": "10 July 2023 indexed article",
+      "scope": null,
+      "answer_ids": [
+        "A29-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Reports same eight-person remand to July12; no independent court document."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B6-R07",
+      "url": "https://adaderana.lk/news/91812",
+      "access": "indexed_direct_open_failed",
+      "locator": "8 July 2023 indexed article",
+      "scope": null,
+      "answer_ids": [
+        "A29-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Police-spokesperson-attributed arrest chronology, no official record or finding of guilt. Do not add counts to prior cohort."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B6-R08",
+      "url": "https://agd.gov.lk/district-allocations/",
+      "access": "official_body_read",
+      "locator": "Official HTML lines85–100",
+      "scope": null,
+      "answer_ids": [
+        "A29-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Attorney General department allocation table places Kaduwela Magistrate Court in Homagama group, reference WP7. Current administrative route only; not historical docket number or case result."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B6-R09",
+      "url": "https://www.mp.gob.gt/informacion-publica/",
+      "access": "indexed_direct_open_failed",
+      "locator": "Official indexed public-information page",
+      "scope": null,
+      "answer_ids": [
+        "A29-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Public-information route references Decreto57-2008, review procedure and personal-data safeguards. No target record obtained; request only lawfully accessible redacted non-identifying records."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/9",
+      "id": "CP096B6-R10",
+      "url": "https://sicej.oj.gob.gt/consultas/frmConsultaGeneral.aspx",
+      "access": "indexed_direct_open_failed",
+      "locator": "Official indexed judicial case consultation",
+      "scope": null,
+      "answer_ids": [
+        "A29-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Portal describes case-number/password access for parties. No credentials, no submission or bypass; no case outcome."
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/attempts/10",
+      "id": "CP096B6-R11",
+      "url": "https://portal.oj.gob.gt/?page_id=6677",
+      "access": "indexed_direct_open_failed",
+      "locator": "Official indexed administrative services page",
+      "scope": null,
+      "answer_ids": [
+        "A29-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Lists public-information request service, distinct from private judicial proceedings access. No request submitted or target case result."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B7-R01",
+      "url": "https://nehruarchive.in/documents/to-c-b-gupta-aligarh-muslim-university-troubles-10-october-1961-6o2yn",
+      "access": "indexed_direct_open_failed",
+      "locator": "10 Oct 1961 indexed excerpt; same S99C8-03",
+      "scope": null,
+      "answer_ids": [
+        "A33-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P027"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B7-R02",
+      "url": "https://nehruarchive.in/selectedworks/volume-71-series-2",
+      "access": "indexed_catalogue",
+      "locator": "Volume 71 indexed contents, section Social Groups / Communalism",
+      "scope": null,
+      "answer_ids": [
+        "A33-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Additional correspondence to B.N. Datar dated Oct10 and to K.L. Shrimali dated Oct11 identified. Datar document click could not resolve. No letter bodies or inquiry report newly inspected."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B7-R03",
+      "url": "https://nationalarchives.nic.in/en/sop-supplying-non-digitized-records-national-archives-india?language_content_entity=en",
+      "access": "indexed_direct_open_failed",
+      "locator": "Indexed SOP, non-digitized records proforma and research-room registration",
+      "scope": null,
+      "answer_ids": [
+        "A33-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Authorized request route for MHA 7/26/61-Poll., Vol.I–V pp19–43/c; no record availability confirmed, no application submitted."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B7-R04",
+      "url": "https://www.nationalarchives.nic.in/en/online-portal-abhilekh-patal",
+      "access": "indexed_direct_open_failed",
+      "locator": "Indexed official portal description, reference tools and research room contact",
+      "scope": null,
+      "answer_ids": [
+        "A33-08"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternative retrieval route for records in reference tools; no file-specific result."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B7-R05",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/879767/1/03_XII_24-09-1965_p56_p119_PII.pdf",
+      "access": "official_pdf_text_only",
+      "locator": "24 Sep 1965, printed cols7467–7468, extracted lines10522–10533 and10703–10759; PDF index44 screenshot attempt failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "H.N. Mukerjee expressed concern about reported indiscriminate arrests of Muslims in West Bengal and warned against suspicion-based alienation. This is contemporary parliamentary testimony of reported concerns, not verified arrest counts or specific espionage rumours. Original debate sought by S99C8-05 now located; OCR column interleaving retained as limitation."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B7-R06",
+      "url": "https://www.alislam.org/badr/archive.php",
+      "access": "publisher_archive_body_read",
+      "locator": "HTML lines1391,1408, archive link2894",
+      "scope": null,
+      "answer_ids": [
+        "A33-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Publisher archive explicitly lists 14 October 1965 issue. Exact original issue locator recovered, not independent corroboration of debate."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B7-R07",
+      "url": "https://files.alislam.cloud/periodical/badr/B19651014.pdf",
+      "access": "pdf_metadata_only",
+      "locator": "14 Oct 1965 issue link; PDF metadata 12 pages, zero extracted lines; indices0 and1 screenshots failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Issue URL resolved, but cover and target page2 not readable; no Urdu transcription or translation claimed. S99C8-05 thesis attribution not independently confirmed."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B7-R08",
+      "url": "https://akhbarbadr.in/Archive/",
+      "access": "direct_open_failed",
+      "locator": "Publisher site archive link, direct click failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-09"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Alternate publisher archive route unavailable; no new issue text."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B7-R09",
+      "url": "https://ci.nii.ac.jp/ncid/BA89252608",
+      "access": "library_catalogue_read",
+      "locator": "HTML lines128–157, NCID BA89252608",
+      "scope": null,
+      "answer_ids": [
+        "A33-10"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "1971 Home Department edition held by Tokyo University of Foreign Studies HUB/K/648704 and Institute of Developing Economies ASII||323.2||R6. Catalogue-only, no report pages. Same report family as S99C8-09; 1970/1971 distinction remains."
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/attempts/9",
+      "id": "CP096B7-R10",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/494447/2/ID_70_19111969_3_p572_p668_15.pdf",
+      "access": "official_pdf_text_only",
+      "locator": "19 Nov 1969 Rajya Sabha, printed cols575–576, extracted lines241–261; PDF index2 screenshot attempt failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-10"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "A.D. Mani describes allegations of insults to both Ramayan and Quran and mentions disputed temple incident, explicitly leaving responsibility to inquiry. Contemporary parliamentary account, not commission finding; extracted columns interleaved, no exact quotation or judicial attribution."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B8-R01",
+      "url": "https://www.ncm.nic.in/home/pdf/library/library_books.pdf#page=189",
+      "access": "indexed_catalogue_only",
+      "locator": "Indexed catalogue p189, Madon title, Vol1 Parts I–III",
+      "scope": null,
+      "answer_ids": [
+        "A33-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Specific NCM library holding lead; current availability and actual volume contents unverified. No PDF body analyzed or primary findings acquired."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B8-R02",
+      "url": "https://books.google.com/books/about/Report_of_the_Commission_of_Inquiry_Into.html?id=_tMBAAAAMAAJ",
+      "access": "catalogue_body_read",
+      "locator": "HTML lines16–42",
+      "scope": null,
+      "answer_ids": [
+        "A33-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "1975 Volume III, University of Michigan digitization, partial contents only. No exhibit or findings text."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B8-R03",
+      "url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf#page=175",
+      "access": "secondary_pdf_text_only",
+      "locator": "1991 second edition, printed pp167–168, extracted lines1912–1931",
+      "scope": null,
+      "answer_ids": [
+        "A33-11"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P030"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B8-R04",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/422836/1/PD_107_01121978_10_p138_p202_17.pdf#page=11",
+      "access": "official_pdf_text_only",
+      "locator": "1 Dec 1978, cols157–158, lines192–200, screenshot index10 failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Education minister describes consultations with university action committee and student union leaders and discussion of autonomy and minority status. Contemporary parliamentary statement, not proof of local riot causation."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B8-R05",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/412032/1/PQ_110_12071979_S66_p20_p33.pdf#page=4",
+      "access": "official_pdf_text_only",
+      "locator": "12 Jul 1979, cols25–26, lines323–354, screenshot index3 failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P028"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B8-R06",
+      "url": "https://books.google.com/books/about/Annual_Report_of_the_Minorities_Commissi.html?id=IAm2AAAAIAAJ",
+      "access": "catalogue_body_read",
+      "locator": "HTML lines24–48,74–80",
+      "scope": null,
+      "answer_ids": [
+        "A33-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Google Books labels Government of India Press 1978; prior synthesis cites publication in 1979 for year ending 1978. Exact title page and edition required; no substantive report body."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B8-R07",
+      "url": "https://www.sacw.net/article9347.html",
+      "access": "same_work_body_recheck",
+      "locator": "HTML lines25–50; repeat S99C9-07",
+      "scope": null,
+      "answer_ids": [
+        "A33-12"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P029"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B8-R08",
+      "url": "https://csss-isla.com/wp-content/uploads/2019/07/Communal-Riots-Post-Independance-India.pdf",
+      "access": "secondary_pdf_text_only",
+      "locator": "Title/copyright lines15–38, contents lines64–78, printed pp93–94 lines1082–1086; screenshot index102 failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P030"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B8-R09",
+      "url": "https://books.google.com/books/about/Communal_Riots_in_Post_independence_Indi.html?id=jKd9wgEACAAJ",
+      "access": "indexed_catalogue_only",
+      "locator": "Indexed 1984 Sangam Books, ISBN0861314948",
+      "scope": null,
+      "answer_ids": [
+        "A33-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Original edition bibliographic lead, no target pages."
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/attempts/9",
+      "id": "CP096B8-R10",
+      "url": "https://gsl.lbsnaa.gov.in/cgi-bin/koha/opac-detail.pl?biblionumber=21847&query_desc=",
+      "access": "indexed_direct_open_failed",
+      "locator": "Indexed 1984 edition, 331 pages; direct open failed",
+      "scope": null,
+      "answer_ids": [
+        "A33-14"
+      ],
+      "content_sha256": {
+        "present": true,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Library acquisition lead, no original target pages."
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/0",
+      "id": "CP096B9-R01",
+      "url": "https://indianexpress.com/article/india/8-years-before-nia-karnataka-cid-probed-love-jihad-found-no-specific-instance-4807667/",
+      "access": "secondary_body_recheck",
+      "locator": "2017-08-22, HTML lines 47–63",
+      "scope": null,
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P031",
+        "CP097B14-P032"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/1",
+      "id": "CP096B9-R02",
+      "url": "https://www.livelaw.in/columns/busting-the-myth-behind-love-jihad-laws-made-by-eleven-states-column-by-cu-singh-senior-advocate-218349",
+      "access": "secondary_body_read_same_author",
+      "locator": "HTML lines 224–233",
+      "scope": null,
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Full-body alternate to S99C10-04 AMP and S34-14 legal commentary; same author and materially matching figures, not independent evidence. 24 teams attributed to interim report; order excerpt attributed, not certified."
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/2",
+      "id": "CP096B9-R03",
+      "url": "https://indianexpress.com/article/news-archive/web/cid-to-probe-love-jehad-cases/lite/",
+      "access": "indexed_direct_open_failed",
+      "locator": "2009-10-27 indexed text",
+      "scope": null,
+      "answer_ids": [
+        "A34-14"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P033"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/3",
+      "id": "CP096B9-R04",
+      "url": "https://www.daijiworld.com/news/newsDisplay.aspx?newsID=68278",
+      "access": "indexed_direct_open_failed",
+      "locator": "2009-11-13 indexed text",
+      "scope": null,
+      "answer_ids": [
+        "A34-14"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P034"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/4",
+      "id": "CP096B9-R05",
+      "url": "https://www.ummid.com/news/2010/January/19.01.2010/karnataka_hc_on_love_jihad.htm",
+      "access": "indexed_direct_open_failed",
+      "locator": "2010-01-19 UNI indexed article",
+      "scope": null,
+      "answer_ids": [
+        "A34-15"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P035"
+      ]
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/5",
+      "id": "CP096B9-R06",
+      "url": "https://hcservices.ecourts.gov.in/ecourtindiaHC/cases/s_partyorder.php?court_code=1&dist_cd=1&stateNm=Karnataka&state_cd=3",
+      "access": "official_form_body_read",
+      "locator": "HTML lines 5–27",
+      "scope": null,
+      "answer_ids": [
+        "A34-14",
+        "A34-15"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Principal Bench party-name order search requires year and CAPTCHA. No search submitted or access bypassed; no case result."
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/6",
+      "id": "CP096B9-R07",
+      "url": "https://karnatakajudiciary.kar.nic.in/hcklibrary/PDF/The_High_Court_of_Karnataka_Rules_1959.pdf",
+      "access": "official_pdf_text_only",
+      "locator": "Chapter XVII rules 1(1), 1(2), 1A, 8; Chapter XVIII rules 1–7; extracted lines 2654–2663, 2693–2704, 2983–3043",
+      "scope": null,
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Nonparty copies conditional on Registrar approval; confidential records restricted; inspection and copy procedures distinct. Two screenshot attempts at zero-index 67 and 72 failed; no image verification."
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/7",
+      "id": "CP096B9-R08",
+      "url": "https://ecommitteesci.gov.in/project/e-initiative-high-court-of-karnataka-bengaluru-dharwad-bench-and-kalaburgi-bench/",
+      "access": "official_procedure_body_read",
+      "locator": "HTML lines 174–186",
+      "scope": null,
+      "answer_ids": [
+        "A34-14",
+        "A34-15",
+        "A34-16"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [],
+      "finding": "Official e-Committee describes online copy requests, case status and DSpace search, not proof of old case availability."
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/attempts/8",
+      "id": "CP096B9-R09",
+      "url": "https://cjp.org.in/wp-content/uploads/2021/02/Application-for-Amendment-of-Writ-Petition-FINAL.pdf#page=16",
+      "access": "indexed_pleading_locator_only",
+      "locator": "Indexed p16, paragraph AA",
+      "scope": null,
+      "answer_ids": [
+        "A34-15"
+      ],
+      "content_sha256": {
+        "present": false,
+        "value": null
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "promote": {
+        "present": false,
+        "value": null
+      },
+      "merge_allowed": {
+        "present": false,
+        "value": null
+      },
+      "queue_ids": [
+        "CP097B14-P036"
+      ]
+    }
+  ],
+  "answer_flag_rows": [
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/answer_revisits/0",
+      "id": "A15-08",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096A.1",
+      "path": "docs/PRAMAAN360_CP096A1_Priority_Source_Acquisition.json",
+      "pointer": "/answer_revisits/1",
+      "id": "A18-09",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/answer_revisits/0",
+      "id": "A15-08",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096A.2",
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/answer_revisits/1",
+      "id": "A18-09",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/answer_revisits/0",
+      "id": "A18-09",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096A.3",
+      "path": "docs/PRAMAAN360_CP096A3_Historical_Duration_Attribution.json",
+      "pointer": "/answer_revisits/1",
+      "id": "A15-08",
+      "status": "insufficient_evidence",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/answer_revisits/0",
+      "id": "A21-15",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/answer_revisits/1",
+      "id": "A21-17",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.1",
+      "path": "docs/PRAMAAN360_CP096B1_Representation_Resolution_Acquisition.json",
+      "pointer": "/answer_revisits/2",
+      "id": "A22-04",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/findings/0",
+      "id": "A22-07",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/findings/1",
+      "id": "A22-08",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/findings/2",
+      "id": "A22-09",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A22-12",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A23-01",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A23-06",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A23-07",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A23-09",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A23-15",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A26-09",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A26-12",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A27-13",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A27-14",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A29-11",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A29-12",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A33-08",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A33-09",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A33-10",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A33-11",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A33-12",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.8",
+      "path": "docs/PRAMAAN360_CP096B8_Inquiry_Archive_Edition_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A33-14",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/findings/0",
+      "id": "A34-14",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/findings/1",
+      "id": "A34-15",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/findings/2",
+      "id": "A34-16",
+      "status": "partial_secondary_support",
+      "promote": {
+        "present": true,
+        "value": false
+      },
+      "publication_allowed": {
+        "present": true,
+        "value": false
+      },
+      "independent_approved": {
+        "present": true,
+        "value": false
+      }
+    }
+  ],
+  "discrepancy_scope_occurrences": [
+    {
+      "checkpoint": "CP-096B.2",
+      "path": "docs/PRAMAAN360_CP096B2_Media_Record_Retrieval.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "D99C3-01",
+        "source_ids": [
+          "S99C3-01",
+          "S99C3-02",
+          "S99C3-04",
+          "S99C3-06"
+        ],
+        "finding": "Raisen Feb16 2020 reported by multiple sources sharing FIR/police lineage; Lokniti indexed Feb16 2019 and one-year-old wording. Original body unavailable, no year resolution from index alone.",
+        "closed": false,
+        "publication_allowed": false
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "D99C4-01",
+        "source_ids": [
+          "S99C4-01",
+          "S99C4-02",
+          "S99C4-03"
+        ],
+        "finding": "Bappanadu 2022 management denial of formal exclusion versus trader account of revoked stalls and media report of committee restriction; same local event, scope/decision chronology unresolved.",
+        "closed": false
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/discrepancies/1",
+      "raw": {
+        "id": "D99C4-02",
+        "source_ids": [
+          "S99C4-11",
+          "S99C4-12",
+          "S99C4-14"
+        ],
+        "finding": "Purola reported closure start May27 vs May28; different establishments or date-count conventions possible, unverified. Keep 19th day June15 and 21 days June17 attributed.",
+        "closed": false
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.3",
+      "path": "docs/PRAMAAN360_CP096B3_Fair_Flood_Commerce_Acquisition.json",
+      "pointer": "/discrepancies/2",
+      "raw": {
+        "id": "D99C4-03",
+        "source_ids": [
+          "S99C4-12",
+          "S99C4-13"
+        ],
+        "finding": "June17 reopening reports eight shops versus six shops. Possibly overlapping subsets, no matched roster or exhaustive count; neither add nor resolve.",
+        "closed": false
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "C99C5-01",
+        "answer_id": "A23-09",
+        "source_ids": [
+          "S99C5-07",
+          "S99C5-08",
+          "S99C5-11"
+        ],
+        "issue": "Imperfect MSF flag versus neither standard MSF nor Pakistani flag versus claimed official MSF flag. Distinguish affiliation, physical design, national identity and intention.",
+        "status": "open",
+        "resolution": "Require physical artifact and authoritative final records."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.4",
+      "path": "docs/PRAMAAN360_CP096B4_Trial_Flag_Speech_Acquisition.json",
+      "pointer": "/discrepancies/1",
+      "raw": {
+        "id": "C99C5-02",
+        "answer_id": "A23-09",
+        "source_ids": [
+          "S99C5-08",
+          "S99C5-09",
+          "S99C5-10"
+        ],
+        "issue": "At least 10 booked versus 30 versus nearly 20; differing reported counts and procedural stages. Six suspensions and two arrests are distinct units.",
+        "status": "open",
+        "resolution": "Compare dated FIR and subsequent procedural records; do not sum."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "C99C6-01",
+        "answer_id": "A26-09",
+        "source_ids": [
+          "S99C6-01",
+          "S99C6-02",
+          "S99C6-03"
+        ],
+        "issue": "Original draft treats white-paper promise as written manifesto promise; inspected reporting attributes it to launch speech and describes a separate written pledge.",
+        "status": "open",
+        "resolution": "Preserve draft and distinguish attribution until original written text and full speech acquired."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/discrepancies/1",
+      "raw": {
+        "id": "C99C6-02",
+        "answer_id": "A26-12",
+        "source_ids": [
+          "S99C6-10",
+          "S99C6-11"
+        ],
+        "issue": "Reported FIR registration dates 29 August versus 2 September 2013. May refer to distinct procedural events; no original FIR to resolve.",
+        "status": "open",
+        "resolution": "Obtain certified FIR, case diary chronology and closure order."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.5",
+      "path": "docs/PRAMAAN360_CP096B5_Manifesto_Case_AI_Acquisition.json",
+      "pointer": "/additional_discrepancy",
+      "raw": {
+        "id": "CP096B5-D01",
+        "answer_id": "A26-12",
+        "source_ids": [
+          "CP096B5-R03",
+          "CP096B5-R04",
+          "CP096B5-R05"
+        ],
+        "issue": "Reported acceptance weekday Saturday versus Monday. Actual order date unknown; obtain original order, distinguish filing and acceptance.",
+        "status": "open"
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "C99C7-01",
+        "answer_id": "A27-14",
+        "source_ids": [
+          "S99C7-02",
+          "S99C7-04",
+          "S99C7-05"
+        ],
+        "issue": "River identified as Mathabhanga in attributed police statement and Hili (Jalangi branch) by The Quint. Shared Shikarpur/Phunkotala context reported; exact geographic naming not reconciled.",
+        "status": "open",
+        "resolution": "Obtain authoritative local geographic record and original police statement."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.6",
+      "path": "docs/PRAMAAN360_CP096B6_Media_Provenance_Records_Acquisition.json",
+      "pointer": "/additional_discrepancy",
+      "raw": {
+        "id": "CP096B6-D01",
+        "answer_id": "A27-14",
+        "source_ids": [
+          "CP096B6-R01",
+          "S99C7-02"
+        ],
+        "issue": "Shikarpur Gram Panchayat listed in Karimpur I in official current directory; earlier fact-check describes Shikarpur village under Karimpur II. Administrative type and time differ; do not infer contradiction resolved or event location established.",
+        "status": "open"
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.7",
+      "path": "docs/PRAMAAN360_CP096B7_Archival_Parliamentary_Acquisition.json",
+      "pointer": "/discrepancies/0",
+      "raw": {
+        "id": "C99C8-01",
+        "answer_id": "A33-10",
+        "source_ids": [
+          "S99C8-08",
+          "S99C8-09"
+        ],
+        "issue": "QEH cites Reddy 1970, library edition dated 1971. Could be report date versus publication or distinct edition; do not assume page equivalence.",
+        "status": "open",
+        "resolution": "Acquire title pages, edition statements and referenced pages."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    },
+    {
+      "checkpoint": "CP-096B.9",
+      "path": "docs/PRAMAAN360_CP096B9_CID_Judicial_Record_Acquisition.json",
+      "pointer": "/prior_discrepancies/0",
+      "raw": {
+        "id": "C99C10-01",
+        "answer_ids": [
+          "A34-14",
+          "A34-15"
+        ],
+        "source_ids": [
+          "S99C10-02",
+          "S99C10-03",
+          "S99C10-06"
+        ],
+        "issue": "Later reports call Dec31 2009 report final; Jan19 2010 contemporaneous indexed report describes six-week extension for a special-cell report. Could be additional stage or separate scope; no contradiction adjudicated.",
+        "status": "open",
+        "resolution": "Acquire entire order sheet and report filing chronology; distinguish report date, filing, supplemental investigation and disposal."
+      },
+      "disposition": "preserve_original_status_no_new_factual_resolution"
+    }
+  ],
+  "request_schedule": [
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/0",
+      "raw": {
+        "id": "RQ096A2-01",
+        "route": "Allahabad High Court Copying Section; Form 235AA subject to eligibility and applicable rules",
+        "case": "Writ-C 26941/2013 Abdul Kayyum v State of UP",
+        "records": [
+          "25 October 2013 order",
+          "6 December 2013 review/modification order",
+          "Principal Secretary (Home) affidavit with Annexure 3 and district chart, including category and disposition fields"
+        ],
+        "state": "draft_not_submitted"
+      }
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/1",
+      "raw": {
+        "id": "RQ096A2-02",
+        "route": "Allahabad High Court appropriate Copying Section, Lucknow bench details to verify",
+        "case": "Misc. Bench 13474/2016 Lavkush and Others v State of UP",
+        "records": [
+          "Judgment and subsequent compliance proceedings",
+          "Chief Secretary report due 7 January 2017 and underlying reports, if filed in court",
+          "Any subsequent modification or stay"
+        ],
+        "state": "draft_not_submitted"
+      }
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/2",
+      "raw": {
+        "id": "RQ096A2-03",
+        "route": "Supreme Court appropriate copying/registry procedure; confirm eligibility and exact case identity",
+        "case": "SLP(C) 8519/2006 and connected SLP(C) CC 4766/2014",
+        "records": [
+          "5 May 2011 UP Chief Secretary affidavit and annexures",
+          "Updated 2013 UP affidavit and annexures, if filed",
+          "10 March 2014 order and subsequent connected-case docket/disposition"
+        ],
+        "state": "draft_not_submitted"
+      }
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/3",
+      "raw": {
+        "id": "RQ096A2-04",
+        "route": "UP state administrative RTI, appropriate public authority to confirm",
+        "case": "UP Home Department / Chief Secretary administrative records",
+        "records": [
+          "Existing 2016–17 district and consolidated Lavkush reports, including report due 7 January 2017",
+          "March 2021 Home Department communication and existing returns due 14 March and subsequent returns",
+          "Existing district-level category/action registers and methodology"
+        ],
+        "state": "draft_not_submitted"
+      }
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/4",
+      "raw": {
+        "id": "RQ096A2-05",
+        "route": "UP administrative RTI to appropriate custodians, verify authority",
+        "case": "2025 border enforcement",
+        "records": [
+          "Existing register for 10km border zone, with dates, geography, source definitions and counts by structure category",
+          "Distinguish identified, noticed, stayed, removed, relocated and regularized; request existing aggregate counts or redacted records, not personal details",
+          "Existing clarification of reported 236 vs listed subtotal 233 and link to reported 429 actions, if maintained"
+        ],
+        "state": "draft_not_submitted"
+      }
+    },
+    {
+      "path": "docs/PRAMAAN360_CP096A2_Records_Retrieval_Request_Schedule.json",
+      "pointer": "/request_schedule/5",
+      "raw": {
+        "id": "RQ096A2-06",
+        "route": "Lawful library enquiry or authorized interlibrary/document supply",
+        "case": "1959 Roerich edition, 1864 Persian edition",
+        "records": [
+          "1959 pp90–94 with title page and pagination; check Vidyamandira accession 4260, SDSU or Canterbury holdings",
+          "1864 pp147–148 with title page and adjacent context",
+          "Independent language specialist review after permitted acquisition; earliest duration attribution remains unestablished"
+        ],
+        "state": "draft_not_submitted"
+      }
+    }
+  ],
+  "initial_failed_check": {
+    "name": "All source content hashes explicitly null",
+    "passed": false,
+    "disposition": "corrected schema-aware check; no repository mutation on initial run"
+  },
+  "executed_checks": [
+    {
+      "name": "12 original blob pins and source counts match manifest",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "name": "Unique IDs within subgroup; disjoint prior checkpoint groups",
+      "passed": true,
+      "detail": 120
+    },
+    {
+      "name": "All hashes unknown, explicit null distinguished from absent",
+      "passed": true,
+      "detail": {
+        "explicit_null": 111,
+        "absent": [
+          "CP096B9-R01",
+          "CP096B9-R02",
+          "CP096B9-R03",
+          "CP096B9-R04",
+          "CP096B9-R05",
+          "CP096B9-R06",
+          "CP096B9-R07",
+          "CP096B9-R08",
+          "CP096B9-R09"
+        ]
+      }
+    },
+    {
+      "name": "12 missing independent flags confined to B2; no true approval",
+      "passed": true,
+      "detail": [
+        "CP096B2-R01",
+        "CP096B2-R02",
+        "CP096B2-R03",
+        "CP096B2-R04",
+        "CP096B2-R05",
+        "CP096B2-R06",
+        "CP096B2-R07",
+        "CP096B2-R08",
+        "CP096B2-R09",
+        "CP096B2-R10",
+        "CP096B2-R11",
+        "CP096B2-R12"
+      ]
+    },
+    {
+      "name": "Two P0 policy records match prior IDs",
+      "passed": true,
+      "detail": [
+        "L096A1-01",
+        "L096A1-02"
+      ]
+    },
+    {
+      "name": "Six original requests remain draft and unsubmitted",
+      "passed": true,
+      "detail": [
+        "RQ096A2-01",
+        "RQ096A2-02",
+        "RQ096A2-03",
+        "RQ096A2-04",
+        "RQ096A2-05",
+        "RQ096A2-06"
+      ]
+    },
+    {
+      "name": "Source and answer publication denied, no promotion or approval",
+      "passed": true,
+      "detail": 33
+    },
+    {
+      "name": "Queue membership counted from both endpoints; 516 original pairs",
+      "passed": true,
+      "detail": 91
+    },
+    {
+      "name": "Gap occurrence pointers unique",
+      "passed": true,
+      "detail": 13
+    }
+  ],
+  "carried_missingness": {
+    "unscoped_access_policy": [
+      {
+        "id": "L096A1-01",
+        "scope": "P0 access policy"
+      },
+      {
+        "id": "L096A1-02",
+        "scope": "P0 access policy"
+      }
+    ],
+    "absent_source_independent_flags": 12,
+    "absent_empirical_flags": [
+      "CP096C23-R01",
+      "CP096C23-R02",
+      "CP096C23-R03",
+      "CP096C23-R04",
+      "CP096C23-R05",
+      "CP096C23-R06",
+      "CP096C23-R07",
+      "CP096C23-R08",
+      "CP096C23-R09"
+    ],
+    "default_deny_answer_rows": 30,
+    "all_content_hashes_unknown": 495,
+    "unsubmitted_request_count": 6
+  },
+  "open_pair_decisions": [
+    {
+      "id": "CP097B14-P010",
+      "status": "series_classified_snapshot_unresolved",
+      "reason": "Same Lok Sabha share series; earlier indexed extract and later displayed update metadata differ in time/access. Snapshot and classification artifacts remain unverified.",
+      "next_action": "Acquire exact dated snapshot, metadata and classification artifacts; retain series-only decision."
+    },
+    {
+      "id": "CP097B14-P024",
+      "status": "deferred_alias_verification",
+      "reason": "Audit India www/bare host catalogue redirect and content equivalence not established; original 2017 manifesto clause/PDF unavailable.",
+      "next_action": "Verify host alias with dated direct retrieval and content identity; acquire original manifesto separately."
+    }
+  ],
+  "historical_failed_checks": [
+    {
+      "checkpoint": "CP-097B.5",
+      "name": "selected structured references resolve",
+      "passed": false
+    },
+    {
+      "checkpoint": "CP-097B.8",
+      "name": "initial exact-key match for all 164 prior occurrences",
+      "passed": false
+    },
+    {
+      "checkpoint": "CP-097B.9",
+      "name": "all 173 original references matched exact scope keys",
+      "passed": false
+    }
+  ],
+  "limitations": [
+    "First 12 of remaining 37 acquisition registers; 25 require original reads. Cumulative queue counts combine disjoint checkpoint groups; prior 103 rows not freshly scanned for all missing flag fields.",
+    "Initial check assuming explicit null hashes on all 120 rows failed; no mutation occurred. Corrected check distinguishes 111 explicit null and nine absent B.9 fields. Original schema unchanged.",
+    "Absent flags are unknown, not observed false; effective default deny preserved. Unknown hashes are not content verification. Unqueued records are not independent works.",
+    "Gap occurrences are pointer-level records, not deduplicated claims or resolutions. No external source reopening, production tests, or independent approvals."
+  ],
+  "canonical_open_needs": 130,
+  "canonical_promotions": 0,
+  "independent_approvals": 0,
+  "public_release_allowed": false,
+  "next_batch": "CP-097C.7.3.2B — inspect CP-096B.10–20 and CP-096C.1–2; then remaining 12 C registers. Complete cumulative missingness reconciliation, retain P010/P024 and historical A5. No automatic consolidation."
+}
