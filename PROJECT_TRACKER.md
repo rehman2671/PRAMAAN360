@@ -1460,6 +1460,10 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_2_Historical_Test_Evidence_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_2_Historical_Test_Evidence_Reconciliation.json): three historical failures preserved, two compound encodings and 16 scope enrichments checked against originals/canonical index. M44-11/12 two new semantic fixture reconstructions and six negative cases passed; original code/fixtures not recovered. 10/10 executed aggregate checks passed; no full historical validator rerun, external source review, independent approval or promotion. Broader A5 failure retained outside bounded scope. CP-097C.7.3 — reconcile discrepancy, scope, missingness and unqueued-attempt inventory against original acquisition registers; retain P010/P024 unresolved, all 130 needs and release gates.
 
+## CP-097C.7.3.1 carried gap reconciliation — 15 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_3_1_Carried_Gap_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_3_1_Carried_Gap_Reconciliation.json): nine original acquisition registers and two older overlays read; 18 carried discrepancy/scope IDs traced, two explicit lineage edges retained. 103 source rows, 77 queued and 26 unqueued (10 carried, 16 additional to carried manifest). Nine C23 absent empirical flags confirmed; other missingness not freshly enumerated. 8/8 executed checks passed. No source body/image recheck, independent evidence, merge or promotion. CP-097C.7.3.2 — inventory remaining acquisition registers (37 of 46), reconcile missing content hashes, absent independent flags, default-deny answer rows, P0 access scope and six draft requests; retain historical A5 and P010/P024 gaps. No automatic consolidation.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
