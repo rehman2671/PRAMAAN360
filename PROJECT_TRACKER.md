@@ -1472,6 +1472,10 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_3_2B_Acquisition_Missingness_Audit.md) and [register](docs/PRAMAAN360_CP097C7_3_2B_Acquisition_Missingness_Audit.json): 13 originals B.10–20/C.1–2, 139 source rows (54 queued, 85 unqueued), all 139 hash fields absent; source independent flags explicitly false, 38 answer flag rows and 25 discrepancy/context occurrences retained. Primary/partial/empirical flags kept distinct. 9/9 checks passed. Cumulative queue coverage 34/46 registers, 362/495 rows (160 queued, 202 unqueued). No empirical evidence or promotion. CP-097C.7.3.2C — inspect remaining 12 acquisition registers CP-096C.3–13 and C.16; reconcile cumulative source coverage, missing hash field presence, 30 default-deny answer rows, and remaining discrepancy/scope occurrences. Re-read the nine C7.3.1 originals for missingness fields not audited there. Retain P010/P024, A5 and all research gates; no automatic consolidation.
 
+## CP-097C.7.3.2C acquisition missingness audit — 16 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_3_2C_Acquisition_Missingness_Audit.md) and [register](docs/PRAMAAN360_CP097C7_3_2C_Acquisition_Missingness_Audit.json): 12 originals C.3–13/C.16, 133 source rows (103 queued, 30 unqueued), all hash fields absent; 36 answer rows, six missing promote flags retained default-deny, 5 gap occurrences. 10/10 checks passed. Queue coverage 46/46 groups, 495/495 rows (263 queued, 232 unqueued); complete missingness audit 37/46 groups, 392/495 rows. No evidence promotion. CP-097C.7.3.2D — re-read the nine C7.3.1 originals (C.14–15, C.17–23), complete missingness flags and reconcile all 495 unique source IDs, 30 default-deny answer rows and original gap occurrences against A/B/C registers. Preserve A5 and P010/P024, all research gates.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
