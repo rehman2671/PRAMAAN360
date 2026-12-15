@@ -1,5 +1,9 @@
 # PRAMAAN360
 
+## CP-097C.7.4.3 unqueued B.10–20 lineage reconciliation — 16 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_4_3_Unqueued_B10_B20_Lineage_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_3_Unqueued_B10_B20_Lineage_Reconciliation.json): eleven original registers, 127 source rows, 82 unqueued classified, 45 queued excluded; 173/232 cumulative, 59 remaining. 25 selected gap occurrences retained; 12/12 executed checks passed. No fresh external retrieval, content hash, independent credit, merge or promotion. CP-097C.7.4.4 — review the remaining 59 unqueued CP-096C.1–23 acquisition records in bounded subgroups, reconcile all 232 unique decisions against the inventory, retain P010/P024, A5/A6 history and all gaps. No automatic consolidation.
+
 ## CP-097C.7.4.2 unqueued B.1–9 lineage reconciliation — 16 December 2026
 
 - [Audit](docs/PRAMAAN360_CP097C7_4_2_Unqueued_B1_B9_Lineage_Reconciliation.md) and [register](docs/PRAMAAN360_CP097C7_4_2_Unqueued_B1_B9_Lineage_Reconciliation.json): nine original registers, 93 source rows, 69 unqueued classified, 24 queued excluded; 91/232 cumulative, 141 remaining. 13 selected gap occurrences preserved; 11/11 executed checks passed. No new external retrieval, content hash, independence, merge or promotion. CP-097C.7.4.3 — review unqueued CP-096B.10–20 originals next, retaining unverified prior-overlay links, P010/P024 prerequisites, missing content hashes, A5/A6 history and all gates. 141/232 unqueued records remain; no automatic consolidation.
