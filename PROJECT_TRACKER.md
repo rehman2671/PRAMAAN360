@@ -1508,6 +1508,11 @@ All 11 local artifact files were reconstructed as UTF-8 text from attached backi
 
 - [Audit](docs/PRAMAAN360_CP097C7_5B1_Semantic_Decision_Readiness_Attachment.md) and [register](docs/PRAMAAN360_CP097C7_5B1_Semantic_Decision_Readiness_Attachment.json): three actual C.1–3 registers, P001–P113 attached (113/516; 403 remaining), 43 answer IDs and 126 candidate answer-pair links; five original priority acquisition registers and 9 answer occurrences re-read; P010/P024 and six unsubmitted drafts retained. 14/14 executed checks passed. All 130 needs and 59 gap occurrences retained; no external verification, promotion or consolidation. CP-097C.7.5B2 — attach C.4.1–6 decisions P114–P230 (117) to the pinned readiness matrix, preserve original scope and candidate-only flags; continue C.5 and C.6 batches, then reconcile all 516 attachments and remaining original per-answer acquisition prerequisites. No canonical consolidation or implementation authorization.
 
+
+## CP-097C.7.5B2 semantic-decision readiness attachment — 17 December 2026
+
+- [Audit](docs/PRAMAAN360_CP097C7_5B2_Semantic_Decision_Readiness_Attachment.md) and [register](docs/PRAMAAN360_CP097C7_5B2_Semantic_Decision_Readiness_Attachment.json): 117 decisions P114–P230 attached; 230/516 cumulative, 286 remaining. 24 answer IDs, 133 candidate links; nine original acquisition registers and 27 original answer occurrences re-read (118 acquisition endpoint occurrences resolved). Prior source-only attribution failure retained; corrected both-endpoint run 14/14 executed checks passed. All 130 needs, 59 selected gaps, P010/P024, six unsubmitted drafts and A5/A6 history retained. No external verification, merge or promotion. CP-097C.7.5B3 — attach C.5 subgroup decisions to the pinned readiness matrix in bounded subgroups; continue C.6, reconcile all 516 attachments and remaining original per-answer acquisition prerequisites. Retain all gates and unresolved gaps.
+
 ## Mandatory handoff workflow
 
 - At each session start, read root AGENTS.md, this tracker and README, inspect current default-branch commit and linked canonical master/evidence register, then load the actual current batch artifacts and gaps. Never claim a missing file or inaccessible source was reviewed.
